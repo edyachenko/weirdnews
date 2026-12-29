@@ -1,0 +1,438 @@
+{
+ "window": "2025-10-01 to 2025-10-31",
+ "researched": "2026-12-29",
+ "recommended_countdown": {
+  "#8": "mri_low_iq",
+  "#7": "doj_230m",
+  "#6": "korea_crown",
+  "#5": "rudd_dont_like_you",
+  "#4": "halloween_candy",
+  "#3": "meloni_beautiful",
+  "#2": "japan_wander",
+  "#1": "no_kings_poop_jet"
+ },
+ "method_note": "Web search result summaries only; pages mostly not opened, videos found by search titles, none watched or downloaded, channels and upload dates not checked. Verify every quote and URL against the page/footage before scripting.",
+ "stories": [
+  {
+   "id": "no_kings_poop_jet",
+   "rank": 1,
+   "date": "2025-10-18",
+   "headline": "Trump posts AI video of himself in a crown, dumping brown sludge from a jet on 'No Kings' protesters",
+   "headline_uk": "Трамп постить ШІ-відео: в короні, з винищувача заливає протестувальників «No Kings» коричневою жижею",
+   "what_happened": "On the day of the nationwide No Kings rallies Trump posted a 19-second AI clip of himself in a 'King Trump' jet dropping what appears to be feces on protesters.",
+   "quotes": [],
+   "sources": [
+    "https://www.nbcnews.com/politics/donald-trump/trump-posts-ai-video-dumping-no-kings-protesters-rcna238521",
+    "https://www.axios.com/2025/10/19/trump-no-kings-post-jet-protesters"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=6SYarJTeT0g",
+     "channel": "channel not checked",
+     "title": "Trump Shares AI Video Showing Himself as 'King Trump' Amid Massive Protests",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=nKvXUox-KVs",
+     "channel": "channel not checked",
+     "title": "Trump AI video defended by Speaker Mike Johnson as 'satire'",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": true,
+   "themes": [
+    "ai_posts",
+    "insults_reporters"
+   ],
+   "notes": "Killer: a president posting this is jaw-dropping. The original uses a Kenny Loggins song (Loggins asked for removal): mute it, Content ID risk, never reproduce lyrics."
+  },
+  {
+   "id": "japan_wander",
+   "rank": 2,
+   "date": "2025-10-28",
+   "headline": "Trump drifts ahead during Japan's honor-guard review; PM Takaichi steers him",
+   "headline_uk": "Трамп губиться під час огляду почесної варти в Японії, прем'єрка Такаїчі його спрямовує",
+   "what_happened": "At Akasaka Palace Trump walked past the point where he should have turned; Takaichi guided him. White House rapid-response pushed back on the clip.",
+   "quotes": [],
+   "sources": [
+    "https://www.thedailybeast.com/donald-trump-79-guided-around-room-by-japans-new-pm",
+    "https://www.aol.com/news/trump-wanders-off-during-walk-154115619.html",
+    "https://www.tribuneindia.com/news/trending/forget-biden-watch-donald-trump-who-literally-lost-his-way-in-tokyo"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=2sI90aNNZF4",
+     "channel": "channel not checked",
+     "title": "Donald Trump Appearing To Wander Ahead Of Takaichi During Ceremonial Inspection Of Guards",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ctg95WhBys8",
+     "channel": "channel not checked",
+     "title": "LIVE: U.S. President Trump Receives Military Honour Guard at Akasaka Palace",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": true,
+   "themes": [
+    "health_sleep",
+    "foreign_leaders",
+    "military"
+   ],
+   "notes": "Killer: fully visual, went viral. Narrate as walking/protocol, no medical claims."
+  },
+  {
+   "id": "meloni_beautiful",
+   "rank": 3,
+   "date": "2025-10-13",
+   "headline": "At the Gaza summit Trump stops to tell Italy's PM Meloni she's beautiful",
+   "headline_uk": "На саміті щодо Гази Трамп перериває промову, щоб назвати Мелоні красунею",
+   "what_happened": "The only woman among ~30 leaders on stage; Trump interrupted his speech to praise her looks.",
+   "quotes": [
+    {
+     "text": "You don't mind being called beautiful, right? Because you are",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.aol.com/articles/trump-cant-resist-telling-female-190603151.html",
+    "https://www.thedailybeast.com/trump-79-awkwardly-tells-world-leader-giorgia-meloni-shes-beautiful",
+    "https://www.ctvnews.ca/world/article/a-few-of-them-i-dont-like-at-all-trump-praises-and-pokes-world-leaders-at-gaza-summit/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=M9hUPKc3-GM",
+     "channel": "channel not checked",
+     "title": "Trump Jokes Calling Meloni 'Beautiful' Could End Political Career",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/shorts/EhN1jyeJpKk",
+     "channel": "channel not checked",
+     "title": "Donald Trump Calls Italy's Meloni 'A Beautiful Young Woman' During Egypt Summit",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": true,
+   "themes": [
+    "women",
+    "foreign_leaders"
+   ],
+   "notes": "Killer: on camera, comment bait, leader standing right behind him."
+  },
+  {
+   "id": "halloween_candy",
+   "rank": 4,
+   "date": "2025-10-30",
+   "headline": "Trump balances a candy bar on a trick-or-treater's head, again",
+   "headline_uk": "Трамп знову кладе шоколадку дитині на голову",
+   "what_happened": "South Lawn Halloween: repeat of his viral 2019 move.",
+   "quotes": [],
+   "sources": [
+    "https://www.aol.com/articles/trump-puts-candy-kid-costumed-162022547.html",
+    "https://www.foxnews.com/politics/trump-strikes-again-viral-candy-move-during-first-halloween-back-white-house"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=YJLlrAN1_QA",
+     "channel": "channel not checked",
+     "title": "Trump puts candy on kid's head at White House Halloween party",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ClKI3hoHXWQ",
+     "channel": "channel not checked",
+     "title": "Trump AGAIN Puts Candy On Trick-Or-Treater's Head",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "other"
+   ],
+   "notes": "Great punch insert or cold open. Child in frame: keep short. Sources disagree on costume (Marshmello vs minion), don't name it."
+  },
+  {
+   "id": "rudd_dont_like_you",
+   "rank": 5,
+   "date": "2025-10-20",
+   "headline": "Trump to Australia's ambassador, at the table: 'I don't like you either'",
+   "headline_uk": "Трамп послу Австралії прямо за столом: «Ти мені теж не подобаєшся»",
+   "what_happened": "Asked about Kevin Rudd's old criticism, Trump told him to his face, in front of PM Albanese.",
+   "quotes": [
+    {
+     "text": "I don't like you either, and I probably never will",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.ctvnews.ca/world/article/trump-to-australian-ambassador-i-dont-like-you-either/",
+    "https://aapnews.aap.com.au/news/i-don-t-like-you-either-trump-hits-back-at-rudd"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=Xmnp6Ktull0",
+     "channel": "channel not checked",
+     "title": "'I don't like you either': Trump chides Australian ambassador Kevin Rudd",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "foreign_leaders"
+   ],
+   "notes": "Same meeting also had a rant after a camera hit a mirror (AlterNet only, unconfirmed)."
+  },
+  {
+   "id": "korea_crown",
+   "rank": 6,
+   "date": "2025-10-29",
+   "headline": "Days after 'No Kings', South Korea hands Trump a golden crown",
+   "headline_uk": "Через кілька днів після «No Kings» Південна Корея дарує Трампу золоту корону",
+   "what_happened": "Replica Silla crown and top medal; Trump said he wanted to wear it right away.",
+   "quotes": [
+    {
+     "text": "I'd like to wear it right now",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.pbs.org/newshour/politics/trump-scores-golden-gifts-as-united-states-and-seoul-advance-trade-talks",
+    "https://fortune.com/2025/10/29/south-korea-pomp-trump-apec-golden-brownies-deal/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=h2DW-rAmGYs",
+     "channel": "channel not checked",
+     "title": "Donald Trump gifted replica crown by South Korean president",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=6wU7nfqJ2SI",
+     "channel": "channel not checked",
+     "title": "Trump Is Crowned The Burger King Of South Korea",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "ballroom_vanity",
+    "foreign_leaders"
+   ],
+   "notes": "Natural callback after the poop-jet story."
+  },
+  {
+   "id": "doj_230m",
+   "rank": 7,
+   "date": "2025-10-21",
+   "headline": "Trump wants his own Justice Department to pay him about $230M: 'paying myself'",
+   "headline_uk": "Трамп хоче ~$230 млн від власного Мін'юсту: «платитиму сам собі»",
+   "what_happened": "Oval Office remarks on his claims over past investigations; decision would cross his desk.",
+   "quotes": [
+    {
+     "text": "It's awfully strange to make a decision where I'm paying myself",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.axios.com/2025/10/21/trump-justice-department-payment-investigations",
+    "https://abcnews.com/US/trump-seeking-230m-settlement-doj/story?id=126772259"
+   ],
+   "video_exists": false,
+   "video": [],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "money_grift"
+   ],
+   "notes": "No YouTube URL found by search (only ballroom videos came up); ABC page likely has footage. Find video before use."
+  },
+  {
+   "id": "mri_low_iq",
+   "rank": 8,
+   "date": "2025-10-27",
+   "headline": "Trump brags about a cognitive test and calls AOC and Crockett 'low IQ'",
+   "headline_uk": "Трамп хвалиться когнітивним тестом і називає AOC та Крокетт «людьми з низьким IQ»",
+   "what_happened": "On Air Force One he disclosed an MRI and cognitive test and dared the two congresswomen to take it; critics said it is a dementia screen, not an IQ test.",
+   "quotes": [],
+   "sources": [
+    "https://www.axios.com/2025/10/27/trump-walter-reed-test-cognitive-results",
+    "https://www.foxnews.com/politics/trump-challenges-aoc-jasmine-crockett-intelligence-test-after-calling-them-very-low-iq",
+    "https://thegrio.com/2025/10/27/trump-reveals-he-had-mri-after-questioning-jasmine-crockett-and-aocs-iq-raising-concerns-about-health"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=SfFFLzHcGrI",
+     "channel": "channel not checked",
+     "title": "Trump calls AOC and Jasmine Crockett 'low IQ'",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=IQgz2rEEUHE",
+     "channel": "channel not checked",
+     "title": "'AOC Couldn't Pass a Cognitive Test!'",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "health_sleep",
+    "women",
+    "insults_reporters"
+   ],
+   "notes": "No diagnosis; only what he said and what the test is."
+  },
+  {
+   "id": "lincoln_bathroom",
+   "rank": 9,
+   "date": "2025-10-31",
+   "headline": "During the shutdown Trump shows off a marble-and-gold Lincoln Bathroom",
+   "headline_uk": "Під час шатдауну Трамп хвалиться мармурово-золотою ванною Лінкольна",
+   "what_happened": "Posted before/after photos of the remodel, a chandelier over the toilet; same day hosted a Great Gatsby party as SNAP benefits were about to lapse.",
+   "quotes": [],
+   "sources": [
+    "https://abcnews.com/Politics/story?id=127067413",
+    "https://www.ctvnews.ca/world/article/trump-reveals-renovated-lincoln-bedroom-bathroom-as-his-white-house-remodel-continues/",
+    "https://www.rnz.co.nz/news/top/577678/donald-trump-renovates-white-house-lincoln-bathroom-with-marble-and-chandelier-over-toilet",
+    "https://abc7news.com/post/trump-hosted-great-gatsby-party-hours-before-snap-funding-lapsed/18107470/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/shorts/vnX-dewffDg",
+     "channel": "channel not checked",
+     "title": "Trump posts photos of renovated bathroom during shutdown",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Aq_Xczel7dc",
+     "channel": "channel not checked",
+     "title": "Trump's Latest White House Makeover: The Lincoln Bathroom in Marble and Gold",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "ballroom_vanity"
+   ],
+   "notes": "Pair with the Gatsby party (no video of the party itself found). Video is mostly stills."
+  },
+  {
+   "id": "maduro_f_bomb",
+   "rank": 10,
+   "date": "2025-10-17",
+   "headline": "Trump drops an F-bomb about Maduro on camera next to Zelensky",
+   "headline_uk": "Трамп матюкається про Мадуро на камеру поруч із Зеленським",
+   "what_happened": "Said Maduro doesn't want to 'f---' with the US.",
+   "quotes": [
+    {
+     "text": "He doesn't want to f--- around with the United States",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.clickorlando.com/news/politics/2025/10/17/president-donald-trump-drops-the-f-bomb-before-the-cameras-it-wasnt-the-first-time/",
+    "https://www.aol.com/articles/trump-uses-expletive-while-warning-185706589.html",
+    "https://www.thedailybeast.com/trump-drops-wild-f-bomb-threat-during-peace-talks-meeting/"
+   ],
+   "video_exists": false,
+   "video": [],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "military",
+    "foreign_leaders"
+   ],
+   "notes": "No YouTube URL found by search; surely exists, locate it. Quote wording: verify against footage. Bleep for monetization."
+  },
+  {
+   "id": "third_rate_reporter",
+   "rank": 11,
+   "date": "2025-10-22",
+   "headline": "Asked about tearing down the East Wing, Trump calls a Reuters reporter 'third-rate'",
+   "headline_uk": "На питання про знесення Східного крила Трамп називає репортера Reuters «третьосортним»",
+   "what_happened": "Jeff Mason asked about transparency over the demolition.",
+   "quotes": [
+    {
+     "text": "You're a third-rate reporter, always have been",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.yahoo.com/news/articles/trump-dresses-down-third-rate-222250999.html",
+    "https://www.npr.org/2025/11/20/nx-s1-5615143/trump-lashes-out-at-reporter-highlighting-a-pattern-of-attacking-press-he-dislikes"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=RERLOUPpdzw",
+     "channel": "channel not checked",
+     "title": "Trump Left Fuming After East Wing Demolition Question",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=1J_JkRylScw",
+     "channel": "channel not checked",
+     "title": "TRUMP BLASTS REPORTER JEFF MASON",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "unconfirmed (one direct written source + video)",
+   "killer": false,
+   "themes": [
+    "insults_reporters",
+    "ballroom_vanity"
+   ],
+   "notes": "Quote and date rest mainly on the Yahoo piece; NPR URL is pattern background, verify it mentions this exchange."
+  },
+  {
+   "id": "heaven_bound",
+   "rank": 12,
+   "date": "2025-10-12",
+   "headline": "'I don't think there's anything going to get me in heaven'",
+   "headline_uk": "«Не думаю, що щось пустить мене в рай»",
+   "what_happened": "On Air Force One, asked whether the Gaza deal would get him in.",
+   "quotes": [
+    {
+     "text": "I don't think there's anything going to get me in heaven",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.kbtx.com/2025/10/14/trump-says-he-does-not-believe-he-is-heaven-bound/",
+    "https://www.foxla.com/news/trump-admits-hes-not-heaven-bound",
+    "https://www.deseret.com/politics/2025/10/13/trump-talked-about-whether-he-will-get-into-heaven-and-if-the-white-house-will-send-tomahawk-missiles-to-russia"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=U4ZwIa2kHY4",
+     "channel": "channel not checked",
+     "title": "'I Don't Think There's Anything Going To Get Me In Heaven, Okay?'",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "religion"
+   ],
+   "notes": "The November 2026 episode already uses a heaven story; avoid repeating it."
+  }
+ ]
+}

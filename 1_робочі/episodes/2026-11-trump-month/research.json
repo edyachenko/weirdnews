@@ -1,0 +1,473 @@
+{
+ "window": "2026-11-01 to 2026-11-30",
+ "researched": "2026-12-29",
+ "recommended_countdown": {
+  "#8": "putin_my_friend",
+  "#7": "ballroom_after_midterms",
+  "#6": "apec_eyes_closed",
+  "#5": "gdp_fake",
+  "#4": "genetically_blessed",
+  "#3": "dana_white_press_secretary",
+  "#2": "thanksgiving_replace_you",
+  "#1": "heaven_no_forgiveness"
+ },
+ "method_note": "Web search and page summaries; videos found by search metadata only, none watched or downloaded. Verify every quote against the footage before scripting.",
+ "stories": [
+  {
+   "id": "heaven_no_forgiveness",
+   "rank": 1,
+   "date": "2026-11-08",
+   "headline": "Asked if he'd forgive enemies to get into heaven, Trump says 'The answer is no'",
+   "headline_uk": "На питання, чи пробачить ворогів, щоб потрапити в рай, Трамп відповідає: «Ні»",
+   "what_happened": "60 Minutes interview with Ross Douthat (taped Nov 6, aired Nov 8). Trump said he would not forgive his enemies even for heaven.",
+   "quotes": [
+    {
+     "text": "The answer is no. I want to be honest, no.",
+     "speaker": "Donald Trump"
+    },
+    {
+     "text": "I probably cannot do that, no, because I do hate some of my enemies and I always will.",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.yahoo.com/news/politics/articles/trump-says-wouldn-t-forgive-152038909.html",
+    "https://baptistnews.com/article/trump-says-again-he-will-not-forgive-enemies-may-not-go-to-heaven/",
+    "https://www.silive.com/politics/2026/11/trump-cant-bring-himself-to-do-this-even-if-it-means-not-getting-into-heaven.html"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=JklRXlv69t4",
+     "channel": "60 Minutes",
+     "title": "President Donald Trump: The 2026 60 Minutes post-midterms interview",
+     "upload_date": "2026-11-09"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=sjc_3lFJGWE",
+     "channel": "CBS News",
+     "title": "Trump shares thoughts on religion, death, forgiveness in \"60 Minutes\" interview",
+     "upload_date": "not checked (YouTube blocked metadata requests)"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)"
+  },
+  {
+   "id": "thanksgiving_replace_you",
+   "rank": 2,
+   "date": "2026-11-26",
+   "headline": "Thanksgiving troop calls: thankful for the stock market, tells a Marine he'd be replaced 'very easily'",
+   "headline_uk": "Дзвінки військовим на День подяки: вдячний за біржу, а морпіху каже, що його «дуже легко замінять»",
+   "what_happened": "From Mar-a-Lago, asked what he was most thankful for, Trump named record stock markets; told Marine Lt. Col. Matthew S. Andrews he would be replaced very easily if he left.",
+   "quotes": [
+    {
+     "text": "the highest stock markets in history",
+     "speaker": "Donald Trump"
+    },
+    {
+     "text": "we're going to replace you very easily",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.yahoo.com/news/politics/articles/veterans-slam-trump-telling-deployed-143133056.html",
+    "https://www.mediaite.com/politics/trump/trump-awkwardly-tells-u-s-service-member-were-gonna-replace-you-very-easily/",
+    "https://www.yahoo.com/news/politics/articles/trumps-5-standout-exchanges-troops-130800273.html"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=mRco3j_4ipI",
+     "channel": "LiveNOW from FOX",
+     "title": "FULL: Trump, first lady speak with troops on Thanksgiving, take questions from reporters",
+     "upload_date": "not checked (YouTube blocked metadata requests)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=qhMrx65AHo0",
+     "channel": "The White House",
+     "title": "President Trump and the First Lady Participate in Holiday Calls to Service Members",
+     "upload_date": "not checked (YouTube blocked metadata requests)"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)"
+  },
+  {
+   "id": "dana_white_press_secretary",
+   "rank": 3,
+   "date": "2026-11-07",
+   "headline": "Offers UFC boss Dana White the press secretary job, says next day he was kidding, then reposts an AI cartoon of UFC fighters attacking reporters",
+   "headline_uk": "Пропонує босу UFC Дейні Вайту посаду прессекретаря, наступного дня — «жартував», і репостить AI-мультик, де бійці б'ють журналістів",
+   "what_happened": "Nov 7 post offering the job; Nov 8 'I was kidding'; Nov 8 repost of an AI cartoon (made by another X user) with White as press secretary, which also repeats a false claim about Michelle Obama (do not repeat it as fact). Nov 9 White visited the White House. Follows the Zacharia story already covered in 2026-10b.",
+   "quotes": [
+    {
+     "text": "I am pleased to announce that the Great Dana White, a violent Fighter and Warrior, has been offered the job of Press Secretary of the United States",
+     "speaker": "Donald Trump"
+    },
+    {
+     "text": "I was kidding, but I think Dana likes the idea, and he is a very capable guy",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.pbs.org/newshour/politics/trump-says-idea-to-make-ufcs-dana-white-his-press-secretary-just-a-little-fun",
+    "https://www.nbcnews.com/politics/white-house/trump-offers-press-secretary-job-ufc-ceo-dana-white-rcna608039",
+    "https://www.espn.com/espn/story/_/id/50412085/trump-offers-press-secretary-role-ufc-boss-dana-white",
+    "https://www.joemygod.com/2026/11/trump-shares-michelle-obama-is-a-man-ai-video/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=Y-5Qxu900sw",
+     "channel": "C-SPAN",
+     "title": "President Trump on Dana White as Press Secretary: \"I was only kidding.\"",
+     "upload_date": "2026-11-09"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XJW3lD52rag",
+     "channel": "MS NOW",
+     "title": "'Just kidding': Trump CLAIMS offering Dana White the WH Press Secretary role was a 'JOKE'",
+     "upload_date": "2026-11-09"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=diUIi3gb5VE",
+     "channel": "NBC Montana",
+     "title": "Trump shares cartoon of UFC CEO Dana White as White House press secretary on Truth Social",
+     "upload_date": "not checked (YouTube blocked metadata requests)"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)"
+  },
+  {
+   "id": "gdp_fake",
+   "rank": 4,
+   "date": "2026-11-26",
+   "headline": "Trump calls his own government's pre-election GDP figures 'FAKE' after an upward revision; wants an investigation",
+   "headline_uk": "Трамп називає передвиборчі цифри ВВП власного уряду «фейковими» після їх перегляду вгору й вимагає розслідування",
+   "what_happened": "Q3 GDP was revised from 3.4% to 4.3%. Trump called it a purposeful error. PolitiFact: Pants on Fire (routine scheduled revision).",
+   "quotes": [
+    {
+     "text": "It was just revealed that the REAL numbers on the economy, published before the Election, were FAKE",
+     "speaker": "Donald Trump"
+    },
+    {
+     "text": "This is a massive, and purposeful, error.",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://politifact.com/factchecks/2026/dec/03/donald-trump/gdp-fake-data-bureau-economic-analysis/",
+    "https://www.aljazeera.com/economy/2026/11/26/trump-calls-gdp-data-released-before-midterms-fake-demands-investigation",
+    "https://time.com/article/2026/11/27/trump-thanksgiving-truth-social-economic-data-growth-estimate-revision-election/",
+    "https://www.wpxi.com/news/business/trump-calls-gdp/YQHA2VC5VAZ3ZABLSBPEQQXMME/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=EPAgK7bZqdo",
+     "channel": "Fox News",
+     "title": "Trump demands investigation into 'FAKE ECONOMIC NUMBERS'",
+     "upload_date": "not checked (YouTube blocked metadata requests)"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Text post: no footage of Trump saying it, only news coverage."
+  },
+  {
+   "id": "genetically_blessed",
+   "rank": 5,
+   "date": "2026-11-20",
+   "headline": "First post-midterm news conference: long ramble, 'genetically blessed', record-murder and war claims; some networks cut away",
+   "headline_uk": "Перша пресконференція після виборів: довгий потік свідомості, «генетично обдарований», фактчек AP; частина каналів вимкнула трансляцію",
+   "what_happened": "Opening remarks about 38 minutes of a nearly 90-minute event. AP fact check flagged claims on gas, murder rate, wealth, wars. Cutaways reported (Fox News headline says ABC, CBS, NBC cut away).",
+   "quotes": [
+    {
+     "text": "I guess maybe genetically I'm blessed",
+     "speaker": "Donald Trump"
+    },
+    {
+     "text": "murder is down to the lowest level in 125 years, the year 1900.",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.yahoo.com/news/politics/articles/trump-80-rants-incoherently-38-181053957.html",
+    "https://www.irishstar.com/news/us-news/trump-says-genetically-blessed-aging-37900087",
+    "https://krmg.com/2026/11/20/fact-focus-a-look-at-false-and-misleading-claims-trump-made-at-news-conference-after-his-asia-trip/",
+    "https://foxnews.com/media/abc-cbs-nbc-all-cut-way-trumps-news-conference-election.amp"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=IidTrEpdcCQ",
+     "channel": "C-SPAN",
+     "title": "President Trump News Conference",
+     "upload_date": "2026-11-20"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=T5UcGmapSzs",
+     "channel": "ABC News",
+     "title": "LIVE: President Trump holds news conference following Asia trip",
+     "upload_date": "2026-11-20"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Check the exact 'genetically' wording against video: sources differ. The Fox cutaway URL was not opened; confirm it is not from another year."
+  },
+  {
+   "id": "apec_eyes_closed",
+   "rank": 6,
+   "date": "2026-11-19",
+   "headline": "Appears to nod off during Xi's speech at APEC; White House says he was reading papers",
+   "headline_uk": "Схоже, дрімає під час промови Сі на APEC; Білий дім: читав папери",
+   "what_happened": "About 10 seconds of eyes closed on CCTV footage. Cannot be proven he was asleep; say 'appeared to'. 2026-08 episode already had a dozing story.",
+   "quotes": [
+    {
+     "text": "Fake News! President Trump was looking at papers in front of him while the speaker made remarks.",
+     "speaker": "Steven Cheung, White House communications director"
+    }
+   ],
+   "sources": [
+    "https://www.huffpost.com/entry/trump-sleeping-blinking-during-china-apec-summit-xi-jinping_n_6afeccc2e4b0976dc49fa6fc",
+    "https://www.scmp.com/video/world/3375092/trump-appears-fall-asleep-during-xis-apec-speech",
+    "https://www.newsweek.com/trump-accused-of-falling-asleep-again-xi-speech-12738455"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=tivX0CYKuVk",
+     "channel": "CNBC-TV18",
+     "title": "MUST WATCH: President Trump Appears to Fall Asleep as Xi Jinping Speaks at APEC Summit",
+     "upload_date": "not checked (YouTube blocked metadata requests)"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)"
+  },
+  {
+   "id": "ballroom_after_midterms",
+   "rank": 7,
+   "date": "2026-11-04",
+   "headline": "Day after losing Congress, Trump appears at his ballroom construction site and calls it droneproof and bulletproof",
+   "headline_uk": "Наступного дня після втрати Конгресу Трамп на будмайданчику бальної зали: вона «дрононепробивна й куленепробивна»",
+   "what_happened": "Beam signing ceremony. Also conceded it was 'largely true' the Iran war cost Republicans, but said he'd do it again.",
+   "quotes": [
+    {
+     "text": "I think it's largely true because it drove the gasoline up a little bit short term.",
+     "speaker": "Donald Trump"
+    },
+    {
+     "text": "droneproof",
+     "speaker": "Donald Trump"
+    },
+    {
+     "text": "bulletproof",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.nbcnews.com/politics/donald-trump/trump-election-white-house-ballroom-iran-rcna607487",
+    "https://www.wate.com/news/nexstar-media-wire/trump-says-its-largely-true-iran-war-led-to-election-losses/",
+    "https://www.mediaite.com/media/news/trump-doubles-down-on-iran-war-after-being-confronted-about-jd-vances-rebuke-id-do-it-again/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=LHT-znOQXkA",
+     "channel": "The White House",
+     "title": "President Trump Delivers Remarks, Nov. 4, 2026",
+     "upload_date": "not checked (YouTube blocked metadata requests)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=I4QU2ITMnoQ",
+     "channel": "Associated Press",
+     "title": "Trump signs the final steel beam before it is placed during construction for the ballroom",
+     "upload_date": "not checked (YouTube blocked metadata requests)"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "droneproof/bulletproof came from search summaries of WATE and others; NBC page does not print them. Verify on video."
+  },
+  {
+   "id": "putin_my_friend",
+   "rank": 8,
+   "date": "2026-11-18",
+   "headline": "At APEC in Shenzhen Trump spots Putin: 'Who is he? He's my friend', hugs and whispers",
+   "headline_uk": "На APEC Трамп бачить Путіна: «Хто це? Це мій друг» — обійми й шепіт",
+   "what_happened": "Shenzhen summit moment. Putin later declined to reveal the whisper.",
+   "quotes": [
+    {
+     "text": "Who is he? He's my friend",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.npr.org/2026/11/18/nx-s1-6040432/trump-xi-and-putin-shenzhen-china-russia-usa",
+    "https://meduza.io/amp/en/feature/2026/11/18/four-ways-china-treated-trump-and-putin-differently-at-the-apec-summit-in-shenzhen",
+    "https://www.youtube.com/watch?v=g1HM1UbDB-Q"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=g1HM1UbDB-Q",
+     "channel": "Associated Press",
+     "title": "'Who is he? He's my friend,' Trump says as he meets Putin in China",
+     "upload_date": "2026-11-19"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Exact day (18 vs 19, China time) to be checked."
+  },
+  {
+   "id": "sixty_minutes_claims",
+   "rank": 9,
+   "date": "2026-11-08",
+   "headline": "60 Minutes: claims no murder in DC 'in a long time', zero people crossed the border, $1.85 gas in Iowa",
+   "headline_uk": "60 Minutes: у Вашингтоні «давно не було вбивств», кордон перейшли «нуль людей», бензин по $1.85",
+   "what_happened": "FactCheck.org: DC had 88 homicides in 2026 so far (9 in the last 30 days); Border Patrol apprehends thousands monthly; lowest Iowa average in the term was $2.32.",
+   "quotes": [
+    {
+     "text": "we haven't had a murder in a long time",
+     "speaker": "Donald Trump"
+    },
+    {
+     "text": "zero people came in through our southern border",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/",
+    "https://www.youtube.com/watch?v=JklRXlv69t4"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=JklRXlv69t4",
+     "channel": "60 Minutes",
+     "title": "President Donald Trump: The 2026 60 Minutes post-midterms interview",
+     "upload_date": "2026-11-09"
+    }
+   ],
+   "confidence": "unconfirmed: one text source (FactCheck.org) plus the interview video, which was not watched"
+  },
+  {
+   "id": "which_would_be_better",
+   "rank": 10,
+   "date": "2026-11-20",
+   "headline": "With Vance and Rubio behind him, he says Stephen Miller 'was better than these two guys'",
+   "headline_uk": "Венс і Рубіо стоять за спиною, а Трамп каже, що Стівен Міллер «кращий за цих двох»",
+   "what_happened": "Asked who would be the better president, he did not answer; joked about Miller running.",
+   "quotes": [
+    {
+     "text": "he was better than these two guys",
+     "speaker": "Donald Trump"
+    },
+    {
+     "text": "Do you want to run for president?",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.pbs.org/newshour/politics/trump-auditions-potential-successors-as-rubio-and-vance-join-him-for-white-house-briefing",
+    "https://www.cbsnews.com/amp/news/trump-says-vance-is-most-likely-his-heir-apparent"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=AE-Yjn9xt4s",
+     "channel": "Forbes Breaking News",
+     "title": "With Vance & Rubio Behind Him, Trump Asked, 'Which Of Them Would Make A Better President After You?'",
+     "upload_date": "2026-11-20"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Same event as genetically_blessed; can be folded into it. The CBS URL was not opened."
+  },
+  {
+   "id": "ai_troops_praying",
+   "rank": 11,
+   "date": "2026-11-15",
+   "headline": "Posts an AI-generated video of troops praying on a tarmac with the AI label gone",
+   "headline_uk": "Постить згенероване AI відео, де військові моляться на злітній смузі, уже без позначки AI",
+   "what_happened": "Original TikTok (April) was labelled AI-generated; the label was absent in Trump's Truth Social post.",
+   "quotes": [],
+   "sources": [
+    "https://www.yahoo.com/news/politics/articles/trump-shares-fake-ai-video-132215238.html",
+    "https://www.thedailybeast.com/trump-posts-bizarre-ai-generated-troop-video-after-shocking-revelation-on-scale-of-iran-humiliation"
+   ],
+   "video_exists": false,
+   "video": [],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Video of the post on YouTube: not found."
+  },
+  {
+   "id": "veterans_day_arch",
+   "rank": 12,
+   "date": "2026-11-11",
+   "headline": "Uses the Veterans Day speech at Arlington to defend the Iran war and pitch his 250-foot arch",
+   "headline_uk": "Промову на День ветеранів в Арлінгтоні перетворює на захист війни з Іраном і рекламу своєї 76-метрової арки",
+   "what_happened": "Spent most of the speech honoring veterans, then added the war defense and arch near the end. A court had paused construction. Do not use the 'wall of flesh and blood' quote: it is from 2025.",
+   "quotes": [
+    {
+     "text": "been waiting for it for 200 years",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.yahoo.com/news/politics/articles/trump-says-towering-arch-wants-183107392.html",
+    "https://www.militarytimes.com/veterans/2026/11/12/trump-claims-arch-at-arlington-national-cemetery-would-honor-military-personnel-veterans/",
+    "https://www.yahoo.com/news/politics/articles/trump-hijacks-veterans-day-speech-180020177.html"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=eYcKOvhLcPU",
+     "channel": "Associated Press",
+     "title": "Trump says it was 'about time' somebody 'fought back' Iran in Veterans Day speech",
+     "upload_date": "not checked (YouTube blocked metadata requests)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=3fnaeUdLaYk",
+     "channel": "The Independent",
+     "title": "Trump hijacks Veterans Day speech to make case for his Iran war and 250-foot arch | IN FULL",
+     "upload_date": "not checked (YouTube blocked metadata requests)"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)"
+  },
+  {
+   "id": "turkey_runs_away",
+   "rank": 13,
+   "date": "2026-11-24",
+   "headline": "Pardoned turkey Feathers bolts into the bushes; Trump knocks the names and talks blockade",
+   "headline_uk": "Помилуваний індик Feathers тікає в кущі; Трамп кепкує з імен і говорить про блокаду",
+   "what_happened": "Turkey pardon on the South Lawn / new helipad; speech drifted to Iran, Venezuela, stocks.",
+   "quotes": [
+    {
+     "text": "It's good, I mean, I've heard better. It's a little out there.",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.washingtonpost.com/politics/2026/11/24/trump-pardons-turkeys-new-white-house-helipad/",
+    "https://www.yahoo.com/news/politics/articles/trump-pardons-white-house-turkeys-215447841.html",
+    "https://www.dailysignal.com/2026/11/24/trump-touts-naval-blockade-in-iran-at-turkey-pardon/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=0LtgwFhUs6U",
+     "channel": "New York Post",
+     "title": "Feathers the Turkey BOLTS Into the Bushes During Trump's Pardon Ceremony",
+     "upload_date": "2026-11-24"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=qkioVBMdoBQ",
+     "channel": "Associated Press",
+     "title": "Trump pardons turkeys Freedom and Feathers in Thanksgiving tradition",
+     "upload_date": "2026-11-24"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Quote comes from a search summary; verify on video."
+  }
+ ]
+}

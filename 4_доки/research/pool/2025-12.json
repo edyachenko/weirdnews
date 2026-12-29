@@ -1,0 +1,488 @@
+{
+ "window": "2025-12-01 to 2025-12-31",
+ "researched": "2026-12-29",
+ "recommended_countdown": {
+  "#8": "fifa_peace_prize",
+  "#7": "rachel_scott_obnoxious",
+  "#6": "walk_of_fame_plaques",
+  "#5": "cabinet_dozing",
+  "#4": "leavitt_lips",
+  "#3": "dolls_and_pencils",
+  "#2": "rob_reiner_post",
+  "#1": "somali_garbage"
+ },
+ "method_note": "Web search summaries only; no page or video was opened, watched or downloaded. Video URLs/titles come from search results; channel and upload date not checked. Verify every quote against the footage before scripting. Excluded: autopen-pardons voiding (Dec 2, no on-camera video found); MRI 'no idea what they analyzed' (date may be Nov 30).",
+ "stories": [
+  {
+   "id": "somali_garbage",
+   "rank": 1,
+   "date": "2025-12-02",
+   "headline": "At a Cabinet meeting Trump calls Somali immigrants 'garbage'",
+   "headline_uk": "На засіданні уряду Трамп називає сомалійських мігрантів «сміттям»",
+   "what_happened": "At the last Cabinet meeting of 2025 he said he did not want Somali immigrants in the US, called them garbage and attacked Rep. Ilhan Omar.",
+   "quotes": [
+    {
+     "text": "garbage",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.pbs.org/newshour/amp/politics/watch-live-trump-holds-a-cabinet-meeting-as-sept-2-boat-strike-comes-under-bipartisan-scrutiny",
+    "https://allafrica.com/stories/202512030346.html",
+    "https://malaymail.com/news/world/2025/12/03/trump-lashes-out-at-somali-immigrants-says-us-taking-in-garbage/200535"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=e0t7AhssnTQ",
+     "channel": "not shown in search results",
+     "title": "Trump disparages Minnesota's Somali community in anti-immigrant tirade",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=jVbwNlrtxT4",
+     "channel": "not shown in search results",
+     "title": "LIVE: Donald Trump Calls Somalis \"Garbage,\" Tells Them to \"Go Back to Their Country\"",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Killer: ethnic insult on camera at the Cabinet table, international coverage. Hate-bait topic: script must attack the remark, never the group.",
+   "killer": true,
+   "themes": [
+    "other",
+    "insults_reporters"
+   ]
+  },
+  {
+   "id": "rob_reiner_post",
+   "rank": 2,
+   "date": "2025-12-15",
+   "headline": "After Rob Reiner is killed, Trump mocks him, then calls him 'deranged' on camera",
+   "headline_uk": "Після вбивства режисера Роба Райнера Трамп насміхається з нього, а потім на камеру називає «божевільним»",
+   "what_happened": "A Truth Social post tied Reiner's death to 'Trump derangement syndrome'; asked about the backlash, Trump doubled down. Some Republicans criticised him.",
+   "quotes": [
+    {
+     "text": "I wasn't a fan of his at all. He was a deranged person, as far as Trump is concerned.",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.npr.org/2025/12/16/nx-s1-5645079/trumps-allies-and-critics-push-back-against-his-online-post-disparaging-rob-reiner",
+    "https://www.yahoo.com/news/articles/trump-bashes-director-rob-reiner-195838998.html",
+    "https://www.newsweek.com/rob-reiner-son-nick-donald-trump-truth-social-11216342"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=Xyo6xr15CoE",
+     "channel": "not shown in search results",
+     "title": "President Trump on Rob Reiner: 'He was a deranged person'",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=4YwfExrm75I",
+     "channel": "not shown in search results",
+     "title": "'He was a deranged person:' President Trump doubles down on Reiner attack",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Killer: cross-party anger, Republicans broke with him. Family homicide: no jokes about the death itself (monetisation and taste risk).",
+   "killer": true,
+   "themes": [
+    "insults_reporters",
+    "other"
+   ]
+  },
+  {
+   "id": "dolls_and_pencils",
+   "rank": 3,
+   "date": "2025-12-09",
+   "headline": "Affordability rally: you don't need 37 dolls, give up pencils",
+   "headline_uk": "Мітинг про дорожнечу: вашій доньці не треба 37 ляльок, і без олівців можна",
+   "what_happened": "At Mount Pocono, Pa., he called affordability a 'hoax' and told families to buy fewer dolls and pencils from abroad.",
+   "quotes": [
+    {
+     "text": "You don't need 37 dolls for your daughter.",
+     "speaker": "Donald Trump"
+    },
+    {
+     "text": "You can give up pencils",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://knpr.org/npr/2025-12-09/trumps-speech-on-combating-inflation-turns-to-grievances-about-immigrants",
+    "https://www.inquirer.com/politics/donald-trump-affordability-mount-airy-casino-mount-pocono-20251209.html",
+    "https://www.ms.now/rachel-maddow-show/maddowblog/you-can-give-up-certain-products-trump-tells-americans-to-settle-for-less"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=oggUID_rST4",
+     "channel": "not shown in search results",
+     "title": "Trump on Increasing Prices: 'You Don't Need 37 Dolls for Your Daughter'",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Very scriptable; a billionaire telling parents to buy fewer pencils drives comments.",
+   "killer": false,
+   "themes": [
+    "numbers_lies",
+    "other"
+   ]
+  },
+  {
+   "id": "leavitt_lips",
+   "rank": 4,
+   "date": "2025-12-09",
+   "headline": "Mid-rally, Trump gushes about his press secretary's face and lips",
+   "headline_uk": "Посеред мітингу Трамп захоплюється обличчям і губами своєї прессекретарки",
+   "what_happened": "In the same Pennsylvania speech he left the economy to praise Karoline Leavitt's 'beautiful face' and lips, comparing them to a machine gun.",
+   "quotes": [
+    {
+     "text": "lips like machine gun",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://govfacts.org/money/broader-economy/monetary-fiscal-policy/trump-called-the-affordability-crisis-a-hoax-heres-why-that-backfired/",
+    "https://www.youtube.com/watch?v=7Ugbiwg4_pY",
+    "https://www.youtube.com/watch?v=A38uWkP0tmQ"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=7Ugbiwg4_pY",
+     "channel": "not shown in search results",
+     "title": "Trump praises Karoline Leavitt's 'beautiful face' and 'lips' during rally",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=A38uWkP0tmQ",
+     "channel": "not shown in search results",
+     "title": "'Beautiful face, lips like machine gun': Trump gushes over Leavitt's 'beauty', calls her 'superstar'",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Killer: many separate viral uploads and Shorts. Exact wording comes from video titles only; verify against footage.",
+   "killer": true,
+   "themes": [
+    "women"
+   ]
+  },
+  {
+   "id": "cabinet_dozing",
+   "rank": 5,
+   "date": "2025-12-02",
+   "headline": "Trump appears to doze off in his own Cabinet meeting",
+   "headline_uk": "Трамп, схоже, дрімає на власному засіданні уряду",
+   "what_happened": "During the 2+ hour meeting his eyes drooped and sometimes shut, including while Rubio spoke.",
+   "quotes": [],
+   "sources": [
+    "https://www.wlbt.com/2025/12/03/doodling-drowsiness-conspicuous-misspelling-highlight-trumps-last-cabinet-meeting-2025/",
+    "https://www.fortune.com/2025/12/03/did-trump-fall-asleep-cabinet-meeting-new-york-times-reporting"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=Jg0DbauGDvo",
+     "channel": "not shown in search results",
+     "title": "Watch the moment Trump appears to doze off during cabinet meeting",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=E0kyDnrpHmQ",
+     "channel": "not shown in search results",
+     "title": "Trump Dozes Off Multiple Times In His Own Marathon Cabinet Meeting As Marco Rubio Speaks",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Pure visual gag. Say 'appears to'; no medical claims. Same event as somali_garbage.",
+   "killer": false,
+   "themes": [
+    "health_sleep"
+   ]
+  },
+  {
+   "id": "walk_of_fame_plaques",
+   "rank": 6,
+   "date": "2025-12-17",
+   "headline": "Trump hangs insult plaques under past presidents' portraits",
+   "headline_uk": "Трамп вішає під портретами президентів таблички з образами",
+   "what_happened": "New 'Presidential Walk of Fame' plaques call Biden 'Sleepy Joe' and the worst president, Obama divisive; many written by Trump himself per Leavitt.",
+   "quotes": [
+    {
+     "text": "by far, the worst President in American History",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.ksat.com/news/politics/2025/12/17/trump-writes-partisan-plaques-for-predecessors-in-his-newly-installed-presidential-walk-of-fame/",
+    "https://www.cbc.ca/news/world/white-house-plaques-trump-biden-9.7020730"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=xDjQU0heSdc",
+     "channel": "not shown in search results",
+     "title": "Trump's new plaques on Presidential Walk of Fame describe Biden as 'sleepy'",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=H02A7cs-etE",
+     "channel": "not shown in search results",
+     "title": "Donald Trump mocks former US presidents in White House plaques - FRANCE 24 English",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Quote is plaque text, not spoken.",
+   "killer": false,
+   "themes": [
+    "ballroom_vanity",
+    "numbers_lies"
+   ]
+  },
+  {
+   "id": "rachel_scott_obnoxious",
+   "rank": 7,
+   "date": "2025-12-08",
+   "headline": "To ABC's Rachel Scott: 'the most obnoxious reporter in the whole place'",
+   "headline_uk": "Репортерці ABC: «найнестерпніша репортерка тут»",
+   "what_happened": "Pressed on releasing the boat-strike video, he denied having promised it and insulted her.",
+   "quotes": [
+    {
+     "text": "the most obnoxious reporter in the whole place",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.thewrap.com/trump-calls-abc-news-rachel-scott-most-obnoxious-reporter/",
+    "https://www.mediaite.com/politics/trump/trump-rages-at-obnoxious-reporter-after-follow-up-on-releasing-boat-strike-clip",
+    "https://www.democracynow.org/2025/12/9/headlines/trump_insults_another_female_reporter_as_he_walks_back_support_for_releasing_boat_strike_video"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=n9TMoPxFLZc",
+     "channel": "not shown in search results",
+     "title": "Trump rips into female reporter and insists he never said he'd release double-tap boat strike video",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=pMOT2NZRQZU",
+     "channel": "not shown in search results",
+     "title": "Trump Calls Reporter 'Obnoxious' Following Question On Venezuela Boat Strike",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Clip also shows the walk-back: good 'he said / he now says' cut.",
+   "killer": false,
+   "themes": [
+    "women",
+    "insults_reporters",
+    "military"
+   ]
+  },
+  {
+   "id": "fifa_peace_prize",
+   "rank": 8,
+   "date": "2025-12-05",
+   "headline": "FIFA invents a Peace Prize for Trump; he hangs the medal on himself",
+   "headline_uk": "ФІФА вигадує для Трампа Премію миру, і він сам надягає собі медаль",
+   "what_happened": "At the World Cup draw Infantino gave him the new prize; Trump put the medal around his own neck; YMCA closed the show.",
+   "quotes": [
+    {
+     "text": "one of the great honors of my life",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.espn.com/soccer/story/_/id/47213127/new-fifa-peace-prize-us-president-donald-trump",
+    "https://www.fortune.com/2025/12/05/trump-fifa-peace-prize-world-cup-gianni-infantino",
+    "https://gizmodo.com/trumps-fifa-peace-prize-ceremony-is-the-new-touching-the-orb-meme-2000696409"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=rPLmjL3Fr0o",
+     "channel": "not shown in search results",
+     "title": "Trump Awarded FIFA's First-Ever Peace Prize at World Cup Draw Ceremony, Wears it Himself",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=-pLWIybFudo",
+     "channel": "not shown in search results",
+     "title": "'One of the great honors of my life' - Trump gets first FIFA peace prize at World Cup draw",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Meme moment. FIFA footage carries high Content ID risk; use news uploads and short cuts.",
+   "killer": false,
+   "themes": [
+    "ballroom_vanity",
+    "foreign_leaders"
+   ]
+  },
+  {
+   "id": "bad_santa_coal",
+   "rank": 9,
+   "date": "2025-12-24",
+   "headline": "Christmas calls: warns a child about a 'bad Santa', sells another on 'clean, beautiful coal'",
+   "headline_uk": "Різдвяні дзвінки: лякає дитину «поганим Сантою», а іншій продає «чисте прекрасне вугілля»",
+   "what_happened": "NORAD Santa Tracker calls from Mar-a-Lago; hours later he posted a Christmas message attacking 'Radical Left Scum'.",
+   "quotes": [
+    {
+     "text": "we're not infiltrating into our country a bad Santa",
+     "speaker": "Donald Trump"
+    },
+    {
+     "text": "clean, beautiful coal",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.military.com/daily-news/2025/12/25/trump-warns-against-infiltration-bad-santa-defends-coal-jovial-christmas-calls-kids.html",
+    "https://www.cbsnews.com/news/trump-norad-santa-tracker-calls-bad-santa-clean-coal-christmas-eve"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=wjtEp6iqE5c",
+     "channel": "not shown in search results",
+     "title": "'You don't want coal?': Trump comforts worried child as he takes NORAD Santa calls with kids",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KONY1OxJtK4",
+     "channel": "not shown in search results",
+     "title": "Trump Warns Against Infiltration By 'Bad Santa,' Defends Coal In A Jovial Christmas Calls With Kids",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Children on the line: keep their faces/names out of jokes.",
+   "killer": false,
+   "themes": [
+    "other",
+    "insults_reporters"
+   ]
+  },
+  {
+   "id": "trump_kennedy_center",
+   "rank": 10,
+   "date": "2025-12-18",
+   "headline": "Trump's board adds his name to the Kennedy Center; he's 'surprised'",
+   "headline_uk": "Рада, яку призначив Трамп, дописує його ім'я на Кеннеді-центр, а він «здивований»",
+   "what_happened": "The board voted to rename it the Trump-Kennedy Center; his name went up within about a day; legal experts say only Congress can.",
+   "quotes": [
+    {
+     "text": "surprised",
+     "speaker": "Donald Trump"
+    },
+    {
+     "text": "honored",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.cnbc.com/2025/12/18/trump-renaming-kennedy-center.html",
+    "https://www.cnn.com/2025/12/18/politics/trump-kennedy-center-name",
+    "https://www.washingtonpost.com/entertainment/2025/12/19/trump-kennedy-center-sign/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=P0_f0y7Ker0",
+     "channel": "not shown in search results",
+     "title": "Trump responds after board renames arts center the Trump-Kennedy Center",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=aDFP-gntOok",
+     "channel": "not shown in search results",
+     "title": "Workers add Donald Trump's name to the Kennedy Center building",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "A later court ruling ordering the name removed appears only on Wikipedia: do not use unchecked.",
+   "killer": false,
+   "themes": [
+    "ballroom_vanity"
+   ]
+  },
+  {
+   "id": "trump_class_battleship",
+   "rank": 11,
+   "date": "2025-12-22",
+   "headline": "Trump unveils a new battleship class named after himself",
+   "headline_uk": "Трамп презентує новий клас лінкорів, названий на свою честь",
+   "what_happened": "At Mar-a-Lago he announced the 'Trump-class' of a 'Golden Fleet', calling them the largest battleships ever built by the US.",
+   "quotes": [],
+   "sources": [
+    "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-announces-a-new-class-of-naval-vessel-in-mar-a-lago-122225",
+    "https://trump-archive.com/item/41238f7c-fb78-475f-8483-bd655014d812",
+    "https://www.youtube.com/watch?v=2PaTDop0ZtA"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=wy8bYeg2a7U",
+     "channel": "not shown in search results",
+     "title": "President Trump Announces 'Golden Fleet' And New 'Trump-Class' Battleships",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=knUjGDPCokE",
+     "channel": "not shown in search results",
+     "title": "US President Unveils New 'Trump-Class' Battleship Named After Himself; 'I Am Very Aesthetic...'",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "'I am very aesthetic' appears only in a video title: check the footage before quoting.",
+   "killer": false,
+   "themes": [
+    "ballroom_vanity",
+    "military"
+   ]
+  },
+  {
+   "id": "primetime_address",
+   "rank": 12,
+   "date": "2025-12-17",
+   "headline": "A rapid-fire prime-time address full of false claims",
+   "headline_uk": "Скоромовка в прайм-тайм, повна неправди",
+   "what_happened": "About 20 minutes, roughly twice his State of the Union pace (FactCheck.org); claimed inflation had stopped.",
+   "quotes": [],
+   "sources": [
+    "https://www.factcheck.org/2025/12/factchecking-trumps-rapid-fire-prime-time-address/",
+    "https://www.cnn.com/2025/12/17/politics/fact-check-trump-prime-time-address",
+    "https://www.pbs.org/newshour/show/fact-checking-trumps-claims-in-his-politically-charged-prime-time-speech"
+   ],
+   "video_exists": false,
+   "video": [
+    {
+     "url": "https://www.pbs.org/video/fact-check-1766092460/",
+     "channel": "PBS News Hour (pbs.org, not YouTube)",
+     "title": "fact-check segment",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "No YouTube upload of the address found by search (one surely exists but is unverified). Weakest of the month.",
+   "killer": false,
+   "themes": [
+    "numbers_lies"
+   ]
+  }
+ ]
+}

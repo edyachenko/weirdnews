@@ -1,0 +1,439 @@
+{
+ "window": "2026-03-01 to 2026-03-31",
+ "researched": "2026-12-29",
+ "recommended_countdown": {
+  "#8": "florsheim_shoes",
+  "#7": "newsom_dyslexia",
+  "#6": "mueller_glad",
+  "#5": "strait_of_trump",
+  "#4": "dignified_transfer_cap",
+  "#3": "war_meme_videos",
+  "#2": "sharpie_cabinet",
+  "#1": "pearl_harbor_joke"
+ },
+ "method_note": "Web search result summaries only; pages mostly not opened, videos found by search titles, none watched or downloaded, channels and upload dates not checked. Verify every quote and URL against the page/footage before scripting.",
+ "stories": [
+  {
+   "id": "pearl_harbor_joke",
+   "rank": 1,
+   "date": "2026-03-19",
+   "headline": "Trump jokes about Pearl Harbor to Japan's prime minister's face",
+   "headline_uk": "Трамп жартує про Перл-Гарбор прямо в обличчя прем'єрці Японії",
+   "what_happened": "Asked why allies weren't warned of the Iran strikes, he turned to Takaichi and asked why Japan hadn't told the US about Pearl Harbor.",
+   "quotes": [
+    {
+     "text": "Why didn't you tell me about Pearl Harbor",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.pbs.org/newshour/amp/world/watch-why-didnt-you-tell-me-about-pearl-harbor-trump-says-when-japanese-reporter-asks-why-allies-didnt-know-about-iran-plan",
+    "https://www.euronews.com/2026/03/20/watch-trumps-pearl-harbor-joke-tests-us-japan-alliance-amid-iran-tensions",
+    "https://www.nbcbayarea.com/news/national-international/pearl-harbor-joke-iran-operation-meeting-japan-prime-minister-war/4054655/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=U1-Fe2fAxrk",
+     "channel": "channel not checked",
+     "title": "Trump makes Pearl Harbor joke in front of Japan's Prime Minister",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=MNjLuCp55EM",
+     "channel": "channel not checked",
+     "title": "Trump makes Pearl Harbor joke to Japanese PM",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": true,
+   "themes": [
+    "foreign_leaders",
+    "military"
+   ],
+   "notes": "Killer: her widened eyes and the room's thin laugh are the gag."
+  },
+  {
+   "id": "sharpie_cabinet",
+   "rank": 2,
+   "date": "2026-03-26",
+   "headline": "War Cabinet meeting stops for a ~5-minute story about Sharpies",
+   "headline_uk": "Нараду кабміну під час війни зупиняють на ~5 хвилин заради розповіді про маркери Sharpie",
+   "what_happened": "During a meeting on the Iran war and prices Trump held up a custom black-and-gold Sharpie; Sharpie's maker said it had no information about the conversation he described.",
+   "quotes": [],
+   "sources": [
+    "https://www.adn.com/nation-world/2026/03/26/trump-interrupts-cabinet-meeting-dealing-with-iran-war-and-rising-prices-to-talk-about-sharpies/",
+    "https://wtop.com/government/2026/03/trump-interrupts-a-cabinet-meeting-dealing-with-the-iran-war-and-rising-prices-to-talk-sharpies/",
+    "https://www.nbcchicago.com/news/national-international/trump-interrupts-cabinet-meeting-sharpies/3914592/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=aV-stALsIGs",
+     "channel": "channel not checked",
+     "title": "Trump interrupts Cabinet meeting to talk about his Sharpie markers",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=85w0OWCzNoo",
+     "channel": "channel not checked",
+     "title": "Trump interrupts Cabinet meeting on Iran war with unexpected Sharpie story",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": true,
+   "themes": [
+    "other",
+    "numbers_lies"
+   ],
+   "notes": "Killer: pure absurd, long footage, cabinet faces for reactions. Other videos claim cabinet micro-naps at this meeting; verify on footage."
+  },
+  {
+   "id": "war_meme_videos",
+   "rank": 3,
+   "date": "2026-03-06",
+   "headline": "White House sells a real war with SpongeBob, Wii Sports and Call of Duty clips",
+   "headline_uk": "Білий дім «продає» справжню війну мемами зі Спанч Бобом, Wii Sports та Call of Duty",
+   "what_happened": "Official accounts spliced Iran strike footage with games and movies; Ben Stiller demanded a clip be removed.",
+   "quotes": [],
+   "sources": [
+    "https://www.pbs.org/newshour/show/white-houses-use-of-internet-memes-to-promote-iran-war-sparks-criticism",
+    "https://www.npr.org/2026/03/28/nx-s1-5752219/opinion-white-house-gamifying-iran-war",
+    "https://www.militarytimes.com/off-duty/military-culture/2026/03/09/master-chief-actor-condemns-use-of-character-in-white-houses-iran-war-hype-video/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=OEDyE-uCbWU",
+     "channel": "channel not checked",
+     "title": "White House's use of internet memes to promote Iran war sparks criticism",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=RY6NXrYQuQo",
+     "channel": "channel not checked",
+     "title": "White House Uses Iran Strike Video With Nintendo's Wii Sports",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "ai_posts",
+    "military"
+   ],
+   "notes": "Exact post date approximate (early March). Embedded movie/game footage is a Content ID risk. Not a Trump on-camera moment."
+  },
+  {
+   "id": "dignified_transfer_cap",
+   "rank": 4,
+   "date": "2026-03-07",
+   "headline": "Trump wears a 'USA' cap to receive fallen soldiers; Fox airs old footage; PAC fundraises off the photo",
+   "headline_uk": "Трамп у кепці «USA» зустрічає труни солдатів; Fox показує старі кадри; PAC збирає на фото гроші",
+   "what_happened": "At Dover he kept a white USA cap on; Fox & Friends aired older capless footage and apologised; a fundraising email then used a photo from the transfer.",
+   "quotes": [],
+   "sources": [
+    "https://www.militarytimes.com/news/your-military/2026/03/14/trump-fundraising-email-uses-photo-of-march-7-dignified-transfer-of-deceased-soldier/",
+    "https://kvia.com/politics/cnn-us-politics/2026/03/13/trump-fundraising-email-uses-photo-from-soldiers-dignified-transfer-and-promises-private-national-security-briefings/",
+    "https://www.thedailybeast.com/fox-news-forced-to-apologize-for-censoring-trumps-insult-to-war-dead"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=YH4rKM5RJ60",
+     "channel": "channel not checked",
+     "title": "Trump participates in dignified transfer of 6 service members killed in war with Iran",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=8YHV3q0FKqQ",
+     "channel": "channel not checked",
+     "title": "WATCH: Trump attends dignified transfer of soldiers killed in Kuwait",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": true,
+   "themes": [
+    "military",
+    "money_grift"
+   ],
+   "notes": "Killer for anger/comments. Sensitive: dead soldiers, no jokes over the caskets. Check which upload is March 7."
+  },
+  {
+   "id": "strait_of_trump",
+   "rank": 5,
+   "date": "2026-03-27",
+   "headline": "Trump calls Hormuz the 'Strait of Trump', says there are 'no accidents' with him",
+   "headline_uk": "Трамп називає Ормузьку протоку «протокою Трампа» і каже, що випадковостей у нього не буває",
+   "what_happened": "Speech at the Saudi-backed FII summit in Miami Beach.",
+   "quotes": [
+    {
+     "text": "They have to open up the Strait of Trump — I mean, Hormuz",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/DCPD-202600213/pdf/DCPD-202600213.pdf",
+    "https://www.timesofisrael.com/liveblog_entry/no-accidents-with-me-trump-jokingly-calls-hormuz-strait-of-trump/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=JwFIYc5aE5c",
+     "channel": "channel not checked",
+     "title": "Trump calls Strait of Hormuz the 'Strait of Trump' at Saudi-backed investor conference",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=GW8Hc4AfTz4",
+     "channel": "channel not checked",
+     "title": "President Trump refers to Strait of Hormuz as 'Strait of Trump'",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "ballroom_vanity",
+    "foreign_leaders"
+   ],
+   "notes": "It was a joke, say so."
+  },
+  {
+   "id": "mueller_glad",
+   "rank": 6,
+   "date": "2026-03-21",
+   "headline": "Robert Mueller dies; Trump posts he's glad",
+   "headline_uk": "Помирає Роберт Мюллер, а Трамп пише, що радий",
+   "what_happened": "Truth Social post within hours of the news.",
+   "quotes": [
+    {
+     "text": "Good, I'm glad he's dead",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.washingtontimes.com/news/2026/mar/21/trump-cheers-muellers-death-says-former-special-counsel-no-longer/",
+    "https://www.foxnews.com/politics/former-fbi-director-robert-mueller-dies-81-trump-reacts.print",
+    "https://www.thewrap.com/media-platforms/politics/donald-trump-celebrates-robert-mueller-dead-reactions/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=dRB_QcD7j1w",
+     "channel": "channel not checked",
+     "title": "'I'm glad he's dead,' Trump says after learning of former FBI director's passing",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "insults_reporters"
+   ],
+   "notes": "Text post: video is only news readers. Strong comment bait."
+  },
+  {
+   "id": "newsom_dyslexia",
+   "rank": 7,
+   "date": "2026-03-16",
+   "headline": "Trump: presidents shouldn't have learning disabilities, mocking Newsom's dyslexia",
+   "headline_uk": "Трамп: у президента не має бути порушень навчання (кпить з дислексії Ньюсома)",
+   "what_happened": "Oval Office remarks; reports say he also referred to Newsom as 'the president of the United States' mid-attack.",
+   "quotes": [
+    {
+     "text": "I think a president should not have learning disabilities",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.ctvnews.ca/world/article/trump-repeatedly-suggests-newsom-cant-be-president-because-he-has-dyslexia/",
+    "https://www.wcax.com/2026/03/17/trump-says-gov-gavin-newsom-shouldnt-be-president-because-hes-dyslexic/",
+    "https://abc7chicago.com/post/trump-repeatedly-suggests-newsom-cant-president-because-he-has-dyslexia/18724830/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=KoUieIHLllg",
+     "channel": "channel not checked",
+     "title": "Trump says Newsom shouldn't be president because he has dyslexia",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=AKxW-7u8RkQ",
+     "channel": "channel not checked",
+     "title": "Did Donald Trump call Gavin Newsom president? Watch the dyslexia clip",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "insults_reporters",
+    "other"
+   ],
+   "notes": "The 'president' slip comes from IBTimes/YouTube titles only: unconfirmed until heard."
+  },
+  {
+   "id": "florsheim_shoes",
+   "rank": 8,
+   "date": "2026-03-10",
+   "headline": "Trump buys his Cabinet the same shoes, guessing sizes; aides 'afraid not to wear them'",
+   "headline_uk": "Трамп роздає кабміну однакові туфлі, вгадуючи розміри; чиновники «бояться не взути»",
+   "what_happened": "WSJ-reported gifting of $145 Florsheims; Rubio photographed in an apparently oversized pair.",
+   "quotes": [
+    {
+     "text": "I don't want my Cabinet members wearing sneakers",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.bloomberg.com/news/articles/2026-03-13/why-does-trump-love-florsheim-shoes",
+    "https://www.wavy.com/news/national/trump-confirms-giving-officials-dress-shoes-i-dont-want-my-cabinet-members-wearing-sneakers/amp/",
+    "https://www.malaymail.com/news/world/2026/03/14/trump-says-he-dislikes-sneakers-in-office-has-fun-buying-us145-shoes-for-cabinet-members/212597"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=oXPLxFxTCzg",
+     "channel": "channel not checked",
+     "title": "Donald Trump Gifting $145 Florsheim Shoes To Friends, Advisers",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "other",
+    "ballroom_vanity"
+   ],
+   "notes": "Video found is news commentary, not Trump on camera (he did confirm it; locate that clip). Date = approximate report date."
+  },
+  {
+   "id": "ballroom_bunker",
+   "rank": 9,
+   "date": "2026-03-29",
+   "headline": "Mid-war, Trump does show-and-tell with ballroom posters: it's a 'shed' for a military complex",
+   "headline_uk": "Посеред війни Трамп показує плакати бальної зали: це «сарай» над військовим комплексом",
+   "what_happened": "On Air Force One he held up renderings and said the military is building a massive complex underneath.",
+   "quotes": [
+    {
+     "text": "The military is building a massive complex under the ballroom",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.axios.com/local/washington-dc/2026/03/30/trump-ballroom-east-wing-military-complex",
+    "https://365.military.com/daily-news/2026/03/30/military-building-massive-complex-underneath-trumps-white-house-ballroom.html",
+    "https://www.inquirer.com/news/nation-world/trump-ballroom-plans-white-house-poll-20260330.html"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=S51axry8Z3k",
+     "channel": "channel not checked",
+     "title": "TRUMP unveils White House BALLROOM renderings aboard Air Force One",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=WLisaoliaWg",
+     "channel": "channel not checked",
+     "title": "Trump Confirms 'The Military Is Building A Big Complex Under The Ballroom'",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "ballroom_vanity",
+    "military"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "obnoxious_reporter",
+   "rank": 10,
+   "date": "2026-03-15",
+   "headline": "Trump shushes a woman reporter on Air Force One: 'very obnoxious person'",
+   "headline_uk": "Трамп затикає репортерку на борту №1: «дуже неприємна особа»",
+   "what_happened": "Questions about Marine deployment / the dignified-transfer fundraising email; also attacked ABC as corrupt.",
+   "quotes": [
+    {
+     "text": "very obnoxious person",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.foxnews.com/media/trump-scolds-reporter-very-obnoxious-over-question-air-force-one-blasts-most-corrupt-abc-news.amp",
+    "https://www.aol.com/articles/very-obnoxious-person-trump-snaps-144015248.html"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=RZP7LsEullQ",
+     "channel": "channel not checked",
+     "title": "Trump snaps at 'obnoxious' reporter on Air Force One, blasts ABC News as 'corrupt'",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/shorts/hjP1u9_HDn4",
+     "channel": "channel not checked",
+     "title": "Trump calls female reporter 'obnoxious'",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "women",
+    "insults_reporters",
+    "military"
+   ],
+   "notes": "May be two exchanges in one gaggle; check which question got which insult."
+  },
+  {
+   "id": "cuba_honor",
+   "rank": 11,
+   "date": "2026-03-16",
+   "headline": "Trump expects 'the honor of taking Cuba': 'I can do anything I want'",
+   "headline_uk": "Трамп чекає «честі забрати Кубу»: «можу робити з нею що хочу»",
+   "what_happened": "Oval Office remarks as Cuba suffered blackouts under a US oil squeeze.",
+   "quotes": [
+    {
+     "text": "the honor of taking Cuba",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.yahoo.com/news/articles/trump-says-thinks-hell-honor-161024718.html",
+    "https://www.foxnews.com/politics/trump-says-he-believes-he-has-honor-taking-cuba-calls-caribbean-island-very-weakened-nation.print",
+    "https://tribune.com.pk/story/2598040/trump-says-he-can-do-anything-i-want-with-cuba"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=3NYQhcUevTI",
+     "channel": "channel not checked",
+     "title": "Trump: 'I Do Believe I'll Be Having the Honor of Taking Cuba'",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=zZUVMekvFig",
+     "channel": "channel not checked",
+     "title": "Donald Trump says he believes he'll have the 'honor of taking Cuba'",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "military",
+    "foreign_leaders"
+   ],
+   "notes": "Exact wording varies by outlet."
+  }
+ ]
+}

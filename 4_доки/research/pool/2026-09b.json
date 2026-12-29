@@ -1,0 +1,378 @@
+{
+ "window": "2026-09-15 to 2026-10-20",
+ "researched": "2026-12-29",
+ "recommended_countdown": {
+  "#8": "un_walkouts",
+  "#7": "red_carpet_knees",
+  "#6": "steel_doze",
+  "#5": "drug_factories",
+  "#4": "shove_it",
+  "#3": "autopen_for_xi",
+  "#2": "sick_person",
+  "#1": "tiger_ai"
+ },
+ "method_note": "Web search and page summaries only; videos found by search result titles, none watched or downloaded, no yt-dlp. Channel and upload date not checked. Verify every quote against the footage before scripting. Excludes stories used in episodes 01, 07 and 12. Period is thinner than Nov 2025; only 10 listed, the last 4 are weak.",
+ "stories": [
+  {
+   "id": "tiger_ai",
+   "rank": 1,
+   "date": "2026-10-13",
+   "headline": "Posts an AI video of himself wrestling a tiger, days after a man was killed by one",
+   "headline_uk": "Постить ШІ-відео, де бореться з тигром, через кілька днів після загибелі людини від тигра",
+   "what_happened": "After posting real footage of the fatal Yorkshire Wildlife Park attack he posted an AI clip of himself taming the tiger; the victim's family and critics objected.",
+   "quotes": [
+    {
+     "text": "Don't ever mess with nature!",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://euronews.com/2026/10/14/trump-faces-backlash-after-posting-sick-video-of-uk-man-killed-by-tiger",
+    "https://www.ibtimes.co.uk/trump-ai-tiger-video-yorkshire-attack-1825622",
+    "https://politicalwire.com/2026/10/14/trump-posts-ai-video-of-him-taming-tiger-that-killed-man/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=PBWH2x76dto",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump posts AI video of himself wrestling Yorkshire tiger that killed a man",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=x4lmjvxkkAc",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump sparks outrage over AI tiger video (FRANCE 24)",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": true,
+   "themes": [
+    "ai_posts"
+   ],
+   "notes": "Listed as tiger_ai_video in 10b research, but not among chapters of episode 07 or 12; check before use. Never show the real attack footage. The caption belongs to the first (real footage) post."
+  },
+  {
+   "id": "sick_person",
+   "rank": 2,
+   "date": "2026-10-20",
+   "headline": "Oval Office: 'You better be careful' and 'Are you a sick person?' to a reporter",
+   "headline_uk": "Овальний кабінет: «Краще будь обережний» і «Ти хвора людина?» — журналісту",
+   "what_happened": "Andrew Feinberg of The Independent asked about a whistleblower program (videos also mention golf courses).",
+   "quotes": [
+    {
+     "text": "I don't know who the hell you are, but you better be careful.",
+     "speaker": "Donald Trump"
+    },
+    {
+     "text": "What's wrong with you? Are you a sick person?",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.rollingstone.com/politics/politics-news/trump-blows-up-reporter-oval-office-1235645737/",
+    "https://www.thewrap.com/media-platforms/politics/donald-trump-snaps-white-house-reporter-andrew-feinberg-responds/",
+    "https://ktul.com/news/nation-world/you-better-be-careful-trump-clashes-with-reporters-during-heated-white-house-exchange-news-media-press-conference-journalists-fake-news-oval-office-politics-president-donald-trump"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=gO2-4_Qq4hU",
+     "channel": "not checked (search results give no channel)",
+     "title": "'Are You A Sick Person?' Trump Snaps At Reporter",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=RlBqv5PVqrY",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump tells reporter 'BE CAREFUL' during TENSE White House exchange",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": true,
+   "themes": [
+    "insults_reporters"
+   ],
+   "notes": "A threat on camera; many clips, including a count of the repeated question. Last day of the window."
+  },
+  {
+   "id": "autopen_for_xi",
+   "rank": 3,
+   "date": "2026-09-24",
+   "headline": "Shows China's Xi the autopen 'portrait' of Biden and laughs",
+   "headline_uk": "Показує Сі Цзіньпіну «портрет» Байдена у вигляді автопера і регоче",
+   "what_happened": "State visit tour of the Presidential Walk of Fame.",
+   "quotes": [
+    {
+     "text": "Trump, and then Trump, and this is the autopen",
+     "speaker": "Donald Trump"
+    },
+    {
+     "text": "It's Biden.",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.scmp.com/news/china/diplomacy/article/3368744/chinas-xi-shares-rare-laugh-white-house-tour-trumps-biden-autopen-joke",
+    "https://mediaite.com/online/utterly-disgusting-trump-mocks-biden-in-front-of-chinas-xi-sparking-furious-online-backlash"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=Jd8Vdm3-awk",
+     "channel": "not checked (search results give no channel)",
+     "title": "President Trump shows President Xi Joe Biden's autopen",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=43bjHB0DW9I",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump Shows Xi Biden's AUTOPEN Portrait…He LAUGHS OUT LOUD",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": true,
+   "themes": [
+    "foreign_leaders",
+    "ballroom_vanity"
+   ],
+   "notes": "Xi laughing is rare on camera; splits commenters."
+  },
+  {
+   "id": "shove_it",
+   "rank": 4,
+   "date": "2026-10-03",
+   "headline": "At a high-school rally: 'we're going to shove it up their ass'",
+   "headline_uk": "На мітингу в школі: «ми засунемо це їм у дупу»",
+   "what_happened": "Butler High School, Vandalia, Ohio.",
+   "quotes": [
+    {
+     "text": "And we're going to shove it up their ass, ok?",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.newsweek.com/trump-uses-crude-remark-while-predicting-ohio-gop-ticket-wins-12521576"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=zPt6lUYi_XM",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump: \"Shove It Up Their Ass\" at Ohio Rally",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=LplF6rM6908",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump Fires Up Ohio Rally",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "one written source + video titles",
+   "killer": false,
+   "themes": [
+    "other"
+   ],
+   "notes": "Bleep for monetization. One written source plus several videos."
+  },
+  {
+   "id": "drug_factories",
+   "rank": 5,
+   "date": "2026-10-01",
+   "headline": "Now says the bombed Iranian nuclear sites were also 'drug factories'",
+   "headline_uk": "Тепер каже, що розбомблені ядерні об'єкти Ірану були ще й «наркофабриками»",
+   "what_happened": "Durant, Oklahoma rally; new justification, no evidence offered.",
+   "quotes": [
+    {
+     "text": "drug factories",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://political.org/2026/10/01/trump-claims-iranian-nuclear-sites-hit-in-operation-midnight-hammer-were-also-drug-factories/",
+    "https://newrepublic.com/post/216159/donald-trump-iran-nuclear-weapons-drugs",
+    "https://www.ibtimes.co.uk/donald-trump-calls-iran-nuclear-sites-drug-factories-while-recounting-2025-us-strikes-1823394"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=hRG-pVIjrWI",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump says Iranian nuclear sites hit in Midnight Hammer were also 'drug factories'",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "numbers_lies",
+    "military"
+   ],
+   "notes": "May have been a slip of the tongue (noted by one outlet)."
+  },
+  {
+   "id": "steel_doze",
+   "rank": 6,
+   "date": "2026-09-28",
+   "headline": "Sits with eyes closed during his own $15B steel plant announcement",
+   "headline_uk": "Сидить із заплющеними очима на власному анонсі сталеливарні на $15 млрд",
+   "what_happened": "Oval Office; eyes closed while others spoke. A similar case reported Sep 30.",
+   "quotes": [],
+   "sources": [
+    "https://www.ibtimes.co.uk/trump-eyes-closed-iowa-steel-plant-event-1822645",
+    "https://www.ibtimes.co.uk/trump-mocked-after-iowa-steel-announcement-video-1822968"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=0-lIjc6r3WU",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump SLEEPS During $15 BILLION Iowa Steel Plant Announcement",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=aglm2GoTlyc",
+     "channel": "not checked (search results give no channel)",
+     "title": "'Dozy Don'? Viral Video Shows Trump With Eyes Closed",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "one outlet + video",
+   "killer": false,
+   "themes": [
+    "health_sleep"
+   ],
+   "notes": "Say 'eyes closed', not 'asleep'. Both written sources are one outlet (IBTimes), tabloid-grade."
+  },
+  {
+   "id": "red_carpet_knees",
+   "rank": 7,
+   "date": "2026-09-24",
+   "headline": "US troops filmed on hands and knees smoothing Xi's red carpet",
+   "headline_uk": "Американських військових зняли навколішки: розгладжують червону доріжку для Сі",
+   "what_happened": "Joint Base Andrews arrival; even Laura Loomer called it embarrassing.",
+   "quotes": [],
+   "sources": [
+    "https://www.thedailybeast.com/10-bonkers-moments-from-trumps-fawning-xi-visit/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=rwnniUL9Ckg",
+     "channel": "not checked (search results give no channel)",
+     "title": "US Military Gets Down On All Fours To Prepare Xi Jinping's Red Carpet",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "unconfirmed (one written source)",
+   "killer": false,
+   "themes": [
+    "military",
+    "foreign_leaders"
+   ],
+   "notes": "Not something Trump did personally; arrival date per video snippets is Sep 23 or 24, check."
+  },
+  {
+   "id": "un_walkouts",
+   "rank": 8,
+   "date": "2026-09-22",
+   "headline": "UN speech: delegations walk out, others scroll phones or look half asleep",
+   "headline_uk": "Промова в ООН: делегації виходять, інші сидять у телефонах чи куняють",
+   "what_happened": "UNGA81; Cuban and Iranian delegations left. He also noted he is not running in the midterms.",
+   "quotes": [
+    {
+     "text": "I'm not running",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.mandatory.com/news/1856493-donald-trump-un-speech-delegates-reaction",
+    "https://ca.news.yahoo.com/trump-humiliated-u-n-speech-172143586.html"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=8mybRqEw4qc",
+     "channel": "not checked (search results give no channel)",
+     "title": "President Trump Delivers Remarks to the United Nations General Assembly",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "unconfirmed (both trace to Daily Beast-style reporting)",
+   "killer": false,
+   "themes": [
+    "foreign_leaders",
+    "other"
+   ],
+   "notes": "The AI 'Super Intelligence' rename from this speech is already used in episode 07. Walkout footage not located, only the full speech."
+  },
+  {
+   "id": "carpet_drift",
+   "rank": 9,
+   "date": "2026-09-24",
+   "headline": "Veers off course walking beside Melania on the red carpet for Xi",
+   "headline_uk": "Збивається з маршруту, ідучи з Меланією червоною доріжкою для Сі",
+   "what_happened": "White House welcome ceremony.",
+   "quotes": [],
+   "sources": [
+    "https://atlantablackstar.com/2026/09/25/omg-cameras-catch-trump-walking-melania-right-off-the-red-carpet-during-xis-arrival-then-eagle-eyed-fans-spot-why/",
+    "https://atlantablackstar.com/2026/09/25/trumps-big-entrance-goes-sideways/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=tjuUbOU9etc",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump's STRANGE Walk Goes Viral Ahead Of Xi Welcome",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "unconfirmed (single tabloid outlet)",
+   "killer": false,
+   "themes": [
+    "health_sleep",
+    "foreign_leaders"
+   ],
+   "notes": "Small visual beat; no diagnosis."
+  },
+  {
+   "id": "gastonia_heckler",
+   "rank": 10,
+   "date": "2026-09-16",
+   "headline": "Goes after a woman heckler at a North Carolina rally",
+   "headline_uk": "Накидається на жінку, яка перебивала мітинг у Північній Кароліні",
+   "what_happened": "Gastonia rally for Whatley; police escorted her out. Video titles say he misgendered her and said 'She's going home to mama'.",
+   "quotes": [],
+   "sources": [
+    "https://atlantablackstar.com/2026/09/18/trump-flips-out-at-man/",
+    "https://www.wfae.org/politics/2026-09-17/trump-campaigns-for-whatley-in-gastonia-as-senate-race-enters-final-stretch"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=-8CQIihUUh8",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump FIRES BACK At Heckler During North Carolina Rally: 'She's Going Home To Mama'",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=SMffqV7vPYA",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump Suffers BIZARRE Heckler Moment",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "unconfirmed",
+   "killer": false,
+   "themes": [
+    "women",
+    "other"
+   ],
+   "notes": "WFAE confirms the rally, not necessarily the heckler. Weak; watch footage first."
+  }
+ ]
+}

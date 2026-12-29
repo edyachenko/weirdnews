@@ -1,0 +1,450 @@
+{
+ "window": "2026-02-01 to 2026-02-28",
+ "researched": "2026-12-29",
+ "recommended_countdown": {
+  "#8": "noah_lawsuit_threat",
+  "#7": "bad_bunny_rant",
+  "#6": "hunter_hess_loser",
+  "#5": "tariffs_ashamed",
+  "#4": "sotu_these_people_are_crazy",
+  "#3": "hockey_impeachment_joke",
+  "#2": "collins_smile",
+  "#1": "obama_apes_video"
+ },
+ "method_note": "Web search summaries only; no page or video was opened, watched or downloaded. Video URLs/titles come from search results; channel and upload date not checked. Verify every quote against the footage before scripting. Excluded: Fort Bragg speech (Feb 13, weak). Not checked: Obama 'aliens' remarks, Kennedy Center closure, Feb 28 Iran strikes (war, unsuitable for comedy).",
+ "stories": [
+  {
+   "id": "obama_apes_video",
+   "rank": 1,
+   "date": "2026-02-05",
+   "headline": "Trump posts a video showing the Obamas as apes and refuses to apologise",
+   "headline_uk": "Трамп постить відео, де Обами зображені мавпами, і відмовляється вибачатися",
+   "what_happened": "Posted late Feb 5, deleted next morning. White House first defended it, then blamed a staffer. Republicans condemned it. Trump: no mistake.",
+   "quotes": [
+    {
+     "text": "I didn't make a mistake",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.cnn.com/2026/02/06/politics/donald-trump-obamas-apes-truth-social",
+    "https://www.washingtonpost.com/politics/2026/02/06/donald-trump-obamas-ape-video/",
+    "https://www.usnews.com/news/politics/articles/2026-02-06/trump-shares-racist-video-depicting-obamas-as-apes"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=iagyyB6T9ws",
+     "channel": "not shown in search results",
+     "title": "Trump LIVE: Trump Responds to Obama Video Controversy on Air Force One, \"I Didn't Make A Mistake\"",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=BbUz3IA-99E",
+     "channel": "not shown in search results",
+     "title": "Trump says he won't apologize for racist video of Barack and Michelle Obama",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Killer: biggest scandal of the month. Never show the racist frames; use only the Air Force One answer and news coverage.",
+   "killer": true,
+   "themes": [
+    "ai_posts",
+    "insults_reporters"
+   ]
+  },
+  {
+   "id": "collins_smile",
+   "rank": 2,
+   "date": "2026-02-03",
+   "headline": "Asked about Epstein survivors, Trump tells Kaitlan Collins she never smiles",
+   "headline_uk": "На питання про жертв Епштейна Трамп каже репортерці, що вона ніколи не усміхається",
+   "what_happened": "Oval Office bill signing; he called her the worst reporter instead of answering.",
+   "quotes": [
+    {
+     "text": "I don't think I've ever seen a smile on your face",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.irishtimes.com/world/us/2026/02/04/trump-scolds-cnn-reporter-for-not-smiling-as-she-asks-about-epstein-abuse-survivors/",
+    "https://www.realclearpolitics.com/crime/video/trump-spars-with-cnns-kaitlan-collins-over-epstein-you-never-smile-because-you-know-youre-not-telling-the-truth-2026-02-03",
+    "https://www.democracynow.org/2026/2/4/headlines/trump_insults_cnn_reporter_kaitlan_collins_for_not_smiling_as_she_asked_about_epstein_survivors"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=8ZJs62IlQr8",
+     "channel": "not shown in search results",
+     "title": "'You are the worst reporter': Trump scolds CNN reporter after Epstein question",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/shorts/UHUMYhR5nAc",
+     "channel": "not shown in search results",
+     "title": "\"You Never Smile\": Trump Blasts Kaitlan Collins Over Epstein Survivor Questions",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Killer: on camera, viral, Collins answered on Colbert.",
+   "killer": true,
+   "themes": [
+    "women",
+    "insults_reporters"
+   ]
+  },
+  {
+   "id": "hockey_impeachment_joke",
+   "rank": 3,
+   "date": "2026-02-22",
+   "headline": "Calls the gold-medal men, jokes he'd be impeached if he didn't invite the women too",
+   "headline_uk": "Дзвонить чемпіонам-чоловікам і жартує, що доведеться кликати й жінок, інакше імпічмент",
+   "what_happened": "Locker-room phone call; the men laughed and later faced backlash; the women's team declined the invite, captain Hilary Knight called it distasteful.",
+   "quotes": [],
+   "sources": [
+    "https://politifact.com/article/2026/feb/23/Trump-hockey-men-women-gold-Olympics-SOTU/",
+    "https://www.nbcnews.com/news/us-news/women-arent-less-team-usa-womens-hockey-players-respond-trumps-joke-rcna260725",
+    "https://thehill.com/homenews/administration/5756125-us-womens-hockey-captain-hilary-knight-trump-state-of-the-union-joke/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=ricQ1VXWvco",
+     "channel": "not shown in search results",
+     "title": "Why Trump's Comment About the Women's Hockey Team Is Blowing Up",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=suix2BrGEPI",
+     "channel": "not shown in search results",
+     "title": "Team USA women's hockey player calls Trump's joke 'distasteful'",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Killer: phone-on-speaker video plus days of fallout. Take exact words from the footage.",
+   "killer": true,
+   "themes": [
+    "women",
+    "other"
+   ]
+  },
+  {
+   "id": "sotu_these_people_are_crazy",
+   "rank": 4,
+   "date": "2026-02-24",
+   "headline": "Longest-ever State of the Union: 'These people are crazy', shouting back and forth",
+   "headline_uk": "Найдовше в історії звернення до Конгресу: «Ці люди божевільні» і перегукування з демократами",
+   "what_happened": "He pointed at seated Democrats; Al Green was removed holding a 'Black People Aren't Apes!' sign; Omar and Tlaib shouted back. CNN counted many false claims.",
+   "quotes": [
+    {
+     "text": "These people are crazy",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.axios.com/2026/02/25/democrats-heckle-trump-state-of-the-union-tlaib",
+    "https://time.com/7380992/al-green-trump-protest-black-people-apes-state-of-the-union/",
+    "https://krdo.com/news/2026/02/25/fact-check-trump-makes-false-claims-in-state-of-the-union-address/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=smrT1VvaOx0",
+     "channel": "not shown in search results",
+     "title": "'These People Are Crazy': Trump Lets Loose On Democrats During State Of The Union",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=xjDYxat47pY",
+     "channel": "not shown in search results",
+     "title": "'These people are crazy': Trump slams Democrats for refusing to cheer teen gender transition ban | ANC",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Heckle wording differs between sources; quote only what is audible.",
+   "killer": false,
+   "themes": [
+    "numbers_lies",
+    "insults_reporters"
+   ]
+  },
+  {
+   "id": "tariffs_ashamed",
+   "rank": 5,
+   "date": "2026-02-20",
+   "headline": "Supreme Court kills his tariffs; he's 'ashamed' of the justices, including his own",
+   "headline_uk": "Верховний суд скасовує мита, а Трампу «соромно» за суддів, зокрема власних",
+   "what_happened": "6-3 ruling; briefing-room attack on justices, post naming Gorsuch and Barrett, then a new global tariff.",
+   "quotes": [
+    {
+     "text": "I'm ashamed of certain members of the court, absolutely ashamed",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.rollingstone.com/politics/politics-news/trump-bashes-supreme-court-disloyal-tariff-ruling-1235520144/",
+    "https://edition.cnn.com/us/live-news/trump-administration-us-iran-02-20-26"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=XmiApetJ874",
+     "channel": "not shown in search results",
+     "title": "Trump says he's \"absolutely ashamed\" of Supreme Court justices who ruled against his tariffs",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=uigORKZaoQ0",
+     "channel": "not shown in search results",
+     "title": "President Trump reacts to Supreme Court striking down most of his tariffs",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "",
+   "killer": false,
+   "themes": [
+    "other",
+    "numbers_lies"
+   ]
+  },
+  {
+   "id": "hunter_hess_loser",
+   "rank": 6,
+   "date": "2026-02-08",
+   "headline": "Trump calls a US Olympian 'a real loser'",
+   "headline_uk": "Трамп називає американського олімпійця «справжнім лузером»",
+   "what_happened": "Freeskier Hunter Hess voiced mixed feelings about representing the US; Trump attacked him; Hess later flashed an 'L' sign after his run.",
+   "quotes": [
+    {
+     "text": "a real loser",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.cnn.com/2026/02/08/politics/hunter-hess-trump-olympics-skier",
+    "https://www.axios.com/2026/02/08/trump-olympic-skier-team-usa-real-loser",
+    "https://www.cbsnews.com/news/2026-winter-olympics-hunter-hess-trump-skiing/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/shorts/-YIOjxzvmbA",
+     "channel": "not shown in search results",
+     "title": "Olympian claps back at Trump's 'loser' comment after halfpipe run",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=3wP6pvMvnNk",
+     "channel": "not shown in search results",
+     "title": "Trump calls Bend Olympic skier Hunter Hess a 'real loser' after comments on representing US",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "The insult is a written post; video is coverage. Olympic footage = high Content ID risk.",
+   "killer": false,
+   "themes": [
+    "insults_reporters"
+   ]
+  },
+  {
+   "id": "bad_bunny_rant",
+   "rank": 7,
+   "date": "2026-02-08",
+   "headline": "Rages at the Super Bowl halftime show",
+   "headline_uk": "Лютує через шоу Bad Bunny на Супербоулі",
+   "what_happened": "Truth Social post: one of the worst ever, nobody understands the Spanish lyrics.",
+   "quotes": [
+    {
+     "text": "absolutely terrible, one of the worst, EVER!",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.rollingstone.com/politics/politics-news/trump-bad-bunny-super-bowl-halftime-show-1235513077/",
+    "https://globalnews.ca/news/11659063/donald-trump-bad-bunny-super-bowl-halftime-show-comments",
+    "https://www.nbcbayarea.com/super-bowl/donald-trump-calls-bad-bunny-halftime-show-worst-ever/4030507/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=s9spxZBGy00",
+     "channel": "not shown in search results",
+     "title": "Trump slams Bad Bunny and U.S Olympic skier Hunter Hess",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Post only, no on-camera moment. Never use halftime footage or music.",
+   "killer": false,
+   "themes": [
+    "other"
+   ]
+  },
+  {
+   "id": "noah_lawsuit_threat",
+   "rank": 8,
+   "date": "2026-02-01",
+   "headline": "Threatens to sue Grammys host Trevor Noah over an Epstein-island joke",
+   "headline_uk": "Погрожує судом ведучому Grammy за жарт про острів Епштейна",
+   "what_happened": "Truth Social post after the Grammys; no filed suit found.",
+   "quotes": [
+    {
+     "text": "It looks like I'll be sending my lawyers to sue this poor, pathetic, talentless, dope of an M.C.",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://time.com/7364404/trump-epstein-joke-lawsuit-threat-trevor-noah-grammys/",
+    "https://www.hollywoodreporter.com/music/music-news/trump-threatens-sue-trevor-noah-2026-grammys-epstein-1236492431/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=zBC_7Lem2-0",
+     "channel": "not shown in search results",
+     "title": "Trump threatens Trevor Noah with lawsuit over 'Epstein island' gag at Grammys",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=25uV79bLSEo",
+     "channel": "not shown in search results",
+     "title": "Trevor Noah on Trump's threat to sue him over Epstein Island joke at Grammys",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Post only. Grammys broadcast footage = Content ID risk. One video title says 'Trump Sues': no source confirms a filing.",
+   "killer": false,
+   "themes": [
+    "insults_reporters",
+    "other"
+   ]
+  },
+  {
+   "id": "prayer_breakfast_heaven",
+   "rank": 9,
+   "date": "2026-02-05",
+   "headline": "Now he 'probably should make it' to heaven",
+   "headline_uk": "Тепер він «мабуть, таки потрапить» у рай",
+   "what_happened": "National Prayer Breakfast: says earlier doubts were a joke, blames the media, jokes about Speaker Johnson praying before meals.",
+   "quotes": [
+    {
+     "text": "probably should make it",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.pbs.org/newshour/politics/watch-trump-says-he-probably-should-make-it-to-heaven-in-wide-ranging-remarks-at-national-prayer-breakfast",
+    "https://churchleaders.com/news/2213198-trump-national-prayer-breakfast-should-make-it-heaven.html",
+    "https://www.thedailybeast.com/trump-mocks-mealtime-prayer-at-national-prayer-breakfast/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=LTGZZ9sd3JQ",
+     "channel": "not shown in search results",
+     "title": "Trump jokes about making it to heaven: 'I probably should make it'",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=quQKaJSMJMk",
+     "channel": "not shown in search results",
+     "title": "Trump clarifies Heaven \"joke\" at annual Prayer Breakfast",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Callback to the earlier heaven story.",
+   "killer": false,
+   "themes": [
+    "religion"
+   ]
+  },
+  {
+   "id": "nationalize_voting",
+   "rank": 10,
+   "date": "2026-02-02",
+   "headline": "Says Republicans should 'nationalize the voting', then says he didn't say that",
+   "headline_uk": "Каже, що республіканці мають «націоналізувати» вибори, а потім, що такого не казав",
+   "what_happened": "On Dan Bongino's podcast; two days later told NBC 'I didn't say national'.",
+   "quotes": [
+    {
+     "text": "ought to nationalize the voting",
+     "speaker": "Donald Trump"
+    },
+    {
+     "text": "I didn't say national",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.npr.org/2026/02/03/nx-s1-5697946/trump-says-republicans-should-nationalize-elections",
+    "https://www.nbcnews.com/politics/elections/trump-republicans-nationalize-elections-rcna257098"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=hJapIPhkeXE",
+     "channel": "not shown in search results",
+     "title": "Trump calls for Republicans to \"nationalize the voting\"",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=HX9Vy3ESY1E",
+     "channel": "not shown in search results",
+     "title": "President Trump calls for 'nationalizing' elections",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Strong say/unsay cut. NBC denial clip not separately located.",
+   "killer": false,
+   "themes": [
+    "numbers_lies",
+    "other"
+   ]
+  },
+  {
+   "id": "penn_station_dulles",
+   "rank": 11,
+   "date": "2026-02-06",
+   "headline": "Offers to unfreeze tunnel money if Penn Station and Dulles get his name",
+   "headline_uk": "Пропонує розморозити гроші на тунель, якщо вокзал і аеропорт назвуть його ім'ям",
+   "what_happened": "Reported ask to Schumer; Leavitt confirmed he floated it; Trump says Schumer suggested it, Schumer says that is an absolute lie.",
+   "quotes": [],
+   "sources": [
+    "https://www.yahoo.com/news/articles/trump-said-ll-release-federal-140426021.html",
+    "https://www.ms.now/rachel-maddow-show/maddowblog/trump-gateway-federal-funds-rename-dulles-penn-station",
+    "https://www.youtube.com/watch?v=AjY8jzh53hE"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=AjY8jzh53hE",
+     "channel": "not shown in search results",
+     "title": "Leavitt says Trump 'floated' naming Penn Station and Dulles airport after himself",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ZEP4nmyrBeY",
+     "channel": "not shown in search results",
+     "title": "Schumer says he'll block push to rename Penn Station after Trump",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "notes": "Exact day uncertain (reported around Feb 5-6). No clip of Trump himself saying it was found.",
+   "killer": false,
+   "themes": [
+    "ballroom_vanity",
+    "money_grift"
+   ]
+  }
+ ]
+}

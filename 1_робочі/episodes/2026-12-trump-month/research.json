@@ -1,0 +1,468 @@
+{
+  "window": "2026-12-01 to 2026-12-29",
+  "researched": "2026-12-29",
+  "complete_month": false,
+  "method": "WebSearch/WebFetch; YouTube search via yt-dlp metadata. YouTube returned a bot check on per-video lookups, so most upload_date values are null. No video was opened or watched.",
+  "countdown_8_to_1": [
+    "ballroom_congress_ball",
+    "epstein_veto_exonerated",
+    "g20_nameplates",
+    "dozing_g20_accounts",
+    "norad_santa",
+    "g20_sheinbaum",
+    "cuba_blm_minnesota",
+    "midterms_forgot"
+  ],
+  "stories": [
+    {
+      "id": "midterms_forgot",
+      "rank": 1,
+      "recommended": true,
+      "date": "2026-12-04",
+      "headline": "At the Reagan National Defense Forum Trump spoke of the Nov. 3 election as if it were still ahead, a month after the midterms.",
+      "what_happened": "At the Reagan National Defense Forum Trump spoke of the Nov. 3 election as if it were still ahead, a month after the midterms.",
+      "headline_uk": "На форумі в бібліотеці Рейгана Трамп говорив про вибори 3 листопада так, ніби вони ще попереду, хоча минув місяць.",
+      "quotes": [
+        {
+          "text": "We don't win that election — Nov. 3 — we don't have a country any longer.",
+          "speaker": "Donald Trump"
+        }
+      ],
+      "sources": [
+        "https://www.thewrap.com/media-platforms/politics/rump-midterms-election-remarks-regan-defense-forum/",
+        "https://www.snopes.com/fact-check/trump-forgot-midterms/",
+        "https://www.france24.com/en/tv-shows/truth-or-fake/20261208-trump-appears-to-forget-midterm-elections-have-already-happened"
+      ],
+      "video_exists": true,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=awIWGTspA4E",
+          "channel": "C-SPAN",
+          "title": "President Trump Keynote Address at Reagan National Defense Forum",
+          "upload_date": "2026-12-05"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=kHulCIchhr8",
+          "channel": "The White House",
+          "title": "President Trump Delivers Remarks to the Reagan National Defense Forum",
+          "upload_date": "2026-12-05"
+        }
+      ],
+      "confirmation": "confirmed",
+      "notes": "Why he said it is unknown (slip vs. confusion). No diagnosis. Snopes page returned HTTP 402 on fetch; seen only in search results."
+    },
+    {
+      "id": "cuba_blm_minnesota",
+      "rank": 2,
+      "recommended": true,
+      "date": "2026-12-28",
+      "headline": "Defending the strikes on Cuba, Trump claimed without evidence that Cuba spent money on Black Lives Matter and unrest in Minnesota.",
+      "what_happened": "Defending the strikes on Cuba, Trump claimed without evidence that Cuba spent money on Black Lives Matter and unrest in Minnesota.",
+      "headline_uk": "Виправдовуючи удари по Кубі, Трамп без доказів заявив, що Куба давала гроші Black Lives Matter і на заворушення в Міннесоті.",
+      "quotes": [
+        {
+          "text": "They spent a lot of money in a place called Minnesota trying to stir up trouble.",
+          "speaker": "Donald Trump"
+        }
+      ],
+      "sources": [
+        "https://theintercept.com/2026/12/28/trump-cuba-black-lives-matter-minnesota/",
+        "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter",
+        "https://www.kttc.com/2026/12/28/trump-links-cuba-black-lives-matter-protests-minnesota/"
+      ],
+      "video_exists": true,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=Rea_bddyy0A",
+          "channel": "FOX 9 Minneapolis-St. Paul",
+          "title": "Trump accuses Cuban government of funding protests in Minnesota, Black Lives Matter",
+          "upload_date": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=PZflsFgS9ck",
+          "channel": "USA TODAY",
+          "title": "Full Trump speech at Cuba strike press conference explains why US attacked Port of Havana",
+          "upload_date": null
+        }
+      ],
+      "confirmation": "confirmed",
+      "notes": "Background is a military strike: keep the joke on the unsupported claim, not on the strike."
+    },
+    {
+      "id": "g20_sheinbaum",
+      "rank": 3,
+      "recommended": true,
+      "date": "2026-12-14..15",
+      "headline": "At the G20 Trump called Mexico's president 'a great ballet dancer' (she answered that in her spare time she earned a PhD), then told her and Japan's PM they would get over working through lunch.",
+      "what_happened": "At the G20 Trump called Mexico's president 'a great ballet dancer' (she answered that in her spare time she earned a PhD), then told her and Japan's PM they would get over working through lunch.",
+      "headline_uk": "На G20 Трамп назвав президентку Мексики «чудовою балериною» (вона відповіла, що у вільний час здобула докторський ступінь), а потім сказав їй і прем'єрці Японії, що обід без перерви вони переживуть.",
+      "quotes": [
+        {
+          "text": "a great ballet dancer",
+          "speaker": "Donald Trump"
+        },
+        {
+          "text": "You'll get over it.",
+          "speaker": "Donald Trump"
+        }
+      ],
+      "sources": [
+        "https://newsweek.com/mexicos-president-responds-to-trump-over-her-ballerina-training-12829592",
+        "https://mexiconewsdaily.com/politics/sheinbaum-not-just-a-ballerina/",
+        "https://www.outlookindia.com/international/donald-trump-g20-lunch-joke-women-claudia-sheinbaum-sanae-takaichi"
+      ],
+      "video_exists": true,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=TawvK3K5WpA",
+          "channel": "Guardian News",
+          "title": "Mexico's Claudia Sheinbaum responds to Trump calling her a 'great ballet dancer'",
+          "upload_date": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=9AAHiPGGcDk",
+          "channel": "NDTV Profit",
+          "title": "Watch: Mexico President Sheinbaum's Witty Response To Trump's 'Ballet Dancer' Remark At G20",
+          "upload_date": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=R4tvKaNNzIk",
+          "channel": "Atlanta Black Star",
+          "title": "Trump Makes a Comment About Female World Leaders While Discussing Lunch at the G20",
+          "upload_date": null
+        }
+      ],
+      "confirmation": "confirmed",
+      "notes": "Exact wording differs between outlets; take quotes from the footage subtitles. Two moments merged into one story."
+    },
+    {
+      "id": "norad_santa",
+      "rank": 4,
+      "recommended": true,
+      "date": "2026-12-24",
+      "headline": "On NORAD Santa calls Trump talked up Swiss watches to a child, then turned to reporters and warned Iran it would not be around very long.",
+      "what_happened": "On NORAD Santa calls Trump talked up Swiss watches to a child, then turned to reporters and warned Iran it would not be around very long.",
+      "headline_uk": "Під час дзвінків дітей про Санту Трамп заговорив про швейцарські годинники, а потім пригрозив репортерам, що Іран, якщо не буде чемним, довго не протягне.",
+      "quotes": [
+        {
+          "text": "They make GOOD WATCHES in Switzerland!",
+          "speaker": "Donald Trump"
+        },
+        {
+          "text": "won't be around very long",
+          "speaker": "Donald Trump"
+        }
+      ],
+      "sources": [
+        "https://www.nacionale.com/en/articles/what-did-trump-say-norad-santa-tracker-calls-2026-melania-mar-a-lago",
+        "https://www.jpost.com/international/article-919335",
+        "https://www.ibtimes.co.uk/trump-warns-iran-after-norad-santa-calls-1840893",
+        "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes"
+      ],
+      "video_exists": true,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=vbjK7nUwDXg",
+          "channel": "PBS NewsHour",
+          "title": "WATCH: President Trump and the first lady join NORAD Santa tracker calls",
+          "upload_date": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=VIfOEl5xCKo",
+          "channel": "The White House",
+          "title": "President Trump and the First Lady Participate in NORAD Santa Calls",
+          "upload_date": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=OO2GacxmmtE",
+          "channel": "Terry Owen Guillory Jr",
+          "title": "Trump NORAD Santa Calls + Press: \"We Control the Oil in Iran\" — Full, Dec. 24, 2026",
+          "upload_date": null
+        }
+      ],
+      "confirmation": "confirmed (event, Iran remark); Swiss-watches wording unconfirmed",
+      "notes": "Child said they had never heard of Melania - reported by one aggregator, unconfirmed. Children's faces/voices: prefer showing Trump."
+    },
+    {
+      "id": "dozing_g20_accounts",
+      "rank": 5,
+      "recommended": true,
+      "date": "2026-12-14..21",
+      "headline": "Trump appeared to doze off at his own G20 summit in Miami and again a week later at a Trump Accounts event at Mar-a-Lago.",
+      "what_happened": "Trump appeared to doze off at his own G20 summit in Miami and again a week later at a Trump Accounts event at Mar-a-Lago.",
+      "headline_uk": "Трамп, схоже, задрімав на власному саміті G20, а за тиждень — ще раз на заході Trump Accounts у Мар-а-Лаго.",
+      "quotes": [
+        {
+          "text": "looking at papers",
+          "speaker": "White House (paraphrased explanation)"
+        }
+      ],
+      "sources": [
+        "https://www.snopes.com/news/2026/12/16/sleepy-trump-g20-summit/",
+        "https://www.france24.com/en/tv-shows/truth-or-fake/20261215-dozy-don-trump-appears-to-fall-asleep-at-g20-summit-sparking-online-mockery",
+        "https://www.ibtimes.co.uk/donald-trump-mar-lago-trump-accounts-event-1840404"
+      ],
+      "video_exists": true,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=_woLrXxr17E",
+          "channel": "FRANCE 24 English",
+          "title": "'Dozy Don': Trump appears to fall asleep at G20 summit, sparking online mockery",
+          "upload_date": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=2ZSgzguLl2s",
+          "channel": "The Bulwark",
+          "title": "President Trump Fell Asleep at His Own G20 Summit",
+          "upload_date": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=7ktfhxEnEAg",
+          "channel": "Times Now",
+          "title": "Trump's Viral Mar-A-Lago Moment: Watch US President 1st Dozes Off, Then Breaks Into Signature Dance",
+          "upload_date": null
+        }
+      ],
+      "confirmation": "confirmed that the clips exist; whether he slept is unconfirmed",
+      "notes": "Say 'appeared to'. No health or medical framing."
+    },
+    {
+      "id": "g20_nameplates",
+      "rank": 6,
+      "recommended": true,
+      "date": "2026-12-15",
+      "headline": "Closing the G20, Trump told world leaders to take their expensive glass nameplates home; Erdogan did, and Carney jokingly reached for the US one.",
+      "what_happened": "Closing the G20, Trump told world leaders to take their expensive glass nameplates home; Erdogan did, and Carney jokingly reached for the US one.",
+      "headline_uk": "Наприкінці G20 Трамп запропонував лідерам забрати додому дорогі скляні таблички; Ердоган забрав, а Карні жартома потягнувся по американську.",
+      "quotes": [],
+      "sources": [
+        "https://en.royanews.tv/news/77278/Trump-invites-G20-leaders-to-take-glass-nameplates-home-as-souvenirs",
+        "https://zamin.uz/en/world/230048-at-g20-summit-erdogan-believed-trumps-joke-and-took-the-plaque-bearing-his-countrys-name.html"
+      ],
+      "video_exists": true,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=GGY78pmtlso",
+          "channel": "CNBC-TV18",
+          "title": "MOMENT! Erdogan & Carney Jump Over Nameplates As Trump Announces 'YOU CAN TAKE IT HOME'",
+          "upload_date": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=0mxIXhfo7Mo",
+          "channel": "NDTV World",
+          "title": "WATCH: Trump Tells G20 Leaders To Take The 'Glass Plaques' Home, They Rush To Grab Theirs!",
+          "upload_date": null
+        }
+      ],
+      "confirmation": "confirmed by video titles and two smaller outlets; no AP/Reuters text found",
+      "notes": ""
+    },
+    {
+      "id": "epstein_veto_exonerated",
+      "rank": 7,
+      "recommended": true,
+      "date": "2026-12-16",
+      "headline": "Trump vetoed a bill to force release of more Epstein records and wrote in the veto message that he had been 'fully exonerated' and never a subject of the FBI probe.",
+      "what_happened": "Trump vetoed a bill to force release of more Epstein records and wrote in the veto message that he had been 'fully exonerated' and never a subject of the FBI probe.",
+      "headline_uk": "Трамп заветував закон про оприлюднення файлів Епштейна і написав у посланні, що його «повністю виправдано».",
+      "quotes": [
+        {
+          "text": "While I have been fully exonerated, and was never even a subject of the FBI investigation",
+          "speaker": "Donald Trump"
+        }
+      ],
+      "sources": [
+        "https://www.itv.com/news/2026-12-17/trump-vetoes-epstein-bill-but-congress-is-expected-to-override-it",
+        "https://politifact.com/article/2026/dec/17/trump-veto-letter-jeffrey-epstein-congress/",
+        "https://www.bostonglobe.com/2026/12/16/nation/trump-administration-jeffrey-epstein-files-bill/"
+      ],
+      "video_exists": true,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=ncEhMg6mDn4",
+          "channel": "CNN",
+          "title": "Trump vetoes Epstein bill: 'While I have been fully exonerated...'",
+          "upload_date": null
+        }
+      ],
+      "confirmation": "confirmed",
+      "notes": "He was never charged and is not accused here; keep strictly to the text. Override vote outcome not checked. Footage is mostly document and commentary."
+    },
+    {
+      "id": "ballroom_congress_ball",
+      "rank": 8,
+      "recommended": true,
+      "date": "2026-12-10",
+      "headline": "At the White House Congressional Ball Trump ended by inviting lawmakers to tour his unfinished ballroom.",
+      "what_happened": "At the White House Congressional Ball Trump ended by inviting lawmakers to tour his unfinished ballroom.",
+      "headline_uk": "На балу для Конгресу Трамп запросив законодавців на екскурсію по недобудованій бальній залі.",
+      "quotes": [
+        {
+          "text": "greatest ballroom/military complex ever built",
+          "speaker": "Donald Trump"
+        }
+      ],
+      "sources": [
+        "https://www.huffpost.com/entry/trump-fixation-construction-white-house_n_6b2065e9e4b0a3b641e96722",
+        "https://www.latintimes.com/trump-congressional-ball-white-house-ballroom-tour-602581"
+      ],
+      "video_exists": true,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=trU0vxQ-syo",
+          "channel": "The White House",
+          "title": "President Trump Delivers Remarks at the Congressional Ball",
+          "upload_date": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=AQID04B9K74",
+          "channel": "Right Side Broadcasting Network",
+          "title": "FULL EVENT: Pres. Trump Speaks at Congressional Ball - 12/10/26",
+          "upload_date": null
+        }
+      ],
+      "confirmation": "invitation confirmed; quoted phrase from one source only (HuffPost)",
+      "notes": "Ballroom theme may have appeared in earlier episodes."
+    },
+    {
+      "id": "ai_video_mistake",
+      "rank": 9,
+      "recommended": false,
+      "date": "2026-12-03",
+      "headline": "Trump reposted an AI 'It's a Wonderful Life' parody in which a fake Trump wonders if he made a mistake taking the job.",
+      "what_happened": "Trump reposted an AI 'It's a Wonderful Life' parody in which a fake Trump wonders if he made a mistake taking the job.",
+      "headline_uk": "Трамп репостнув ШІ-пародію, де несправжній Трамп сумнівається, чи не помилився, ставши президентом.",
+      "quotes": [
+        {
+          "text": "Maybe I made a mistake. Maybe I should have never taken this job.",
+          "speaker": "AI character in the video, NOT Trump"
+        }
+      ],
+      "sources": [
+        "https://newsweek.com/trump-questions-becoming-president-in-ai-video-maybe-i-made-a-mistake-12792859",
+        "https://atlantablackstar.com/2026/12/04/trump-melts-down-in-bizarre-christmas-video-admitting-maybe-i-made-a-mistake-by-running-for-president/",
+        "https://www.thedailybeast.com/president-trump-80-unravels-with-bizarre-christmas-movie-ai-slop"
+      ],
+      "video_exists": true,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=Zp_q9acIDaA",
+          "channel": "WatchlistTYT",
+          "title": "Trump Throws HUMILIATING Pity Party With AI Video",
+          "upload_date": null
+        }
+      ],
+      "confirmation": "confirmed",
+      "notes": "Only commentary-channel video found; the original upload not found. AI footage, not a real moment."
+    },
+    {
+      "id": "bum_pits",
+      "rank": 10,
+      "recommended": false,
+      "date": "2026-12-28",
+      "headline": "Signing a veterans law, Trump said the officer it is named for got cancer from 'bum pits and burn pits', then explained they are two different words.",
+      "what_happened": "Signing a veterans law, Trump said the officer it is named for got cancer from 'bum pits and burn pits', then explained they are two different words.",
+      "headline_uk": "Підписуючи закон для ветеранів, Трамп обмовився «bum pits and burn pits» і пояснив, що це два різні слова.",
+      "quotes": [
+        {
+          "text": "The bum and burn, it's two different words. Both are not good.",
+          "speaker": "Donald Trump"
+        }
+      ],
+      "sources": [
+        "https://newrepublic.com/post/219392/donald-trump-tries-invent-new-term-read-teleprompter",
+        "https://www.militarytimes.com/veterans/2026/12/28/trump-signs-sweeping-veterans-legislation-into-law/ (confirms the signing only)"
+      ],
+      "video_exists": false,
+      "videos": [],
+      "confirmation": "unconfirmed (quote: single source)",
+      "notes": "Video of the moment not found. If found, it could move into the top 8. Subject involves a dead veteran: joke only about the wording."
+    },
+    {
+      "id": "fed_biggest_enemy",
+      "rank": 11,
+      "recommended": false,
+      "date": "2026-12 (about 24..28)",
+      "headline": "Trump posted that the Federal Reserve, not China or Russia, is the country's biggest and most dangerous enemy.",
+      "what_happened": "Trump posted that the Federal Reserve, not China or Russia, is the country's biggest and most dangerous enemy.",
+      "headline_uk": "Трамп написав, що найнебезпечніший ворог США — не Китай і не Росія, а Федрезерв.",
+      "quotes": [
+        {
+          "text": "The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy.",
+          "speaker": "Donald Trump"
+        }
+      ],
+      "sources": [
+        "https://abcnews.com/Business/trump-federal-reserve-biggest-dangerous-enemy-us/story?id=139219725",
+        "https://www.washingtontimes.com/news/2026/dec/24/donald-trump-slams-federal-reserve-worse-america-china/"
+      ],
+      "video_exists": true,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=eyWLRdABy24",
+          "channel": "CNBC Television",
+          "title": "President Trump: The Fed is the enemy",
+          "upload_date": null
+        }
+      ],
+      "confirmation": "confirmed statement; exact post date unconfirmed",
+      "notes": "Written post; video is news coverage only."
+    },
+    {
+      "id": "arch_deleted_post",
+      "rank": 12,
+      "recommended": false,
+      "date": "2026-12-20",
+      "headline": "Trump posted, then deleted, an AI rendering of his triumphal arch with TRUMP across the top.",
+      "what_happened": "Trump posted, then deleted, an AI rendering of his triumphal arch with TRUMP across the top.",
+      "headline_uk": "Трамп опублікував і видалив ШІ-картинку своєї тріумфальної арки з написом TRUMP.",
+      "quotes": [],
+      "sources": [
+        "https://www.thedailybeast.com/trump-deletes-post-after-giving-away-his-grand-plans",
+        "https://atlantablackstar.com/2026/12/21/trump-gives-away-more-than-he-intended-in-a-damning-image-of-his-250-foot-monument-then-tries-to-delete-the-evidence-but-it-was-too-late/",
+        "https://www.joemygod.com/2026/12/trump-deletes-image-of-trump-branded-golden-arch/"
+      ],
+      "video_exists": true,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=bwpuY4hUaQs",
+          "channel": "The Headline Desk",
+          "title": "Trump posts AI image of yet another giant DC arch — this one has his name emblazoned across it",
+          "upload_date": null
+        }
+      ],
+      "confirmation": "confirmed",
+      "notes": "No footage of Trump; weak for this format."
+    },
+    {
+      "id": "christmas_message",
+      "rank": 13,
+      "recommended": false,
+      "date": "2026-12-25",
+      "headline": "Trump's Christmas post wished everyone a Merry Christmas except violent criminals, then attacked Democratic-led cities and immigrants.",
+      "what_happened": "Trump's Christmas post wished everyone a Merry Christmas except violent criminals, then attacked Democratic-led cities and immigrants.",
+      "headline_uk": "Різдвяне привітання Трампа: вітаю всіх, крім злочинців, а далі — нападки на демократичні міста й мігрантів.",
+      "quotes": [
+        {
+          "text": "MERRY CHRISTMAS TO EVERYONE",
+          "speaker": "Donald Trump"
+        }
+      ],
+      "sources": [
+        "https://www.nbcnewyork.com/news/national-international/trump-posts-christmas-message-focused-on-crime-immigration-and-midterm-elections/6588667/",
+        "https://www.complex.com/life/a/treyalston/donald-trump-christmas-truth-social-post"
+      ],
+      "video_exists": true,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=-s-6JX4llo0",
+          "channel": "KREM 2 News",
+          "title": "President Trump sent a Christmas message on Truth Social",
+          "upload_date": null
+        }
+      ],
+      "confirmation": "unconfirmed: NBC search results may mix 2025 and 2026 Christmas posts; open the pages before use",
+      "notes": "Video year not verified."
+    }
+  ]
+}

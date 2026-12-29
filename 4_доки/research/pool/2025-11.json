@@ -1,0 +1,466 @@
+{
+ "window": "2025-11-01 to 2025-11-30",
+ "researched": "2026-12-29",
+ "recommended_countdown": {
+  "#8": "ugly_inside_and_out",
+  "#7": "say_yes_fascist",
+  "#6": "punishable_by_death",
+  "#5": "things_happen",
+  "#4": "are_you_stupid",
+  "#3": "cologne_wives",
+  "#2": "oval_faint_and_doze",
+  "#1": "quiet_piggy"
+ },
+ "method_note": "Web search and page summaries only; videos found by search result titles, none watched or downloaded, no yt-dlp. Channel and upload date not checked. Verify every quote against the footage before scripting. ",
+ "stories": [
+  {
+   "id": "quiet_piggy",
+   "rank": 1,
+   "date": "2025-11-14",
+   "headline": "Trump tells a woman reporter 'Quiet, piggy' over an Epstein question",
+   "headline_uk": "Трамп каже журналістці «Тихо, свинко» на питання про Епштейна",
+   "what_happened": "Air Force One gaggle; a reporter asked about the Epstein files, Trump pointed and cut her off. The White House defended him.",
+   "quotes": [
+    {
+     "text": "Quiet! Quiet, piggy.",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.pbs.org/newshour/politics/watch-white-house-says-trump-calling-a-reporter-piggy-shows-hes-frank-and-open",
+    "https://globalnews.ca/news/11530820/donald-trump-quiet-piggy-air-force-one-reporter-epstein"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=K3pO-6egY2U",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump tells female reporter 'quiet, piggy' after she presses him over Epstein links",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=0pYjO0lkmrg",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump tells female reporter, 'Quiet, piggy' when asked about Epstein files",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": true,
+   "themes": [
+    "insults_reporters",
+    "women"
+   ],
+   "notes": "Viral worldwide. Sources disagree on the reporter's identity (most say Bloomberg's Catherine Lucey); do not name without a check."
+  },
+  {
+   "id": "oval_faint_and_doze",
+   "rank": 2,
+   "date": "2025-11-06",
+   "headline": "A man collapses behind Trump in the Oval Office; the same event, Trump fights to keep his eyes open",
+   "headline_uk": "Чоловік падає за спиною Трампа в Овальному кабінеті, а сам Трамп на тій же події бореться зі сном",
+   "what_happened": "GLP-1 drug price announcement: a company representative fainted and Dr. Oz helped; Washington Post video analysis counted nearly 20 minutes of Trump struggling to keep his eyes open. White House denies he dozed.",
+   "quotes": [
+    {
+     "text": "I didn't sleep. I just closed them because I wanted to get the hell outta here.",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.startribune.com/a-closer-look-at-trumps-apparent-struggles-to-fight-off-sleep-in-the-oval-office/601521132",
+    "https://www.wjla.com/news/nation-world/healthcare-executive-passes-out-at-oval-office-during-announcement-on-weight-loss-drugs",
+    "https://www.thedailybeast.com/trump-freezes-as-man-collapses-right-behind-him-in-oval-office"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=eOgQEecfwUg",
+     "channel": "not checked (search results give no channel)",
+     "title": "Dr. Oz jumps in as man collapses during Oval Office press conference",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=UXrVGllwKqI",
+     "channel": "not checked (search results give no channel)",
+     "title": "Shock moment man collapses yards from Donald Trump in the Oval Office",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": true,
+   "themes": [
+    "health_sleep"
+   ],
+   "notes": "Jaw-dropping on camera. Do not mock the man who fainted or diagnose. No confirmed YouTube clip of the dozing itself found for this date."
+  },
+  {
+   "id": "cologne_wives",
+   "rank": 3,
+   "date": "2025-11-10",
+   "headline": "Trump sprays Syria's president with his own cologne and asks how many wives he has",
+   "headline_uk": "Трамп пшикає президента Сирії власним одеколоном і питає, скільки в нього дружин",
+   "what_happened": "White House meeting with Ahmed al-Sharaa; footage released Nov 12.",
+   "quotes": [
+    {
+     "text": "With you guys, I never know.",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.aol.com/articles/president-trump-questions-syrian-president-182415552.html",
+    "https://www.mediaite.com/online/trump-douses-visiting-syrian-president-with-his-own-cologne-during-white-house-visit",
+    "https://www.ctvnews.ca/world/article/syria-president-thanks-trump-for-precious-new-cologne-gift/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=0C1TPU-c5b4",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump Sprays Perfume on Al-Sharaa, Jokes \"How Many Wives\" at White House",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=1CdQ-2SVJMY",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump sprays Syrian president with his 'best' cologne",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": true,
+   "themes": [
+    "foreign_leaders",
+    "money_grift",
+    "women"
+   ],
+   "notes": "Pure visual comedy; the cologne is his branded product (reported $249)."
+  },
+  {
+   "id": "are_you_stupid",
+   "rank": 4,
+   "date": "2025-11-27",
+   "headline": "Thanksgiving: 'Are you stupid? Are you a stupid person?' to a CBS reporter",
+   "headline_uk": "День подяки: «Ти дурна? Ти дурна людина?» — журналістці CBS",
+   "what_happened": "Mar-a-Lago; Nancy Cordes asked about vetting of the DC National Guard shooting suspect.",
+   "quotes": [
+    {
+     "text": "Are you stupid? Are you a stupid person?",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.pbs.org/newshour/politics/watch-are-you-stupid-trump-rebuffs-reporters-question-on-afghan-resettlement-vetting",
+    "https://www.aol.com/articles/stupid-person-trump-lashes-reporter-191406808.html"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=JU5zNW3x1IY",
+     "channel": "not checked (search results give no channel)",
+     "title": "'Are You Stupid—Are You A Stupid Person?': Trump Snaps At Reporter",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Hw9JOwPzDnY",
+     "channel": "not checked (search results give no channel)",
+     "title": "'Are you a stupid person?': Trump confronts reporter",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "insults_reporters",
+    "women"
+   ],
+   "notes": "The underlying shooting killed a Guard member; keep the joke off the victims."
+  },
+  {
+   "id": "things_happen",
+   "rank": 5,
+   "date": "2025-11-18",
+   "headline": "On Khashoggi's murder, next to MBS: 'things happen'; attacks the ABC reporter who asked",
+   "headline_uk": "Про вбивство Хашоггі поруч із МБС: «всяке буває», і накидається на журналістку ABC",
+   "what_happened": "Oval Office with the Saudi crown prince; Mary Bruce asked; Trump said MBS knew nothing and ABC's license should be taken away.",
+   "quotes": [
+    {
+     "text": "things happen",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.pbs.org/newshour/world/watch-asked-about-khashoggi-murder-trump-says-things-happen-and-mbs-knew-nothing-about-it",
+    "https://www.mprnews.org/story/2025/11/19/trump-attacks-abc-reporter-after-question-about-killing-of-saudi-journalist-khashoggi"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=JpuDXHm72rc",
+     "channel": "not checked (search results give no channel)",
+     "title": "WATCH: Asked about Khashoggi murder, Trump says 'things happen'",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=118dSVP8egA",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump defends Saudi crown prince over Khashoggi murder: 'Things happen'",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "foreign_leaders",
+    "insults_reporters"
+   ],
+   "notes": "Anger/comment driver, not a laugh."
+  },
+  {
+   "id": "punishable_by_death",
+   "rank": 6,
+   "date": "2025-11-20",
+   "headline": "Posts that Democrats' video to troops is sedition 'punishable by DEATH'",
+   "headline_uk": "Пише, що відео демократів для військових — заколот, «караний СМЕРТЮ»",
+   "what_happened": "Truth Social posts after six Democratic lawmakers told troops they can refuse illegal orders. Leavitt said he does not want them executed.",
+   "quotes": [
+    {
+     "text": "SEDITIOUS BEHAVIOR, punishable by DEATH!",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.pbs.org/newshour/politics/trump-says-democrats-video-message-to-military-is-seditious-behavior-punishable-by-death",
+    "https://aljazeera.com/news/2025/11/20/punishable-by-death-trump-threatens-democrats-with-sedition-charges"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=BzMbDk9YNLw",
+     "channel": "not checked (search results give no channel)",
+     "title": "President Trump says Democrats' video to military is 'seditious behavior' punishable by death",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=_8rdezSpwyg",
+     "channel": "not checked (search results give no channel)",
+     "title": "WATCH: Schumer and Leavitt on Trump's threat to Democratic lawmakers",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "military",
+    "other"
+   ],
+   "notes": "Video is coverage and reaction; the moment itself is a text post."
+  },
+  {
+   "id": "say_yes_fascist",
+   "rank": 7,
+   "date": "2025-11-21",
+   "headline": "'You can just say yes': Trump lets Mamdani call him a fascist",
+   "headline_uk": "«Можеш просто сказати так»: Трамп дозволяє Мамдані назвати себе фашистом",
+   "what_happened": "First Oval Office meeting; a reporter asked Mamdani whether Trump is a fascist and Trump answered for him.",
+   "quotes": [
+    {
+     "text": "You can just say yes",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.foxnews.com/politics/just-say-yes-trump-cuts-nyc-mayor-elect-mamdani-dodges-calling-him-fascist-oval-office",
+    "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-meets-with-mamdani-in-the-oval-office_-112125"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=mttpmss3IFA",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump 'OK' with Mamdani calling him a fascist",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=BZxYOcZjOv4",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump says he doesn't mind Mamdani calling him a 'fascist'",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "other"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "ugly_inside_and_out",
+   "rank": 8,
+   "date": "2025-11-26",
+   "headline": "Calls a NYT woman reporter 'ugly, both inside and out' after a story on his age",
+   "headline_uk": "Називає журналістку NYT «потворною зовні й всередині» за статтю про його вік",
+   "what_happened": "Truth Social post about Katie Rogers, a day after her piece on signs of aging.",
+   "quotes": [
+    {
+     "text": "a third rate reporter who is ugly, both inside and out",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.nbcnews.com/politics/donald-trump/trump-insults-another-female-reporter-time-looks-rcna246058",
+    "https://www.democracynow.org/2025/12/1/headlines/trump_calls_new_york_times_reporter_ugly_over_her_story_raising_questions_about_his_health"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=yPmYtKc6LpU",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump Insults NYT Reporter Katie Rogers: Press Reacts",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "women",
+    "insults_reporters",
+    "health_sleep"
+   ],
+   "notes": "Text post; video is reaction only. Pairs with piggy and stupid."
+  },
+  {
+   "id": "mri_no_idea",
+   "rank": 9,
+   "date": "2025-11-30",
+   "headline": "Says his MRI was perfect but has 'no idea' what was scanned",
+   "headline_uk": "Каже, що МРТ ідеальне, але «поняття не має», що саме сканували",
+   "what_happened": "Air Force One; offered to release results, said it was not the brain and that he aced a cognitive test.",
+   "quotes": [
+    {
+     "text": "I have no idea",
+     "speaker": "Donald Trump"
+    },
+    {
+     "text": "It was just an MRI.",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://fortune.com/2025/12/01/trump-mri-results-brain-cognitive-test-aced-it/",
+    "https://www.scientificamerican.com/article/trumps-mri-is-not-standard-preventive-care-say-experts/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=XFcPnaIENJM",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump has 'no idea' what MRI analyzed",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "health_sleep"
+   ],
+   "notes": "Some outlets date the 'I have no idea what they analyzed' line to an earlier flight (Nov 14). Confirm from footage. No diagnosis."
+  },
+  {
+   "id": "no_talented_people",
+   "rank": 10,
+   "date": "2025-11-11",
+   "headline": "Tells Ingraham the US lacks people with 'certain talents'; MAGA erupts",
+   "headline_uk": "Каже Інгрем, що американцям бракує «певних талантів»; MAGA вибухає",
+   "what_happened": "Fox News interview defending H-1B visas.",
+   "quotes": [],
+   "sources": [
+    "https://www.axios.com/2025/11/12/trump-h-1b-visas-us-workers-talent",
+    "https://fortune.com/2025/11/12/trump-100000-h1b-fee-says-need-foreign-workers-fox-news-interview/"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=OyJia_JiJn0",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump says U.S. doesn't have people with 'certain talents' to fill jobs",
+     "upload_date": "not checked"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=BsaA8n1DFP8",
+     "channel": "not checked (search results give no channel)",
+     "title": "Trump Says US 'Doesn't Have Talented People' When Asked About H-1B Visas",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "other"
+   ],
+   "notes": "Comment bait among his own supporters."
+  },
+  {
+   "id": "cz_who",
+   "rank": 11,
+   "date": "2025-11-02",
+   "headline": "Pardoned crypto billionaire CZ: 'I don't know who he is'",
+   "headline_uk": "Помилував криптомільярдера CZ: «Я не знаю, хто він»",
+   "what_happened": "60 Minutes; Binance is tied to the Trump family's World Liberty Financial.",
+   "quotes": [
+    {
+     "text": "I don't know who he is.",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.axios.com/2025/11/03/trump-binance-founder-pardon-60-minutes-changpeng-zhao",
+    "https://nbcnews.com/politics/donald-trump/trump-knows-nothing-crypto-billionaire-cz-binance-pardon-biden-rcna241584",
+    "https://www.cbsnews.com/video/trump-response-crypto-billionaire-pardon"
+   ],
+   "video_exists": false,
+   "video": [],
+   "confidence": "confirmed (2+ sources)",
+   "killer": false,
+   "themes": [
+    "pardons_law",
+    "money_grift"
+   ],
+   "notes": "Video exists on cbsnews.com (third source); no YouTube URL found yet."
+  },
+  {
+   "id": "walz_slur",
+   "rank": 12,
+   "date": "2025-11-27",
+   "headline": "Thanksgiving post calls Gov. Walz a slur, then doubles down on Air Force One",
+   "headline_uk": "У святковому пості обзиває губернатора Волза образливим словом і повторює це в літаку",
+   "what_happened": "Late-night Truth Social post; asked Nov 30, said he thinks something is wrong with Walz.",
+   "quotes": [
+    {
+     "text": "Yeah, I think there's something wrong with him.",
+     "speaker": "Donald Trump"
+    }
+   ],
+   "sources": [
+    "https://www.aol.com/articles/trump-refuses-apologize-using-shocking-205725809.html",
+    "https://www.axios.com/2025/11/29/trump-targets-female-reporters-with-disparaging-rhetoric"
+   ],
+   "video_exists": true,
+   "video": [
+    {
+     "url": "https://www.youtube.com/watch?v=Hu6EaZXSlsA",
+     "channel": "not checked (search results give no channel)",
+     "title": "\"Do you stand by that claim of calling Tim Walz retarded?\"",
+     "upload_date": "not checked"
+    }
+   ],
+   "confidence": "one direct article; second source not verified",
+   "killer": false,
+   "themes": [
+    "other",
+    "health_sleep"
+   ],
+   "notes": "The slur is a demonetization risk: bleep it, keep out of title and thumbnail. The axios URL is primarily about reporter insults; verify it mentions Walz."
+  }
+ ]
+}
