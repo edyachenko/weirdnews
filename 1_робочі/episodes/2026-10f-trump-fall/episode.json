@@ -1,0 +1,211 @@
+{
+  "slug": "2026-10f-trump-fall",
+  "title": "Trump's Fall: September 15 - October 31, 2026",
+  "period": "2026-09-15..2026-10-31",
+  "folder": "17_Trump_Fall_2026",
+  "status": "phase A done 2026-12-29, waiting for phase B",
+  "voice": {
+    "voice": "kokoro:am_michael",
+    "rate": "-5%"
+  },
+  "stories": [
+    {
+      "id": "n8_drug_factories",
+      "research_id": "drug_factories",
+      "number": 8,
+      "brief": "At a rally in Durant, Oklahoma, Trump retells the 2025 strikes on Iran and the nuclear sites become 'drug factories'.",
+      "date": "2026-10-01 (Thursday evening)",
+      "facts": "Exact line (HuffPost): '...went right down air chutes into this, uh, drug factories, really. That's what they were doing. They were nuclear and drugs.' June 2025 officials named Fordow, Natanz and Isfahan as nuclear sites. Asked by CNN, a White House aide only pointed back to his comments. Say that CNN's Daniel Dale judged it likely a simple mistake. No medical hint.",
+      "sources": [
+        {
+          "outlet": "HuffPost",
+          "url": "https://www.huffpost.com/entry/trump-cites-iran-drug-factories-as-another-target-for-bombings_n_6abf788be4b02a789b3527a9"
+        },
+        {
+          "outlet": "CNN via Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/breaking-down-trump-drug-factories-040044341.html"
+        },
+        {
+          "outlet": "CBS News (June 2025 briefing)",
+          "url": "https://www.cbsnews.com/news/pentagon-briefing-us-strikes-iran-nuclear-sites"
+        }
+      ],
+      "footage_ideas": "Nobody has watched these videos: verify every word by ear. The Washington Examiner: https://www.youtube.com/watch?v=hRG-pVIjrWI (Trump says Iranian nuclear sites hit in Midnight Hammer were also ‘drug factories’) | Forbes Breaking News: https://www.youtube.com/watch?v=fJXO1zzSZgE (FULL: President Trump Speaks At 'Trump 47 Committee Midterm Rally' Event In Durant, Oklahoma) | The Oklahoman: https://www.youtube.com/watch?v=wOCXBlTZTi4 (Full video: Trump rallies Oklahoma crowd in Durant for midterms)"
+    },
+    {
+      "id": "n7_melania_impossible",
+      "research_id": "melania_impossible",
+      "number": 7,
+      "brief": "Trump tells a South Carolina rally that since her hit movie Melania has been 'impossible to live with', then predicts he will be quoted.",
+      "date": "2026-10-21",
+      "facts": "Oct 21, Pendleton SC, NOT the Oct 19 signing. 'Since then, she's been impossible to live with.' He adds 'I'm kidding. I'm having fun.': keep that in. Also there: 'She also hates me dancing, you know.' The 'actually' compliment and Meyers's joke about it are from Oct 19, a different event: may be used only if dated as such. No marriage speculation. The same rally and the RSBN full speech and Meyers A Closer Look were used in episode 07 (n6_rally_glitch): use other excerpts.",
+      "sources": [
+        {
+          "outlet": "The American Presidency Project",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina"
+        },
+        {
+          "outlet": "Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/melania-distressed-reaction-trump-rally-185000842.html"
+        },
+        {
+          "outlet": "GovInfo (Oct 19 signing)",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600725/html/DCPD-202600725.htm"
+        }
+      ],
+      "footage_ideas": "Nobody has watched these videos: verify every word by ear. Forbes Breaking News: https://www.youtube.com/watch?v=H0_SxH5WT4A (‘She’s Been Impossible To Live With’: Trump Jokes About Melania After The Release Of Her Documentary) | Right Side Broadcasting Network: https://www.youtube.com/watch?v=9Zn5ea4QlFw (FULL SPEECH: President Trump Addresses Massive Crowd at Midterm Rally in Clemson, SC - 10/21/2026) | Associated Press: https://www.youtube.com/watch?v=7JDwcZ9a4RI (LIVE: Trump signs an executive order aimed at boosting women’s health research) | LiveNOW from FOX: https://www.youtube.com/watch?v=xHl5QcjXtoE (Trump, First Lady Melania sign executive order) | Times Of India: https://www.youtube.com/watch?v=lU3YSlTE9Dg (‘SHE’S NOT SO EASY’: Trump’s Gets Instant Response For Melania ‘INSULT’; Awkward Kiss On Cam | WATCH) | REACTION Late Night with Seth Meyers: https://www.youtube.com/watch?v=CrbVaUoLhd4 (Trump Praises First Lady Melania While Addressing Women's Health Care) | REACTION Late Night with Seth Meyers: https://www.youtube.com/watch?v=fxJpQajxrwM (Trump's Brain Glitches at SC Rally, Vance & Ramaswamy Spark Fury Over \"Disgusting\" Ad: A Closer Look)"
+    },
+    {
+      "id": "n6_steel_doze",
+      "research_id": "steel_doze",
+      "number": 6,
+      "brief": "Minutes after mocking 'Sleepy Joe', Trump sits with his eyes closed at his own $15 billion steel plant announcement.",
+      "date": "2026-09-28 (Monday afternoon)",
+      "facts": "Swapped in for youngstown_fat_guy. Oval Office, Sept 28; $15B Mesabi Metallics plant in Iowa. Say 'eyes closed' or 'appears to doze', never 'slept'. Must include the White House answer (Davis Ingle): 'Anyone claiming the President was asleep is lying.' Kimmel joked about it on Sept 29. This is the episode's only doze story.",
+      "sources": [
+        {
+          "outlet": "The New Republic",
+          "url": "https://newrepublic.com/post/215938/donald-trump-80-falls-asleep-announcing-steel-plant"
+        },
+        {
+          "outlet": "The Independent via Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/donald-trump-appears-struggle-keep-073121133.html"
+        },
+        {
+          "outlet": "The Daily Beast",
+          "url": "https://www.thedailybeast.com/trump-80-struggles-to-stay-awake-during-event-he-calls-historic"
+        },
+        {
+          "outlet": "AOL (Kimmel)",
+          "url": "https://www.aol.com/articles/jimmy-kimmel-calls-donald-trump-175528000.html"
+        }
+      ],
+      "footage_ideas": "Nobody has watched these videos: verify every word by ear. C-SPAN: https://www.youtube.com/watch?v=tjmwAjX3R-w (Trump Announces $15 Billion Steel Plant In Iowa) | LiveNOW from FOX: https://www.youtube.com/watch?v=uCCU14gzveA (Trump announces $15 billion Iowa steel plant project) | Oneindia News: https://www.youtube.com/watch?v=0-lIjc6r3WU (Trump SLEEPS During $15 BILLION Iowa Steel Plant Announcement, Viral Moment Caught On CAM) | REACTION Jimmy Kimmel Live: https://www.youtube.com/watch?v=ss6bLwzpYSY (Trump Falls Asleep on Live TV, Tells the Truth for First Time & Our Favorite Foxtrotter Guillermo!)"
+    },
+    {
+      "id": "n5_xi_jinping_bomber_flinch",
+      "research_id": "xi_jinping_bomber_flinch",
+      "number": 5,
+      "brief": "Trump welcomes Xi with a bomber flyover and is the one who flinches.",
+      "date": "2026-09-23 (Wednesday evening)",
+      "facts": "Sept 23, Joint Base Andrews. Two B-1B Lancers; the B-2 flew the NEXT day, do not mix. Xi showed little or no reaction. Newsweek reports Trump told Xi 'That was really loud.' (one outlet: verify by ear). Say 'flinched' or 'winced', no health reading. Daily Show (Lydic, Sept 24) covered it.",
+      "sources": [
+        {
+          "outlet": "The Independent via Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-flinched-next-china-xi-122644574.html"
+        },
+        {
+          "outlet": "Newsweek",
+          "url": "https://www.newsweek.com/china-xi-trump-j36-flyover-12482911"
+        },
+        {
+          "outlet": "TheWrap (Daily Show)",
+          "url": "https://www.thewrap.com/creative-content/tv-shows/daily-show-trump-flyover-reaction-xi-visit-video/"
+        }
+      ],
+      "footage_ideas": "Nobody has watched these videos: verify every word by ear. The Independent: https://www.youtube.com/watch?v=IJLiTEHZphc (Moment Trump flinches next to China’s Xi during a military flyover) | New York Post: https://www.youtube.com/watch?v=bL030mCoPlk (Watch Trump's PRICELESS Reaction During Xi's Welcome Military Jet Flyover) | Newsweek: https://www.youtube.com/watch?v=nR4gk_ivHj0 (Watch Trump's Hilarious Reaction to B-1 Bombers Flyover) | The Straits Times: https://www.youtube.com/watch?v=9B-cduv7XXA (Trump winces as military jets fly overhead during Xi’s US welcome) | Reuters: https://www.youtube.com/watch?v=DxSKRSDgC9E (LIVE: President Trump welcomes Chinese President Xi to US) | Reuters: https://www.youtube.com/watch?v=N0b5Ujk5PGY (Trump welcomes Chinese President Xi Jinping to the US) | REACTION The Bulwark: https://www.youtube.com/watch?v=mCeUiPuv5F8 (Trump got scared!) | REACTION The Daily Show: https://www.youtube.com/watch?v=DhNEcUGaVmI (Trump Spooked by Plane at Xi Meeting & Sen. Tuberville Rails Against Flying Furries | The Daily Show)"
+    },
+    {
+      "id": "n4_leakers_shot",
+      "research_id": "leakers_shot",
+      "number": 4,
+      "brief": "At an Arizona rally Trump says whoever leaked his Iran raid 'should be shot', and calls reporters 'almost as bad'.",
+      "date": "2026-10-14",
+      "facts": "Oct 14, Bullhead City. 'In my opinion, leakers should be shot. They should be shot.' He also says jail: 'They ought to go to jail or be shot.' He did not say journalists should be shot and did not use 'death penalty'. Do not claim the crowd cheered unless heard in the clip. The raid is apparently June 2025; that the leak and delay happened as he tells it is unconfirmed: attribute to him.",
+      "sources": [
+        {
+          "outlet": "The American Presidency Project",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-arizona-republican-candidates-bullhead-city-arizona"
+        },
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/politics/donald-trump/president-says-government-officials-who-leak-to-media-should-be-shot-rcna603613"
+        },
+        {
+          "outlet": "TIME",
+          "url": "https://time.com/article/2026/10/15/trump-leakers-shot-journalists-arizona-rally/"
+        }
+      ],
+      "footage_ideas": "Nobody has watched these videos: verify every word by ear. C-SPAN: https://www.youtube.com/watch?v=I4FXJ4vtiuQ (Trump: \"Leakers should be shot\") | New York Post: https://www.youtube.com/watch?v=1hXxT-Q4Wik (Trump Says ‘Leakers Should Be Shot’ For Exposing Military Secrets) | Face the Nation: https://www.youtube.com/watch?v=0DLCBhh1AR0 (Trump says \"leakers should be shot\" during Arizona rally) | NBC News: https://www.youtube.com/watch?v=c1tNyJtpJl4 (Trump says leakers 'should be shot') | NBC4 Washington: https://www.youtube.com/watch?v=ElmF-OdbyTg (Watch President Trump say he thinks leakers should be shot | NBC4 Washington) | Washington Post: https://www.youtube.com/watch?v=8lINDz_hl6M (President Trump says people who leak military plans ‘should be shot’) | KTNV Channel 13 Las Vegas: https://www.youtube.com/watch?v=IgUA2TccfhM ([FULL SPEECH] President Trump Rallies Voters in Bullhead City Ahead of 2026 Midterms) | Forbes Breaking News: https://www.youtube.com/watch?v=RQhcDswAdBk (LIVE: President Trump Delivers Remarks At Campaign Rally In Arizona Ahead Of Midterms)"
+    },
+    {
+      "id": "n3_autopen_for_xi",
+      "research_id": "autopen_for_xi",
+      "number": 3,
+      "brief": "On a White House tour Trump shows China's leader the autopen hung in place of Biden's portrait, and Xi laughs.",
+      "date": "Thu 2026-09-24",
+      "facts": "KNOCKOUT. Sept 24, Presidential Walk of Fame. 'Trump, and then Trump, and this is the autopen' ... 'It's Biden.' Xi laughed; outlets differ on how hard (HuffPost: polite), so let the clip show it. No source says Trump laughed out loud. The picture has hung since Sept 2025. Moment clips are only 9-22 s long: plan other visit footage. Colbert's autopen segment and Firstpost mNZqVnZUg_E are from 2025: do not use as reactions.",
+      "sources": [
+        {
+          "outlet": "HuffPost",
+          "url": "https://www.huffpost.com/entry/donald-trump-joe-biden-autopen-portrait-xi-jinping_n_6ab68a32e4b075a3d285ab8d"
+        },
+        {
+          "outlet": "Mediaite via Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-mocks-biden-103746230.html"
+        }
+      ],
+      "footage_ideas": "Nobody has watched these videos: verify every word by ear. Forbes Breaking News: https://www.youtube.com/watch?v=g2dYbq3MBDg (BREAKING NEWS: Trump Makes Xi Laugh With 'Autopen' Portrait Of Biden) | Al Arabiya English: https://www.youtube.com/watch?v=CQwT7Egax6o (Trump Shows Xi Biden’s Autopen Portrait) | Newsweek: https://www.youtube.com/watch?v=mw3fIchhtOQ (Trump Shows Xi Biden Autopen Portrait During White House Tour) | Newsmax: https://www.youtube.com/watch?v=Jd8Vdm3-awk (President Trump shows President Xi Joe Biden's autopen) | NewsX Live: https://www.youtube.com/watch?v=vsp_0671Om0 (TRUMP'S VIRAL JOKE: Trump Makes Xi Jinping Laugh At White House With Biden Autopen Display Joke) | The Straits Times: https://www.youtube.com/watch?v=9Y9HTUnrQ00 (Trump shows Xi photo of Biden's autopen ‘portrait’) | Diario AS: https://www.youtube.com/watch?v=1UOPMFewz58 (Xi Jinping CRACKS UP as Trump POINTS OUT Biden's AUTOPEN PORTRAIT)"
+    },
+    {
+      "id": "n2_tiger_ai",
+      "research_id": "tiger_ai",
+      "number": 2,
+      "brief": "Three days after a tiger killed a man in England, Trump posts an AI video of himself wrestling and hugging a tiger.",
+      "date": "Posts: Tue 2026-10-13 (US); attack: Sat 2026-10-10",
+      "facts": "KNOCKOUT. Attack Oct 10, Yorkshire Wildlife Park; three Truth Social posts Oct 13: real attack footage captioned 'Don't ever mess with nature! President DJT.', a big-cat compilation, then the AI clip. The caption belongs to the first post and is written, not spoken: narrator reads it. No on-camera Trump remark was found, so SOTs must come from news anchors or satire. Never show attack footage (news segments may contain it: screen every clip). Do not name or joke about the victim; the family asked people to stop. Label the AI clip as AI. Do not play or quote the song. Target of the joke: posting it.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "url": "https://euronews.com/2026/10/14/trump-faces-backlash-after-posting-sick-video-of-uk-man-killed-by-tiger"
+        },
+        {
+          "outlet": "The Journal",
+          "url": "https://www.thejournal.ie/trump-ai-tiger-video-yorkshire-wildlife-park-7193464-Oct2026/"
+        },
+        {
+          "outlet": "Newsweek",
+          "url": "https://newsweek.com/donald-trump-big-cats-mauling-videos-truth-social-12564169"
+        },
+        {
+          "outlet": "1News",
+          "url": "https://www.1news.co.nz/2026/10/15/tasteless-trump-shares-video-of-tiger-mauling-creates-ai-version/"
+        }
+      ],
+      "footage_ideas": "Nobody has watched these videos: verify every word by ear. Forbes Breaking News: https://www.youtube.com/watch?v=JKy25NqYhEI (Trump Shares Bizarre AI Tiger Video In Late-Night Spree After Posting Fatal Attack Footage) | The Independent: https://www.youtube.com/watch?v=PBWH2x76dto (Trump posts AI video of himself wrestling Yorkshire tiger that killed a man) | FRANCE 24 English: https://www.youtube.com/watch?v=x4lmjvxkkAc (Trump sparks outrage over AI tiger video after sharing footage of fatal UK attack • FRANCE 24) | Newsweek: https://www.youtube.com/watch?v=1VdDuI1D2ZI (Donald Trump Posts AI Video of Himself Tackling Killer Zoo Tiger) | New York Post: https://www.youtube.com/watch?v=T9LxVza5Xxw (Trump Posts Bizarre AI Video of Himself as Man Mauled to Death by Tiger at UK Zoo) | LBC: https://www.youtube.com/watch?v=VpJgmIltTqw (Trump shares AI video of himself wrestling tiger that killed British man) | REACTION Saturday Night Live UK: https://www.youtube.com/watch?v=tKS44e4pnRw (President Trump and Andy Burnham’s Job Swap | SNL UK)"
+    },
+    {
+      "id": "n1_sick_person",
+      "research_id": "sick_person",
+      "number": 1,
+      "brief": "In the Oval Office Trump warns a reporter 'you better be careful', and later asks him 'Are you a sick person?'",
+      "date": "Tue 2026-10-20",
+      "facts": "KNOCKOUT. Oct 20, Andrew Feinberg of The Independent. Two moments more than 10 minutes apart: never splice them as one exchange. (1) 'Hey! I don't know who the hell you are, but you better be careful.' (2) after a golf-course question: 'What's wrong with you? Are you a sick person?' Feinberg: 'Not that I know of, sir.' Asked once, the '12x' short looks looped. Next day Feinberg was taken off the pool for the Iowa trip. Do not repeat the White House account's slur.",
+      "sources": [
+        {
+          "outlet": "Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-warns-reporter-better-careful-151104633.html"
+        },
+        {
+          "outlet": "TheWrap",
+          "url": "https://www.thewrap.com/media-platforms/politics/donald-trump-snaps-white-house-reporter-andrew-feinberg-responds/"
+        },
+        {
+          "outlet": "Newsweek",
+          "url": "https://www.newsweek.com/white-house-correspondent-hits-back-after-trump-brands-him-a-sick-person-12596353"
+        }
+      ],
+      "footage_ideas": "Nobody has watched these videos: verify every word by ear. C-SPAN: https://www.youtube.com/watch?v=nf7LYkBAWd8 (Trump: \"You better be careful\") | NBC Montana: https://www.youtube.com/watch?v=uvaGvD-KUAI (FULL PRESSER: 'You better be careful': Trump clashes with reporter during heated exchange) | NBC Montana: https://www.youtube.com/watch?v=08HKfzXP5RA ('You better be careful': Trump clashes with reporter during heated White House exchange) | The National Desk: https://www.youtube.com/watch?v=RlBqv5PVqrY (Trump tells reporter ‘BE CAREFUL’ during TENSE White House exchange | ‘Are you a SICK person?’) | MIRROR NOW: https://www.youtube.com/watch?v=gO2-4_Qq4hU (‘Are You A Sick Person?’ Trump Snaps At Reporter During White House's Oval Office Q&A | Watch) | News24: https://www.youtube.com/watch?v=y6uqcY_f1B8 (‘What’s wrong with you? Are you a sick person?’: Trump brutally snaps at disrespectful reporters)"
+    }
+  ],
+  "story_order": [
+    "n8_drug_factories",
+    "n7_melania_impossible",
+    "n6_steel_doze",
+    "n5_xi_jinping_bomber_flinch",
+    "n4_leakers_shot",
+    "n3_autopen_for_xi",
+    "n2_tiger_ai",
+    "n1_sick_person"
+  ]
+}

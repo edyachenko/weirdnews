@@ -1,0 +1,2389 @@
+{
+ "slug": "2026-03-trump-month",
+ "window": "2026-03-01..2026-03-31",
+ "checked": "2026-12-29",
+ "method_note": "Source pages were opened and quotes compared with their text; official govinfo transcripts were read for Pearl Harbor, Sharpie, Hormuz, Newsom, the ballroom, the March 15 email answers and Cuba. NO quote was heard on video. Video titles and channels were confirmed by YouTube oEmbed; upload dates were not checked. Quotes from govinfo keep its punctuation.",
+ "swaps": [
+  {
+   "out": "florsheim_shoes",
+   "in": "ballroom_bunker",
+   "why": "Trump confirmed the shoes only on radio. Mueller and the memes already have no Trump footage; a third such story would leave the episode short of him on camera."
+  }
+ ],
+ "stories": {
+  "ballroom_bunker": {
+   "id": "ballroom_bunker",
+   "verdict": "CONFIRMED, official transcript.",
+   "date": "2026-03-29 (Sunday, spoke 8:17 p.m.)",
+   "place": "Aboard Air Force One en route to Joint Base Andrews",
+   "facts": [
+    "He opened with Iran talks, then: \"I did something today. I—we just got these in from the architects.\" He held up several renderings (transcript notes each).",
+    "Said first \"a big complex\", then \"a massive complex\"; said it came out \"because of a stupid lawsuit\".",
+    "Mid-answer pivot: a Kharg/boots question turned back to the ballroom schedule.",
+    "Inquirer/WaPo: renderings removed the south stairs; 90,000 sq ft, $400 million."
+   ],
+   "quotes": [
+    {
+     "text": "Now, the military is building a big complex under the ballroom, which has come out recently because of a stupid lawsuit that was filed.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600217/pdf/DCPD-202600217.pdf",
+     "second_url": null,
+     "note": ""
+    },
+    {
+     "text": "But the military is building a massive complex under the ballroom, and that's under construction.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600217/pdf/DCPD-202600217.pdf",
+     "second_url": "https://www.inquirer.com/news/nation-world/trump-ballroom-plans-white-house-poll-20260330.html",
+     "note": "Inquirer and LBC match."
+    },
+    {
+     "text": "And the ballroom essentially becomes a shed for what's being built under the military, including from drones and including from any other thing.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600217/pdf/DCPD-202600217.pdf",
+     "second_url": "https://www.lbc.co.uk/article/trump-ballroom-military-complex-white-house-5HjdX6z_2/",
+     "note": "LBC adds \"[complex]\" and \"[protection]\". Military Times replaced \"shed\" with \"[shield]\"; the official word is \"shed\"."
+    },
+    {
+     "text": "We have all bulletproof glass. We have drone-proof roofs, ceilings. Everything's drone proof and bulletproof.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600217/pdf/DCPD-202600217.pdf",
+     "second_url": "https://www.ktvu.com/news/trump-says-military-building-massive-complex-beneath-new-white-house-ballroom",
+     "note": "Same, punctuation differs."
+    },
+    {
+     "text": "I'm so busy that I don't have time to do this, but—I'm fighting wars and other things—but this is very important",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600217/pdf/DCPD-202600217.pdf",
+     "second_url": "https://www.inquirer.com/news/nation-world/trump-ballroom-plans-white-house-poll-20260330.html",
+     "note": "Holding another rendering."
+    },
+    {
+     "text": "I think it will be the greatest ballroom anywhere in the world.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600217/pdf/DCPD-202600217.pdf",
+     "second_url": "https://www.inquirer.com/news/nation-world/trump-ballroom-plans-white-house-poll-20260330.html",
+     "note": ""
+    },
+    {
+     "text": "They'll be Corinthian, which is considered the best—most beautiful by far.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600217/pdf/DCPD-202600217.pdf",
+     "second_url": "https://www.inquirer.com/news/nation-world/trump-ballroom-plans-white-house-poll-20260330.html",
+     "note": "About the columns."
+    },
+    {
+     "text": "Look, the—I would say we're—just like we're ahead of schedule on the ballroom, in a much bigger way, we're ahead of schedule with Iran.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600217/pdf/DCPD-202600217.pdf",
+     "second_url": "https://www.inquirer.com/news/nation-world/trump-ballroom-plans-white-house-poll-20260330.html",
+     "note": "Answer to boots-on-the-ground question."
+    }
+   ],
+   "responses": [
+    {
+     "who": "Washington Post (via Inquirer): public comments",
+     "text": "more than 97% of 35,000+ comments to the reviewing federal commission were critical",
+     "url": "https://www.inquirer.com/news/nation-world/trump-ballroom-plans-white-house-poll-20260330.html"
+    },
+    {
+     "who": "Sergio Grant, strategist, on X (minor account)",
+     "text": "Trump is going to use the ballroom as a bunker.",
+     "url": "https://www.thedailybeast.com/trump-reveals-jaw-dropping-truth-about-ballroom-project/"
+    }
+   ],
+   "corrections": [
+    "\"Posters\" are architectural renderings.",
+    "The quote \"shed\" means a cover/shield over the complex; do not imply he called the ballroom a garden shed."
+   ],
+   "sources": [
+    {
+     "outlet": "govinfo",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600217/pdf/DCPD-202600217.pdf",
+     "opened": true
+    },
+    {
+     "outlet": "Inquirer/Washington Post",
+     "url": "https://www.inquirer.com/news/nation-world/trump-ballroom-plans-white-house-poll-20260330.html",
+     "opened": true
+    },
+    {
+     "outlet": "LBC",
+     "url": "https://www.lbc.co.uk/article/trump-ballroom-military-complex-white-house-5HjdX6z_2/",
+     "opened": true
+    },
+    {
+     "outlet": "KTVU/Fox",
+     "url": "https://www.ktvu.com/news/trump-says-military-building-massive-complex-beneath-new-white-house-ballroom",
+     "opened": true
+    },
+    {
+     "outlet": "Military Times",
+     "url": "https://www.militarytimes.com/news/pentagon-congress/2026/03/30/trump-says-massive-military-complex-to-be-built-beneath-white-house-ballroom",
+     "opened": true
+    },
+    {
+     "outlet": "Daily Beast",
+     "url": "https://www.thedailybeast.com/trump-reveals-jaw-dropping-truth-about-ballroom-project/",
+     "opened": true
+    },
+    {
+     "outlet": "Axios (403)",
+     "url": "https://www.axios.com/local/washington-dc/2026/03/30/trump-ballroom-east-wing-military-complex",
+     "opened": false
+    },
+    {
+     "outlet": "military.com (no response)",
+     "url": "https://365.military.com/daily-news/2026/03/30/military-building-massive-complex-underneath-trumps-white-house-ballroom.html",
+     "opened": false
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=aHYNIijFLd0",
+     "title": "Trump says ‘massive' military complex being built under White House ballroom | NBC4 Washington",
+     "channel": "NBC4 Washington",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=MTp6YetXQ7k",
+     "title": "Trump says White House ballroom plans include ‘massive' underground military complex | NBC New York",
+     "channel": "NBC New York",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=9nkLpkTwtVs",
+     "title": "Trump reveals military is building 'massive complex' under new White House ballroom",
+     "channel": "The Independent",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=S51axry8Z3k",
+     "title": "TRUMP unveils White House BALLROOM renderings aboard Air Force One",
+     "channel": "Diario AS",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=p2oIScZ1ifY",
+     "title": "Trump can't talk about Iran for long before veering off into what really matters: his ballroom",
+     "channel": "The Daily Show",
+     "kind": "satire: Daily Show (ballroom digression; date not confirmed)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ww4qEvGiCAw",
+     "title": "Trump Reveals New Ballroom Photos",
+     "channel": "The Late Show with Stephen Colbert",
+     "kind": "satire: Colbert (new ballroom photos; date not confirmed)"
+    }
+   ],
+   "unconfirmed": [
+    "No named elected official response found.",
+    "Whether the two satire uploads are about 29 March renderings."
+   ],
+   "video_note": "Titles/channels checked via oembed only. No wording was checked against video; upload dates not verified (YouTube served a captcha on watch pages)."
+  },
+  "mueller_glad": {
+   "id": "mueller_glad",
+   "verdict": "HOLDS as a written post. NO on-camera Trump comment afterwards was found; the on-camera defence is Treasury Secretary Bessent on Meet the Press, March 22.",
+   "date": "Mueller died Friday 2026-03-20 (announced Saturday); post Saturday 2026-03-21, before 1:43 pm ET (Fox article timestamp)",
+   "place": "Post on Truth Social. Place of death not reported in anything opened.",
+   "facts": [
+    "Mueller, 81, FBI director 2001-2013, special counsel 2017-2019, Marine Vietnam veteran (Bronze Star, Purple Heart), Parkinson's diagnosis 2021. Cause of death not given.",
+    "Exact post time not verified."
+   ],
+   "quotes": [
+    {
+     "text": "Robert Mueller just died. Good, I'm glad he's dead. He can no longer hurt innocent people! President DONALD J. TRUMP",
+     "speaker": "Trump, Truth Social, March 21",
+     "url": "https://www.yahoo.com/news/articles/trump-responds-robert-muellers-death-193747183.html",
+     "second_url": "https://www.cnn.com/2026/03/21/politics/donald-trump-robert-mueller-insensitive-comments",
+     "note": "Same wording across CNN, Fox, CBC, PBS (they omit the signature); TheWrap drops the '!'. Original post page not opened."
+    },
+    {
+     "text": "I think that we should have a little empathy for what has been done to him and his family",
+     "speaker": "Scott Bessent, NBC Meet the Press, March 22",
+     "url": "https://www.aol.com/news/scott-bessent-says-people-empathy-183446174.html",
+     "second_url": "https://www.advocate.com/politics/national/scott-bessent-empathy-trump-mueller",
+     "note": "Advocate/TampaFP: 'we should all have a little empathy'. Verify on tape."
+    },
+    {
+     "text": "I think that neither one of us can understand what has been done to the president and to his family.",
+     "speaker": "Scott Bessent",
+     "url": "https://www.aol.com/news/scott-bessent-says-people-empathy-183446174.html",
+     "second_url": "https://www.advocate.com/politics/national/scott-bessent-empathy-trump-mueller",
+     "note": "Same."
+    },
+    {
+     "text": "With deep sadness, we are sharing the news that Bob passed away",
+     "speaker": "Mueller family statement",
+     "url": "https://www.foxnews.com/politics/former-fbi-director-robert-mueller-dies-81-trump-reacts.print",
+     "second_url": "https://www.yahoo.com/news/articles/trump-responds-robert-muellers-death-193747183.html",
+     "note": "USA Today adds 'last night'. Ends with a request for privacy."
+    },
+    {
+     "text": "This is the kind of stuff Trump does that makes people not just oppose him but hate him. There was no need to say anything",
+     "speaker": "Brit Hume, Fox analyst, X",
+     "url": "https://www.cnn.com/2026/03/22/media/trump-mueller-death-fox-news",
+     "second_url": null,
+     "note": "Printed as two quoted pieces split by attribution."
+    },
+    {
+     "text": "wrong and unchristian behavior",
+     "speaker": "Rep. Don Bacon (R-NE), text to Politico",
+     "url": "https://www.yahoo.com/news/articles/trump-responds-robert-muellers-death-193747183.html",
+     "second_url": null,
+     "note": "Politico not opened."
+    },
+    {
+     "text": "deeply saddened",
+     "speaker": "George W. Bush statement",
+     "url": "https://www.pbs.org/newshour/nation/robert-mueller-former-fbi-director-who-investigated-russia-trump-campaign-ties-dies-at-81",
+     "second_url": null,
+     "note": "Also 'dedicated his life to public service'."
+    },
+    {
+     "text": "one of the finest directors in the history of the FBI",
+     "speaker": "Barack Obama statement",
+     "url": "https://www.pbs.org/newshour/nation/robert-mueller-former-fbi-director-who-investigated-russia-trump-campaign-ties-dies-at-81",
+     "second_url": null,
+     "note": ""
+    }
+   ],
+   "responses": [
+    {
+     "who": "Chuck Schumer",
+     "text": "The cruelty is the point.",
+     "url": "https://www.cbc.ca/news/world/trump-comments-robert-mueller-death-9.7137860"
+    },
+    {
+     "who": "Michael Steele (ex-RNC)",
+     "text": "called Trump 'a vile disgusting man'",
+     "url": "https://www.cbc.ca/news/world/trump-comments-robert-mueller-death-9.7137860"
+    },
+    {
+     "who": "Laura Loomer (defence)",
+     "text": "said what everyone is thinking",
+     "url": "https://www.cbc.ca/news/world/trump-comments-robert-mueller-death-9.7137860"
+    },
+    {
+     "who": "Roger Stone",
+     "text": "The judgement of Robert Mueller has moved to a much higher court",
+     "url": "https://www.cbc.ca/news/world/trump-comments-robert-mueller-death-9.7137860"
+    },
+    {
+     "who": "Fox News TV",
+     "text": "Mentioned the death at least six times without quoting the post (CNN, through Sunday)",
+     "url": "https://www.cnn.com/2026/03/22/media/trump-mueller-death-fox-news"
+    },
+    {
+     "who": "FBI",
+     "text": "No public statement as of March 29 (CNN)",
+     "url": "https://www.cnn.com/2026/03/29/us/mueller-trump-fbi-presidents-standoff"
+    }
+   ],
+   "corrections": [
+    "Pool quote 'Good, I'm glad he's dead' is correct but is written, not spoken: do not present as said on camera.",
+    "Pool note 'video is only news readers' - also Bessent on Meet the Press.",
+    "Do not state where Mueller died."
+   ],
+   "sources": [
+    {
+     "outlet": "CNN",
+     "url": "https://www.cnn.com/2026/03/21/politics/donald-trump-robert-mueller-insensitive-comments",
+     "opened": true
+    },
+    {
+     "outlet": "CNN media",
+     "url": "https://www.cnn.com/2026/03/22/media/trump-mueller-death-fox-news",
+     "opened": true
+    },
+    {
+     "outlet": "CNN March 29",
+     "url": "https://www.cnn.com/2026/03/29/us/mueller-trump-fbi-presidents-standoff",
+     "opened": true
+    },
+    {
+     "outlet": "Fox News",
+     "url": "https://www.foxnews.com/politics/former-fbi-director-robert-mueller-dies-81-trump-reacts.print",
+     "opened": true
+    },
+    {
+     "outlet": "CBC",
+     "url": "https://www.cbc.ca/news/world/trump-comments-robert-mueller-death-9.7137860",
+     "opened": true
+    },
+    {
+     "outlet": "TheWrap",
+     "url": "https://www.thewrap.com/media-platforms/politics/donald-trump-celebrates-robert-mueller-dead-reactions/",
+     "opened": true
+    },
+    {
+     "outlet": "AP via PBS",
+     "url": "https://www.pbs.org/newshour/nation/robert-mueller-former-fbi-director-who-investigated-russia-trump-campaign-ties-dies-at-81",
+     "opened": true
+    },
+    {
+     "outlet": "USA Today via Yahoo",
+     "url": "https://www.yahoo.com/news/articles/trump-responds-robert-muellers-death-193747183.html",
+     "opened": true
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/3/21/former-fbi-chief-robert-mueller-dead-at-81",
+     "opened": true
+    },
+    {
+     "outlet": "Bessent (AOL)",
+     "url": "https://www.aol.com/news/scott-bessent-says-people-empathy-183446174.html",
+     "opened": true
+    },
+    {
+     "outlet": "Advocate",
+     "url": "https://www.advocate.com/politics/national/scott-bessent-empathy-trump-mueller",
+     "opened": true
+    },
+    {
+     "outlet": "TampaFP",
+     "url": "https://www.tampafp.com/have-a-little-empathy-bessent-defends-trumps-rejoicing-over-robert-muellers-death/",
+     "opened": true
+    },
+    {
+     "outlet": "Washington Times",
+     "url": "https://www.washingtontimes.com/news/2026/mar/21/trump-cheers-muellers-death-says-former-special-counsel-no-longer/",
+     "opened": false
+    },
+    {
+     "outlet": "The Hill",
+     "url": "https://thehill.com/homenews/administration/5794930-trump-reacts-mueller-death/",
+     "opened": false
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=DlWoivERSz4",
+     "title": "Meet the Press Full Episode — March 22",
+     "channel": "NBC News",
+     "kind": "moment: Bessent defends post (NBC full episode, March 22)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=dRB_QcD7j1w",
+     "title": "'I'm glad he's dead,' Trump says after learning of former FBI director's passing",
+     "channel": "NBC Montana",
+     "kind": "news read of the post"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=UEOP5PIeYMg",
+     "title": "Trump says he is 'glad' Robert Mueller is dead",
+     "channel": "LiveNOW from FOX",
+     "kind": "news read of the post"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=gRzyRoODxDY",
+     "title": "Trump 'glad' Robert Mueller is dead | DW News",
+     "channel": "DW News",
+     "kind": "news read (DW)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=xvNY7pocnIs",
+     "title": "Trump Says He’s “Glad” Robert Mueller Died, Deploys ICE to Airports & Iran War Has No End in Sight",
+     "channel": "Jimmy Kimmel Live",
+     "kind": "satire: Kimmel"
+    }
+   ],
+   "unconfirmed": [
+    "Any Trump on-camera remark about Mueller after the post (two searches; none found, not proof none exists).",
+    "Exact post time.",
+    "Place of death.",
+    "Cheung repost (search summary only)."
+   ]
+  },
+  "newsom_dyslexia": {
+   "id": "newsom_dyslexia",
+   "verdict": "CONFIRMED, official transcript. \"President of the United States\" words are printed, but calling it a slip is interpretation.",
+   "date": "Main: 2026-03-16 (4:06 p.m.). Also 11, 13, 26 March",
+   "place": "Oval Office (fraud task force EO signing)",
+   "facts": [
+    "11 March: Kentucky speech (DCPD-202600165) and a Truth Social post the same day.",
+    "13 March (Friday): Fox News Radio interview with Brian Kilmeade.",
+    "16 March: Oval Office (DCPD-202600180).",
+    "26 March: Cabinet meeting (DCPD-202600208).",
+    "Origin: February book-tour talk with Atlanta Mayor Andre Dickens: \"I am a 960 SAT guy... You have never seen me read a speech, because I cannot read a speech.\" Outlets print small variations; right-wing media framed it as racist because of the audience.",
+    "Transcript passage: \"...I think a President should not have learning disabilities. Okay? And I know it's highly controversial to say such a horrible thing—the President of the United States. Gavin Newscum admitted that he has learning disabilities, dyslexia. Everything about him is dumb.\" The official punctuation ends one sentence at \"the President of the United States.\" and starts a new one at \"Gavin\". Daily Beast prints a comma (\"The President of the United States, Gavin Newscum,\") and calls him confused; ODT/Reuters prints a dash; Disability Scoop runs it together; Kimmel also read it as calling Newsom president. Safe script: play the audio and say \"listen to this sentence\"."
+   ],
+   "quotes": [
+    {
+     "text": "That's how crazy it's gotten, with a low-IQ person, you know, because Gavin Newscum has admitted that he is a—that he has learning disabilities.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600180/pdf/DCPD-202600180.pdf",
+     "second_url": "https://www.odt.co.nz/news/world/presidents-shouldnt-have-learning-disabilities-trump",
+     "note": "Said after talking about California voter ID. Fox prints \"Newsom\" not \"Newscum\"."
+    },
+    {
+     "text": "Honestly, I'm all for people with learning disabilities, but not for my President.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600180/pdf/DCPD-202600180.pdf",
+     "second_url": "https://www.wcax.com/2026/03/17/trump-says-gov-gavin-newsom-shouldnt-be-president-because-hes-dyslexic/",
+     "note": "Same wording at Fox, ODT, Disability Scoop."
+    },
+    {
+     "text": "I think a President should not have learning disabilities. Okay?",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600180/pdf/DCPD-202600180.pdf",
+     "second_url": "https://www.odt.co.nz/news/world/presidents-shouldnt-have-learning-disabilities-trump",
+     "note": "WCAX/ABC7 print \"I think the president\"."
+    },
+    {
+     "text": "And I know it's highly controversial to say such a horrible thing—the President of the United States. Gavin Newscum admitted that he has learning disabilities, dyslexia. Everything about him is dumb.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600180/pdf/DCPD-202600180.pdf",
+     "second_url": "https://www.thedailybeast.com/donald-trump-79-unleashes-bizarre-rant-about-learning-disabilities",
+     "note": "Punctuation differs between outlets, see facts."
+    },
+    {
+     "text": "Anyway, he admitted he has mental problems, that he's not a smart person, that he has mental—a mental lack of ability. He's unable to read his speech. He can't read.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600165/pdf/DCPD-202600165.pdf",
+     "second_url": null,
+     "note": "11 March, Kentucky, after a medical interruption."
+    },
+    {
+     "text": "He said, in a speech, he was dumb, had low Boards, can’t read, has dyslexia and has a mental disorder — A Cognitive Mess!",
+     "speaker": "Donald Trump",
+     "url": "https://www.thewrap.com/media-platforms/politics/trump-slams-gavin-newsom-dyslexia-comments",
+     "second_url": "https://www.yahoo.com/news/articles/newsom-fires-back-trump-over-160351037.html",
+     "note": "11 March Truth Social. Original post not opened."
+    },
+    {
+     "text": "He admitted he had learning disabilities. Somebody said, 'Well, what's wrong with that?' I said, 'That's okay, but not for the president'",
+     "speaker": "Donald Trump",
+     "url": "https://www.disabilityscoop.com/2026/03/17/trump-says-presidents-should-not-have-learning-disabilities/31910/",
+     "second_url": "https://www.odt.co.nz/news/world/presidents-shouldnt-have-learning-disabilities-trump",
+     "note": "13 March Kilmeade radio. ODT follows with \"Presidents can't have a learning disability.\""
+    },
+    {
+     "text": "I believe—and by the way, Gavin Newscum, who is one of the candidates, I believe he took himself out of the running when he says he is—he suffers from mental disability.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600208/pdf/DCPD-202600208.pdf",
+     "second_url": "https://wtop.com/education/2026/04/trumps-dyslexia-barbs-stir-anguish-and-anger-perpetuating-a-myth-about-the-learning-disability/",
+     "note": "26 March Cabinet. WTOP prints other lines of the same remarks."
+    },
+    {
+     "text": "I don't want a person with mental disability to be my President.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600208/pdf/DCPD-202600208.pdf",
+     "second_url": null,
+     "note": "26 March."
+    }
+   ],
+   "responses": [
+    {
+     "who": "Newsom, 16 March, X",
+     "text": "To every kid with a learning disability: don't let anyone — not even the President of the United States — bully you. Dyslexia isn't a weakness. It's your strength.",
+     "url": "https://www.newsweek.com/murkowski-rebukes-donald-trump-learning-disabilities-remark-dyslexia-11703980"
+    },
+    {
+     "who": "Newsom, 11 March, X",
+     "text": "I spoke about my dyslexia. I know that's hard for a brain-dead moron who bombs children and protects pedophiles to understand.",
+     "url": "https://www.thewrap.com/media-platforms/politics/trump-slams-gavin-newsom-dyslexia-comments"
+    },
+    {
+     "who": "National Center for Learning Disabilities",
+     "text": "called the remarks \"both factually and morally incorrect\"",
+     "url": "https://www.disabilityscoop.com/2026/03/17/trump-says-presidents-should-not-have-learning-disabilities/31910/"
+    },
+    {
+     "who": "Sen. Lisa Murkowski (R), via The Independent",
+     "text": "Should my son not run for president?",
+     "url": "https://www.newsweek.com/murkowski-rebukes-donald-trump-learning-disabilities-remark-dyslexia-11703980"
+    },
+    {
+     "who": "Sen. Bill Cassidy (R), via The Independent",
+     "text": "the idea that someone with dyslexia cannot achieve any goal... is wrong",
+     "url": "https://www.newsweek.com/murkowski-rebukes-donald-trump-learning-disabilities-remark-dyslexia-11703980"
+    },
+    {
+     "who": "Jennifer Siebel Newsom",
+     "text": "Learning differences do not determine someone's potential, but making fun of those with them certainly does.",
+     "url": "https://www.newsweek.com/murkowski-rebukes-donald-trump-learning-disabilities-remark-dyslexia-11703980"
+    },
+    {
+     "who": "Jimmy Kimmel, 17 March",
+     "text": "He thinks \"mutilization\" is a word in the English language.",
+     "url": "https://thedailybeast.com/obsessed/jimmy-kimmel-exposes-fatal-flaw-in-trumps-latest-gavin-newsom-attack"
+    }
+   ],
+   "corrections": [
+    "Pool note: the \"president\" wording is NOT only IBTimes/YouTube titles; it is in the official transcript and reputable reprints.",
+    "\"Brain-dead moron\" was 11 March (to the post), not the reply to the 16 March remarks.",
+    "Pool video KoUieIHLllg: oembed returned 403, do not rely on it.",
+    "Do not say \"criticised from both parties broadly\": AP (April) says little Republican pushback."
+   ],
+   "sources": [
+    {
+     "outlet": "govinfo 16 Mar",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600180/pdf/DCPD-202600180.pdf",
+     "opened": true
+    },
+    {
+     "outlet": "govinfo 11 Mar",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600165/pdf/DCPD-202600165.pdf",
+     "opened": true
+    },
+    {
+     "outlet": "govinfo 26 Mar",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600208/pdf/DCPD-202600208.pdf",
+     "opened": true
+    },
+    {
+     "outlet": "Fox News",
+     "url": "https://www.foxnews.com/politics/trump-questions-newsoms-fitness-white-house-dyslexia.print",
+     "opened": true
+    },
+    {
+     "outlet": "WCAX/CNN",
+     "url": "https://www.wcax.com/2026/03/17/trump-says-gov-gavin-newsom-shouldnt-be-president-because-hes-dyslexic/",
+     "opened": true
+    },
+    {
+     "outlet": "ODT/Reuters",
+     "url": "https://www.odt.co.nz/news/world/presidents-shouldnt-have-learning-disabilities-trump",
+     "opened": true
+    },
+    {
+     "outlet": "Daily Beast",
+     "url": "https://www.thedailybeast.com/donald-trump-79-unleashes-bizarre-rant-about-learning-disabilities",
+     "opened": true
+    },
+    {
+     "outlet": "Disability Scoop",
+     "url": "https://www.disabilityscoop.com/2026/03/17/trump-says-presidents-should-not-have-learning-disabilities/31910/",
+     "opened": true
+    },
+    {
+     "outlet": "Newsweek",
+     "url": "https://www.newsweek.com/murkowski-rebukes-donald-trump-learning-disabilities-remark-dyslexia-11703980",
+     "opened": true
+    },
+    {
+     "outlet": "TheWrap",
+     "url": "https://www.thewrap.com/media-platforms/politics/trump-slams-gavin-newsom-dyslexia-comments",
+     "opened": true
+    },
+    {
+     "outlet": "AP via WTOP",
+     "url": "https://wtop.com/education/2026/04/trumps-dyslexia-barbs-stir-anguish-and-anger-perpetuating-a-myth-about-the-learning-disability/",
+     "opened": true
+    },
+    {
+     "outlet": "Daily Beast on Kimmel",
+     "url": "https://thedailybeast.com/obsessed/jimmy-kimmel-exposes-fatal-flaw-in-trumps-latest-gavin-newsom-attack",
+     "opened": true
+    },
+    {
+     "outlet": "CTV/CNN (body not extracted)",
+     "url": "https://www.ctvnews.ca/world/article/trump-repeatedly-suggests-newsom-cant-be-president-because-he-has-dyslexia/",
+     "opened": false
+    },
+    {
+     "outlet": "Sen. Reed release (403)",
+     "url": "https://www.reed.senate.gov/news/releases/reed-rebukes-ignorant-trump-for-stigmatizing-people-with-dyslexia-urges-potus-to-apologize-and-learn",
+     "opened": false
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=nsjcuhIwaO4",
+     "title": "Trump says Newsom shouldn't be president because he has dyslexia",
+     "channel": "CNN",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=23aXVgTC-9I",
+     "title": "Pres. Trump repeatedly suggests Gov. Newsom can't be president because he has dyslexia",
+     "channel": "ABC7 News Bay Area",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=U0_uOAVBF2c",
+     "title": "Trump repeatedly suggests Newsom can't be president because he has dyslexia",
+     "channel": "ABC7",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Xd7LG1slyoI",
+     "title": "Trump mocks Gavin Newsom's dyslexia with ‘low IQ’ insult #shorts",
+     "channel": "New York Post",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=6In98aD2p_Q",
+     "title": "Trump Tries to Hijack Next Election, Attacks Newsom’s Dyslexia & MAGA Official Resigns Over Iran War",
+     "channel": "Jimmy Kimmel Live",
+     "kind": "satire: Kimmel"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=o_w5EZBOiAo",
+     "title": "Trump Calls Newsom’s Learning Disability “Political Suicide”",
+     "channel": "Late Night with Seth Meyers",
+     "kind": "satire: Seth Meyers"
+    }
+   ],
+   "unconfirmed": [
+    "No statement found from the International Dyslexia Association about Trump.",
+    "Kilmeade audio/transcript not opened."
+   ],
+   "video_note": "Titles/channels checked via oembed only. No wording was checked against video; upload dates not verified (YouTube served a captcha on watch pages)."
+  },
+  "war_meme_videos": {
+   "id": "war_meme_videos",
+   "verdict": "HOLDS, with exact dates now. No Trump on-camera comment on the videos found. Only the Call of Duty one is reported taken down.",
+   "date": "2026-03-04 to 2026-03-12",
+   "place": "Official White House accounts (X, TikTok)",
+   "facts": [
+    "Call of Duty: Wed March 4, White House X, caption 'Courtesy of the Red, White & Blue', opens with the Modern Warfare III nuke killstreak, then real strikes, set to an instrumental of Childish Gambino's 'Bonfire'. Reported later taken down after 50M+ views (PBS, Ara).",
+    "SpongeBob: March 5, 3:38 pm ET, https://twitter.com/WhiteHouse/status/2029657893155311927, caption 'Will not stop until the objectives are met. Unrelenting. Unapologetic.', SpongeBob 'Wanna see me do it again?' between explosions.",
+    "Movie montage 'JUSTICE THE AMERICAN WAY.': March 5, 9:11 pm ET (March 6 UTC), https://twitter.com/WhiteHouse/status/2029741548791853331 ; Iron Man, Gladiator, Braveheart, Top Gun, Superman, Tropic Thunder, Breaking Bad, Halo Master Chief etc.",
+    "Other posts March 6: GTA San Andreas 'Wasted', baseball and football hits. March 11 evening: 'STRIKE.' (bowling), https://twitter.com/WhiteHouse/status/2031895801064985021",
+    "Wii Sports 'UNDEFEATED.': March 12, 10:22 am ET, https://twitter.com/WhiteHouse/status/2032115039985881556 ; Wii golf/bowling/baseball cut with strike footage.",
+    "Times are decoded from X post IDs; captions and dates checked via X oEmbed. Video contents come from press descriptions."
+   ],
+   "quotes": [
+    {
+     "text": "Hey White House, please remove the Tropic Thunder clip. We never gave you permission and have no interest in being a part of your propaganda machine. War is not a movie.",
+     "speaker": "Ben Stiller, X, March 6",
+     "url": "https://twitter.com/BenStiller/status/2029989426948870182",
+     "second_url": "https://spectrumlocalnews.com/mo/st-louis/news/2026/03/13/white-house-posts-videos-mixing-clips-of-movies--sports--video-games-with-strike-footage-to-boost-iran-war",
+     "note": "Verbatim from the post itself; also in Military Times, NBC."
+    },
+    {
+     "text": "Let me make this crystal clear: I did not participate in nor was I consulted, nor do I endorse the use of my voice in this video, or the message it conveys. I demand that the producers of this disgusting and juvenile war porn remove my voice immediately.",
+     "speaker": "Steve Downes (Master Chief), X, March 8",
+     "url": "https://www.pcgamer.com/games/master-chief-voice-actor-demands-white-house-remove-his-voice-from-disgusting-and-juvenile-war-porn-video",
+     "second_url": "https://www.militarytimes.com/off-duty/military-culture/2026/03/09/master-chief-actor-condemns-use-of-character-in-white-houses-iran-war-hype-video/",
+     "note": "Military Times prints the last sentence only; same wording."
+    },
+    {
+     "text": "War is not a f—--- video game",
+     "speaker": "Sen. Tammy Duckworth",
+     "url": "https://spectrumlocalnews.com/mo/st-louis/news/2026/03/13/white-house-posts-videos-mixing-clips-of-movies--sports--video-games-with-strike-footage-to-boost-iran-war",
+     "second_url": null,
+     "note": "Censored as printed; single outlet."
+    },
+    {
+     "text": "This is sick and morally bankrupt",
+     "speaker": "Rep. Jason Crow",
+     "url": "https://spectrumlocalnews.com/mo/st-louis/news/2026/03/13/white-house-posts-videos-mixing-clips-of-movies--sports--video-games-with-strike-footage-to-boost-iran-war",
+     "second_url": null,
+     "note": ""
+    },
+    {
+     "text": "A real war with real death and real suffering being treated like it's a video game — it's sickening.",
+     "speaker": "Cardinal Blase Cupich, Chicago, statement March 7",
+     "url": "https://www.npr.org/2026/03/28/nx-s1-5752219/opinion-white-house-gamifying-iran-war",
+     "second_url": "https://www.vaticannews.va/en/church/news/2026-03/cardinal-cupich-call-to-conscience-war-social-media-technology.print.html",
+     "note": "Vatican News quotes fragments of the same statement."
+    },
+    {
+     "text": "gamifying or making light of war also undermines the sacrifice of the Americans who have died",
+     "speaker": "John Vick, Concerned Veterans for America",
+     "url": "https://www.npr.org/2026/03/28/nx-s1-5752219/opinion-white-house-gamifying-iran-war",
+     "second_url": null,
+     "note": "NPR trails off with an ellipsis."
+    },
+    {
+     "text": "The legacy media wants us to apologize for highlighting the United States military's incredible success, but the White House will continue showcasing the many examples of Iran's ballistic missiles, production facilities, and dreams of owning a nuclear weapon being destroyed in real time.",
+     "speaker": "Anna Kelly, White House spokesperson",
+     "url": "https://www.nbcnews.com/politics/white-house/white-house-iran-war-social-media-videos-video-games-football-baseball-rcna263194",
+     "second_url": "https://www.pbs.org/newshour/show/white-houses-use-of-internet-memes-to-promote-iran-war-sparks-criticism",
+     "note": "Same in NPR."
+    },
+    {
+     "text": "Over the past few days, the White House videos have generated more than 2 billion impressions. People are talking about the tremendous success of the war and the U.S. Military's obliteration of Iranian terrorists — and that's exactly the point.",
+     "speaker": "Karoline Leavitt, statement",
+     "url": "https://www.nbcnews.com/politics/white-house/white-house-iran-war-social-media-videos-video-games-football-baseball-rcna263194",
+     "second_url": null,
+     "note": "Single outlet; NBC introduces it with a first sentence about media strategy."
+    },
+    {
+     "text": "W's in the chat, boys!",
+     "speaker": "Steven Cheung on the Call of Duty video",
+     "url": "https://www.aol.com/anger-over-white-house-iran-183955278.html",
+     "second_url": null,
+     "note": ""
+    },
+    {
+     "text": "All these 'singers' keep falling for this. This just gives us more attention and more view counts to our videos because people want to see what they're bitching about.",
+     "speaker": "Steven Cheung, about Kesha (song 'Blow')",
+     "url": "https://www.militarytimes.com/off-duty/military-culture/2026/03/09/master-chief-actor-condemns-use-of-character-in-white-houses-iran-war-hype-video/",
+     "second_url": null,
+     "note": "About a singer, not these four videos; do not attach to Stiller."
+    }
+   ],
+   "responses": [
+    {
+     "who": "Nintendo",
+     "text": "No statement found. Japan's FM Motegi (April) said public institutions should not reproduce copyrighted works without permission, without commenting on content.",
+     "url": "https://view.asiae.co.kr/en/article/2026041718153415712"
+    },
+    {
+     "who": "Activision",
+     "text": "No statement found",
+     "url": "https://www.aol.com/anger-over-white-house-iran-183955278.html"
+    },
+    {
+     "who": "Two former senior military officials (anonymous)",
+     "text": "'It's absolutely disrespectful to everyone involved...'",
+     "url": "https://www.nbcnews.com/politics/white-house/white-house-iran-war-social-media-videos-video-games-football-baseball-rcna263194"
+    },
+    {
+     "who": "Rep. Don Beyer",
+     "text": "the operation is not 'a game or a meme'",
+     "url": "https://spectrumlocalnews.com/mo/st-louis/news/2026/03/13/white-house-posts-videos-mixing-clips-of-movies--sports--video-games-with-strike-footage-to-boost-iran-war"
+    }
+   ],
+   "corrections": [
+    "Pool headline groups SpongeBob, Wii Sports and CoD under 2026-03-06; actual posts: CoD Mar 4, SpongeBob Mar 5, Wii Mar 12.",
+    "Stiller objected to the movie montage (Tropic Thunder), not to SpongeBob/Wii/CoD. The montage was still live on March 9 (PC Gamer).",
+    "Ara says Pokemon 'sued' - unsupported elsewhere, do not use.",
+    "Asiae dates the Wii post March 13 (Korea time); it is March 12 US."
+   ],
+   "sources": [
+    {
+     "outlet": "Military Times",
+     "url": "https://www.militarytimes.com/off-duty/military-culture/2026/03/09/master-chief-actor-condemns-use-of-character-in-white-houses-iran-war-hype-video/",
+     "opened": true
+    },
+    {
+     "outlet": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/master-chief-voice-actor-demands-white-house-remove-his-voice-from-disgusting-and-juvenile-war-porn-video",
+     "opened": true
+    },
+    {
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/politics/white-house/white-house-iran-war-social-media-videos-video-games-football-baseball-rcna263194",
+     "opened": true
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/show/white-houses-use-of-internet-memes-to-promote-iran-war-sparks-criticism",
+     "opened": true
+    },
+    {
+     "outlet": "NPR opinion",
+     "url": "https://www.npr.org/2026/03/28/nx-s1-5752219/opinion-white-house-gamifying-iran-war",
+     "opened": true
+    },
+    {
+     "outlet": "Spectrum News",
+     "url": "https://spectrumlocalnews.com/mo/st-louis/news/2026/03/13/white-house-posts-videos-mixing-clips-of-movies--sports--video-games-with-strike-footage-to-boost-iran-war",
+     "opened": true
+    },
+    {
+     "outlet": "Vatican News",
+     "url": "https://www.vaticannews.va/en/church/news/2026-03/cardinal-cupich-call-to-conscience-war-social-media-technology.print.html",
+     "opened": true
+    },
+    {
+     "outlet": "The Independent via AOL",
+     "url": "https://www.aol.com/anger-over-white-house-iran-183955278.html",
+     "opened": true
+    },
+    {
+     "outlet": "Ara",
+     "url": "https://en.ara.cat/international/top-gun-nintendo-and-spongebob-the-white-house-shows-the-iran-war-as-video-game_1_5697362.html",
+     "opened": true
+    },
+    {
+     "outlet": "Asia Business Daily",
+     "url": "https://view.asiae.co.kr/en/article/2026041718153415712",
+     "opened": true
+    },
+    {
+     "outlet": "TMZ",
+     "url": "https://www.tmz.com/2026/03/12/white-house-wii-sports-iran-bombing-video/",
+     "opened": true
+    },
+    {
+     "outlet": "The Hill",
+     "url": "https://thehill.com/policy/technology/5781781-trump-iran-war-memes/",
+     "opened": false
+    },
+    {
+     "outlet": "Archdiocese of Chicago",
+     "url": "https://www.archchicago.org",
+     "opened": false
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=9OCswq_4ttI",
+     "title": "UNDEFEATED",
+     "channel": "The White House",
+     "kind": "moment: the Wii Sports video, official White House upload"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=4psgMbAEVxE",
+     "title": "White House posts video about Iran strikes using ‘Call of Duty’ video game footage",
+     "channel": "CNN",
+     "kind": "shows the Call of Duty video (CNN)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=0UA3SqBMxQA",
+     "title": "White House posts video mixing Call of Duty gameplay with Iran missile strikes",
+     "channel": "The Independent",
+     "kind": "shows the Call of Duty video (Independent)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=uQoMlYTAb3k",
+     "title": "What does SpongeBob SquarePants have to do with Trump's war on Iran? | FT #shorts",
+     "channel": "Financial Times",
+     "kind": "SpongeBob clip explainer (FT)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=AKF--eQL2Gg",
+     "title": "White House Uses Iran Strike Video With Nintendo’s Wii Sports Video Game | Spotlight",
+     "channel": "Firstpost",
+     "kind": "shows Wii video (Firstpost)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=OEDyE-uCbWU",
+     "title": "White House's use of internet memes to promote Iran war sparks criticism",
+     "channel": "PBS NewsHour",
+     "kind": "PBS segment with the clips"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=oNWTDEp-u_c",
+     "title": "The White House Posts Video of Iran Strikes Mixed with Video Game Footage",
+     "channel": "Late Night with Seth Meyers",
+     "kind": "satire: Seth Meyers"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=8BfZIMl5tQ8",
+     "title": "U.S. and Iran Wage a Meme War as Pete Hegseth Blasts \"Unpatriotic\" Media | The Daily Show",
+     "channel": "The Daily Show",
+     "kind": "satire: Daily Show (upload date not checked)"
+    }
+   ],
+   "unconfirmed": [
+    "Trump on-camera comment on the videos (searched; none found).",
+    "Official White House YouTube upload of the montage/SpongeBob not found.",
+    "CoD takedown date."
+   ]
+  },
+  "strait_of_trump": {
+   "id": "strait_of_trump",
+   "verdict": "CONFIRMED. A deliberate joke, not a slip; present it as such.",
+   "date": "2026-03-27 (spoke 5:34 p.m.)",
+   "place": "FII Priority Miami Summit, Faena Forum, Miami Beach, Florida",
+   "facts": [
+    "Official transcript DCPD-202600213, released 29 March.",
+    "Before: says Iran is negotiating, \"eight ships of oil\" then ten; \"And we're negotiating now, and it'd be great if we could do something. But they have to open it up.\"",
+    "After: goes straight into the Gulf of Mexico to Gulf of America story (call with President Sheinbaum, Google Maps).",
+    "A search of govinfo DCPD-202600165..245 (11 Mar-9 Apr) found the phrase only here. That does not cover Truth Social posts or all interviews.",
+    "New York Post reported the same evening (cited by Tribune via CNBC; Post and CNBC pages not read) that Trump was considering taking control of the strait and renaming it after himself or \"Strait of America\".",
+    "AI map reshare labelled \"Strait of Trump\": Newsom press office reply is dated 30 April 2026. \"TRUMP STRAIT???\" Truth Social post is 2 September 2026. Neither is March."
+   ],
+   "quotes": [
+    {
+     "text": "But they have to open it up. They have to open up the \"Strait of Trump\"—I mean, Hormuz.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600213/pdf/DCPD-202600213.pdf",
+     "second_url": "https://tribune.com.pk/story/2599742/trump-calls-strait-of-hormuz-the-strait-of-trump",
+     "note": "Tribune and ANI print \"open up the Strait of Trump - I mean, Hormuz\". Transcript marks [Laughter] next."
+    },
+    {
+     "text": "Excuse me for—I'm so sorry. Such a terrible mistake.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600213/pdf/DCPD-202600213.pdf",
+     "second_url": "https://tribune.com.pk/story/2599742/trump-calls-strait-of-hormuz-the-strait-of-trump",
+     "note": "Tribune/ANI drop \"for\"."
+    },
+    {
+     "text": "The fake news will say, \"He accidentally said\"—no, there's no accidents with me. Not too many.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600213/pdf/DCPD-202600213.pdf",
+     "second_url": "https://tribune.com.pk/story/2599742/trump-calls-strait-of-hormuz-the-strait-of-trump",
+     "note": "ANI: \"there are no accidents with me\". Then [Laughter]."
+    },
+    {
+     "text": "If there were, we'd have a major story.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600213/pdf/DCPD-202600213.pdf",
+     "second_url": "https://tribune.com.pk/story/2599742/trump-calls-strait-of-hormuz-the-strait-of-trump",
+     "note": ""
+    },
+    {
+     "text": "And Cuba is next, by the way. But pretend I didn't say that, please. Pretend I didn't say that. Please, please. Please, media. Please disregard that statement.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600213/pdf/DCPD-202600213.pdf",
+     "second_url": null,
+     "note": "Same speech, after a CNN poll video; ends \"Cuba is next. [Laughter]\". Asked about it on 29 March (DCPD-202600217)."
+    },
+    {
+     "text": "He didn't think he'd be kissing my ass.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600213/pdf/DCPD-202600213.pdf",
+     "second_url": null,
+     "note": "About Saudi Crown Prince. Profanity; single source checked."
+    },
+    {
+     "text": "I always like to hang around with losers, actually, because it makes me feel better.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600213/pdf/DCPD-202600213.pdf",
+     "second_url": null,
+     "note": "Q&A on leadership; he then says he is only kidding, \"Eh, sort of.\""
+    },
+    {
+     "text": "No, my son has got the greatest genes in history.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600213/pdf/DCPD-202600213.pdf",
+     "second_url": null,
+     "note": "Introducing Don Jr."
+    },
+    {
+     "text": "Their Supreme Leader is no longer supreme. He's dead.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600213/pdf/DCPD-202600213.pdf",
+     "second_url": null,
+     "note": "About Iran."
+    },
+    {
+     "text": "I'm the number-one person on TikTok. Can you believe it? I put a chart up there.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600213/pdf/DCPD-202600213.pdf",
+     "second_url": null,
+     "note": "China/TikTok question."
+    }
+   ],
+   "responses": [
+    {
+     "who": "Newsom press office (30 April, to the later map, not the speech)",
+     "text": "Why won't President Trump open the Strait of Trump!?",
+     "url": "https://www.joemygod.com/?p=535343"
+    }
+   ],
+   "corrections": [
+    "Pool wording OK. Full line starts \"But they have to open it up.\"",
+    "Pool video channels: GW8Hc4AfTz4 is LOCAL 12; JwFIYc5aE5c not checked."
+   ],
+   "sources": [
+    {
+     "outlet": "govinfo",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600213/pdf/DCPD-202600213.pdf",
+     "opened": true
+    },
+    {
+     "outlet": "Tribune (PK), citing CNBC",
+     "url": "https://tribune.com.pk/story/2599742/trump-calls-strait-of-hormuz-the-strait-of-trump",
+     "opened": true
+    },
+    {
+     "outlet": "Lokmat/ANI",
+     "url": "https://www.lokmattimes.com/international/trump-refers-to-strait-of-hormuz-as-strait-of-trump-says-there-are-no-accidents-with-him/amp",
+     "opened": true
+    },
+    {
+     "outlet": "Newsweek (Sept rename post)",
+     "url": "https://www.newsweek.com/trump-strait-hormuz-rename-iran-war-12396338",
+     "opened": true
+    },
+    {
+     "outlet": "JoeMyGod (April map)",
+     "url": "https://www.joemygod.com/?p=535343",
+     "opened": true
+    },
+    {
+     "outlet": "Times of Israel (403)",
+     "url": "https://www.timesofisrael.com/liveblog_entry/no-accidents-with-me-trump-jokingly-calls-hormuz-strait-of-trump/",
+     "opened": false
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=GW8Hc4AfTz4",
+     "title": "President Donald Trump refers to Strait of Hormuz as “Strait of Trump” during speech",
+     "channel": "LOCAL 12",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XwPS5x9P15g",
+     "title": "'Strait of Trump': Iran must open key waterway - Trump | ABS-CBN News",
+     "channel": "ABS-CBN News",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=l-7a2e6yOTI",
+     "title": "Trump: They have to open up the strait of Trump, I mean, Hormuz",
+     "channel": "TRT World",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=DAfXDKlpSuo",
+     "title": "Trump jokes after misnaming Strait of Hormuz as Strait of Trump",
+     "channel": "KUTV 2 News Salt Lake City",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KiQDrQpxdZ4",
+     "title": "Trump: 'They have to open up the Strait of Trump, I mean, Hormuz'",
+     "channel": "Rappler",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=k82QigQwEcE",
+     "title": "Trump Wants To Cut And Run In Iran | Pope Responds After Hegseth Invokes Jesus | Ballroom Blocked",
+     "channel": "The Late Show with Stephen Colbert",
+     "kind": "satire, same week; NOT confirmed to mention the line"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=_eSIYx9tKJY",
+     "title": "Is the Strait of Hormuz open or closed? #ACloserLook",
+     "channel": "Late Night with Seth Meyers",
+     "kind": "satire on Hormuz; date and relevance NOT confirmed"
+    }
+   ],
+   "unconfirmed": [
+    "No late-night segment on the \"Strait of Trump\" line found.",
+    "No March-dated reaction from Iran or a US politician found."
+   ],
+   "video_note": "Titles/channels checked via oembed only. No wording was checked against video; upload dates not verified (YouTube served a captcha on watch pages)."
+  },
+  "dignified_transfer_cap": {
+   "id": "dignified_transfer_cap",
+   "verdict": "HOLDS. Cap, Fox swap and apology, PAC email, and Trump's on-camera defence of the email are all confirmed. No on-camera or written Trump remark about the cap itself was found.",
+   "date": "2026-03-07 (Saturday)",
+   "place": "Dover Air Force Base, Delaware",
+   "facts": [
+    "Six US Army Reserve soldiers (103rd Sustainment Command), killed March 1 by an Iranian drone strike at Port Shuaiba, Kuwait.",
+    "Cap: white, gold 'USA' on the front, '45-47' on one side, US flag on the other. Trump wore it during the transfer, including while saluting (IBTimes says kept on throughout; CBS/White House video exists, not watched). He arrived with it in his hand off Air Force One (Daily Beast, IBTimes).",
+    "Trump Store listed a 'USA 45-47' hat for $55 that looks like the one he wore (PennLive via Yahoo). Say 'sold by his store'; nothing shows he wore it to sell it.",
+    "Fox News aired footage of a hatless Trump from the December 17, 2025 transfer on two Sunday March 8 telecasts incl. Fox & Friends Weekend (AP). Daily Beast says also Saturday 5:10 pm on The Big Weekend Show; a Fox spokeswoman told AP correct footage was used on Saturday.",
+    "On-air correction March 8 by Griff Jenkins (Fox & Friends Weekend).",
+    "Email: Never Surrender, Inc. (Trump-linked PAC), signed 'President Donald J. Trump', 'National Security Briefing Membership', with 'CLAIM YOUR SPOT' donate buttons beside a White House photo (by Daniel Torok per Military Times) of Trump saluting a flag-draped case at the March 7 transfer. Sent Thursday March 12 per Military Times (Daily Beast says Friday). First flagged by Patriot Takes.",
+    "Trump defended it on Air Force One on Sunday night, March 15, asked by ABC News producer Mariam Khan.",
+    "Second March transfer: March 18, Dover, six airmen from the KC-135 crash in western Iraq (March 12), closed to press at families' request. Pool report: 'the president is not wearing a hat or cap today' (said as he left the plane to attend).",
+    "March 9 transfer of Sgt. Benjamin Pennington: Trump did not attend (Vance did)."
+   ],
+   "quotes": [
+    {
+     "text": "I'm glad we paid our respects",
+     "speaker": "Trump, on Air Force One after the transfer, March 7",
+     "url": "https://www.cbsnews.com/news/dignified-transfer-soldiers-killed-iran-trump-dover/",
+     "second_url": null,
+     "note": "Single outlet for this sentence. Not about the cap."
+    },
+    {
+     "text": "I'm sure. I hate to ... but it's a part of war.",
+     "speaker": "Trump, Air Force One, March 7, asked if he would attend more transfers",
+     "url": "https://kvia.com/politics/cnn-us-politics/2026/03/13/trump-fundraising-email-uses-photo-from-soldiers-dignified-transfer-and-promises-private-national-security-briefings/",
+     "second_url": "https://www.ibtimes.co.uk/trump-hat-controversy-ceremony-1783906",
+     "note": "CBS prints '...I'd hate to do it, but it's a part of war, isn't it?' Wording differs; verify on tape."
+    },
+    {
+     "text": "Well, I was at the dignified transfer, unlike a lot of other people.",
+     "speaker": "Trump, Air Force One, March 15",
+     "url": "https://www.yahoo.com/news/articles/trump-rages-reporter-confronted-over-013555933.html",
+     "second_url": "https://www.yahoo.com/news/articles/trump-cornered-cashing-jaw-dropping-022010214.html",
+     "note": "Daily Beast omits 'other'. Verify on tape."
+    },
+    {
+     "text": "Yeah, I do",
+     "speaker": "Trump, to 'Do you think it's an appropriate email to send?'",
+     "url": "https://www.yahoo.com/news/articles/trump-cornered-cashing-jaw-dropping-022010214.html",
+     "second_url": "https://www.thedailybeast.com/slain-troops-families-issue-ban-cameras-after-donald-trump-used-dignified-transfer-for-cash",
+     "note": "Both Daily Beast (same outlet). Mediaite transcript reports 'I do' in its summary but the line is dropped from its transcript."
+    },
+    {
+     "text": "I didn't see it. I mean, somebody puts it out. We have a lot of people working for us.",
+     "speaker": "Trump, March 15",
+     "url": "https://www.yahoo.com/news/articles/trump-rages-reporter-confronted-over-013555933.html",
+     "second_url": "https://www.yahoo.com/news/articles/trump-cornered-cashing-jaw-dropping-022010214.html",
+     "note": "Daily Beast: 'somebody puts it up'."
+    },
+    {
+     "text": "But there's nobody that's better to the military than me.",
+     "speaker": "Trump, March 15",
+     "url": "https://www.yahoo.com/news/articles/trump-rages-reporter-confronted-over-013555933.html",
+     "second_url": "https://www.yahoo.com/news/articles/trump-cornered-cashing-jaw-dropping-022010214.html",
+     "note": "Same wording in both ('better TO the military')."
+    },
+    {
+     "text": "I think it's maybe the most corrupt news organizations on the planet. I think they're terrible.",
+     "speaker": "Trump about ABC News",
+     "url": "https://www.yahoo.com/news/articles/trump-rages-reporter-confronted-over-013555933.html",
+     "second_url": "https://www.yahoo.com/news/articles/trump-cornered-cashing-jaw-dropping-022010214.html",
+     "note": "Mediaite inserts 'You know what ABC News,'."
+    },
+    {
+     "text": "We want to acknowledge a mistake made earlier on our program. During our coverage of yesterday's dignified transfer, we inadvertently aired video from an older dignified transfer instead of the ceremony that took place yesterday.",
+     "speaker": "Griff Jenkins, Fox & Friends Weekend, March 8",
+     "url": "https://www.thedailybeast.com/fox-news-forced-to-apologize-for-censoring-trumps-insult-to-war-dead",
+     "second_url": "https://www.thewrap.com/media-platforms/politics/fox-friends-apology-old-trump-footage-march-7-dignified-transfer-video/",
+     "note": "TheWrap opens 'Before we move on we want to...'."
+    },
+    {
+     "text": "We deeply regret the error, and extend our respect and condolences to the service members' families. We honor the sacrifice of those six American heroes",
+     "speaker": "Griff Jenkins",
+     "url": "https://www.thedailybeast.com/fox-news-forced-to-apologize-for-censoring-trumps-insult-to-war-dead",
+     "second_url": "https://www.thewrap.com/media-platforms/politics/fox-friends-apology-old-trump-footage-march-7-dignified-transfer-video/",
+     "note": "TheWrap prints 'respective condolences'; Salon prints 'regret the air' (typo)."
+    },
+    {
+     "text": "We regret the error and apologize for the incorrect footage.",
+     "speaker": "Fox News statement",
+     "url": "https://www.thedailybeast.com/fox-news-forced-to-apologize-for-censoring-trumps-insult-to-war-dead",
+     "second_url": "https://www.yahoo.com/news/articles/fox-news-apologizes-showing-old-231244167.html",
+     "note": "Same in both."
+    },
+    {
+     "text": "President Trump will never forget their honorable service and selfless devotion. It's unfortunate Never Trumpers are disgustingly playing partisan politics and they need their heads checked.",
+     "speaker": "Steven Cheung, White House communications director, statement about the cap",
+     "url": "https://www.newyorkbeacon.net/white-house-posts-trump-photos-as-backlash-spreads-fox-news-joins-in/",
+     "second_url": "https://nextshark.com/trump-hat-honoring-soldiers-kuwait-strike",
+     "note": "NextShark prints only the second part. Two small outlets (syndicated); no major outlet opened with it."
+    },
+    {
+     "text": "I'm the strong commander who stares down tyrants, obliterates terrorists, and never backs down",
+     "speaker": "fundraising email",
+     "url": "https://kvia.com/politics/cnn-us-politics/2026/03/13/trump-fundraising-email-uses-photo-from-soldiers-dignified-transfer-and-promises-private-national-security-briefings/",
+     "second_url": "https://www.militarytimes.com/news/your-military/2026/03/14/trump-fundraising-email-uses-photo-of-march-7-dignified-transfer-of-deceased-soldier/",
+     "note": "Same in both."
+    },
+    {
+     "text": "This is for patriots ready to stand with that kind of unbreakable strength. Not for the weak or the wavering.",
+     "speaker": "fundraising email",
+     "url": "https://kvia.com/politics/cnn-us-politics/2026/03/13/trump-fundraising-email-uses-photo-from-soldiers-dignified-transfer-and-promises-private-national-security-briefings/",
+     "second_url": "https://www.militarytimes.com/news/your-military/2026/03/14/trump-fundraising-email-uses-photo-of-march-7-dignified-transfer-of-deceased-soldier/",
+     "note": "Same in both."
+    }
+   ],
+   "responses": [
+    {
+     "who": "Gavin Newsom press office (X)",
+     "text": "Take your hat off, you disgusting little man.",
+     "url": "https://www.yahoo.com/news/articles/donald-trump-appears-selling-dignified-100058134.html"
+    },
+    {
+     "who": "Michael Steele, ex-RNC chair (X)",
+     "text": "It is called the Dignified Transfer for a reason. Take your damn hat off!!",
+     "url": "https://www.yahoo.com/news/articles/trump-finds-jaw-dropping-way-031315844.html"
+    },
+    {
+     "who": "Greg Kelly, Newsmax (defence)",
+     "text": "said a cover is appropriate when saluting",
+     "url": "https://www.mediamatters.org/greg-kelly/newsmaxs-greg-kelly-defends-trump-wearing-baseball-hat-during-dignified-transfer-its"
+    },
+    {
+     "who": "Joey Jones, Fox co-host, on the footage swap",
+     "text": "honest mistake, but not an acceptable one (paraphrase)",
+     "url": "https://www.yahoo.com/news/articles/fox-news-apologizes-showing-old-231244167.html"
+    },
+    {
+     "who": "White House (Cheung) on the cap",
+     "text": "see quotes",
+     "url": "https://www.newyorkbeacon.net/white-house-posts-trump-photos-as-backlash-spreads-fox-news-joins-in/"
+    },
+    {
+     "who": "Newsom press office on the email",
+     "text": "Donald Trump is fundraising off of dead soldiers. He is a deeply SICK and DISGUSTING MAN!",
+     "url": "https://kvia.com/politics/cnn-us-politics/2026/03/13/trump-fundraising-email-uses-photo-from-soldiers-dignified-transfer-and-promises-private-national-security-briefings/"
+    },
+    {
+     "who": "White House on the email",
+     "text": "No response to CNN or Military Times at publication",
+     "url": "https://www.militarytimes.com/news/your-military/2026/03/14/trump-fundraising-email-uses-photo-of-march-7-dignified-transfer-of-deceased-soldier/"
+    }
+   ],
+   "corrections": [
+    "Pool: 'Fox & Friends aired older capless footage' - it was Fox News on more than one show; footage was from December 17, 2025.",
+    "Do not say Trump 'never removes' or 'arrived in' the cap: he carried it off the plane.",
+    "Do not say he wore a cap at other transfers: March 18 he was bareheaded (pool report).",
+    "The fallen: six soldiers on March 7, six airmen on March 18. Do not merge.",
+    "Candidate video DgP3s9r6hcQ and ABC qY8-2eSjk9E are later (July) transfers: do not use."
+   ],
+   "sources": [
+    {
+     "outlet": "Military Times",
+     "url": "https://www.militarytimes.com/news/your-military/2026/03/14/trump-fundraising-email-uses-photo-of-march-7-dignified-transfer-of-deceased-soldier/",
+     "opened": true
+    },
+    {
+     "outlet": "CNN via KVIA",
+     "url": "https://kvia.com/politics/cnn-us-politics/2026/03/13/trump-fundraising-email-uses-photo-from-soldiers-dignified-transfer-and-promises-private-national-security-briefings/",
+     "opened": true
+    },
+    {
+     "outlet": "Daily Beast (Fox)",
+     "url": "https://www.thedailybeast.com/fox-news-forced-to-apologize-for-censoring-trumps-insult-to-war-dead",
+     "opened": true
+    },
+    {
+     "outlet": "TheWrap",
+     "url": "https://www.thewrap.com/media-platforms/politics/fox-friends-apology-old-trump-footage-march-7-dignified-transfer-video/",
+     "opened": true
+    },
+    {
+     "outlet": "AP via Yahoo",
+     "url": "https://www.yahoo.com/news/articles/fox-news-apologizes-showing-old-231244167.html",
+     "opened": true
+    },
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/dignified-transfer-soldiers-killed-iran-trump-dover/",
+     "opened": true
+    },
+    {
+     "outlet": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/trump-hat-controversy-ceremony-1783906",
+     "opened": true
+    },
+    {
+     "outlet": "Mediaite via Yahoo",
+     "url": "https://www.yahoo.com/news/articles/trump-rages-reporter-confronted-over-013555933.html",
+     "opened": true
+    },
+    {
+     "outlet": "Daily Beast via Yahoo",
+     "url": "https://www.yahoo.com/news/articles/trump-cornered-cashing-jaw-dropping-022010214.html",
+     "opened": true
+    },
+    {
+     "outlet": "Daily Beast via Yahoo (March 7)",
+     "url": "https://www.yahoo.com/news/articles/trump-finds-jaw-dropping-way-031315844.html",
+     "opened": true
+    },
+    {
+     "outlet": "PennLive via Yahoo (store)",
+     "url": "https://www.yahoo.com/news/articles/donald-trump-appears-selling-dignified-100058134.html",
+     "opened": true
+    },
+    {
+     "outlet": "New York Beacon",
+     "url": "https://www.newyorkbeacon.net/white-house-posts-trump-photos-as-backlash-spreads-fox-news-joins-in/",
+     "opened": true
+    },
+    {
+     "outlet": "NextShark",
+     "url": "https://nextshark.com/trump-hat-honoring-soldiers-kuwait-strike",
+     "opened": true
+    },
+    {
+     "outlet": "UCSB pool reports March 18",
+     "url": "https://www.presidency.ucsb.edu/documents/pool-reports-march-18-2026",
+     "opened": true
+    },
+    {
+     "outlet": "Independent via Yahoo",
+     "url": "https://www.yahoo.com/news/articles/trump-skips-latest-dignified-transfer-131700704.html",
+     "opened": true
+    },
+    {
+     "outlet": "Daily Beast (families)",
+     "url": "https://www.thedailybeast.com/slain-troops-families-issue-ban-cameras-after-donald-trump-used-dignified-transfer-for-cash",
+     "opened": true
+    },
+    {
+     "outlet": "PennLive direct",
+     "url": "https://www.pennlive.com/news/2026/03/donald-trump-was-asked-if-it-is-appropriate-to-fundraise-off-dignified-transfer-i-do.html",
+     "opened": false
+    },
+    {
+     "outlet": "Washington Post",
+     "url": "",
+     "opened": false
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=n-BmceYQJ1w",
+     "title": "President Trump and The First Lady Participate in a Dignified Transfer Ceremony, Mar. 7, 2026",
+     "channel": "The White House",
+     "kind": "moment: official White House, March 7 (title dated)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=BhJP_B_Sgrk",
+     "title": "WATCH: Trump attends dignified transfer of soldiers killed in Kuwait",
+     "channel": "FOX 5 Washington DC",
+     "kind": "moment: March 7 transfer"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=8YHV3q0FKqQ",
+     "title": "WATCH: Trump attends dignified transfer of soldiers killed in Kuwait",
+     "channel": "FOX 29 Philadelphia",
+     "kind": "moment: March 7 transfer"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Q24RYyQh7Ps",
+     "title": "Trump attends dignified transfer of 6 fallen service members killed in Kuwait",
+     "channel": "ABC News",
+     "kind": "moment: March 7 transfer"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wWg4RYwRR0U",
+     "title": "Reporter Asks Trump Directly About PAC Fundraising Email That Had Photo Of Dignified Transfer",
+     "channel": "Forbes Breaking News",
+     "kind": "moment: Trump answers about the email"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KkjR281NFmE",
+     "title": "FULL SPEECH: President Trump Speaks to the Press on Air Force One - 03/07/26",
+     "channel": "Right Side Broadcasting Network",
+     "kind": "March 7 Air Force One remarks (not checked whether before/after transfer)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=sBv11HoDe3E",
+     "title": "Fox fake news alert! Fox and Friends plays video from last year to show Trump without hat at Dover!",
+     "channel": "Jim Acosta",
+     "kind": "shows the Fox footage swap (Jim Acosta channel, includes commentary)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=e3wN-Yn7S9A",
+     "title": "Fox News shared old footage of Trump at a dignified transfer instead of the one with the hat",
+     "channel": "The Bulwark",
+     "kind": "Fox swap clip (The Bulwark)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=yhG1XWptoak",
+     "title": "Trump PAC fundraising email uses photo of fallen soldiers’ dignified transfer",
+     "channel": "CNN",
+     "kind": "CNN report on the email"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=CRf07ag7BLk",
+     "title": "Trump Golfs Amid Iran War, Wears His Own Merch to Honor Fallen Soldiers & Tries to Fix Next Election",
+     "channel": "Jimmy Kimmel Live",
+     "kind": "satire: Kimmel"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=hdgFxZ6J5Wo",
+     "title": "Iran’s New Iron Fist | Trump Under Fire For Undignified Transfer | Not Learning Your Damn Language",
+     "channel": "The Late Show with Stephen Colbert",
+     "kind": "satire: Colbert"
+    }
+   ],
+   "unconfirmed": [
+    "Any Trump remark about the cap itself (searched; none found).",
+    "Cheung statement only in small outlets.",
+    "Whether White House video shows cap on for every second.",
+    "Date of White House upload hw3pZwgFvw0 (March 7 or 18), so it is left out of videos."
+   ]
+  },
+  "sharpie_cabinet": {
+   "id": "sharpie_cabinet",
+   "verdict": "HOLDS. About five minutes is supported.",
+   "date": "2026-03-26",
+   "place": "Cabinet meeting, White House",
+   "facts": [
+    "Length: AP \"roughly five-minute, on-and-off\"; TNR \"nearly five minutes\". Roll Call timestamps: 00:51:38 (\"See this pen\") to 00:57:11 (\"Good luck, Scott\") = about 5.5 min, including a detour back to the Federal Reserve.",
+    "Meeting topics: Iran war, TSA airport lines, oil prices and markets. Before the story: Hegseth, Witkoff, Vance, Rubio spoke on the war; then Trump moved to ballroom, arch, Kennedy Center, lawsuits and the Fed building ($4bn vs his $25m), and used the pen as the example.",
+    "After: hands floor to Bessent (\"Good luck, Scott\"), Cabinet laughs (AP); Bessent: tough act to follow.",
+    "Later a reporter brought up the company that owns Sharpie (transcripts garble the rest); Trump: \"By the way, they deserve it. It's a good product.\"",
+    "Prices are Trump's claims: old ballpoints $1,000, Sharpie $5. AP: ordinary Sharpies sell for about $1-2."
+   ],
+   "quotes": [
+    {
+     "text": "See this pen right here? This pen is an interesting example.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600208/pdf/DCPD-202600208.pdf",
+     "second_url": "",
+     "note": ""
+    },
+    {
+     "text": "I don't want to give them too much publicity, but they do treat me well—Sharpie.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600208/pdf/DCPD-202600208.pdf",
+     "second_url": "",
+     "note": "[Laughter]"
+    },
+    {
+     "text": "So I came here, and they have thousand-dollar pens.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600208/pdf/DCPD-202600208.pdf",
+     "second_url": "",
+     "note": "His claim."
+    },
+    {
+     "text": "They're getting a pen for $1,000. They have no idea what it is.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600208/pdf/DCPD-202600208.pdf",
+     "second_url": "",
+     "note": "About children."
+    },
+    {
+     "text": "I love the Government like I love myself. Economically, I want to save money.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600208/pdf/DCPD-202600208.pdf",
+     "second_url": "",
+     "note": ""
+    },
+    {
+     "text": "And I've got all you people looking, and you're saying, \"There must be something wrong with Trump.\"",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600208/pdf/DCPD-202600208.pdf",
+     "second_url": "",
+     "note": "[Laughter]"
+    },
+    {
+     "text": "He said, \"I'll paint it black.\" I said, \"That's nice.\"",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600208/pdf/DCPD-202600208.pdf",
+     "second_url": "",
+     "note": ""
+    },
+    {
+     "text": "And by the way, this was not staged.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600208/pdf/DCPD-202600208.pdf",
+     "second_url": "",
+     "note": ""
+    },
+    {
+     "text": "The head of Sharpie gets a call— [laughter]—I don't even know who the hell he is.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600208/pdf/DCPD-202600208.pdf",
+     "second_url": "",
+     "note": ""
+    },
+    {
+     "text": "I said, \"How about five bucks a pen?\"",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600208/pdf/DCPD-202600208.pdf",
+     "second_url": "",
+     "note": ""
+    },
+    {
+     "text": "It's a business story.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600208/pdf/DCPD-202600208.pdf",
+     "second_url": "",
+     "note": ""
+    },
+    {
+     "text": "And actually, they've become hot as a pistol.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600208/pdf/DCPD-202600208.pdf",
+     "second_url": "",
+     "note": ""
+    },
+    {
+     "text": "Well, sir, as always, you're a tough act to follow.",
+     "speaker": "Bessent",
+     "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-cabinet-meeting-march-26-2026/",
+     "second_url": "https://transcripts.cnn.com/show/sitroom/date/2026-03-26/segment/04",
+     "note": "AP prints \"as usual\"."
+    }
+   ],
+   "responses": [
+    {
+     "who": "Newell Brands (Sharpie maker, Atlanta)",
+     "what": "\"We don’t have any information about the conversation described\" (spokesperson, to Washington Post, as quoted by TNR). AP: said it had no information about the conversation, and that Sharpies are used by current and past US presidents, officials, celebrities, athletes and artists.",
+     "url": "https://newrepublic.com/post/208300/trump-rant-sharpies-imaginary-story",
+     "second_url": "https://wtop.com/government/2026/03/trump-interrupts-a-cabinet-meeting-dealing-with-the-iran-war-and-rising-prices-to-talk-sharpies/"
+    },
+    {
+     "who": "TNR",
+     "what": "Calls the story made up. Outlet opinion, not established.",
+     "url": "https://newrepublic.com/post/208300/trump-rant-sharpies-imaginary-story"
+    }
+   ],
+   "corrections": [
+    "Newell did NOT deny the story; it said it has no information about it. Never say \"Sharpie called it false\" or \"made up\" as fact.",
+    "Pool headline \"War Cabinet meeting stops\": it was a regular Cabinet meeting that discussed the war.",
+    "\"Price of the pen\" = $5 is what Trump says he offered/pays; not verified.",
+    "Roll Call labels one \"Yes, sir\" as Kevin Warsh; CNN attributes it to Bessent. Do not use it.",
+    "\"Cabinet micro-naps\" claim: not verified; TNR only says \"possibly half-asleep\" (opinion)."
+   ],
+   "sources": [
+    {
+     "outlet": "govinfo (official transcript)",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600208/pdf/DCPD-202600208.pdf",
+     "opened": true
+    },
+    {
+     "outlet": "Roll Call Factbase",
+     "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-cabinet-meeting-march-26-2026/",
+     "opened": true
+    },
+    {
+     "outlet": "CNN rush transcript seg 03",
+     "url": "https://transcripts.cnn.com/show/sitroom/date/2026-03-26/segment/03",
+     "opened": true
+    },
+    {
+     "outlet": "CNN rush transcript seg 04",
+     "url": "https://transcripts.cnn.com/show/sitroom/date/2026-03-26/segment/04",
+     "opened": true
+    },
+    {
+     "outlet": "AP via WTOP",
+     "url": "https://wtop.com/government/2026/03/trump-interrupts-a-cabinet-meeting-dealing-with-the-iran-war-and-rising-prices-to-talk-sharpies/",
+     "opened": true
+    },
+    {
+     "outlet": "AP via ADN",
+     "url": "https://www.adn.com/nation-world/2026/03/26/trump-interrupts-cabinet-meeting-dealing-with-iran-war-and-rising-prices-to-talk-about-sharpies/",
+     "opened": true
+    },
+    {
+     "outlet": "AP via NBC Chicago",
+     "url": "https://www.nbcchicago.com/news/national-international/trump-interrupts-cabinet-meeting-sharpies/3914592/",
+     "opened": true
+    },
+    {
+     "outlet": "Reuters via AOL",
+     "url": "https://www.aol.com/factbox-trump-weaves-sharpies-bessent-203947030.html",
+     "opened": true
+    },
+    {
+     "outlet": "New Republic",
+     "url": "https://newrepublic.com/post/208300/trump-rant-sharpies-imaginary-story",
+     "opened": true
+    },
+    {
+     "outlet": "C-SPAN program page",
+     "url": "https://www.c-span.org/program/white-house-event/president-trump-holds-cabinet-meeting/676355",
+     "opened": false
+    },
+    {
+     "outlet": "Senate Democrats transcript",
+     "url": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-holds-a-cabinet-meeting-at-the-white-house-32626",
+     "opened": false
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=aV-stALsIGs",
+     "title": "Trump interrupts Cabinet meeting to talk about his Sharpie markers",
+     "channel": "Associated Press",
+     "kind": "moment (AP); title/channel confirmed by oEmbed, wording NOT checked against video"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=hW-jGvGrUIE",
+     "title": "Trump says he swapped White House thousand-dollar pens for Sharpie markers",
+     "channel": "C-SPAN",
+     "kind": "moment (C-SPAN, 2:04); title/channel confirmed by oEmbed, wording NOT checked against video"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Sse9HAmQtD0",
+     "title": "President Trump Participates in a Cabinet Meeting, Mar. 26, 2026",
+     "channel": "The White House",
+     "kind": "full meeting (White House); title/channel confirmed by oEmbed, wording NOT checked against video"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=85w0OWCzNoo",
+     "title": "Trump interrupts Cabinet meeting on Iran war with unexpected Sharpie story",
+     "channel": "CNA",
+     "kind": "moment (CNA); title/channel confirmed by oEmbed, wording NOT checked against video"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wxe8clkFayI",
+     "title": "Trump talks at length about Sharpies during Cabinet meeting on Iran war",
+     "channel": "The Straits Times",
+     "kind": "moment (Straits Times); title/channel confirmed by oEmbed, wording NOT checked against video"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=YKNYm6DpXs4",
+     "title": "No Kings Rallies Can’t Stop CPAC's Trump Glazing & Iran War Hits One Month | The Daily Show",
+     "channel": "The Daily Show",
+     "kind": "satire: Daily Show episode from that week; NOT confirmed that it covers the Sharpie story; title/channel confirmed by oEmbed, wording NOT checked against video"
+    }
+   ],
+   "unconfirmed": [
+    "No satire-show upload confirmed to react to the Sharpie story (searched Daily Show, Kimmel, Colbert, Meyers, Fallon, SNL).",
+    "Whether the phone call happened; who at Sharpie.",
+    "Washington Post original not opened."
+   ]
+  },
+  "pearl_harbor_joke": {
+   "id": "pearl_harbor_joke",
+   "verdict": "HOLDS. Exchange confirmed by many outlets; pool quote is a shortened form.",
+   "date": "2026-03-19",
+   "place": "Oval Office, White House (Trump-Takaichi bilateral, before closed-door meeting)",
+   "facts": [
+    "Asker: Morio Chijiiwa, TV Asahi (AP). Asked why US did not tell allies such as Japan before attacking Iran (war began Feb 28).",
+    "Takaichi was seated beside Trump and relied on an interpreter. She did not reply to the remark.",
+    "AP (PBS): her slight smile appeared to drop and she raised her eyebrows. Pool: eyes widened, smile disappeared, leaned back, drew hands in. CBS: eyes momentarily widened. NY Post (via AOL) differs: \"mostly straight face\".",
+    "Room: ABC \"gasps, murmurs and laughs\"; NBC \"a few laughs\"; AFP \"at least one audible groan\"; CTV headline says the room fell silent. Do not say \"the room laughed\" flatly.",
+    "AP (PBS) also reports Takaichi could be seen checking her watch during the roughly 30-minute appearance (before the remark)."
+   ],
+   "quotes": [
+    {
+     "text": "Let me pick a beautiful-looking person from—a beautiful person from Japan.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600187/pdf/DCPD-202600187.pdf",
+     "second_url": "",
+     "note": "Just before the question."
+    },
+    {
+     "text": "Well, one thing, you don't want to signal too much. You know?",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600187/pdf/DCPD-202600187.pdf",
+     "second_url": "",
+     "note": ""
+    },
+    {
+     "text": "When we go in—we went in very hard, and we didn't tell anybody about it because we wanted surprise.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600187/pdf/DCPD-202600187.pdf",
+     "second_url": "",
+     "note": ""
+    },
+    {
+     "text": "Who knows better about surprise than Japan?",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600187/pdf/DCPD-202600187.pdf",
+     "second_url": "",
+     "note": "Transcript marks [Laughter] here. News outlets describe laughs, gasps, a groan."
+    },
+    {
+     "text": "Why didn't you tell me about Pearl Harbor? Okay? Right?",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600187/pdf/DCPD-202600187.pdf",
+     "second_url": "",
+     "note": ""
+    },
+    {
+     "text": "You know, he's asking me—no, you believe in surprise, I think, much more so than us.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600187/pdf/DCPD-202600187.pdf",
+     "second_url": "",
+     "note": ""
+    },
+    {
+     "text": "Why didn’t you tell U.S. allies in Europe and Asia, like Japan, about the war before attacking Iran?",
+     "speaker": "reporter (Chijiiwa)",
+     "url": "https://www.thewrap.com/media-platforms/journalism/trump-japan-jouranlist-iran-war-pearl-harbor/",
+     "second_url": "",
+     "note": "Only one outlet prints the full wording; followed by next line."
+    },
+    {
+     "text": "We are very confused, we, Japanese citizens.",
+     "speaker": "reporter",
+     "url": "https://www.thewrap.com/media-platforms/journalism/trump-japan-jouranlist-iran-war-pearl-harbor/",
+     "second_url": "https://www.thejournal.ie/trump-pearl-harbor-japan-prime-minister-iran-6989861-Mar2026",
+     "note": "TheJournal prints \"We are very confused about this\"; wording differs."
+    },
+    {
+     "text": "So that’s why I asked the question. I was meaning to say, Why didn’t you tell us, why are you troubling us?",
+     "speaker": "Chijiiwa, later on a talk show (translated)",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/03/21/surprise-embarrassment-and-unease-in-japan-after-trump-uses-pearl-harbor-to-defend-iran-war",
+     "second_url": "https://www.aljazeera.com/news/2026/3/21/unease-in-japan-after-trump-uses-pearl-harbor-to-defend-iran-war",
+     "note": ""
+    },
+    {
+     "text": "I found it extremely awkward for him to change the subject.",
+     "speaker": "Chijiiwa",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/03/21/surprise-embarrassment-and-unease-in-japan-after-trump-uses-pearl-harbor-to-defend-iran-war",
+     "second_url": "https://www.aljazeera.com/news/2026/3/21/unease-in-japan-after-trump-uses-pearl-harbor-to-defend-iran-war",
+     "note": ""
+    },
+    {
+     "text": "Why didn't you tell U.S. allies in Europe and Asia, like Japan, about the war before attacking Iran? So, we are very confused about—we, Japanese citizens.",
+     "speaker": "reporter (Morio Chijiiwa, TV Asahi, per AP)",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600187/pdf/DCPD-202600187.pdf",
+     "second_url": "",
+     "note": "Official wording."
+    }
+   ],
+   "responses": [
+    {
+     "who": "Takaichi",
+     "what": "No public response found. Her debrief to Japanese press in the pool report (the part read) covers Iran, energy, abductions etc.; no mention of the remark seen.",
+     "url": "https://www.presidency.ucsb.edu/documents/pool-reports-march-19-2026"
+    },
+    {
+     "who": "FM Toshimitsu Motegi (Fuji TV)",
+     "what": "\"The conversation even touched on the attack on Pearl Harbor, but there was nothing strange about it\" (translation; secondary source only, air date not confirmed).",
+     "url": "https://fakti.bg/en/world/1043257-tokyo-bewildered-at-trump-how-could-we-warn-you-about-the-attack-on-pearl-harbor-when-we-were-at-war-video"
+    },
+    {
+     "who": "Asahi Shimbun editorial",
+     "what": "Called justifying a sneak attack this way \"a piece of nonsense that ignores lessons from history\".",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/03/21/surprise-embarrassment-and-unease-in-japan-after-trump-uses-pearl-harbor-to-defend-iran-war"
+    },
+    {
+     "who": "Hitoshi Tanaka, ex-diplomat (X)",
+     "what": "Embarrassed to see Takaichi flattering Trump.",
+     "url": "https://www.aljazeera.com/news/2026/3/21/unease-in-japan-after-trump-uses-pearl-harbor-to-defend-iran-war"
+    },
+    {
+     "who": "Tsuneo Watanabe, Sasakawa Peace Foundation",
+     "what": "Trump \"not bound by existing American common sense\".",
+     "url": "https://www.aljazeera.com/news/2026/3/21/unease-in-japan-after-trump-uses-pearl-harbor-to-defend-iran-war"
+    }
+   ],
+   "corrections": [
+    "Pool quote drops \"OK?\" and the lead-in \"Who knows better about surprise than Japan?\", which is the stronger line.",
+    "Pool note \"room's thin laugh\": reports conflict (laughs / gasps / groan / silence).",
+    "Question was about allies in Europe and Asia including Japan, not only \"why allies weren't warned\".",
+    "Al Jazeera and AP copy say \"Friday\"/news conference in places; event was Thursday March 19 in the Oval Office."
+   ],
+   "sources": [
+    {
+     "outlet": "govinfo (official transcript)",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600187/pdf/DCPD-202600187.pdf",
+     "opened": true
+    },
+    {
+     "outlet": "PBS (clip page)",
+     "url": "https://www.pbs.org/newshour/amp/world/watch-why-didnt-you-tell-me-about-pearl-harbor-trump-says-when-japanese-reporter-asks-why-allies-didnt-know-about-iran-plan",
+     "opened": true
+    },
+    {
+     "outlet": "PBS/AP",
+     "url": "https://www.pbs.org/newshour/amp/world/watch-live-trump-meets-with-japanese-prime-minister-sanae-takaichi-at-the-white-house",
+     "opened": true
+    },
+    {
+     "outlet": "UCSB pool reports",
+     "url": "https://www.presidency.ucsb.edu/documents/pool-reports-march-19-2026",
+     "opened": true
+    },
+    {
+     "outlet": "CBS",
+     "url": "https://www.cbsnews.com/news/trump-pearl-harbor-meeting-japanese-prime-minister",
+     "opened": true
+    },
+    {
+     "outlet": "ABC7",
+     "url": "https://abc7.com/post/trump-compares-us-iran-strike-pearl-harbor-surprise-meeting-japans-pm/18737247/",
+     "opened": true
+    },
+    {
+     "outlet": "NBC Bay Area",
+     "url": "https://www.nbcbayarea.com/news/national-international/pearl-harbor-joke-iran-operation-meeting-japan-prime-minister-war/4054655/",
+     "opened": true
+    },
+    {
+     "outlet": "TheWrap",
+     "url": "https://www.thewrap.com/media-platforms/journalism/trump-japan-jouranlist-iran-war-pearl-harbor/",
+     "opened": true
+    },
+    {
+     "outlet": "TheJournal.ie",
+     "url": "https://www.thejournal.ie/trump-pearl-harbor-japan-prime-minister-iran-6989861-Mar2026",
+     "opened": true
+    },
+    {
+     "outlet": "Korea Times/AFP",
+     "url": "https://www.koreatimes.co.kr/amp/world/20260320/trump-to-japan-pm-why-didnt-you-tell-me-about-pearl-harbor",
+     "opened": true
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/3/21/unease-in-japan-after-trump-uses-pearl-harbor-to-defend-iran-war",
+     "opened": true
+    },
+    {
+     "outlet": "The Star/AP",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/03/21/surprise-embarrassment-and-unease-in-japan-after-trump-uses-pearl-harbor-to-defend-iran-war",
+     "opened": true
+    },
+    {
+     "outlet": "Fakti.bg",
+     "url": "https://fakti.bg/en/world/1043257-tokyo-bewildered-at-trump-how-could-we-warn-you-about-the-attack-on-pearl-harbor-when-we-were-at-war-video",
+     "opened": true
+    },
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/03/20/watch-trumps-pearl-harbor-joke-tests-us-japan-alliance-amid-iran-tensions",
+     "opened": true
+    },
+    {
+     "outlet": "CTV/Reuters",
+     "url": "https://www.ctvnews.ca/world/article/who-knows-better-about-surprise-than-japan-trumps-pearl-harbor-comment-to-japans-pm-stuns-room/",
+     "opened": true
+    },
+    {
+     "outlet": "AOL/NY Post",
+     "url": "https://www.aol.com/articles/trump-draws-gasps-shocking-pearl-163509015.html",
+     "opened": true
+    },
+    {
+     "outlet": "SCMP",
+     "url": "https://www.scmp.com/week-asia/politics/article/3347348/trumps-pearl-harbour-joke-falls-flat-japan-takaichi-praised-response",
+     "opened": false
+    },
+    {
+     "outlet": "Roll Call Factbase (empty page)",
+     "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-takaichi-japan-white-house-march-19-2026/",
+     "opened": false
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=MVg8UZ_OJxI",
+     "title": "Trump: \"Why didn't you tell me about Pearl Harbor?\"",
+     "channel": "C-SPAN",
+     "kind": "moment (C-SPAN); title/channel confirmed by oEmbed, wording NOT checked against video"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=utxpPLCaX1U",
+     "title": "WATCH: Trump cites Pearl Harbor when Japanese reporter asks why allies didn’t know about Iran plan",
+     "channel": "PBS NewsHour",
+     "kind": "moment (PBS); title/channel confirmed by oEmbed, wording NOT checked against video"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=1jgFkp02qFM",
+     "title": "President Trump Participates in a Bilateral Meeting, Mar. 19, 2026",
+     "channel": "The White House",
+     "kind": "full event (White House); title/channel confirmed by oEmbed, wording NOT checked against video"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=fFmA0xlINGg",
+     "title": "Trump makes a Pearl Harbor joke while meeting with the Japanese prime minister",
+     "channel": "NBC News",
+     "kind": "moment (NBC); title/channel confirmed by oEmbed, wording NOT checked against video"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=7c8KskKhr-w",
+     "title": "Trump brings up Pearl Harbor while meeting with Japanese prime minister",
+     "channel": "CBS News",
+     "kind": "moment (CBS); title/channel confirmed by oEmbed, wording NOT checked against video"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=U1-Fe2fAxrk",
+     "title": "Trump makes Pearl Harbor joke in front of Japan's Prime Minister | FOX 11 LA",
+     "channel": "FOX 11 Los Angeles",
+     "kind": "moment (pool URL); title/channel confirmed by oEmbed, wording NOT checked against video"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=MNjLuCp55EM",
+     "title": "Trump makes Pearl Harbor joke to Japanese PM",
+     "channel": "CNBC International Live",
+     "kind": "moment (pool URL); title/channel confirmed by oEmbed, wording NOT checked against video"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=LN4Jih7UpZQ",
+     "title": "Trump's Pearl Harbor joke in front of Japan's prime minister bombed harder than, well, you know...",
+     "channel": "The Daily Show",
+     "kind": "satire: Daily Show; title/channel confirmed by oEmbed, wording NOT checked against video"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=eMf42ppiF5o",
+     "title": "Trump Makes a Pearl Harbor Joke In Front of Japanese Prime Minister & Is He Lying About Epstein!?",
+     "channel": "Jimmy Kimmel Live",
+     "kind": "satire: Kimmel monologue; title/channel confirmed by oEmbed, wording NOT checked against video"
+    }
+   ],
+   "unconfirmed": [
+    "No Japanese government spokesperson statement found.",
+    "US political reaction not researched.",
+    "The reaction in the room: outlets disagree. Judge it from the footage."
+   ]
+  },
+  "florsheim_shoes": {
+   "id": "florsheim_shoes",
+   "verdict": "HOLDS with fixes. Trump confirmed on RADIO (Fox News Radio), no on-camera confirmation found.",
+   "date": "WSJ report: Monday 2026-03-09; Trump confirmation: Friday 2026-03-13",
+   "place": "The Brian Kilmeade Show (Fox News Radio interview)",
+   "facts": [
+    "WSJ (Alex Leary), full text read via To Vima syndication: Trump gives Florsheim leather oxfords to agency heads, lawmakers, advisers, VIPs; many cost $145; White House says he pays.",
+    "Named recipients (WSJ): Vance, Rubio, Duffy, Hegseth, Lutnick, Cheung, Blair, Ross Worthington, Hannity, Sen. Lindsey Graham; Tucker Carlson got a pair at a January lunch.",
+    "Vance and Rubio got theirs after a December Oval Office meeting; per Vance, Trump ASKED their sizes: Rubio 11.5, Vance 13, a third man 7 (IBTimes says 6; use WSJ 7).",
+    "WSJ: elsewhere Trump guesses sizes, an aide orders, box arrives a week later.",
+    "Rubio: established = photos show visible gaps at the heel (CNN, IBTimes; caption dates a Vance/Rubio shoe photo March 3). Not established = that Trump guessed Rubio's size wrong, or why they do not fit.",
+    "Weyco, Florsheim's parent, sued the administration over tariffs (IBTimes: filed December 2025)."
+   ],
+   "quotes": [
+    {
+     "text": "Is it true that you're t- -- you're, you're telling your whole cabinet to wear the same shoes, these Florsheim shoes?",
+     "speaker": "Kilmeade",
+     "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-brian-kilmeade-fox-news-radio-march-13-2026/",
+     "second_url": "",
+     "note": ""
+    },
+    {
+     "text": "No, but it's a nice shoe.",
+     "speaker": "Trump",
+     "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-brian-kilmeade-fox-news-radio-march-13-2026/",
+     "second_url": "https://keyt.com/politics/cnn-us-politics/2026/03/13/trump-details-his-shoe-philosophy-i-have-fun-with-it/",
+     "note": "CNN/Hill: \"No. But it's a nice shoe.\""
+    },
+    {
+     "text": "as somebody that for many, many years has walked around in shoes that were no good and, you know, would not be that comfortable. So I have fun with it.",
+     "speaker": "Trump",
+     "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-brian-kilmeade-fox-news-radio-march-13-2026/",
+     "second_url": "https://keyt.com/politics/cnn-us-politics/2026/03/13/trump-details-his-shoe-philosophy-i-have-fun-with-it/",
+     "note": "The Hill omits \"you know\"."
+    },
+    {
+     "text": "When they tell me they have a problem, I say, \"Let me get you a pair of shoes.\"",
+     "speaker": "Trump",
+     "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-brian-kilmeade-fox-news-radio-march-13-2026/",
+     "second_url": "https://www.wavy.com/news/national/trump-confirms-giving-officials-dress-shoes-i-dont-want-my-cabinet-members-wearing-sneakers/amp/",
+     "note": ""
+    },
+    {
+     "text": "And now they look all spiffy and nice. I never liked cabinet members walking in on sneakers.",
+     "speaker": "Trump",
+     "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-brian-kilmeade-fox-news-radio-march-13-2026/",
+     "second_url": "https://keyt.com/politics/cnn-us-politics/2026/03/13/trump-details-his-shoe-philosophy-i-have-fun-with-it/",
+     "note": "CNN prints \"never like\"; Hill \"walking in in sneakers\"."
+    },
+    {
+     "text": "sneakers are wonderful, but I don't want my cabinet members wearing sneakers. So I'll get them a pair of shoes. It's a gift from Donald Trump.",
+     "speaker": "Trump",
+     "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-brian-kilmeade-fox-news-radio-march-13-2026/",
+     "second_url": "https://keyt.com/politics/cnn-us-politics/2026/03/13/trump-details-his-shoe-philosophy-i-have-fun-with-it/",
+     "note": ""
+    },
+    {
+     "text": "All the boys have them",
+     "speaker": "anonymous female White House official (NOT Trump)",
+     "url": "https://www.tovima.com/wsj/trump-is-obsessed-with-these-145-shoes-and-wont-let-anyone-leave-without-a-pair/amp/",
+     "second_url": "https://www.thedailybeast.com/trump-aides-too-afraid-to-take-off-the-145-shoes-he-keeps-buying-them/",
+     "note": ""
+    },
+    {
+     "text": "It’s hysterical because everybody’s afraid not to wear them.",
+     "speaker": "another anonymous White House official, described as joking",
+     "url": "https://www.tovima.com/wsj/trump-is-obsessed-with-these-145-shoes-and-wont-let-anyone-leave-without-a-pair/amp/",
+     "second_url": "https://keyt.com/politics/cnn-us-politics/2026/03/13/trump-details-his-shoe-philosophy-i-have-fun-with-it/",
+     "note": ""
+    },
+    {
+     "text": "Did you get the shoes?",
+     "speaker": "Trump, as reported by WSJ narrative (not on tape)",
+     "url": "https://www.tovima.com/wsj/trump-is-obsessed-with-these-145-shoes-and-wont-let-anyone-leave-without-a-pair/amp/",
+     "second_url": "",
+     "note": ""
+    },
+    {
+     "text": "Marco, JD, you guys have s—y shoes",
+     "speaker": "Trump as recounted by Vance",
+     "url": "https://www.tovima.com/wsj/trump-is-obsessed-with-these-145-shoes-and-wont-let-anyone-leave-without-a-pair/amp/",
+     "second_url": "https://www.ibtimes.co.uk/trump-gifts-115-florsheim-shoes-allies-loyalty-gesture-marco-rubio-spotted-wearing-1784760",
+     "note": ""
+    },
+    {
+     "text": "You know you can tell a lot about a man by his shoe size",
+     "speaker": "Trump as recounted by Vance",
+     "url": "https://www.tovima.com/wsj/trump-is-obsessed-with-these-145-shoes-and-wont-let-anyone-leave-without-a-pair/amp/",
+     "second_url": "https://www.foxbusiness.com/politics/classic-brand-becoming-status-symbol-trumps-white-house",
+     "note": ""
+    }
+   ],
+   "responses": [
+    {
+     "who": "White House",
+     "what": "Said Trump pays; officially would not confirm the Florsheim brand.",
+     "url": "https://www.tovima.com/wsj/trump-is-obsessed-with-these-145-shoes-and-wont-let-anyone-leave-without-a-pair/amp/"
+    },
+    {
+     "who": "Thomas Florsheim Jr., Weyco CEO",
+     "what": "Unaware of the president's orders; declined further comment.",
+     "url": "https://www.tovima.com/wsj/trump-is-obsessed-with-these-145-shoes-and-wont-let-anyone-leave-without-a-pair/amp/"
+    },
+    {
+     "who": "Menswear writer Derek Guy",
+     "what": "Ill-fitting shoes can cause physical issues.",
+     "url": "https://www.tovima.com/wsj/trump-is-obsessed-with-these-145-shoes-and-wont-let-anyone-leave-without-a-pair/amp/"
+    },
+    {
+     "who": "Late night / online",
+     "what": "Colbert covered it (OK! via AOL); Rubio's shoes mocked online.",
+     "url": "https://www.aol.com/articles/marco-rubio-mocked-wearing-oversized-175732376.html"
+    }
+   ],
+   "corrections": [
+    "Date: 2026-03-10 -> WSJ 03-09, Trump confirmation 03-13.",
+    "\"Guessing sizes\" must not be applied to Rubio: Rubio gave his size.",
+    "\"afraid not to wear them\" is one anonymous official's joke, not \"aides\" generally.",
+    "Pool quote \"I don't want my Cabinet members wearing sneakers\" is correct, but it was radio, not on camera; pool note \"locate that clip\" has no result.",
+    "\"Buys his Cabinet the same shoes\": Trump denies requiring them; styles vary (wingtip, loafer, monk strap; black or brown).",
+    "oXPLxFxTCzg is a third-party (Sakshi TV) commentary; do not use as the moment."
+   ],
+   "sources": [
+    {
+     "outlet": "WSJ via To Vima",
+     "url": "https://www.tovima.com/wsj/trump-is-obsessed-with-these-145-shoes-and-wont-let-anyone-leave-without-a-pair/amp/",
+     "opened": true
+    },
+    {
+     "outlet": "Roll Call Factbase Kilmeade transcript",
+     "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-brian-kilmeade-fox-news-radio-march-13-2026/",
+     "opened": true
+    },
+    {
+     "outlet": "CNN via KEYT",
+     "url": "https://keyt.com/politics/cnn-us-politics/2026/03/13/trump-details-his-shoe-philosophy-i-have-fun-with-it/",
+     "opened": true
+    },
+    {
+     "outlet": "The Hill via WAVY",
+     "url": "https://www.wavy.com/news/national/trump-confirms-giving-officials-dress-shoes-i-dont-want-my-cabinet-members-wearing-sneakers/amp/",
+     "opened": true
+    },
+    {
+     "outlet": "Daily Beast",
+     "url": "https://www.thedailybeast.com/trump-aides-too-afraid-to-take-off-the-145-shoes-he-keeps-buying-them/",
+     "opened": true
+    },
+    {
+     "outlet": "Yahoo",
+     "url": "https://www.yahoo.com/news/articles/trump-reportedly-giving-shoes-staffers-222655419.html",
+     "opened": true
+    },
+    {
+     "outlet": "Fox Business",
+     "url": "https://www.foxbusiness.com/politics/classic-brand-becoming-status-symbol-trumps-white-house",
+     "opened": true
+    },
+    {
+     "outlet": "IBTimes",
+     "url": "https://www.ibtimes.co.uk/trump-gifts-115-florsheim-shoes-allies-loyalty-gesture-marco-rubio-spotted-wearing-1784760",
+     "opened": true
+    },
+    {
+     "outlet": "CNN via CTV",
+     "url": "https://www.ctvnews.ca/world/article/male-shoe-anxiety-hits-the-oval-office/",
+     "opened": true
+    },
+    {
+     "outlet": "The Week",
+     "url": "https://theweek.com/politics/trump-big-shoes-gifts",
+     "opened": true
+    },
+    {
+     "outlet": "WSJ original",
+     "url": "https://www.wsj.com/politics/policy/trump-florsheim-shoes-cabinet",
+     "opened": false
+    },
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-03-13/why-does-trump-love-florsheim-shoes",
+     "opened": false
+    },
+    {
+     "outlet": "Malay Mail",
+     "url": "https://www.malaymail.com/news/world/2026/03/14/trump-says-he-dislikes-sneakers-in-office-has-fun-buying-us145-shoes-for-cabinet-members/212597",
+     "opened": false
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=vf_rdaIOfGM",
+     "title": "Interview: Brian Kilmeade of Fox News Radio Interviews Donald Trump - March 13, 2026",
+     "channel": "Roll Call Factbase Videos",
+     "kind": "Trump confirmation: full radio interview, Florsheim question at about 30:53; may show no footage of Trump; title/channel confirmed by oEmbed, wording NOT checked against video"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=nX7Ly_FReK0",
+     "title": "US VP JD Vance shares Oval Office BTS, Trump’s shoe story with him and Marco Rubio at Pennsylvania",
+     "channel": "ANI News",
+     "kind": "Vance on camera telling the shoe story (December 2025); title/channel confirmed by oEmbed, wording NOT checked against video"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=qZs7Sr-F6T0",
+     "title": "JD Vance Reveals How Trump Bought Him New Shoes in the White House",
+     "channel": "India Today Global",
+     "kind": "Vance telling the story (second upload); title/channel confirmed by oEmbed, wording NOT checked against video"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=_6bzLIflp6w",
+     "title": "Rubio roasted for wearing big shoes. But who bought them?",
+     "channel": "CNN",
+     "kind": "news package on Rubio's shoes (CNN); title/channel confirmed by oEmbed, wording NOT checked against video"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=nb4yK2_zgCI",
+     "title": "President Trump Reportedly Gifts Advisors The Same Florsheim Shoes",
+     "channel": "Inside Edition",
+     "kind": "news package (Inside Edition); title/channel confirmed by oEmbed, wording NOT checked against video"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=5zv2WYrK0yg",
+     "title": "Trump: War Is Over | Hegseth's Shellfish Splurge | The Florsheim Boys",
+     "channel": "The Late Show with Stephen Colbert",
+     "kind": "satire: Colbert, segment \"The Florsheim Boys\"; title/channel confirmed by oEmbed, wording NOT checked against video"
+    }
+   ],
+   "unconfirmed": [
+    "No on-camera Trump confirmation found.",
+    "Rubio photo dates (a search summary mentions January 7; no opened page showed it).",
+    "No Rubio or State Department comment found.",
+    "Timestamp 30:53 is from Roll Call transcript, may not match the YouTube upload."
+   ]
+  },
+  "obnoxious_reporter": {
+   "id": "obnoxious_reporter",
+   "verdict": "CONFIRMED. TWO separate exchanges in one gaggle: ABC/email got \"most corrupt\"; the Marines question got \"very obnoxious person\".",
+   "date": "2026-03-15 (Sunday, 7:59 p.m.)",
+   "place": "Aboard Air Force One, West Palm Beach to Joint Base Andrews",
+   "facts": [
+    "Order in transcript: PAC email question (ABC News) comes first; several questions later, \"Can you explain why we're sending 5,000 marines and sailors?\" then \"You're a very obnoxious person.\"",
+    "Mediaite names the ABC questioner: ABC News Supervising Producer Mariam Khan (one outlet). No outlet read names the \"obnoxious\" reporter; do not say it was Khan.",
+    "Newsweek: the obnoxious one was a woman, Trump made a \"shhh\" gesture first; White House spokesperson Anna Kelly defended it.",
+    "Email: Never Surrender (leadership PAC), used an official photo of Trump at the dignified transfer and promised \"national security briefing\" membership (CNN via KVIA, 13 March).",
+    "The transfer honoured six (Mediaite). The later question about \"six servicemembers who passed last week\" concerns, per Newsweek, the KC-135 crash in Iraq: a different six."
+   ],
+   "quotes": [
+    {
+     "text": "Well, I was at the dignified transfer, unlike a lot of other people.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600177/pdf/DCPD-202600177.pdf",
+     "second_url": "https://www.foxnews.com/media/trump-scolds-reporter-very-obnoxious-over-question-air-force-one-blasts-most-corrupt-abc-news.amp",
+     "note": "Full email answer starts here. Q: \"your PAC put out a fundraising e-mail ... being criticized for using official White House photos of you at the dignified transfer. And the PAC is also promising access to secret briefings.\""
+    },
+    {
+     "text": "Yes, I do.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600177/pdf/DCPD-202600177.pdf",
+     "second_url": "https://www.mediaite.com/media/news/trump-rages-at-reporter-when-confronted-over-troop-coffin-email-stands-by-it/",
+     "note": "Q: \"Do you think it's an appropriate e-mail to send?\" Fox and Mediaite print \"I do.\""
+    },
+    {
+     "text": "I didn't see it.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600177/pdf/DCPD-202600177.pdf",
+     "second_url": "https://www.mediaite.com/media/news/trump-rages-at-reporter-when-confronted-over-troop-coffin-email-stands-by-it/",
+     "note": "Q: \"Your critics are saying that you're fundraising off of——\""
+    },
+    {
+     "text": "I mean, somebody puts it out. We have a lot of people working for us. But there's nobody that's better than the—to the military than me. And all you have to do is look at the election—look at the election results, look at the kind of votes that we get, look at the poll numbers. There's nobody that's ever been higher as a President than me with the military.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600177/pdf/DCPD-202600177.pdf",
+     "second_url": "https://www.mediaite.com/media/news/trump-rages-at-reporter-when-confronted-over-troop-coffin-email-stands-by-it/",
+     "note": "Mediaite: \"nobody that's better to the military than me... Look at all the numbers.\" Fox: \"better to the military\". Then: \"Who are you with?\" \"ABC News.\""
+    },
+    {
+     "text": "The—one of the worst, most fake, most corrupt——",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600177/pdf/DCPD-202600177.pdf",
+     "second_url": "https://www.foxnews.com/media/trump-scolds-reporter-very-obnoxious-over-question-air-force-one-blasts-most-corrupt-abc-news.amp",
+     "note": "Interrupted by \"Can you give a comment on the dead soldiers?\""
+    },
+    {
+     "text": "You know what, ABC News? I think it's maybe the most corrupt news organizations on the planet. I think they're terrible.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600177/pdf/DCPD-202600177.pdf",
+     "second_url": "https://www.foxnews.com/media/trump-scolds-reporter-very-obnoxious-over-question-air-force-one-blasts-most-corrupt-abc-news.amp",
+     "note": "Fox prints \"organization\"."
+    },
+    {
+     "text": "Okay. I don't want any more from ABC.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600177/pdf/DCPD-202600177.pdf",
+     "second_url": "https://www.mediaite.com/media/news/trump-rages-at-reporter-when-confronted-over-troop-coffin-email-stands-by-it/",
+     "note": "Fox: \"from ABC News\"."
+    },
+    {
+     "text": "You're a very obnoxious person.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600177/pdf/DCPD-202600177.pdf",
+     "second_url": "https://www.foxnews.com/media/trump-scolds-reporter-very-obnoxious-over-question-air-force-one-blasts-most-corrupt-abc-news.amp",
+     "note": "To the Marines question. Next words: \"Go ahead. What were you going to say?\" Fox and Newsweek print the same words."
+    },
+    {
+     "text": "I'm not talking to people like you about that.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600177/pdf/DCPD-202600177.pdf",
+     "second_url": null,
+     "note": "Later, to a ground-troops question; speaker of question not identified."
+    }
+   ],
+   "responses": [
+    {
+     "who": "White House spokesperson Anna Kelly",
+     "text": "Americans appreciate that President Trump tells it like it is—and obnoxious is obnoxious, no matter what gender you are.",
+     "url": "https://www.newsweek.com/trump-has-another-clash-with-a-female-reporter-11682607"
+    },
+    {
+     "who": "Newsom press office, on the email (13 March)",
+     "text": "Donald Trump is fundraising off of dead soldiers. He is a deeply SICK and DISGUSTING MAN!",
+     "url": "https://kvia.com/politics/cnn-us-politics/2026/03/13/trump-fundraising-email-uses-photo-from-soldiers-dignified-transfer-and-promises-private-national-security-briefings/"
+    },
+    {
+     "who": "Sen. Andy Kim, on the email",
+     "text": "I hope the donors' national security briefing doesn't skip the 'Iran will close the Strait of Hormuz' section that Trump and Hegseth missed.",
+     "url": "https://kvia.com/politics/cnn-us-politics/2026/03/13/trump-fundraising-email-uses-photo-from-soldiers-dignified-transfer-and-promises-private-national-security-briefings/"
+    }
+   ],
+   "corrections": [
+    "Pool \"also attacked ABC as corrupt\" is correct but it was the email exchange, not the obnoxious one.",
+    "Transcript says \"5,000 marines and sailors\" (the reporter's figure); Fox's Griffin reportedly said roughly 2,500 Marines."
+   ],
+   "sources": [
+    {
+     "outlet": "govinfo",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600177/pdf/DCPD-202600177.pdf",
+     "opened": true
+    },
+    {
+     "outlet": "Fox News",
+     "url": "https://www.foxnews.com/media/trump-scolds-reporter-very-obnoxious-over-question-air-force-one-blasts-most-corrupt-abc-news.amp",
+     "opened": true
+    },
+    {
+     "outlet": "Newsweek",
+     "url": "https://www.newsweek.com/trump-has-another-clash-with-a-female-reporter-11682607",
+     "opened": true
+    },
+    {
+     "outlet": "Mediaite",
+     "url": "https://www.mediaite.com/media/news/trump-rages-at-reporter-when-confronted-over-troop-coffin-email-stands-by-it/",
+     "opened": true
+    },
+    {
+     "outlet": "CNN via KVIA",
+     "url": "https://kvia.com/politics/cnn-us-politics/2026/03/13/trump-fundraising-email-uses-photo-from-soldiers-dignified-transfer-and-promises-private-national-security-briefings/",
+     "opened": true
+    },
+    {
+     "outlet": "AOL (404)",
+     "url": "https://www.aol.com/articles/very-obnoxious-person-trump-snaps-144015248.html",
+     "opened": false
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=RZP7LsEullQ",
+     "title": "Trump snaps at ‘obnoxious’ reporter on Air Force One, blasts ABC News as ‘corrupt’",
+     "channel": "News24",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=hjP1u9_HDn4",
+     "title": "Trump calls female reporter 'obnoxious'",
+     "channel": "The Telegraph",
+     "kind": "moment (short)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=VGBYiLkPVmY",
+     "title": "Heated Moment: Trump Calls Reporter “Very Obnoxious” on Air Force One",
+     "channel": "Arabia Developments",
+     "kind": "moment, minor channel"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=yhG1XWptoak",
+     "title": "Trump PAC fundraising email uses photo of fallen soldiers’ dignified transfer",
+     "channel": "CNN",
+     "kind": "news on the PAC email, not the moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=hdgFxZ6J5Wo",
+     "title": "Iran’s New Iron Fist | Trump Under Fire For Undignified Transfer | Not Learning Your Damn Language",
+     "channel": "The Late Show with Stephen Colbert",
+     "kind": "satire: Colbert, on the undignified-transfer story; not confirmed to show the obnoxious line"
+    }
+   ],
+   "unconfirmed": [
+    "Name of the \"obnoxious\" reporter.",
+    "Fewer than 3 major-outlet uploads of the moment confirmed."
+   ],
+   "video_note": "Titles/channels checked via oembed only. No wording was checked against video; upload dates not verified (YouTube served a captcha on watch pages)."
+  }
+ },
+ "not_in_this_episode": {
+  "cuba_honor": {
+   "id": "cuba_honor",
+   "verdict": "CONFIRMED (quote and date).",
+   "date": "2026-03-16",
+   "place": "Oval Office, same event as the dyslexia remarks; question by Peter Doocy (Fox)",
+   "facts": [
+    "Best transcript: DCPD-202600180.",
+    "Same day Cuba had a nationwide grid collapse (Fox, Tribune)."
+   ],
+   "quotes": [
+    {
+     "text": "I do believe I'll be the honor of—having the honor of taking Cuba. That'd be a good honor. That's a big honor.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600180/pdf/DCPD-202600180.pdf",
+     "second_url": "https://www.foxnews.com/politics/trump-says-he-believes-he-has-honor-taking-cuba-calls-caribbean-island-very-weakened-nation.print",
+     "note": "Verbal stumble is in the original. Outlets shorten it."
+    },
+    {
+     "text": "Taking Cuba, in some form, yes. Taking Cuba. I mean, whether I free it, take it. I think I could do anything I want with it, you want to know the truth.",
+     "speaker": "Donald Trump",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600180/pdf/DCPD-202600180.pdf",
+     "second_url": "https://tribune.com.pk/story/2598040/trump-says-he-can-do-anything-i-want-with-cuba",
+     "note": "Q: \"Taking Cuba?\" Reuters/Tribune and AP print \"I think I can do anything I want with it\"; transcript and Fox \"could\"."
+    }
+   ],
+   "responses": [
+    {
+     "who": "President Díaz-Canel, X, 17 March (AP)",
+     "text": "any external aggressor will clash with an impregnable resistance",
+     "url": "https://www.aol.com/news/cuba-president-vows-impregnable-resistance-142953875.html"
+    }
+   ],
+   "corrections": [
+    "Use \"I think I could do anything I want with it\" (official). Pool headline \"I can do anything I want\" is the Reuters version."
+   ],
+   "sources": [
+    {
+     "outlet": "govinfo",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202600180/pdf/DCPD-202600180.pdf",
+     "opened": true
+    },
+    {
+     "outlet": "Fox News",
+     "url": "https://www.foxnews.com/politics/trump-says-he-believes-he-has-honor-taking-cuba-calls-caribbean-island-very-weakened-nation.print",
+     "opened": true
+    },
+    {
+     "outlet": "Tribune/Reuters",
+     "url": "https://tribune.com.pk/story/2598040/trump-says-he-can-do-anything-i-want-with-cuba",
+     "opened": true
+    },
+    {
+     "outlet": "AP via PBS",
+     "url": "https://www.pbs.org/newshour/world/cubas-leader-says-u-s-aggression-would-meet-impregnable-resistance",
+     "opened": true
+    },
+    {
+     "outlet": "Yahoo/People",
+     "url": "https://www.yahoo.com/news/articles/trump-says-thinks-hell-honor-161024718.html",
+     "opened": true
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=T6gbUb2rRxc",
+     "title": "Trump says he believes he'll have the 'honor of taking Cuba'",
+     "channel": "Associated Press",
+     "kind": "moment: AP"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=3NYQhcUevTI",
+     "title": "Trump: 'I Do Believe I'll Be Having the Honor of Taking Cuba'",
+     "channel": "New York Post",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Rpi14iXoUNE",
+     "title": "President Trump says it would be an 'honor' to take Cuba",
+     "channel": "ABC News",
+     "kind": "moment: ABC"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=vhkE4j-xNcs",
+     "title": "Trump says 'taking' Cuba would be 'big honor,' that president 'can do anything I want with it'",
+     "channel": "USA TODAY",
+     "kind": "moment: USA TODAY"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=3ZiRkfHzPRg",
+     "title": "Allies Pass On Helping Trump Fight Iran | MarineTraffic Is Amazing | Taking Cuba",
+     "channel": "The Late Show with Stephen Colbert",
+     "kind": "satire: Colbert"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=L6pAh2nlA5E",
+     "title": "Trump Says He’ll “Take” Cuba, Rand Paul Rips DHS Pick Mullin, Gabbard Grilled on Iran: A Closer Look",
+     "channel": "Late Night with Seth Meyers",
+     "kind": "satire: Meyers"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=GCebP1KcWMU",
+     "title": "Trump Eyes Cuba Takeover, MAGA Brawls Over Micropenises & Is the New Ayatollah Gay? | The Daily Show",
+     "channel": "The Daily Show",
+     "kind": "satire: Daily Show"
+    }
+   ],
+   "unconfirmed": [],
+   "video_note": "Titles/channels checked via oembed only. No wording was checked against video; upload dates not verified (YouTube served a captcha on watch pages)."
+  }
+ }
+}

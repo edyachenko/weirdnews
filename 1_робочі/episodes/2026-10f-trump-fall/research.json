@@ -1,0 +1,2209 @@
+{
+  "window": "2026-09-15..2026-10-31",
+  "checked": "2026-12-29",
+  "method": "Article pages and official transcripts opened; YouTube titles and channels confirmed by oEmbed; no video watched. sources_failed lists pages that would not open.",
+  "overlap_check": "No story repeats a chapter of episodes 01, 07, 12. Clemson rally footage (RSBN 9Zn5ea4QlFw, Meyers fxJpQajxrwM) was already used in episode 07.",
+  "swaps": [
+    {
+      "out": "youngstown_fat_guy",
+      "in": "steel_doze",
+      "why": "The 'fat guy' was a woman who had just been punched by rallygoers and says she spent hours in hospital; charges were undecided in early December. Not a comedy beat."
+    }
+  ],
+  "do_not_use_videos": {
+    "aglm2GoTlyc": "uploaded Nov 2025, other event",
+    "XQB74uAciwg": "April 2026, other event",
+    "dJdyEhBJi0Y": "looped edit",
+    "mNZqVnZUg_E": "Sept 2025"
+  },
+  "stories": [
+    {
+      "id": "n8_drug_factories",
+      "research_id": "drug_factories",
+      "verdict": "holds",
+      "date": "2026-10-01 (Thursday evening)",
+      "place": "rally in Durant, Oklahoma",
+      "facts": [
+        {
+          "claim": "Said at Durant rally while recounting the June 2025 Midnight Hammer B-2 strikes",
+          "status": "confirmed",
+          "sources": [
+            "https://www.huffpost.com/entry/trump-cites-iran-drug-factories-as-another-target-for-bombings_n_6abf788be4b02a789b3527a9",
+            "https://newrepublic.com/post/216159/donald-trump-iran-nuclear-weapons-drugs",
+            "https://www.yahoo.com/news/politics/articles/breaking-down-trump-drug-factories-040044341.html"
+          ]
+        },
+        {
+          "claim": "First time he called the sites drug factories / new justification",
+          "status": "partly",
+          "sources": [
+            "https://newrepublic.com/post/216159/donald-trump-iran-nuclear-weapons-drugs",
+            "https://www.huffpost.com/entry/trump-cites-iran-drug-factories-as-another-target-for-bombings_n_6abf788be4b02a789b3527a9"
+          ]
+        },
+        {
+          "claim": "Outlets treat it as a slip",
+          "status": "partly",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/breaking-down-trump-drug-factories-040044341.html",
+            "https://www.huffpost.com/entry/trump-cites-iran-drug-factories-as-another-target-for-bombings_n_6abf788be4b02a789b3527a9",
+            "https://eawaz.com/usa-news/trump-iranian-nuclear-sites-drugs/",
+            "https://newrepublic.com/post/216159/donald-trump-iran-nuclear-weapons-drugs"
+          ]
+        },
+        {
+          "claim": "White House did not explain; an aide replied by unsigned email to refer to the President's comments (CNN)",
+          "status": "confirmed",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/breaking-down-trump-drug-factories-040044341.html",
+            "https://eawaz.com/usa-news/trump-iranian-nuclear-sites-drugs/"
+          ]
+        },
+        {
+          "claim": "June 2025 officials named Fordow, Natanz, Isfahan as nuclear sites (Pentagon briefing 2025-06-22)",
+          "status": "confirmed",
+          "sources": [
+            "https://www.cbsnews.com/news/pentagon-briefing-us-strikes-iran-nuclear-sites",
+            "https://www.yahoo.com/news/politics/articles/trump-claims-nuclear-weapons-weren-131726872.html"
+          ]
+        },
+        {
+          "claim": "No evidence offered; Carnegie's James Acton knows of none for drug production at Fordow",
+          "status": "confirmed",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/breaking-down-trump-drug-factories-040044341.html",
+            "https://eawaz.com/usa-news/trump-iranian-nuclear-sites-drugs/"
+          ]
+        },
+        {
+          "claim": "Venue was the Choctaw Event Center",
+          "status": "not confirmed",
+          "sources": [
+            "only a search-result listing"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "text": "went right down air chutes into this, uh, drug factories, really. That's what they were doing. They were nuclear and drugs. They were doing drugs, but they were doing the nuclear.",
+          "speaker": "Donald Trump",
+          "status": "verbatim on page https://www.huffpost.com/entry/trump-cites-iran-drug-factories-as-another-target-for-bombings_n_6abf788be4b02a789b3527a9 (given there as consecutive separate fragments; check joins against video)",
+          "sources": [
+            "https://www.huffpost.com/entry/trump-cites-iran-drug-factories-as-another-target-for-bombings_n_6abf788be4b02a789b3527a9",
+            "https://www.yahoo.com/news/politics/articles/trump-claims-nuclear-weapons-weren-131726872.html",
+            "https://www.yahoo.com/news/politics/articles/breaking-down-trump-drug-factories-040044341.html"
+          ],
+          "variants": [
+            "They were nuclear and drug. (eawaz, Daily Beast, FactPost embed on Daily Caller)",
+            "but they were doing nuclear (Daily Caller body)"
+          ]
+        },
+        {
+          "text": "every single bomb went right down air chutes into this, uh, drug factories, really.",
+          "speaker": "Donald Trump",
+          "status": "verbatim on page https://www.yahoo.com/news/politics/articles/breaking-down-trump-drug-factories-040044341.html",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/breaking-down-trump-drug-factories-040044341.html"
+          ],
+          "variants": [
+            "They unloaded every single bomb, went right down air chutes into this, uh, drug factories, really. (HuffPost)"
+          ]
+        },
+        {
+          "text": "But these drug factories/nuclear factories were hit so hard.",
+          "speaker": "Donald Trump",
+          "status": "verbatim on page https://www.huffpost.com/entry/trump-cites-iran-drug-factories-as-another-target-for-bombings_n_6abf788be4b02a789b3527a9",
+          "sources": [
+            "https://www.huffpost.com/entry/trump-cites-iran-drug-factories-as-another-target-for-bombings_n_6abf788be4b02a789b3527a9",
+            "https://newrepublic.com/post/216159/donald-trump-iran-nuclear-weapons-drugs"
+          ],
+          "variants": [
+            "drug factories-slash-nuclear factories (CNN)",
+            "drug factories slash nuclear factories (Daily Beast)",
+            "drug factories/nuclear facilities (Daily Caller body)"
+          ]
+        },
+        {
+          "text": "Refer to POTUS' comments",
+          "speaker": "White House aide (unsigned email to CNN)",
+          "status": "verbatim on page https://www.yahoo.com/news/politics/articles/breaking-down-trump-drug-factories-040044341.html",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/breaking-down-trump-drug-factories-040044341.html"
+          ],
+          "variants": []
+        }
+      ],
+      "corrections": [
+        "Pool quote is only the two words; use the full lines above.",
+        "'Also drug factories' is right, but add that CNN's Daniel Dale judged it likely a simple mistake (he had just been talking about drug trafficking). Do not present it as a considered new official rationale.",
+        "Pool note 'noted by one outlet' about a slip is outdated: CNN, eawaz and HuffPost raise it.",
+        "'Doubles down' (CNN headline) refers to repeating it within the speech; no later repeat was found."
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=hRG-pVIjrWI",
+          "channel": "The Washington Examiner",
+          "title": "Trump says Iranian nuclear sites hit in Midnight Hammer were also ‘drug factories’",
+          "upload_date": "2026-10-02",
+          "kind": "moment",
+          "what_it_shows": "Clip of the remark (title; 1:21)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=fJXO1zzSZgE",
+          "channel": "Forbes Breaking News",
+          "title": "FULL: President Trump Speaks At 'Trump 47 Committee Midterm Rally' Event In Durant, Oklahoma",
+          "upload_date": "2026-10-02",
+          "kind": "moment",
+          "what_it_shows": "Full rally"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=wOCXBlTZTi4",
+          "channel": "The Oklahoman",
+          "title": "Full video: Trump rallies Oklahoma crowd in Durant for midterms",
+          "upload_date": "2026-10-04",
+          "kind": "moment",
+          "what_it_shows": "Full rally, local paper"
+        }
+      ],
+      "sources_opened": [
+        "https://www.yahoo.com/news/politics/articles/trump-claims-nuclear-weapons-weren-131726872.html",
+        "https://www.huffpost.com/entry/trump-cites-iran-drug-factories-as-another-target-for-bombings_n_6abf788be4b02a789b3527a9",
+        "https://newrepublic.com/post/216159/donald-trump-iran-nuclear-weapons-drugs",
+        "https://eawaz.com/usa-news/trump-iranian-nuclear-sites-drugs/",
+        "https://www.yahoo.com/news/politics/articles/breaking-down-trump-drug-factories-040044341.html",
+        "https://dailycaller.com/2026/10/02/trump-midnight-hammer-strikes-drug-factories-nuclear-facilities-iran/",
+        "https://www.thedailybeast.com/trump-comes-up-with-bonkers-new-excuse-for-his-war",
+        "https://www.cbsnews.com/news/pentagon-briefing-us-strikes-iran-nuclear-sites",
+        "https://www.thepoke.com/2026/10/02/donald-trumps-latest-unhinged-iran-rant-was-bad-enough-to-listen-to-but-written-down-its-simply-next-level/ (wrongly says Texas rally; do not use)"
+      ],
+      "sources_failed": [
+        "https://us.cnn.com/2026/10/03/politics/trump-drug-factories-claim-iran (451; read Yahoo syndication)",
+        "https://mediaite.com/media/tv/trump-claims-he-bombed-iran-partly-because-they-were-doing-drugs (403)",
+        "https://www.washingtonexaminer.com/policy/defense/4751463/trump-iran-midnight-hammer-drug-factories/ (403)",
+        "https://www.inkl.com/news/donald-trump-calls-iran-nuclear-sites-drug-factories-while-recounting-2025-us-strikes (403)",
+        "https://www.af.mil/News/Article-Display/Article/4222562/hegseth-caine-laud-success-of-us-strike-on-iran-nuke-sites/ (403)"
+      ],
+      "sensitive": "Do not suggest a medical cause for the slip.",
+      "open_questions": [
+        "No Daily Show/Kimmel/Meyers segment on this line found."
+      ]
+    },
+    {
+      "id": "n7_melania_impossible",
+      "research_id": "melania_impossible",
+      "verdict": "reword",
+      "date": "2026-10-21",
+      "place": "T. Ed Garrison Arena, Clemson University, Pendleton, South Carolina (rally for Darline Graham)",
+      "facts": [
+        {
+          "claim": "The 'impossible to live with' line was said at the Oct 21 South Carolina rally",
+          "status": "confirmed",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina",
+            "https://www.yahoo.com/news/politics/articles/melania-distressed-reaction-trump-rally-185000842.html"
+          ]
+        },
+        {
+          "claim": "It was said at the Oct 19 women's-health executive-order signing",
+          "status": "false",
+          "sources": [
+            "https://www.govinfo.gov/content/pkg/DCPD-202600725/html/DCPD-202600725.htm"
+          ]
+        },
+        {
+          "claim": "Melania was present when the line was said",
+          "status": "not confirmed",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina"
+          ]
+        },
+        {
+          "claim": "Setup: he recounts her worry after his wall-bumping routine and her objections to mimicry and dancing, then says her movie is a hit and she has been impossible since; adds he is kidding",
+          "status": "confirmed",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina"
+          ]
+        },
+        {
+          "claim": "The 'actually' compliment is from the Oct 19 Rose Garden signing, a different event; Melania was there",
+          "status": "confirmed",
+          "sources": [
+            "https://www.govinfo.gov/content/pkg/DCPD-202600725/html/DCPD-202600725.htm",
+            "https://www.yahoo.com/entertainment/tv/articles/seth-meyers-mocks-one-word-063008887.html"
+          ]
+        },
+        {
+          "claim": "Meyers mocked 'actually' in his Oct 19 monologue; that segment does not concern the 'impossible' line (which came two days later)",
+          "status": "confirmed",
+          "sources": [
+            "https://www.yahoo.com/entertainment/tv/articles/seth-meyers-mocks-one-word-063008887.html",
+            "https://www.youtube.com/watch?v=CrbVaUoLhd4"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "text": "She also hates me dancing, you know.",
+          "speaker": "Trump",
+          "status": "verbatim on page https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina"
+          ],
+          "variants": []
+        },
+        {
+          "text": "No, I said, \"Look, Melania\"—you know, she's got this movie and it's become—I think it's like the number one movie of the year or something. \"Melania.\" Right? And—since then—see, this is a bad statement to make because they'll quote me: Since then, she's been impossible to live with.",
+          "speaker": "Trump",
+          "status": "verbatim on page https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina"
+          ],
+          "variants": [
+            "'I think it's the number one movie of the year or something, and since then she's been impossible to live with.' (Yahoo, shortened)"
+          ]
+        },
+        {
+          "text": "No, they're going to quote me now. They're going to—and they get me in trouble. I'm kidding. I'm having fun.",
+          "speaker": "Trump",
+          "status": "verbatim on page https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina"
+          ],
+          "variants": []
+        },
+        {
+          "text": "But since then, she's been absolutely—Bernie, you don't have this problem—she's been absolutely impossible to live with.",
+          "speaker": "Trump",
+          "status": "verbatim on page https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina"
+          ],
+          "variants": [
+            "'Since then ... she's been absolutely impossible to live with.' (IBTimes, The Blast)"
+          ]
+        },
+        {
+          "text": "But she said to me: \"Darling, please don't dance. You're the President of the United States. It's not Presidential.\"",
+          "speaker": "Trump",
+          "status": "verbatim on page https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina"
+          ],
+          "variants": []
+        },
+        {
+          "text": "she's a very skilled person, actually",
+          "speaker": "Trump, Oct 19",
+          "status": "verbatim on page https://www.govinfo.gov/content/pkg/DCPD-202600725/html/DCPD-202600725.htm",
+          "sources": [
+            "https://www.govinfo.gov/content/pkg/DCPD-202600725/html/DCPD-202600725.htm"
+          ],
+          "variants": []
+        },
+        {
+          "text": "Melania works so hard, you wouldn't believe it.",
+          "speaker": "Trump, Oct 19",
+          "status": "verbatim on page https://www.govinfo.gov/content/pkg/DCPD-202600725/html/DCPD-202600725.htm",
+          "sources": [
+            "https://www.govinfo.gov/content/pkg/DCPD-202600725/html/DCPD-202600725.htm"
+          ],
+          "variants": [
+            "'worked so hard' (Meyers write-ups: Yahoo, Reality Tea)"
+          ]
+        },
+        {
+          "text": "Well, you think she's easy? She's not so easy.",
+          "speaker": "Trump, Oct 19",
+          "status": "verbatim on page https://www.govinfo.gov/content/pkg/DCPD-202600725/html/DCPD-202600725.htm",
+          "sources": [
+            "https://www.govinfo.gov/content/pkg/DCPD-202600725/html/DCPD-202600725.htm"
+          ],
+          "variants": [
+            "'Well, you think she's easy. She's not so easy.' (The Blast)"
+          ]
+        },
+        {
+          "text": "Oh, I know my wife loves it when I add 'actually' at the end of a compliment.",
+          "speaker": "Seth Meyers",
+          "status": "verbatim on page https://www.yahoo.com/entertainment/tv/articles/seth-meyers-mocks-one-word-063008887.html",
+          "sources": [
+            "https://www.yahoo.com/entertainment/tv/articles/seth-meyers-mocks-one-word-063008887.html",
+            "https://www.realitytea.com/2026/10/21/seth-meyers-donald-trump-melania-compliment-joke/"
+          ],
+          "variants": []
+        }
+      ],
+      "corrections": [
+        "Move date to Oct 21 South Carolina rally; remove the EO framing of the 'impossible' line.",
+        "Meyers' 'actually' joke belongs to the Oct 19 signing. Do not present it as a reaction to the 'impossible' line.",
+        "He twice says it, and says he is kidding; keep that. The pitch 'since her documentary' is accurate.",
+        "research.json 'excluded' list shows this SC rally was already covered in episode 07 (other bits)."
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=H0_SxH5WT4A",
+          "channel": "Forbes Breaking News",
+          "title": "‘She’s Been Impossible To Live With’: Trump Jokes About Melania After The Release Of Her Documentary",
+          "upload_date": "2026-10-22",
+          "kind": "moment",
+          "what_it_shows": "SC rally remark about Melania (389 s)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=9Zn5ea4QlFw",
+          "channel": "Right Side Broadcasting Network",
+          "title": "FULL SPEECH: President Trump Addresses Massive Crowd at Midterm Rally in Clemson, SC - 10/21/2026",
+          "upload_date": "2026-10-21",
+          "kind": "moment",
+          "what_it_shows": "full rally (5852 s); timestamp not located"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=7JDwcZ9a4RI",
+          "channel": "Associated Press",
+          "title": "LIVE: Trump signs an executive order aimed at boosting women’s health research",
+          "upload_date": "2026-10-19",
+          "kind": "moment",
+          "what_it_shows": "full Oct 19 signing, different event"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xHl5QcjXtoE",
+          "channel": "LiveNOW from FOX",
+          "title": "Trump, First Lady Melania sign executive order",
+          "upload_date": "2026-10-19",
+          "kind": "moment",
+          "what_it_shows": "full Oct 19 signing"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=lU3YSlTE9Dg",
+          "channel": "Times Of India",
+          "title": "‘SHE’S NOT SO EASY’: Trump’s Gets Instant Response For Melania ‘INSULT’; Awkward Kiss On Cam | WATCH",
+          "upload_date": "2026-10-19",
+          "kind": "moment",
+          "what_it_shows": "Oct 19 'not so easy'"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=CrbVaUoLhd4",
+          "channel": "Late Night with Seth Meyers",
+          "title": "Trump Praises First Lady Melania While Addressing Women's Health Care",
+          "upload_date": "2026-10-20",
+          "kind": "reaction",
+          "what_it_shows": "Oct 19 monologue, 'actually' joke"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=fxJpQajxrwM",
+          "channel": "Late Night with Seth Meyers",
+          "title": "Trump's Brain Glitches at SC Rally, Vance & Ramaswamy Spark Fury Over \"Disgusting\" Ad: A Closer Look",
+          "upload_date": "2026-10-22",
+          "kind": "reaction",
+          "what_it_shows": "SC rally segment; whether it includes the Melania line is not confirmed"
+        }
+      ],
+      "sources_opened": [
+        "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina",
+        "https://www.govinfo.gov/content/pkg/DCPD-202600725/html/DCPD-202600725.htm",
+        "https://www.yahoo.com/news/politics/articles/trump-reveals-melania-hates-1-145514172.html",
+        "https://www.yahoo.com/news/politics/articles/6-most-bizarre-moments-gaffes-130728102.html",
+        "https://www.yahoo.com/news/politics/articles/melania-distressed-reaction-trump-rally-185000842.html",
+        "https://www.ibtimes.co.uk/donald-trumps-impossible-live-joke-about-melania-sparks-marriage-speculation-1827229",
+        "https://www.yahoo.com/entertainment/tv/articles/seth-meyers-mocks-one-word-063008887.html",
+        "https://www.realitytea.com/2026/10/21/seth-meyers-donald-trump-melania-compliment-joke/",
+        "https://www.thedailybeast.com/obsessed/trumps-weird-melania-compliment-exposed",
+        "https://theblast.com/875565/trump-jokes-melania-underlying-resentment/",
+        "https://tommyxtopher.substack.com/p/trump-and-melania-photo-op-full-video"
+      ],
+      "sources_failed": [
+        "https://www.mediaite.com/online/6-most-bizarre-moments-and-gaffes-from-trumps-south-carolina-rally/ (403)",
+        "https://stylecaster.com/entertainment/celebrity-news/1234955949/trump-melania-hate-marriage/ (redirect to bot paywall, not followed)",
+        "https://www.youtube.com/watch?v=Ve2S9GNdUos (oEmbed Unauthorized)"
+      ],
+      "sensitive": "Marriage/separation speculation in coverage is unverified; do not repeat it.",
+      "open_questions": [
+        "Exact timestamp in the clip; check audio against the official transcript.",
+        "Any satire clip reacting to the 'impossible' line specifically."
+      ]
+    },
+    {
+      "id": "n6_steel_doze",
+      "research_id": "steel_doze",
+      "verdict": "reword",
+      "date": "2026-09-28 (Monday afternoon)",
+      "place": "Oval Office",
+      "facts": [
+        {
+          "claim": "Announcement of a $15B Mesabi Metallics steel plant in eastern Iowa",
+          "status": "confirmed",
+          "sources": [
+            "https://newrepublic.com/post/215938/donald-trump-80-falls-asleep-announcing-steel-plant",
+            "https://www.thedailybeast.com/trump-80-struggles-to-stay-awake-during-event-he-calls-historic",
+            "https://www.yahoo.com/news/politics/articles/donald-trump-appears-struggle-keep-073121133.html"
+          ]
+        },
+        {
+          "claim": "Eyes closed and head drooping at times while others spoke",
+          "status": "confirmed",
+          "sources": [
+            "https://newrepublic.com/post/215938/donald-trump-80-falls-asleep-announcing-steel-plant",
+            "https://www.thedailybeast.com/trump-80-struggles-to-stay-awake-during-event-he-calls-historic",
+            "https://www.yahoo.com/news/politics/articles/donald-trump-appears-struggle-keep-073121133.html",
+            "https://www.ibtimes.co.uk/trump-eyes-closed-iowa-steel-plant-event-1822645",
+            "https://www.ibtimes.co.uk/trump-mocked-after-iowa-steel-announcement-video-1822968"
+          ]
+        },
+        {
+          "claim": "Who was speaking: Wright and Lutnick (IBTimes), Lutnick (Mandatory), Wright and Mesabi chairman Rewant Ruia (New Republic)",
+          "status": "partly",
+          "sources": [
+            "https://www.ibtimes.co.uk/trump-eyes-closed-iowa-steel-plant-event-1822645",
+            "https://www.yahoo.com/news/politics/articles/donald-trump-appears-struggle-keep-073121133.html",
+            "https://newrepublic.com/post/215938/donald-trump-80-falls-asleep-announcing-steel-plant"
+          ]
+        },
+        {
+          "claim": "He was asleep",
+          "status": "not confirmed",
+          "sources": [
+            "https://www.ibtimes.co.uk/trump-eyes-closed-iowa-steel-plant-event-1822645",
+            "https://www.ibtimes.co.uk/trump-mocked-after-iowa-steel-announcement-video-1822968"
+          ]
+        },
+        {
+          "claim": "Others beyond IBTimes reported it: New Republic, Daily Beast, The Independent, Mandatory",
+          "status": "confirmed",
+          "sources": [
+            "https://newrepublic.com/post/215938/donald-trump-80-falls-asleep-announcing-steel-plant",
+            "https://www.thedailybeast.com/trump-80-struggles-to-stay-awake-during-event-he-calls-historic",
+            "https://www.yahoo.com/news/politics/articles/trump-roasted-calling-sleepy-joe-163731041.html",
+            "https://www.yahoo.com/news/politics/articles/donald-trump-appears-struggle-keep-073121133.html"
+          ]
+        },
+        {
+          "claim": "White House denied it (Davis Ingle, to The Independent, Sept 29)",
+          "status": "confirmed",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/trump-roasted-calling-sleepy-joe-163731041.html"
+          ]
+        },
+        {
+          "claim": "Came minutes after he mocked 'Sleepy Joe' Biden",
+          "status": "confirmed",
+          "sources": [
+            "https://www.ibtimes.co.uk/trump-eyes-closed-iowa-steel-plant-event-1822645",
+            "https://www.aol.com/articles/jimmy-kimmel-calls-donald-trump-175528000.html"
+          ]
+        },
+        {
+          "claim": "Similar case Sept 30 / Oct 1 at Alaska LNG pipeline event",
+          "status": "partly",
+          "sources": [
+            "https://www.huffpost.com/entry/jimmy-kimmel-donald-trump-doze-off_n_6abf2ac0e4b0ecc03a20f328"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Anyone claiming the President was asleep is lying.",
+          "speaker": "Davis Ingle, White House spokesman",
+          "status": "verbatim on page https://www.yahoo.com/news/politics/articles/trump-roasted-calling-sleepy-joe-163731041.html",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/trump-roasted-calling-sleepy-joe-163731041.html"
+          ],
+          "variants": []
+        },
+        {
+          "text": "Then, only minutes after invoking the name 'sleepy Joe Biden,' nappy Don Trump drifted off to dreamland on live TV.",
+          "speaker": "Jimmy Kimmel, Sept 29",
+          "status": "verbatim on page https://www.aol.com/articles/jimmy-kimmel-calls-donald-trump-175528000.html",
+          "sources": [
+            "https://www.aol.com/articles/jimmy-kimmel-calls-donald-trump-175528000.html"
+          ],
+          "variants": []
+        },
+        {
+          "text": "Only Donald Trump would fall asleep during a press conference with the secretary of energy",
+          "speaker": "Jimmy Kimmel, about Oct 1, about the Alaska pipeline event, NOT the steel one",
+          "status": "verbatim on page https://www.huffpost.com/entry/jimmy-kimmel-donald-trump-doze-off_n_6abf2ac0e4b0ecc03a20f328",
+          "sources": [
+            "https://www.huffpost.com/entry/jimmy-kimmel-donald-trump-doze-off_n_6abf2ac0e4b0ecc03a20f328"
+          ],
+          "variants": []
+        }
+      ],
+      "corrections": [
+        "Include the White House denial.",
+        "Both listed pool sources are IBTimes; cite New Republic / Daily Beast / Independent instead.",
+        "Wording 'eyes closed' / 'appeared to'; never 'slept' or a diagnosis.",
+        "aglm2GoTlyc (CNN-News18 'Dozy Don') was uploaded 2025-11-09: it is a different, 2025 event. REMOVE from the pool.",
+        "XQB74uAciwg (NowThis, 'Trump Nods Off in Oval Office') was uploaded 2026-04-24: not this event."
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=tjmwAjX3R-w",
+          "channel": "C-SPAN",
+          "title": "Trump Announces $15 Billion Steel Plant In Iowa",
+          "upload_date": "2026-09-28",
+          "kind": "moment",
+          "what_it_shows": "Full official-feed event; best source"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=uCCU14gzveA",
+          "channel": "LiveNOW from FOX",
+          "title": "Trump announces $15 billion Iowa steel plant project",
+          "upload_date": "2026-09-28",
+          "kind": "moment",
+          "what_it_shows": "Full event"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=0-lIjc6r3WU",
+          "channel": "Oneindia News",
+          "title": "Trump SLEEPS During $15 BILLION Iowa Steel Plant Announcement, Viral Moment Caught On CAM",
+          "upload_date": "2026-09-29",
+          "kind": "moment",
+          "what_it_shows": "Clip of eyes closed; title overclaims"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ss6bLwzpYSY",
+          "channel": "Jimmy Kimmel Live",
+          "title": "Trump Falls Asleep on Live TV, Tells the Truth for First Time & Our Favorite Foxtrotter Guillermo!",
+          "upload_date": "not confirmed",
+          "kind": "reaction",
+          "what_it_shows": "Likely Sept 29 or Oct 1 monologue; which one is not verified"
+        }
+      ],
+      "sources_opened": [
+        "https://newrepublic.com/post/215938/donald-trump-80-falls-asleep-announcing-steel-plant",
+        "https://www.yahoo.com/news/politics/articles/donald-trump-appears-struggle-keep-073121133.html",
+        "https://www.thedailybeast.com/trump-80-struggles-to-stay-awake-during-event-he-calls-historic",
+        "https://www.yahoo.com/news/politics/articles/trump-roasted-calling-sleepy-joe-163731041.html",
+        "https://www.ibtimes.co.uk/trump-eyes-closed-iowa-steel-plant-event-1822645",
+        "https://www.ibtimes.co.uk/trump-mocked-after-iowa-steel-announcement-video-1822968",
+        "https://www.aol.com/articles/jimmy-kimmel-calls-donald-trump-175528000.html",
+        "https://www.huffpost.com/entry/jimmy-kimmel-donald-trump-doze-off_n_6abf2ac0e4b0ecc03a20f328"
+      ],
+      "sources_failed": [
+        "https://www.aol.com/articles/images-trump-appearing-close-eyes-012432620.html (404)",
+        "https://www.tvinsider.com/1294007/kimmel-gives-trump-new-nickname-after-president-falls-asleep-again-in-meeting/ (403)",
+        "https://mediaite.com/media/tv/off-to-dreamland-jimmy-kimmel-mocks-trumps-apparent-doze-during-live-oval-office-presser (403)"
+      ],
+      "sensitive": "Health topic: describe what is visible, include the denial, no diagnosis.",
+      "open_questions": [
+        "Exact timestamp of eyes-closed stretch in the C-SPAN video not located.",
+        "No Daily Show segment dated for this event found."
+      ]
+    },
+    {
+      "id": "n5_xi_jinping_bomber_flinch",
+      "research_id": "xi_jinping_bomber_flinch",
+      "verdict": "holds",
+      "date": "2026-09-23 (Wednesday evening)",
+      "place": "Joint Base Andrews, Maryland (Xi arrival ceremony)",
+      "facts": [
+        {
+          "claim": "Trump visibly flinched/winced as bombers passed; reported by mainstream outlets and on video, not just social chatter",
+          "status": "confirmed",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/trump-flinched-next-china-xi-122644574.html",
+            "https://www.newsweek.com/china-xi-trump-j36-flyover-12482911",
+            "https://www.ibtimes.co.uk/trump-reaction-b1-bomber-flyover-xi-visit-1821791",
+            "https://www.thedailybeast.com/obsessed/daily-show-skewers-trumps-embarrassing-self-own/"
+          ]
+        },
+        {
+          "claim": "Two B-1B Lancers flew over during the US anthem",
+          "status": "confirmed",
+          "sources": [
+            "https://www.newsweek.com/china-xi-trump-j36-flyover-12482911",
+            "https://www.yahoo.com/news/politics/articles/trump-flinched-next-china-xi-122644574.html",
+            "https://migflug.com/afterburner/xi-jinping-state-visit-b-1-b-2-flyover-andrews-white-house-2026/"
+          ]
+        },
+        {
+          "claim": "Six F-16s and six F-22s also flew over",
+          "status": "partly",
+          "sources": [
+            "https://migflug.com/afterburner/xi-jinping-state-visit-b-1-b-2-flyover-andrews-white-house-2026/ (says flew over)",
+            "https://www.newsweek.com/china-xi-trump-j36-flyover-12482911 (says they lined the tarmac)"
+          ]
+        },
+        {
+          "claim": "B-2 with four F-22s was the NEXT day (Sept 24) over the White House, not this moment",
+          "status": "confirmed",
+          "sources": [
+            "https://migflug.com/afterburner/xi-jinping-state-visit-b-1-b-2-flyover-andrews-white-house-2026/",
+            "https://www.newsweek.com/china-xi-trump-j36-flyover-12482911"
+          ]
+        },
+        {
+          "claim": "Xi showed little or no reaction",
+          "status": "confirmed",
+          "sources": [
+            "https://www.newsweek.com/china-xi-trump-j36-flyover-12482911",
+            "https://www.yahoo.com/news/politics/articles/trump-flinched-next-china-xi-122644574.html",
+            "https://www.ibtimes.co.uk/trump-reaction-b1-bomber-flyover-xi-visit-1821791"
+          ]
+        },
+        {
+          "claim": "Trump said something to Xi about the noise",
+          "status": "partly",
+          "sources": [
+            "https://www.newsweek.com/china-xi-trump-j36-flyover-12482911",
+            "https://www.ibtimes.co.uk/trump-reaction-b1-bomber-flyover-xi-visit-1821791"
+          ]
+        },
+        {
+          "claim": "White House questions about the reaction went unanswered (per IBTimes)",
+          "status": "partly",
+          "sources": [
+            "https://www.ibtimes.co.uk/trump-reaction-b1-bomber-flyover-xi-visit-1821791"
+          ]
+        },
+        {
+          "claim": "Flinch indicates dementia or illness",
+          "status": "not confirmed",
+          "sources": [
+            "https://www.ibtimes.co.uk/trump-reaction-b1-bomber-flyover-xi-visit-1821791 (social posts only)"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "text": "That was really loud.",
+          "speaker": "Donald Trump, to Xi",
+          "status": "verbatim on page https://www.newsweek.com/china-xi-trump-j36-flyover-12482911; how the words were picked up is not stated, check audio/video before using",
+          "sources": [
+            "https://www.newsweek.com/china-xi-trump-j36-flyover-12482911",
+            "https://www.ibtimes.co.uk/trump-reaction-b1-bomber-flyover-xi-visit-1821791"
+          ],
+          "variants": []
+        },
+        {
+          "text": "Oh my God, that is so embarrassing! Why did you wince like that? You are the one who ordered the flyover!",
+          "speaker": "Desi Lydic, The Daily Show, Sept 24",
+          "status": "verbatim on page https://www.thewrap.com/creative-content/tv-shows/daily-show-trump-flyover-reaction-xi-visit-video/",
+          "sources": [
+            "https://www.thewrap.com/creative-content/tv-shows/daily-show-trump-flyover-reaction-xi-visit-video/",
+            "https://www.thedailybeast.com/obsessed/daily-show-skewers-trumps-embarrassing-self-own/"
+          ],
+          "variants": []
+        },
+        {
+          "text": "It's like when a baby farts so loud that it scares itself.",
+          "speaker": "Desi Lydic",
+          "status": "verbatim on page https://www.thewrap.com/creative-content/tv-shows/daily-show-trump-flyover-reaction-xi-visit-video/",
+          "sources": [
+            "https://www.thewrap.com/creative-content/tv-shows/daily-show-trump-flyover-reaction-xi-visit-video/"
+          ],
+          "variants": []
+        },
+        {
+          "text": "Now, President Xi knows all he has to do to rattle Trump is drop a book on the floor.",
+          "speaker": "Desi Lydic",
+          "status": "verbatim on page https://www.thewrap.com/creative-content/tv-shows/daily-show-trump-flyover-reaction-xi-visit-video/",
+          "sources": [
+            "https://www.thewrap.com/creative-content/tv-shows/daily-show-trump-flyover-reaction-xi-visit-video/"
+          ],
+          "variants": []
+        },
+        {
+          "text": "Xi was greeted with a flyover and a comb-over",
+          "speaker": "Jimmy Kimmel, Sept 23",
+          "status": "verbatim on page https://www.thedailybeast.com/obsessed/kimmel-catches-the-moment-trumps-big-ceremony-went-wrong/",
+          "sources": [
+            "https://www.thedailybeast.com/obsessed/kimmel-catches-the-moment-trumps-big-ceremony-went-wrong/"
+          ],
+          "variants": []
+        },
+        {
+          "text": "Oh, somebody's in trouble!",
+          "speaker": "Jimmy Kimmel",
+          "status": "verbatim on page https://www.yahoo.com/entertainment/celebrity/articles/kimmel-catches-moment-trump-big-121227142.html",
+          "sources": [
+            "https://www.yahoo.com/entertainment/celebrity/articles/kimmel-catches-moment-trump-big-121227142.html"
+          ],
+          "variants": []
+        },
+        {
+          "text": "It's like he just saw his approval rating!",
+          "speaker": "Jimmy Fallon, Sept 23 monologue",
+          "status": "verbatim on page https://www.aol.com/articles/jimmy-fallon-makes-fun-donald-124400000.html",
+          "sources": [
+            "https://www.aol.com/articles/jimmy-fallon-makes-fun-donald-124400000.html"
+          ],
+          "variants": []
+        }
+      ],
+      "corrections": [
+        "Belongs to September 2026, not the August episode (research.json already notes this).",
+        "'Ducks/winces' is supportable; say 'flinched' or 'winced', no health reading.",
+        "research.json's only source (The Hill) returned 403; cite The Independent and Newsweek instead.",
+        "research.json has no video candidates: real ones listed here."
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=IJLiTEHZphc",
+          "channel": "The Independent",
+          "title": "Moment Trump flinches next to China’s Xi during a military flyover",
+          "upload_date": "2026-09-24",
+          "kind": "moment",
+          "what_it_shows": "The flinch"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=bL030mCoPlk",
+          "channel": "New York Post",
+          "title": "Watch Trump's PRICELESS Reaction During Xi's Welcome Military Jet Flyover",
+          "upload_date": "2026-09-23",
+          "kind": "moment",
+          "what_it_shows": "Flyover and reaction (3:03)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=nR4gk_ivHj0",
+          "channel": "Newsweek",
+          "title": "Watch Trump's Hilarious Reaction to B-1 Bombers Flyover",
+          "upload_date": "2026-09-24",
+          "kind": "moment",
+          "what_it_shows": "Short clip (0:17)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=9B-cduv7XXA",
+          "channel": "The Straits Times",
+          "title": "Trump winces as military jets fly overhead during Xi’s US welcome",
+          "upload_date": "2026-09-23",
+          "kind": "moment",
+          "what_it_shows": "Short"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=DxSKRSDgC9E",
+          "channel": "Reuters",
+          "title": "LIVE: President Trump welcomes Chinese President Xi to US",
+          "upload_date": "2026-09-23",
+          "kind": "moment",
+          "what_it_shows": "Full arrival stream; best clean source (flyover timestamp not located)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=N0b5Ujk5PGY",
+          "channel": "Reuters",
+          "title": "Trump welcomes Chinese President Xi Jinping to the US",
+          "upload_date": "not confirmed",
+          "kind": "moment",
+          "what_it_shows": "0:44 welcome clip; flinch inclusion not checked"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mCeUiPuv5F8",
+          "channel": "The Bulwark",
+          "title": "Trump got scared!",
+          "upload_date": "2026-09-23",
+          "kind": "reaction",
+          "what_it_shows": "Commentary channel on the flinch"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=DhNEcUGaVmI",
+          "channel": "The Daily Show",
+          "title": "Trump Spooked by Plane at Xi Meeting & Sen. Tuberville Rails Against Flying Furries | The Daily Show",
+          "upload_date": "2026-09-24",
+          "kind": "reaction",
+          "what_it_shows": "Lydic on the flinch"
+        }
+      ],
+      "sources_opened": [
+        "https://www.yahoo.com/news/politics/articles/trump-flinched-next-china-xi-122644574.html",
+        "https://www.newsweek.com/china-xi-trump-j36-flyover-12482911",
+        "https://www.ibtimes.co.uk/trump-reaction-b1-bomber-flyover-xi-visit-1821791",
+        "https://migflug.com/afterburner/xi-jinping-state-visit-b-1-b-2-flyover-andrews-white-house-2026/",
+        "https://www.joemygod.com/2026/09/trump-winces-at-loud-flyover-while-welcoming-xi/",
+        "https://www.thedailybeast.com/obsessed/daily-show-skewers-trumps-embarrassing-self-own/",
+        "https://www.thewrap.com/creative-content/tv-shows/daily-show-trump-flyover-reaction-xi-visit-video/",
+        "https://www.thedailybeast.com/obsessed/kimmel-catches-the-moment-trumps-big-ceremony-went-wrong/",
+        "https://www.yahoo.com/entertainment/celebrity/articles/kimmel-catches-moment-trump-big-121227142.html",
+        "https://www.aol.com/articles/jimmy-fallon-makes-fun-donald-124400000.html",
+        "https://ua.news/en/culture/veduchi-nichnikh-shou-pozhartuvali-pro-zustrich-trampa-iz-si-tszinpinom-rolling-stone"
+      ],
+      "sources_failed": [
+        "https://thehill.com/homenews/administration/6107663-trump-xi-state-visit-welcome/ (403)",
+        "https://www.scmp.com/news/china/military/article/3368621/xi-maintains-composure-during-us-military-flyover-historic-tarmac-welcome (403)",
+        "https://www.forbes.com/sites/antoniopequenoiv/2026/09/23/trump-greets-chinese-president-xi-jinping-as-3-day-us-visit-begins-photos/ (403)",
+        "apnews.com (not accessible to search)",
+        "CNN not tried"
+      ],
+      "sensitive": "No diagnosis; a startle reaction to a loud noise is not a symptom.",
+      "open_questions": [
+        "Official Kimmel and Fallon clip URLs for Sept 23 not found.",
+        "No C-SPAN or White House video of the arrival located."
+      ]
+    },
+    {
+      "id": "n4_leakers_shot",
+      "research_id": "leakers_shot",
+      "verdict": "holds",
+      "date": "2026-10-14",
+      "place": "Bullhead City, Arizona",
+      "facts": [
+        {
+          "claim": "Trump said leakers should be shot",
+          "status": "confirmed",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-arizona-republican-candidates-bullhead-city-arizona",
+            "https://www.govinfo.gov/content/pkg/DCPD-202600706/html/DCPD-202600706.htm",
+            "https://www.nbcnews.com/politics/donald-trump/president-says-government-officials-who-leak-to-media-should-be-shot-rcna603613",
+            "https://www.aljazeera.com/news/2026/10/15/trump-suggests-those-who-leak-government-information-should-be-shot"
+          ]
+        },
+        {
+          "claim": "Subject: a B-2 raid on Iran's nuclear sites whose departure time he says leaked to the NYT and CNN; he says he postponed it 2 days and then flew at the same time",
+          "status": "confirmed",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-arizona-republican-candidates-bullhead-city-arizona",
+            "https://www.govinfo.gov/content/pkg/DCPD-202600706/html/DCPD-202600706.htm"
+          ]
+        },
+        {
+          "claim": "It is Operation Midnight Hammer (June 2025); he did not name it, outlets infer it",
+          "status": "partly",
+          "sources": [
+            "https://time.com/article/2026/10/15/trump-leakers-shot-journalists-arizona-rally/",
+            "https://idahopublicpress.com/trump-links-shooting-remark-about-leakers-to-iran-raid-claim/",
+            "https://www.nbcnews.com/politics/donald-trump/president-says-government-officials-who-leak-to-media-should-be-shot-rcna603613"
+          ]
+        },
+        {
+          "claim": "The leak and the delay actually happened as he describes",
+          "status": "not confirmed",
+          "sources": [
+            "https://idahopublicpress.com/trump-links-shooting-remark-about-leakers-to-iran-raid-claim/"
+          ]
+        },
+        {
+          "claim": "He used the words 'death penalty' or 'without trial'",
+          "status": "false",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-arizona-republican-candidates-bullhead-city-arizona"
+          ]
+        },
+        {
+          "claim": "He called journalists almost as bad as leakers; he did not say journalists should be shot",
+          "status": "confirmed",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-arizona-republican-candidates-bullhead-city-arizona",
+            "https://www.nbcnews.com/politics/donald-trump/president-says-government-officials-who-leak-to-media-should-be-shot-rcna603613"
+          ]
+        },
+        {
+          "claim": "Crowd cheered the 'shot' line",
+          "status": "not confirmed",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-arizona-republican-candidates-bullhead-city-arizona"
+          ]
+        },
+        {
+          "claim": "White House deputy press secretary Anna Kelly defended accountability for leakers",
+          "status": "confirmed",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/trump-says-government-employees-leak-221421730.html"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "text": "And you know, somebody leaked, some sleazebag. They ought to go to jail or be shot. For the rest of their life, they should be in jail. But they leaked that we were leaving at 12:07 from Missouri, and it was in the New York Times, CNN.",
+          "speaker": "Trump",
+          "status": "verbatim on page https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-arizona-republican-candidates-bullhead-city-arizona",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-arizona-republican-candidates-bullhead-city-arizona"
+          ],
+          "variants": [
+            "'jail and be shot' (Time, Idaho Public Press)"
+          ]
+        },
+        {
+          "text": "But they leaked. Leakers should be—in my opinion, leakers should be shot. They should be shot. In the old days, we used to shoot leakers, you know.",
+          "speaker": "Trump",
+          "status": "verbatim on page https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-arizona-republican-candidates-bullhead-city-arizona",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-arizona-republican-candidates-bullhead-city-arizona"
+          ],
+          "variants": [
+            "'Leakers should be, in my opinion, leakers should be shot' (NBC)"
+          ]
+        },
+        {
+          "text": "No, leakers should be dealt with very, very strongly. They're real—to me, they're the scum of the Earth. The leakers are the scum of the Earth.",
+          "speaker": "Trump",
+          "status": "verbatim on page https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-arizona-republican-candidates-bullhead-city-arizona",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-arizona-republican-candidates-bullhead-city-arizona"
+          ],
+          "variants": []
+        },
+        {
+          "text": "those same people up there. They're very—they're almost as bad as a leaker, because they leak. [Laughter] No, they leak false information. That makes them a leaker, right?",
+          "speaker": "Trump",
+          "status": "verbatim on page https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-arizona-republican-candidates-bullhead-city-arizona",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-arizona-republican-candidates-bullhead-city-arizona"
+          ],
+          "variants": []
+        },
+        {
+          "text": "Leaking classified information has been a felony offense for over 100 years.",
+          "speaker": "Anna Kelly, White House",
+          "status": "verbatim on page https://www.yahoo.com/news/politics/articles/trump-says-government-employees-leak-221421730.html",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/trump-says-government-employees-leak-221421730.html"
+          ],
+          "variants": []
+        }
+      ],
+      "corrections": [
+        "Remove 'crowd cheers': the official transcript marks only laughter at the reporters line. Check the video.",
+        "He says 'jail or be shot' and 'for the rest of their life ... in jail' too; quote 'in my opinion' with the line.",
+        "Call the mission 'the Iran B-2 raid, apparently June 2025'.",
+        "Daily Signal/NY Post framing 'death penalty/execution' is an interpretation, not his words."
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=I4FXJ4vtiuQ",
+          "channel": "C-SPAN",
+          "title": "Trump: \"Leakers should be shot\"",
+          "upload_date": "2026-10-14",
+          "kind": "moment",
+          "what_it_shows": "the clip (82 s); best source"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1hXxT-Q4Wik",
+          "channel": "New York Post",
+          "title": "Trump Says ‘Leakers Should Be Shot’ For Exposing Military Secrets",
+          "upload_date": "2026-10-14",
+          "kind": "moment",
+          "what_it_shows": "longer clip (300 s)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=0DLCBhh1AR0",
+          "channel": "Face the Nation",
+          "title": "Trump says \"leakers should be shot\" during Arizona rally",
+          "upload_date": "2026-10-14",
+          "kind": "moment",
+          "what_it_shows": "CBS report"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=c1tNyJtpJl4",
+          "channel": "NBC News",
+          "title": "Trump says leakers 'should be shot'",
+          "upload_date": "2026-10-14",
+          "kind": "moment",
+          "what_it_shows": "30 s clip"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ElmF-OdbyTg",
+          "channel": "NBC4 Washington",
+          "title": "Watch President Trump say he thinks leakers should be shot | NBC4 Washington",
+          "upload_date": "2026-10-15",
+          "kind": "moment",
+          "what_it_shows": "34 s clip"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=8lINDz_hl6M",
+          "channel": "Washington Post",
+          "title": "President Trump says people who leak military plans ‘should be shot’",
+          "upload_date": "2026-10-15",
+          "kind": "moment",
+          "what_it_shows": "46 s short"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=IgUA2TccfhM",
+          "channel": "KTNV Channel 13 Las Vegas",
+          "title": "[FULL SPEECH] President Trump Rallies Voters in Bullhead City Ahead of 2026 Midterms",
+          "upload_date": "2026-10-14",
+          "kind": "moment",
+          "what_it_shows": "full rally"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=RQhcDswAdBk",
+          "channel": "Forbes Breaking News",
+          "title": "LIVE: President Trump Delivers Remarks At Campaign Rally In Arizona Ahead Of Midterms",
+          "upload_date": "2026-10-14",
+          "kind": "moment",
+          "what_it_shows": "full rally"
+        }
+      ],
+      "sources_opened": [
+        "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-arizona-republican-candidates-bullhead-city-arizona",
+        "https://www.govinfo.gov/content/pkg/DCPD-202600706/html/DCPD-202600706.htm",
+        "https://time.com/article/2026/10/15/trump-leakers-shot-journalists-arizona-rally/",
+        "https://www.aljazeera.com/news/2026/10/15/trump-suggests-those-who-leak-government-information-should-be-shot",
+        "https://www.nbcnews.com/politics/donald-trump/president-says-government-officials-who-leak-to-media-should-be-shot-rcna603613",
+        "https://www.yahoo.com/news/politics/articles/trump-says-government-employees-leak-221421730.html",
+        "https://www.yahoo.com/news/politics/articles/trump-says-leakers-shot-rails-084004539.html",
+        "https://idahopublicpress.com/trump-links-shooting-remark-about-leakers-to-iran-raid-claim/",
+        "https://kmph.com/news/nation-world/trump-says-military-leakers-should-be-shot-amid-iran-bomber-mission-being-compromised-arizona-rally-montana-air-force"
+      ],
+      "sources_failed": [
+        "dailysignal.com (403)",
+        "easternherald.com (403)",
+        "rollcall factbase (opened, no transcript text)"
+      ],
+      "sensitive": "Violent rhetoric; grim rather than funny. Do not claim he called for shooting journalists.",
+      "open_questions": [
+        "Audible crowd reaction in the video.",
+        "No satire segment found."
+      ]
+    },
+    {
+      "id": "n3_autopen_for_xi",
+      "research_id": "autopen_for_xi",
+      "verdict": "reword",
+      "date": "Thu 2026-09-24",
+      "place": "White House colonnade, Presidential Walk of Fame, during Xi Jinping's state visit",
+      "facts": [
+        {
+          "claim": "Trump showed Xi the autopen picture hung in place of Biden's portrait and tapped Xi on the arm",
+          "status": "confirmed",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-mocks-biden-103746230.html",
+            "https://www.huffpost.com/entry/donald-trump-joe-biden-autopen-portrait-xi-jinping_n_6ab68a32e4b075a3d285ab8d"
+          ]
+        },
+        {
+          "claim": "Xi laughed",
+          "status": "confirmed",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-mocks-biden-103746230.html",
+            "https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-savaged-un-154031566.html"
+          ]
+        },
+        {
+          "claim": "Strength of the laugh: 'burst out laughing' (Yahoo/Mediaite copy) vs 'polite laughter' while others laughed more heartily (HuffPost); SCMP headline calls it rare (search result only)",
+          "status": "partly",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-savaged-un-154031566.html",
+            "https://www.huffpost.com/entry/donald-trump-joe-biden-autopen-portrait-xi-jinping_n_6ab68a32e4b075a3d285ab8d"
+          ]
+        },
+        {
+          "claim": "Trump himself laughs hard ('регоче')",
+          "status": "not confirmed",
+          "sources": []
+        },
+        {
+          "claim": "Present: Xi's entourage",
+          "status": "confirmed",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-mocks-biden-103746230.html"
+          ]
+        },
+        {
+          "claim": "Interpreter, Melania Trump or Peng Liyuan were there",
+          "status": "not confirmed",
+          "sources": []
+        },
+        {
+          "claim": "White House posted the clip on X on 24 Sept with a laughing emoji",
+          "status": "confirmed",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-mocks-biden-103746230.html",
+            "https://www.huffpost.com/entry/donald-trump-joe-biden-autopen-portrait-xi-jinping_n_6ab68a32e4b075a3d285ab8d",
+            "https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-savaged-un-154031566.html"
+          ]
+        },
+        {
+          "claim": "White House spokesperson statement or Biden response to the 2026 moment",
+          "status": "not confirmed",
+          "sources": []
+        },
+        {
+          "claim": "The autopen picture dates from September 2025; it is not new",
+          "status": "confirmed",
+          "sources": [
+            "https://www.huffpost.com/entry/donald-trump-joe-biden-autopen-portrait-xi-jinping_n_6ab68a32e4b075a3d285ab8d",
+            "https://www.thewrap.com/trump-white-house-walk-of-fame-autopen-photo-biden-response-stephen-colbert/"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Trump, and then Trump, and this is the autopen",
+          "speaker": "Donald Trump",
+          "status": "verbatim on page https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-mocks-biden-103746230.html",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-mocks-biden-103746230.html",
+            "https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-savaged-un-154031566.html"
+          ],
+          "variants": [
+            "'And this is the autopen' (HuffPost)"
+          ]
+        },
+        {
+          "text": "It's Biden.",
+          "speaker": "Donald Trump",
+          "status": "verbatim on page https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-mocks-biden-103746230.html",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-mocks-biden-103746230.html",
+            "https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-savaged-un-154031566.html",
+            "https://www.huffpost.com/entry/donald-trump-joe-biden-autopen-portrait-xi-jinping_n_6ab68a32e4b075a3d285ab8d"
+          ],
+          "variants": []
+        },
+        {
+          "text": "This is the autopen… it's Biden",
+          "speaker": "White House X caption",
+          "status": "verbatim on page https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-mocks-biden-103746230.html",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-mocks-biden-103746230.html",
+            "https://www.huffpost.com/entry/donald-trump-joe-biden-autopen-portrait-xi-jinping_n_6ab68a32e4b075a3d285ab8d"
+          ],
+          "variants": []
+        },
+        {
+          "text": "the most un-American thing an American president has ever done",
+          "speaker": "John Delaney",
+          "status": "verbatim on page https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-mocks-biden-103746230.html",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-mocks-biden-103746230.html",
+            "https://www.huffpost.com/entry/donald-trump-joe-biden-autopen-portrait-xi-jinping_n_6ab68a32e4b075a3d285ab8d"
+          ],
+          "variants": [
+            "'The most un-American thing...' capitalised / fuller lead-in (Yahoo copy)"
+          ]
+        },
+        {
+          "text": "Just utterly disgusting.",
+          "speaker": "Gerard Baker (WSJ)",
+          "status": "verbatim on page https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-savaged-un-154031566.html",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-savaged-un-154031566.html",
+            "https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-mocks-biden-103746230.html"
+          ],
+          "variants": []
+        }
+      ],
+      "corrections": [
+        "Headline: say Xi laughs; no opened source says Trump laughed out loud.",
+        "The WSJ critic is Gerard Baker (one summary rendered it 'Butler').",
+        "Do not use Colbert's 'Biden responds' autopen segment or Firstpost mNZqVnZUg_E: both are from September 2025."
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=g2dYbq3MBDg",
+          "channel": "Forbes Breaking News",
+          "title": "BREAKING NEWS: Trump Makes Xi Laugh With 'Autopen' Portrait Of Biden",
+          "upload_date": "2026-09-24",
+          "kind": "moment",
+          "what_it_shows": "9 s (title/channel confirmed by oEmbed; footage not watched)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=CQwT7Egax6o",
+          "channel": "Al Arabiya English",
+          "title": "Trump Shows Xi Biden’s Autopen Portrait",
+          "upload_date": "2026-09-24",
+          "kind": "moment",
+          "what_it_shows": "22 s (title/channel confirmed by oEmbed; footage not watched)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mw3fIchhtOQ",
+          "channel": "Newsweek",
+          "title": "Trump Shows Xi Biden Autopen Portrait During White House Tour",
+          "upload_date": "2026-09-25",
+          "kind": "moment",
+          "what_it_shows": "18 s (title/channel confirmed by oEmbed; footage not watched)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Jd8Vdm3-awk",
+          "channel": "Newsmax",
+          "title": "President Trump shows President Xi Joe Biden's autopen",
+          "upload_date": "2026-09-25",
+          "kind": "moment",
+          "what_it_shows": "9 s (title/channel confirmed by oEmbed; footage not watched)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=vsp_0671Om0",
+          "channel": "NewsX Live",
+          "title": "TRUMP'S VIRAL JOKE: Trump Makes Xi Jinping Laugh At White House With Biden Autopen Display Joke",
+          "upload_date": "2026-09-25",
+          "kind": "moment",
+          "what_it_shows": "100 s (title/channel confirmed by oEmbed; footage not watched)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=9Y9HTUnrQ00",
+          "channel": "The Straits Times",
+          "title": "Trump shows Xi photo of Biden's autopen ‘portrait’",
+          "upload_date": "not confirmed",
+          "kind": "moment",
+          "what_it_shows": "short (title/channel confirmed by oEmbed; footage not watched)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1UOPMFewz58",
+          "channel": "Diario AS",
+          "title": "Xi Jinping CRACKS UP as Trump POINTS OUT Biden's AUTOPEN PORTRAIT",
+          "upload_date": "not confirmed",
+          "kind": "moment",
+          "what_it_shows": "clip (title/channel confirmed by oEmbed; footage not watched)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=43bjHB0DW9I",
+          "channel": "Mark Kaye",
+          "title": "Trump Shows Xi Biden's AUTOPEN Portrait…He LAUGHS OUT LOUD! 😂",
+          "upload_date": "2026-09-25",
+          "kind": "moment",
+          "what_it_shows": "commentator segment, not a news outlet (title/channel confirmed by oEmbed; footage not watched)"
+        }
+      ],
+      "sources_opened": [
+        "https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-mocks-biden-103746230.html",
+        "https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-savaged-un-154031566.html",
+        "https://www.huffpost.com/entry/donald-trump-joe-biden-autopen-portrait-xi-jinping_n_6ab68a32e4b075a3d285ab8d",
+        "https://www.yahoo.com/entertainment/tv/articles/night-hosts-aim-trump-meeting-071349782.html",
+        "https://www.thewrap.com/trump-white-house-walk-of-fame-autopen-photo-biden-response-stephen-colbert/"
+      ],
+      "sources_failed": [
+        "scmp.com (403)",
+        "westernjournal.com (403)",
+        "indiatvnews.com (403)"
+      ],
+      "sensitive": "Critics' comments include profanity; do not reproduce.",
+      "open_questions": [
+        "No late-night reaction to the autopen moment found; the 25 Sept late-night roundup on the Xi visit does not mention it (https://www.yahoo.com/entertainment/tv/articles/night-hosts-aim-trump-meeting-071349782.html).",
+        "No C-SPAN, AP or White House YouTube upload found."
+      ]
+    },
+    {
+      "id": "n2_tiger_ai",
+      "research_id": "tiger_ai",
+      "verdict": "holds",
+      "date": "Posts: Tue 2026-10-13 (US); attack: Sat 2026-10-10",
+      "place": "Truth Social posts; attack at Yorkshire Wildlife Park, Doncaster, England",
+      "facts": [
+        {
+          "claim": "Victim: William Chapman, 23, a member of the public visiting alone; entered the enclosure shortly after 1.30pm on 10 Oct; pronounced dead at the scene. Tiger: Altai, male Amur tiger. Name widely reported",
+          "status": "confirmed",
+          "sources": [
+            "https://www.thejournal.ie/trump-ai-tiger-video-yorkshire-wildlife-park-7193464-Oct2026/",
+            "https://en.wikipedia.org/wiki/Yorkshire_Wildlife_Park",
+            "https://euronews.com/2026/10/14/trump-faces-backlash-after-posting-sick-video-of-uk-man-killed-by-tiger"
+          ]
+        },
+        {
+          "claim": "First post: real attack footage (about 41 s; shows biting and clawing, not the death) with caption 'Don't ever mess with nature! President DJT.'",
+          "status": "confirmed",
+          "sources": [
+            "https://newsweek.com/donald-trump-big-cats-mauling-videos-truth-social-12564169",
+            "https://www.thejournal.ie/trump-ai-tiger-video-yorkshire-wildlife-park-7193464-Oct2026/",
+            "https://www.1news.co.nz/2026/10/15/tasteless-trump-shares-video-of-tiger-mauling-creates-ai-version/",
+            "https://www.yahoo.com/news/us/articles/fact-check-trump-posted-ai-220500259.html"
+          ]
+        },
+        {
+          "claim": "Second: a 24 s big-cat attack compilation with music, no caption, minutes later",
+          "status": "partly",
+          "sources": [
+            "https://newsweek.com/donald-trump-big-cats-mauling-videos-truth-social-12564169",
+            "https://euronews.com/2026/10/14/trump-faces-backlash-after-posting-sick-video-of-uk-man-killed-by-tiger"
+          ]
+        },
+        {
+          "claim": "Third: AI video late that night (Wednesday morning UK/Irish time): Trump points at a tiger (copying the victim's gesture), chases/wrestles it, ends hugging it; set to 'The Lion Sleeps Tonight'. No caption reported",
+          "status": "confirmed",
+          "sources": [
+            "https://www.thejournal.ie/trump-ai-tiger-video-yorkshire-wildlife-park-7193464-Oct2026/",
+            "https://www.yahoo.com/news/us/articles/fact-check-trump-posted-ai-220500259.html",
+            "https://www.1news.co.nz/2026/10/15/tasteless-trump-shares-video-of-tiger-mauling-creates-ai-version/",
+            "https://euronews.com/2026/10/14/trump-faces-backlash-after-posting-sick-video-of-uk-man-killed-by-tiger"
+          ]
+        },
+        {
+          "claim": "Caption 'Don't ever mess with nature!' belongs to the REAL-footage post, not the AI one",
+          "status": "confirmed",
+          "sources": [
+            "https://newsweek.com/donald-trump-big-cats-mauling-videos-truth-social-12564169",
+            "https://www.thejournal.ie/trump-ai-tiger-video-yorkshire-wildlife-park-7193464-Oct2026/",
+            "https://www.1news.co.nz/2026/10/15/tasteless-trump-shares-video-of-tiger-mauling-creates-ai-version/",
+            "https://www.yahoo.com/news/us/articles/fact-check-trump-posted-ai-220500259.html"
+          ]
+        },
+        {
+          "claim": "White House gave no statement; asked by Newsweek it referred to the Truth Social posts. Its Rapid Response 47 X account also shared the real clip",
+          "status": "confirmed",
+          "sources": [
+            "https://newsweek.com/donald-trump-big-cats-mauling-videos-truth-social-12564169",
+            "https://euronews.com/2026/10/14/trump-faces-backlash-after-posting-sick-video-of-uk-man-killed-by-tiger"
+          ]
+        },
+        {
+          "claim": "Trump deleted the posts",
+          "status": "not confirmed",
+          "sources": []
+        },
+        {
+          "claim": "Trump spoke about the tiger or the posts on camera or in any remarks",
+          "status": "not confirmed",
+          "sources": []
+        },
+        {
+          "claim": "Yorkshire Wildlife Park objected to Trump's posts (only its earlier statement that Altai is safe and well / will not be put down was found)",
+          "status": "not confirmed",
+          "sources": [
+            "https://www.thejournal.ie/trump-ai-tiger-video-yorkshire-wildlife-park-7193464-Oct2026/",
+            "https://newsweek.com/donald-trump-big-cats-mauling-videos-truth-social-12564169"
+          ]
+        },
+        {
+          "claim": "Objectors: the Chapman family, South Yorkshire Mayor Oliver Coppard, Piers Morgan. No MP statement found; Downing Street declined to comment on Trump's social media",
+          "status": "confirmed",
+          "sources": [
+            "https://www.thejournal.ie/trump-ai-tiger-video-yorkshire-wildlife-park-7193464-Oct2026/",
+            "https://www.1news.co.nz/2026/10/15/tasteless-trump-shares-video-of-tiger-mauling-creates-ai-version/"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Don't ever mess with nature! President DJT.",
+          "speaker": "Donald Trump (written caption, not spoken)",
+          "status": "verbatim on page https://newsweek.com/donald-trump-big-cats-mauling-videos-truth-social-12564169",
+          "sources": [
+            "https://newsweek.com/donald-trump-big-cats-mauling-videos-truth-social-12564169",
+            "https://www.1news.co.nz/2026/10/15/tasteless-trump-shares-video-of-tiger-mauling-creates-ai-version/",
+            "https://www.yahoo.com/news/us/articles/fact-check-trump-posted-ai-220500259.html",
+            "https://www.lbc.co.uk/article/trump-embroiled-row-sharing-video-british-man-tiger-enclosure-5Hjdjrp_2/"
+          ],
+          "variants": [
+            "Don't ever mess with nature! (without signature: Euronews, The Journal)"
+          ]
+        },
+        {
+          "text": "causing them severe distress at an exceptionally vulnerable time",
+          "speaker": "Chapman family statement",
+          "status": "verbatim on page https://www.thejournal.ie/trump-ai-tiger-video-yorkshire-wildlife-park-7193464-Oct2026/",
+          "sources": [
+            "https://www.thejournal.ie/trump-ai-tiger-video-yorkshire-wildlife-park-7193464-Oct2026/",
+            "https://www.1news.co.nz/2026/10/15/tasteless-trump-shares-video-of-tiger-mauling-creates-ai-version/",
+            "https://www.yahoo.com/news/us/articles/fact-check-trump-posted-ai-220500259.html"
+          ],
+          "variants": [
+            "'deeply offensive media content is causing them severe distress' (The Journal)"
+          ]
+        },
+        {
+          "text": "We ask people to stop doing this.",
+          "speaker": "Chapman family",
+          "status": "verbatim on page https://www.1news.co.nz/2026/10/15/tasteless-trump-shares-video-of-tiger-mauling-creates-ai-version/",
+          "sources": [
+            "https://www.1news.co.nz/2026/10/15/tasteless-trump-shares-video-of-tiger-mauling-creates-ai-version/",
+            "https://www.yahoo.com/news/us/articles/fact-check-trump-posted-ai-220500259.html"
+          ],
+          "variants": []
+        },
+        {
+          "text": "little more than a cheap laugh on social media",
+          "speaker": "Mayor Oliver Coppard",
+          "status": "verbatim on page https://www.thejournal.ie/trump-ai-tiger-video-yorkshire-wildlife-park-7193464-Oct2026/",
+          "sources": [
+            "https://www.thejournal.ie/trump-ai-tiger-video-yorkshire-wildlife-park-7193464-Oct2026/",
+            "https://www.1news.co.nz/2026/10/15/tasteless-trump-shares-video-of-tiger-mauling-creates-ai-version/"
+          ],
+          "variants": [
+            "'cheap laugh track on social media' (1news) - outlets differ; check before quoting"
+          ]
+        },
+        {
+          "text": "This is appallingly tasteless. Delete it.",
+          "speaker": "Piers Morgan on X",
+          "status": "verbatim on page https://www.1news.co.nz/2026/10/15/tasteless-trump-shares-video-of-tiger-mauling-creates-ai-version/",
+          "sources": [
+            "https://www.1news.co.nz/2026/10/15/tasteless-trump-shares-video-of-tiger-mauling-creates-ai-version/"
+          ],
+          "variants": []
+        },
+        {
+          "text": "he's got a press secretary who can speak to that",
+          "speaker": "UK PM's spokesman",
+          "status": "verbatim on page https://www.thejournal.ie/trump-ai-tiger-video-yorkshire-wildlife-park-7193464-Oct2026/",
+          "sources": [
+            "https://www.thejournal.ie/trump-ai-tiger-video-yorkshire-wildlife-park-7193464-Oct2026/"
+          ],
+          "variants": []
+        }
+      ],
+      "corrections": [
+        "'Days after' = three days (10 Oct attack, 13 Oct posts).",
+        "Three posts, not two: real footage, big-cat compilation, AI clip.",
+        "Music version differs: Tight Fit (The Journal) vs The Tokens (1news). Name only the song.",
+        "The caption is written text signed 'President DJT'; it is not Trump's voice.",
+        "Family said Chapman had significant mental illness; keep him out of any joke."
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=JKy25NqYhEI",
+          "channel": "Forbes Breaking News",
+          "title": "Trump Shares Bizarre AI Tiger Video In Late-Night Spree After Posting Fatal Attack Footage",
+          "upload_date": "2026-10-14",
+          "kind": "moment",
+          "what_it_shows": "News segment on the posts; may include real attack frames, screen before use (title/channel confirmed by oEmbed; footage not watched)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=PBWH2x76dto",
+          "channel": "The Independent",
+          "title": "Trump posts AI video of himself wrestling Yorkshire tiger that killed a man",
+          "upload_date": "2026-10-14",
+          "kind": "moment",
+          "what_it_shows": "67 s, AI clip (title/channel confirmed by oEmbed; footage not watched)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=x4lmjvxkkAc",
+          "channel": "FRANCE 24 English",
+          "title": "Trump sparks outrage over AI tiger video after sharing footage of fatal UK attack • FRANCE 24",
+          "upload_date": "2026-10-14",
+          "kind": "moment",
+          "what_it_shows": "Report on backlash (title/channel confirmed by oEmbed; footage not watched)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1VdDuI1D2ZI",
+          "channel": "Newsweek",
+          "title": "Donald Trump Posts AI Video of Himself Tackling Killer Zoo Tiger",
+          "upload_date": "2026-10-14",
+          "kind": "moment",
+          "what_it_shows": "27 s short of AI clip (title/channel confirmed by oEmbed; footage not watched)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=T9LxVza5Xxw",
+          "channel": "New York Post",
+          "title": "Trump Posts Bizarre AI Video of Himself as Man Mauled to Death by Tiger at UK Zoo",
+          "upload_date": "2026-10-14",
+          "kind": "moment",
+          "what_it_shows": "News segment (title/channel confirmed by oEmbed; footage not watched)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=VpJgmIltTqw",
+          "channel": "LBC",
+          "title": "Trump shares AI video of himself wrestling tiger that killed British man",
+          "upload_date": "2026-10-14",
+          "kind": "moment",
+          "what_it_shows": "Long talk-radio segment (title/channel confirmed by oEmbed; footage not watched)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=tKS44e4pnRw",
+          "channel": "Saturday Night Live UK",
+          "title": "President Trump and Andy Burnham’s Job Swap | SNL UK",
+          "upload_date": "2026-10-17",
+          "kind": "reaction",
+          "what_it_shows": "Cold open, James Austin Johnson as Trump; NBC page reports a tiger joke in this sketch (title/channel confirmed by oEmbed; footage not watched)"
+        }
+      ],
+      "sources_opened": [
+        "https://www.yahoo.com/news/us/articles/fact-check-trump-posted-ai-220500259.html",
+        "https://euronews.com/2026/10/14/trump-faces-backlash-after-posting-sick-video-of-uk-man-killed-by-tiger",
+        "https://www.1news.co.nz/2026/10/15/tasteless-trump-shares-video-of-tiger-mauling-creates-ai-version/",
+        "https://www.thejournal.ie/trump-ai-tiger-video-yorkshire-wildlife-park-7193464-Oct2026/",
+        "https://newsweek.com/donald-trump-big-cats-mauling-videos-truth-social-12564169",
+        "https://en.wikipedia.org/wiki/Yorkshire_Wildlife_Park",
+        "https://www.yahoo.com/entertainment/celebrity/articles/kimmel-torches-trump-tiger-fantasy-122916799.html",
+        "https://www.thedailybeast.com/obsessed/kimmel-torches-trumps-tiger-fantasy-with-brutal-flashback",
+        "https://www.nbc.com/nbc-insider/james-austin-johnson-snl-uk-donald-trump-swap-cold-open",
+        "https://www.lbc.co.uk/article/trump-embroiled-row-sharing-video-british-man-tiger-enclosure-5Hjdjrp_2/"
+      ],
+      "sources_failed": [
+        "itv.com (both articles, timeout)",
+        "forbes.com (403)",
+        "ms.now (region block)",
+        "snopes.com (402; Yahoo copy used)",
+        "mediaite.com tiger (403)",
+        "examinerlive.co.uk and rollingstone.com (bot paywall redirect, not followed)"
+      ],
+      "sensitive": "Real death of a named 23-year-old with mental illness; family asked people to stop sharing footage. Never show the real attack clip (news segments may contain it). Do not joke about the victim.",
+      "open_questions": [
+        "No on-camera Trump remark found: this story has no Trump SOT.",
+        "Kimmel joked about it (bald eagle flinch, ballroom as memory care; article dated 15 Oct, https://www.yahoo.com/entertainment/celebrity/articles/kimmel-torches-trump-tiger-fantasy-122916799.html), but no official YouTube URL found.",
+        "No Daily Show, Meyers, SNL US or HIGNFY segment found."
+      ]
+    },
+    {
+      "id": "n1_sick_person",
+      "research_id": "sick_person",
+      "verdict": "holds",
+      "date": "Tue 2026-10-20",
+      "place": "Oval Office; announcement of the Fraud Whistleblower Incentive Program with JD Vance",
+      "facts": [
+        {
+          "claim": "Sequence: Feinberg asks why tipsters would take a 1% reward vs the False Claims Act share; Vance calls the question fundamentally dishonest; Russia/Ukraine questions; Trump warns Feinberg and calls on someone else; 10+ minutes later Feinberg raises golf courses and gets the 'sick person' outburst",
+          "status": "partly",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/trump-warns-reporter-better-careful-151104633.html",
+            "https://ktul.com/news/nation-world/you-better-be-careful-trump-clashes-with-reporters-during-heated-white-house-exchange-news-media-press-conference-journalists-fake-news-oval-office-politics-president-donald-trump",
+            "https://www.newser.com/story/398531/trump-clashes-with-reporter-in-heated-oval-office-exchange.html"
+          ]
+        },
+        {
+          "claim": "'You better be careful' was said to Andrew Feinberg (The Independent). Feinberg first thought Trump was calling on him; Trump apparently meant to call an AFP journalist behind him, and interrupted Feinberg with the warning",
+          "status": "confirmed",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/trump-warns-reporter-better-careful-151104633.html",
+            "https://www.thewrap.com/media-platforms/politics/donald-trump-snaps-white-house-reporter-andrew-feinberg-responds/",
+            "https://www.newser.com/story/398531/trump-clashes-with-reporter-in-heated-oval-office-exchange.html"
+          ]
+        },
+        {
+          "claim": "'Are you a sick person?' asked once; no outlet reports repetition",
+          "status": "partly",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/trump-warns-reporter-better-careful-151104633.html",
+            "https://www.yahoo.com/news/politics/articles/reporter-chewed-trump-oval-office-214948860.html",
+            "https://www.newsweek.com/white-house-correspondent-hits-back-after-trump-brands-him-a-sick-person-12596353"
+          ]
+        },
+        {
+          "claim": "Only profanity: 'the hell'",
+          "status": "confirmed",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/trump-warns-reporter-better-careful-151104633.html",
+            "https://www.thewrap.com/media-platforms/politics/donald-trump-snaps-white-house-reporter-andrew-feinberg-responds/"
+          ]
+        },
+        {
+          "claim": "White House Rapid Response attacked Feinberg with a disability slur; Vance called him 'imbecile'",
+          "status": "confirmed",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/trump-warns-reporter-better-careful-151104633.html",
+            "https://www.ibtimes.co.uk/trump-calls-reporter-sick-person-oval-office-clash-white-house-faces-press-freedom-backlash-1827641",
+            "https://www.newser.com/story/398531/trump-clashes-with-reporter-in-heated-oval-office-exchange.html"
+          ]
+        },
+        {
+          "claim": "21 Oct: Feinberg removed from print pool for the Iowa trip; WHCA president called it retaliation; a White House official said journalists have no constitutional right to the Oval Office or Air Force One",
+          "status": "confirmed",
+          "sources": [
+            "https://www.ibtimes.co.uk/trump-calls-reporter-sick-person-oval-office-clash-white-house-faces-press-freedom-backlash-1827641"
+          ]
+        },
+        {
+          "claim": "Trump explained what he meant by 'be careful'",
+          "status": "not confirmed",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/trump-warns-reporter-better-careful-151104633.html"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Hey! I don't know who the hell you are but you better be careful",
+          "speaker": "Donald Trump to Feinberg",
+          "status": "verbatim on page https://www.yahoo.com/news/politics/articles/trump-warns-reporter-better-careful-151104633.html",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/trump-warns-reporter-better-careful-151104633.html",
+            "https://www.yahoo.com/news/politics/articles/reporter-chewed-trump-oval-office-214948860.html",
+            "https://www.newsweek.com/white-house-correspondent-hits-back-after-trump-brands-him-a-sick-person-12596353"
+          ],
+          "variants": [
+            "'Listen to you. Hey … I don't know who the hell you are, but you better be careful.' (TheWrap)",
+            "'I don't know who the hell you are, but you better be careful.' (Newser, KTUL)"
+          ]
+        },
+        {
+          "text": "Wait, wait. Quiet. Quiet. What's wrong with you? Are you a sick person?",
+          "speaker": "Donald Trump",
+          "status": "verbatim on page https://www.yahoo.com/news/politics/articles/trump-warns-reporter-better-careful-151104633.html",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/trump-warns-reporter-better-careful-151104633.html"
+          ],
+          "variants": [
+            "'What's wrong with you? Are you a sick person?' (Newsweek, Yahoo)"
+          ]
+        },
+        {
+          "text": "Not that I know of, sir.",
+          "speaker": "Andrew Feinberg",
+          "status": "verbatim on page https://www.yahoo.com/news/politics/articles/trump-warns-reporter-better-careful-151104633.html",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/trump-warns-reporter-better-careful-151104633.html",
+            "https://ktul.com/news/nation-world/you-better-be-careful-trump-clashes-with-reporters-during-heated-white-house-exchange-news-media-press-conference-journalists-fake-news-oval-office-politics-president-donald-trump"
+          ],
+          "variants": []
+        },
+        {
+          "text": "I actually think there's something wrong with you.",
+          "speaker": "Donald Trump",
+          "status": "verbatim on page https://www.yahoo.com/news/politics/articles/trump-warns-reporter-better-careful-151104633.html",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/trump-warns-reporter-better-careful-151104633.html",
+            "https://www.newsweek.com/white-house-correspondent-hits-back-after-trump-brands-him-a-sick-person-12596353",
+            "https://www.yahoo.com/news/politics/articles/reporter-chewed-trump-oval-office-214948860.html",
+            "https://ktul.com/news/nation-world/you-better-be-careful-trump-clashes-with-reporters-during-heated-white-house-exchange-news-media-press-conference-journalists-fake-news-oval-office-politics-president-donald-trump"
+          ],
+          "variants": []
+        },
+        {
+          "text": "I had told him exactly who I was not five minutes before this exchange",
+          "speaker": "Feinberg on X",
+          "status": "verbatim on page https://www.yahoo.com/news/politics/articles/reporter-chewed-trump-oval-office-214948860.html",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/reporter-chewed-trump-oval-office-214948860.html",
+            "https://www.thewrap.com/media-platforms/politics/donald-trump-snaps-white-house-reporter-andrew-feinberg-responds/",
+            "https://www.newser.com/story/398531/trump-clashes-with-reporter-in-heated-oval-office-exchange.html"
+          ],
+          "variants": [
+            "Another account puts the warning about eight minutes after he named his outlet"
+          ]
+        },
+        {
+          "text": "I was doing my job, and I'll be right back at it tomorrow.",
+          "speaker": "Feinberg in The Independent",
+          "status": "verbatim on page https://www.yahoo.com/news/politics/articles/reporter-chewed-trump-oval-office-214948860.html",
+          "sources": [
+            "https://www.yahoo.com/news/politics/articles/reporter-chewed-trump-oval-office-214948860.html"
+          ],
+          "variants": []
+        }
+      ],
+      "corrections": [
+        "Two separate moments, minutes apart: the warning is NOT followed immediately by 'sick person'. Do not splice them as one.",
+        "'Sick person' came after the golf-course question, not the whistleblower one (IBTimes merges them; other outlets do not).",
+        "The '12x' YouTube short (dJdyEhBJi0Y, 'human jim', 29 s) is presumably a looped edit: Trump did not ask 12 times per any outlet. Do not use it or claim repetition.",
+        "Full warning starts with 'Hey!'."
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=nf7LYkBAWd8",
+          "channel": "C-SPAN",
+          "title": "Trump: \"You better be careful\"",
+          "upload_date": "2026-10-20",
+          "kind": "moment",
+          "what_it_shows": "28 s, the warning (title/channel confirmed by oEmbed; footage not watched)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=uvaGvD-KUAI",
+          "channel": "NBC Montana",
+          "title": "FULL PRESSER: 'You better be careful': Trump clashes with reporter during heated exchange",
+          "upload_date": "2026-10-20",
+          "kind": "moment",
+          "what_it_shows": "65 min full event; source for both moments and exact order (title/channel confirmed by oEmbed; footage not watched)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=08HKfzXP5RA",
+          "channel": "NBC Montana",
+          "title": "'You better be careful': Trump clashes with reporter during heated White House exchange",
+          "upload_date": "2026-10-20",
+          "kind": "moment",
+          "what_it_shows": "27 s (title/channel confirmed by oEmbed; footage not watched)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=RlBqv5PVqrY",
+          "channel": "The National Desk",
+          "title": "Trump tells reporter ‘BE CAREFUL’ during TENSE White House exchange | ‘Are you a SICK person?’",
+          "upload_date": "2026-10-20",
+          "kind": "moment",
+          "what_it_shows": "27 s, both lines (title/channel confirmed by oEmbed; footage not watched)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=gO2-4_Qq4hU",
+          "channel": "MIRROR NOW",
+          "title": "‘Are You A Sick Person?’ Trump Snaps At Reporter During White House's Oval Office Q&A | Watch",
+          "upload_date": "2026-10-20",
+          "kind": "moment",
+          "what_it_shows": "9 min segment (title/channel confirmed by oEmbed; footage not watched)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=y6uqcY_f1B8",
+          "channel": "News24",
+          "title": "‘What’s wrong with you? Are you a sick person?’: Trump brutally snaps at disrespectful reporters",
+          "upload_date": "2026-10-20",
+          "kind": "moment",
+          "what_it_shows": "33 min of the Q&A (title/channel confirmed by oEmbed; footage not watched)"
+        }
+      ],
+      "sources_opened": [
+        "https://www.yahoo.com/news/politics/articles/trump-warns-reporter-better-careful-151104633.html",
+        "https://www.newsweek.com/white-house-correspondent-hits-back-after-trump-brands-him-a-sick-person-12596353",
+        "https://www.thewrap.com/media-platforms/politics/donald-trump-snaps-white-house-reporter-andrew-feinberg-responds/",
+        "https://ktul.com/news/nation-world/you-better-be-careful-trump-clashes-with-reporters-during-heated-white-house-exchange-news-media-press-conference-journalists-fake-news-oval-office-politics-president-donald-trump",
+        "https://www.newser.com/story/398531/trump-clashes-with-reporter-in-heated-oval-office-exchange.html",
+        "https://www.ibtimes.co.uk/trump-calls-reporter-sick-person-oval-office-clash-white-house-faces-press-freedom-backlash-1827641",
+        "https://www.yahoo.com/news/politics/articles/reporter-chewed-trump-oval-office-214948860.html",
+        "https://www.yahoo.com/entertainment/tv/articles/seth-myers-mocks-trump-going-161657223.html"
+      ],
+      "sources_failed": [
+        "mediaite.com (403)",
+        "thehill.com (403)",
+        "nj.com (403)",
+        "mlive.com (403)",
+        "rollingstone.com and deadline.com (bot paywall redirect, not followed)",
+        "the-independent.com (not accessible)"
+      ],
+      "sensitive": "No medical or dementia claims. Do not repeat the White House slur.",
+      "open_questions": [
+        "Exact order and wording should be checked against the full NBC Montana video; no official transcript opened.",
+        "Seth Meyers mocked it on the 21 Oct show (date inferred from https://www.yahoo.com/entertainment/tv/articles/seth-myers-mocks-trump-going-161657223.html); no YouTube URL found. No Daily Show/Kimmel/SNL segment found."
+      ]
+    }
+  ],
+  "reserves": [
+    {
+      "id": "tim_scott_love",
+      "verdict": "holds",
+      "date": "2026-10-21",
+      "place": "T. Ed Garrison Arena, Clemson University, Pendleton, South Carolina",
+      "facts": [
+        {
+          "claim": "Trump said he falls in love with Tim Scott 'as much as I can fall in love with a man'",
+          "status": "confirmed",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina",
+            "https://www.ibtimes.co.uk/trump-praise-tim-scott-kim-jong-un-jokes-1827480",
+            "https://www.aol.com/articles/donald-trump-mocked-critics-saying-204456000.html"
+          ]
+        },
+        {
+          "claim": "Standalone clip from a major outlet",
+          "status": "not confirmed",
+          "sources": [
+            "https://www.youtube.com/watch?v=4xSF-eoDGGI"
+          ]
+        },
+        {
+          "claim": "The Daily Show (Ronny Chieng) reacted on Oct 22",
+          "status": "confirmed",
+          "sources": [
+            "https://www.thewrap.com/creative-content/tv-shows/daily-show-details-how-trump-is-getting-gayer-and-its-confusing-liberals/",
+            "https://www.youtube.com/watch?v=LTc4kp_liiI"
+          ]
+        },
+        {
+          "claim": "Critics joked Kim Jong Un will be jealous (anonymous online commenters)",
+          "status": "confirmed",
+          "sources": [
+            "https://www.ibtimes.co.uk/trump-praise-tim-scott-kim-jong-un-jokes-1827480"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "text": "And then you have a certain Senator that I happen to—as much as I can fall in love with a man, which isn't that much—[laughter]—I fall in love with him, and his name happens to be Tim Scott. And he's great. He's great, and he made a great speech.",
+          "speaker": "Trump",
+          "status": "verbatim on page https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina"
+          ],
+          "variants": [
+            "'I fall in love with Tim Scott' (IBTimes embedded post)",
+            "'I happen to… as much as I can fall in love with a man' (AOL)"
+          ]
+        },
+        {
+          "text": "Trump fell in love with Tim Scott. It's like when a frog becomes friends with a turtle — but gay",
+          "speaker": "Ronny Chieng",
+          "status": "verbatim on page https://www.thewrap.com/creative-content/tv-shows/daily-show-details-how-trump-is-getting-gayer-and-its-confusing-liberals/",
+          "sources": [
+            "https://www.thewrap.com/creative-content/tv-shows/daily-show-details-how-trump-is-getting-gayer-and-its-confusing-liberals/"
+          ],
+          "variants": []
+        }
+      ],
+      "corrections": [
+        "Daily Show date is Oct 22, not Oct 24.",
+        "'Kim Jong Un jealous' is from anonymous online commenters, not named critics.",
+        "The Newsweek 'I just love you' YouTube clip is from January 2024: do not use."
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=9Zn5ea4QlFw",
+          "channel": "Right Side Broadcasting Network",
+          "title": "FULL SPEECH: President Trump Addresses Massive Crowd at Midterm Rally in Clemson, SC - 10/21/2026",
+          "upload_date": "2026-10-21",
+          "kind": "moment",
+          "what_it_shows": "full rally; timestamp not located"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=4xSF-eoDGGI",
+          "channel": "Hook Global",
+          "title": "Trump Tells Rally Crowd He's 'Fallen in Love' With Senator Tim Scott",
+          "upload_date": "2026-10-22",
+          "kind": "moment",
+          "what_it_shows": "30 s third-party short, not a major outlet; content not watched"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=LTc4kp_liiI",
+          "channel": "The Daily Show",
+          "title": "Trump Is Hot for Tim Scott & Susan Collins Side-Eyes Troy Jackson's Second Cousin | The Daily Show",
+          "upload_date": "2026-10-22",
+          "kind": "reaction",
+          "what_it_shows": "Chieng segment (735 s)"
+        }
+      ],
+      "sources_opened": [
+        "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina",
+        "https://www.ibtimes.co.uk/trump-praise-tim-scott-kim-jong-un-jokes-1827480",
+        "https://www.aol.com/articles/donald-trump-mocked-critics-saying-204456000.html",
+        "https://www.aol.com/articles/trump-once-again-gushes-over-100905000.html",
+        "https://www.thewrap.com/creative-content/tv-shows/daily-show-details-how-trump-is-getting-gayer-and-its-confusing-liberals/",
+        "https://mblip.com/trump-is-hot-for-tim-scott-susan-collins-side-eyes-troy-jacksons-second-cousin-the-daily-show/"
+      ],
+      "sources_failed": [
+        "primetimer.com (405)"
+      ],
+      "sensitive": "Avoid jokes that treat being gay as the punchline.",
+      "open_questions": [
+        "Timestamp of the line in the RSBN full speech."
+      ]
+    },
+    {
+      "id": "shove_it",
+      "verdict": "holds",
+      "date": "2026-10-03 (Saturday)",
+      "place": "Butler High School gymnasium, Vandalia, Ohio (near Dayton)",
+      "facts": [
+        {
+          "claim": "Line said while urging turnout and predicting a GOP win (Husted, Ramaswamy)",
+          "status": "confirmed",
+          "sources": [
+            "https://www.newsweek.com/trump-uses-crude-remark-while-predicting-ohio-gop-ticket-wins-12521576",
+            "https://www.nbcnews.com/politics/2026-election/trump-campaigning-ohio-says-midterms-will-bring-big-surprise-rcna601150",
+            "https://www.yahoo.com/news/politics/articles/trump-urges-ohio-voters-just-033329669.html"
+          ]
+        },
+        {
+          "claim": "What 'it' and 'their' refer to",
+          "status": "not confirmed",
+          "sources": [
+            "https://www.nbcnews.com/politics/2026-election/trump-campaigning-ohio-says-midterms-will-bring-big-surprise-rcna601150",
+            "https://www.yahoo.com/news/politics/articles/trump-urges-ohio-voters-just-033329669.html",
+            "https://www.newsweek.com/trump-uses-crude-remark-while-predicting-ohio-gop-ticket-wins-12521576"
+          ]
+        },
+        {
+          "claim": "'Their' means his political opponents/Democrats",
+          "status": "partly",
+          "sources": [
+            "inference from context only; https://www.yahoo.com/news/politics/articles/trump-urges-ohio-voters-just-033329669.html says no group is explicitly linked"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Just get out and vote. If you do that, we're going to win, and we're going to win big! And we're going to shove it up their ass, ok?",
+          "speaker": "Donald Trump",
+          "status": "verbatim on page https://www.newsweek.com/trump-uses-crude-remark-while-predicting-ohio-gop-ticket-wins-12521576 (shown there in two parts)",
+          "sources": [
+            "https://www.newsweek.com/trump-uses-crude-remark-while-predicting-ohio-gop-ticket-wins-12521576",
+            "https://www.nbcnews.com/politics/2026-election/trump-campaigning-ohio-says-midterms-will-bring-big-surprise-rcna601150",
+            "https://www.yahoo.com/news/politics/articles/trump-urges-ohio-voters-just-033329669.html",
+            "https://crooksandliars.com/2026/11/jimmy-kimmel-shoves-trumps-asses-remark"
+          ],
+          "variants": [
+            "If you do that, we're going to win, and we're going to win big. And we're going to shove it up their ass. (NBC, no 'ok')",
+            "we're gonna shove it up their ass, okay? (Crooks and Liars)",
+            "we're going to win big — and we're going to shove it up their ass (search summary)"
+          ]
+        },
+        {
+          "text": "Sorry, our asses were busy dancing all night last night.",
+          "speaker": "Jimmy Kimmel, about Nov 4",
+          "status": "verbatim on page https://crooksandliars.com/2026/11/jimmy-kimmel-shoves-trumps-asses-remark",
+          "sources": [
+            "https://crooksandliars.com/2026/11/jimmy-kimmel-shoves-trumps-asses-remark"
+          ],
+          "variants": []
+        }
+      ],
+      "corrections": [
+        "'It' has no stated referent (idiom); do not say it means a policy or bill. Say 'their' = opponents only as our reading.",
+        "Pool note 'one written source' is outdated: Newsweek, NBC News, Cincinnati Enquirer via Yahoo.",
+        "Headline is accurate; 'at a high-school rally' means a rally held in a high-school gym, not a student event."
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=4lGNSHM4Qyg",
+          "channel": "Forbes Breaking News",
+          "title": "FULL SPEECH: President Trump Delivers Remarks At Midterm Rally In Vandalia, Ohio",
+          "upload_date": "2026-10-04",
+          "kind": "moment",
+          "what_it_shows": "Full speech"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=iAU8trvb_JI",
+          "channel": "Roll Call Factbase Videos",
+          "title": "Speech: Donald Trump Holds a Midterm Political Rally in Vandalia, Ohio - October 3, 2026",
+          "upload_date": "2026-10-04",
+          "kind": "moment",
+          "what_it_shows": "Full speech; use to check context"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yppym_5KVXg",
+          "channel": "Dayton 24/7 Now",
+          "title": "President Trump at Vandalia Midterm Rally (Full Speech)",
+          "upload_date": "2026-10-04",
+          "kind": "moment",
+          "what_it_shows": "Full speech, local station"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=zPt6lUYi_XM",
+          "channel": "Nextly News",
+          "title": "Trump: \"Shove It Up Their Ass\" at Ohio Rally",
+          "upload_date": "2026-10-04",
+          "kind": "moment",
+          "what_it_shows": "Short clip, minor channel"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=LplF6rM6908",
+          "channel": "MIRROR NOW",
+          "title": "Trump Fires Up Ohio Rally: ‘We’re Going To Shove It Up Their A**!’ Over Midterms | Watch",
+          "upload_date": "2026-10-04",
+          "kind": "moment",
+          "what_it_shows": "News clip"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yCBVwkbbOoc",
+          "channel": "The Economic Times",
+          "title": "'We’re gonna shove it up their as**': Trump at MAGA Rally in Ohio, says Republicans going to win big",
+          "upload_date": "2026-10-04",
+          "kind": "moment",
+          "what_it_shows": "News clip"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=RHWmbCnprXw",
+          "channel": "Jimmy Kimmel Live",
+          "title": "Trump Blames Everyone But Himself for Huge Midterm Loss & the White House Lashes Out at Jimmy Kimmel",
+          "upload_date": "not confirmed",
+          "kind": "reaction",
+          "what_it_shows": "Probably the Nov 4 post-election monologue; that it contains the line is NOT verified; outside the Oct 31 window"
+        }
+      ],
+      "sources_opened": [
+        "https://www.nbcnews.com/politics/2026-election/trump-campaigning-ohio-says-midterms-will-bring-big-surprise-rcna601150",
+        "https://www.newsweek.com/trump-uses-crude-remark-while-predicting-ohio-gop-ticket-wins-12521576",
+        "https://www.yahoo.com/news/politics/articles/trump-urges-ohio-voters-just-033329669.html",
+        "https://crooksandliars.com/2026/11/jimmy-kimmel-shoves-trumps-asses-remark"
+      ],
+      "sources_failed": [
+        "https://www.usnews.com/news/politics/articles/2026-10-03/trump-to-speak-at-ohio-rally-as-republicans-defend-senate-seat-in-close-race (timeout)",
+        "https://kfgo.com/2026/10/03/trump-to-speak-at-ohio-rally-as-republicans-defend-senate-seat-in-close-race/ (403)",
+        "https://www.tvinsider.com/1301804/jimmy-kimmel-donald-trump-resign-message-2026-midterm-elections/ (403)"
+      ],
+      "sensitive": "Profanity: bleep audio and captions; keep it out of title/thumbnail.",
+      "open_questions": [
+        "No satire reaction within the window found. The nearby ballroom heckler clips are a different event (Corinth, Mississippi)."
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "id": "youngstown_fat_guy",
+      "verdict": "reword",
+      "date": "2026-10-12",
+      "place": "Covelli Centre, Youngstown, Ohio",
+      "facts": [
+        {
+          "claim": "Trump said 'fat guy' and 'got to go on a diet' about a protester",
+          "status": "confirmed",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-ohio-republican-candidates-youngstown-ohio",
+            "https://www.foxnews.com/politics/protester-punched-face-trump-supporter-mocked-president-ohio-rally-gotta-go-diet",
+            "https://www.thedailybeast.com/trump-mocks-looks-of-woman-violently-attacked-at-his-rally"
+          ]
+        },
+        {
+          "claim": "The protester was a woman (Blake Miley, 29); Trump referred to the person as a man",
+          "status": "confirmed",
+          "sources": [
+            "https://www.inquirer.com/politics/election/trump-rally-woman-punch-epstein-protest-blake-miley-arrests-20261025.html",
+            "https://www.newsweek.com/ohio-sheriff-investigate-punch-heckler-trump-rally-12614522",
+            "https://www.nbcnews.com/news/us-news/trump-rally-protester-attacked-act-senseless-political-violence-ohio-m-rcna603249"
+          ]
+        },
+        {
+          "claim": "She showed a homemade 'Release the Epstein Files' shirt and shouted 'Fascist, fascist!'",
+          "status": "confirmed",
+          "sources": [
+            "https://www.inquirer.com/politics/election/trump-rally-woman-punch-epstein-protest-blake-miley-arrests-20261025.html",
+            "https://www.newsweek.com/ohio-sheriff-investigate-punch-heckler-trump-rally-12614522"
+          ]
+        },
+        {
+          "claim": "She was shoved, held, hair pulled and punched by male rallygoers",
+          "status": "confirmed",
+          "sources": [
+            "https://www.nbcnews.com/news/us-news/trump-rally-protester-attacked-act-senseless-political-violence-ohio-m-rcna603249",
+            "https://www.foxnews.com/politics/protester-punched-face-trump-supporter-mocked-president-ohio-rally-gotta-go-diet",
+            "https://www.inquirer.com/politics/election/trump-rally-woman-punch-epstein-protest-blake-miley-arrests-20261025.html"
+          ]
+        },
+        {
+          "claim": "She was hurt: facial cuts, bruised arms, a few hours in hospital (her account)",
+          "status": "confirmed",
+          "sources": [
+            "https://www.inquirer.com/politics/election/trump-rally-woman-punch-epstein-protest-blake-miley-arrests-20261025.html",
+            "https://www.newsweek.com/ohio-sheriff-investigate-punch-heckler-trump-rally-12614522"
+          ]
+        },
+        {
+          "claim": "She was escorted out; no report of her arrest; no one arrested at the event",
+          "status": "confirmed",
+          "sources": [
+            "https://www.nbcnews.com/news/us-news/trump-rally-protester-attacked-act-senseless-political-violence-ohio-m-rcna603249",
+            "https://www.inquirer.com/politics/election/trump-rally-woman-punch-epstein-protest-blake-miley-arrests-20261025.html"
+          ]
+        },
+        {
+          "claim": "Charges: as of early Dec 2026 the Youngstown prosecutor was still deciding on misdemeanor assault charges against two men",
+          "status": "partly",
+          "sources": [
+            "https://www.morningjournalnews.com/news/local-news/2026/12/youngstown-city-prosecutor-to-decide-on-charges-against-two-men-accused-of-hitting-woman-at-trump-rally/ (search summary only)",
+            "https://www.vindy.com/news/local-news/2026/12/charges-in-trump-rally-altercation-could-come-soon/ (search summary only)"
+          ]
+        },
+        {
+          "claim": "Trump's claim that she was a paid protester",
+          "status": "not confirmed",
+          "sources": [
+            "https://www.nbcnews.com/news/us-news/trump-rally-protester-attacked-act-senseless-political-violence-ohio-m-rcna603249"
+          ]
+        },
+        {
+          "claim": "One incident or two rallies mixed",
+          "status": "confirmed",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-ohio-republican-candidates-youngstown-ohio"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "text": "These are paid protester. They're all paid. They get paid by the lefties in order to destroy our country. They're scum. But he's going back home to mom.",
+          "speaker": "Trump",
+          "status": "verbatim on page https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-ohio-republican-candidates-youngstown-ohio",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-ohio-republican-candidates-youngstown-ohio"
+          ],
+          "variants": [
+            "'He's a paid protester.' (Fox, RVM)"
+          ]
+        },
+        {
+          "text": "Oh, he's got to go on a diet. [Laughter] He's a fat guy. Wow. Wow. Got to go on a diet fast. We all do.",
+          "speaker": "Trump",
+          "status": "verbatim on page https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-ohio-republican-candidates-youngstown-ohio",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-ohio-republican-candidates-youngstown-ohio"
+          ],
+          "variants": [
+            "'Oh, he's gotta go on a diet! He's a fat guy.' (Fox, Daily Beast, AOL)"
+          ]
+        },
+        {
+          "text": "No, they're paid protesters. That's a very low-class protester.",
+          "speaker": "Trump",
+          "status": "verbatim on page https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-ohio-republican-candidates-youngstown-ohio",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-ohio-republican-candidates-youngstown-ohio",
+            "https://www.foxnews.com/politics/protester-punched-face-trump-supporter-mocked-president-ohio-rally-gotta-go-diet"
+          ],
+          "variants": []
+        },
+        {
+          "text": "And he's going to get home, and he's going to get smacked.",
+          "speaker": "Trump",
+          "status": "verbatim on page https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-ohio-republican-candidates-youngstown-ohio",
+          "sources": [
+            "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-ohio-republican-candidates-youngstown-ohio"
+          ],
+          "variants": []
+        },
+        {
+          "text": "Fascist, fascist!",
+          "speaker": "protester",
+          "status": "verbatim on page https://www.inquirer.com/politics/election/trump-rally-woman-punch-epstein-protest-blake-miley-arrests-20261025.html",
+          "sources": [
+            "https://www.inquirer.com/politics/election/trump-rally-woman-punch-epstein-protest-blake-miley-arrests-20261025.html",
+            "https://www.newsweek.com/ohio-sheriff-investigate-punch-heckler-trump-rally-12614522"
+          ],
+          "variants": []
+        }
+      ],
+      "corrections": [
+        "Not a simple 'fat guy' heckler joke: the target was a woman who had just been punched. Trump thought she was a man.",
+        "One rally only. The 'She was very quiet. What flag was that?' bit is a second, separate interruption in the same speech.",
+        "She was not merely 'dragged out': she was attacked by attendees, then removed by deputies.",
+        "Written sources exist (Fox, NBC, Daily Beast, Inquirer, Newsweek, official transcript)."
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=7eHTgLsMczs",
+          "channel": "WKBN27",
+          "title": "Trump mocks protester removed from Youngstown rally: 'He's a fat guy'",
+          "upload_date": "2026-10-13",
+          "kind": "moment",
+          "what_it_shows": "remark (76 s)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=E6-BBOIDBA0",
+          "channel": "New York Post",
+          "title": "‘He’s Gotta Go on a Diet’: Trump Mocks Protester at Ohio Midterm Rally",
+          "upload_date": "2026-10-12",
+          "kind": "moment",
+          "what_it_shows": "scuffle and remark"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Ib2KR5cDXrE",
+          "channel": "The Independent",
+          "title": "MAGA crowd pummels protester during Trump rally",
+          "upload_date": "2026-10-13",
+          "kind": "moment",
+          "what_it_shows": "attack; violent"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=uZFy4ozlv5g",
+          "channel": "ABC7 News Bay Area",
+          "title": "Protester attacked by multiple attendees at Trump rally in Ohio",
+          "upload_date": "2026-10-13",
+          "kind": "moment",
+          "what_it_shows": "attack (40 s)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Doj0MQo6CHk",
+          "channel": "Al Jazeera English",
+          "title": "Protester punched at Trump rally as they’re mocked by the president | AJ #shorts",
+          "upload_date": "2026-10-13",
+          "kind": "moment",
+          "what_it_shows": "punch and remark"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=5KZiHHWjxtE",
+          "channel": "Roll Call Factbase Videos",
+          "title": "Speech: Donald Trump Holds a Midterm Political Rally in Youngstown, Ohio - October 12, 2026",
+          "upload_date": "2026-10-12",
+          "kind": "moment",
+          "what_it_shows": "full speech (4888 s)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Yw3rNVwB83s",
+          "channel": "The Economic Times",
+          "title": "'Gotta go on a diet': Trump mocks protester wearing a 'Release Epstein Files' shirt at Ohio rally",
+          "upload_date": "2026-10-13",
+          "kind": "moment",
+          "what_it_shows": "longer clip"
+        }
+      ],
+      "sources_opened": [
+        "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-ohio-republican-candidates-youngstown-ohio",
+        "https://www.foxnews.com/politics/protester-punched-face-trump-supporter-mocked-president-ohio-rally-gotta-go-diet",
+        "https://www.nbcnews.com/news/us-news/trump-rally-protester-attacked-act-senseless-political-violence-ohio-m-rcna603249",
+        "https://www.thedailybeast.com/trump-mocks-looks-of-woman-violently-attacked-at-his-rally",
+        "https://www.inquirer.com/politics/election/trump-rally-woman-punch-epstein-protest-blake-miley-arrests-20261025.html",
+        "https://www.newsweek.com/ohio-sheriff-investigate-punch-heckler-trump-rally-12614522",
+        "https://www.aol.com/articles/maga-crowd-pummels-protester-during-131503000.html",
+        "https://idahopublicpress.com/trump-s-youngstown-rally-videos-show-weight-remark-apparent-punch/",
+        "https://idahopublicpress.com/she-stood-up-at-trump-s-rally-yelling-fascist-she-was-punched-and-no-one-was-arrested/",
+        "https://untamednation.com/news/trump-mocks-protesters-weight-as-security-escorts-them-out-of-youngstown-rally",
+        "https://wltreport.com/2026/10/12/trump-protester-removal-savage-roast-youngstown-ohio-rally/",
+        "https://www.rvmnews.com/2026/10/trump-savages-fat-guy-protester-as-rally-brawl-erupts-and-police-drag-agitators-out-watch/"
+      ],
+      "sources_failed": [
+        "WKBN no-charges article (403)",
+        "realclearpolitics video page (403)",
+        "WFMJ no-arrest and protester-speaks articles (403)",
+        "news24 (404)",
+        "reviewonline December article (403)",
+        "cleveland.com (403)",
+        "vindy.com December article (403)",
+        "wisevoter (410)"
+      ],
+      "sensitive": "Real assault with a pending legal matter and a private individual. Recommend drop as a comedy beat; if used, say she was punched, do not show the blows for laughs, do not name her or the suspects, do not state anyone is guilty.",
+      "open_questions": [
+        "Whether charges were filed after early December (check vindy.com / WFMJ).",
+        "No satire segment found."
+      ]
+    }
+  ]
+}

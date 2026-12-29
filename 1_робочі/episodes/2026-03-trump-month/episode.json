@@ -1,0 +1,658 @@
+{
+ "slug": "2026-03-trump-month",
+ "title": "Trump's Month: March 2026",
+ "period": "2026-03-01..2026-03-31",
+ "folder": "21_Trump_March_2026",
+ "status": "phase A done 2026-12-29; no footage watched or downloaded; waiting for the go-ahead for phase B",
+ "voice": {
+  "voice": "kokoro:am_michael",
+  "rate": "-5%"
+ },
+ "stories": [
+  {
+   "id": "n8_ballroom_bunker",
+   "number": 8,
+   "brief": "On Air Force One, in the middle of the Iran war, Trump holds up drawings of his ballroom and says it is 'a shed' over a military complex.",
+   "date": "2026-03-29 (Sunday, spoke 8:17 p.m.)",
+   "place": "Aboard Air Force One en route to Joint Base Andrews",
+   "angle": "Angle: show-and-tell during a war. Best punch: asked about boots on the ground, he answers 'just like we're ahead of schedule on the ballroom... we're ahead of schedule with Iran'. Second: 'I'm fighting wars and other things' while holding a drawing. 'Shed' means a cover over the complex; the official word is 'shed'. Leave out the drone-proof / bulletproof lines: episode 16 uses that joke. 'Renderings', not 'posters'.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/DCPD-202600217/pdf/DCPD-202600217.pdf",
+    "https://www.inquirer.com/news/nation-world/trump-ballroom-plans-white-house-poll-20260330.html",
+    "https://www.lbc.co.uk/article/trump-ballroom-military-complex-white-house-5HjdX6z_2/",
+    "https://www.ktvu.com/news/trump-says-military-building-massive-complex-beneath-new-white-house-ballroom"
+   ],
+   "footage": [
+    {
+     "url": "https://www.youtube.com/watch?v=aHYNIijFLd0",
+     "channel": "NBC4 Washington",
+     "title": "Trump says ‘massive' military complex being built under White House ballroom | NBC4 Washington",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=MTp6YetXQ7k",
+     "channel": "NBC New York",
+     "title": "Trump says White House ballroom plans include ‘massive' underground military complex | NBC New York",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=9nkLpkTwtVs",
+     "channel": "The Independent",
+     "title": "Trump reveals military is building 'massive complex' under new White House ballroom",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=S51axry8Z3k",
+     "channel": "Diario AS",
+     "title": "TRUMP unveils White House BALLROOM renderings aboard Air Force One",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=p2oIScZ1ifY",
+     "channel": "The Daily Show",
+     "title": "Trump can't talk about Iran for long before veering off into what really matters: his ballroom",
+     "kind": "satire: Daily Show (ballroom digression; date not confirmed)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ww4qEvGiCAw",
+     "channel": "The Late Show with Stephen Colbert",
+     "title": "Trump Reveals New Ballroom Photos",
+     "kind": "satire: Colbert (new ballroom photos; date not confirmed)"
+    }
+   ],
+   "research": "research.json -> stories -> ballroom_bunker"
+  },
+  {
+   "id": "n7_mueller_glad",
+   "number": 7,
+   "brief": "Robert Mueller dies, and Trump posts: 'Good, I'm glad he's dead.' His Treasury Secretary asks for empathy, for Trump.",
+   "date": "Mueller died Friday 2026-03-20 (announced Saturday); post Saturday 2026-03-21, before 1:43 pm ET (Fox article timestamp)",
+   "place": "Post on Truth Social. Place of death not reported in anything opened.",
+   "angle": "WRITTEN post, never say 'he said on camera'. No Trump footage of this exists as far as we found. SOTs: Bessent on Meet the Press ('a little empathy for what has been done to him and his family'), anchors reading the post, Kimmel. Target only the post and the defence, no jokes about the death, illness or family. Say he died Friday March 20 at 81; do not name the place. If phase B cannot get 3 SOTs, use reserve florsheim_shoes.",
+   "sources": [
+    "https://www.cnn.com/2026/03/21/politics/donald-trump-robert-mueller-insensitive-comments",
+    "https://www.cnn.com/2026/03/22/media/trump-mueller-death-fox-news",
+    "https://www.cnn.com/2026/03/29/us/mueller-trump-fbi-presidents-standoff",
+    "https://www.foxnews.com/politics/former-fbi-director-robert-mueller-dies-81-trump-reacts.print"
+   ],
+   "footage": [
+    {
+     "url": "https://www.youtube.com/watch?v=DlWoivERSz4",
+     "channel": "NBC News",
+     "title": "Meet the Press Full Episode — March 22",
+     "kind": "moment: Bessent defends post (NBC full episode, March 22)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=dRB_QcD7j1w",
+     "channel": "NBC Montana",
+     "title": "'I'm glad he's dead,' Trump says after learning of former FBI director's passing",
+     "kind": "news read of the post"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=UEOP5PIeYMg",
+     "channel": "LiveNOW from FOX",
+     "title": "Trump says he is 'glad' Robert Mueller is dead",
+     "kind": "news read of the post"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=gRzyRoODxDY",
+     "channel": "DW News",
+     "title": "Trump 'glad' Robert Mueller is dead | DW News",
+     "kind": "news read (DW)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=xvNY7pocnIs",
+     "channel": "Jimmy Kimmel Live",
+     "title": "Trump Says He’s “Glad” Robert Mueller Died, Deploys ICE to Airports & Iran War Has No End in Sight",
+     "kind": "satire: Kimmel"
+    }
+   ],
+   "research": "research.json -> stories -> mueller_glad"
+  },
+  {
+   "id": "n6_newsom_dyslexia",
+   "number": 6,
+   "brief": "In the Oval Office Trump says a president should not have learning disabilities, then stumbles over who the president is.",
+   "date": "Main: 2026-03-16 (4:06 p.m.). Also 11, 13, 26 March",
+   "place": "Oval Office (fraud task force EO signing)",
+   "angle": "SOT chain: 'I'm all for people with learning disabilities, but not for my President' / 'I think a President should not have learning disabilities. Okay?' / 'highly controversial to say such a horrible thing—the President of the United States. Gavin Newscum admitted...'. The transcript puts a full stop after 'United States': play the clip and let viewers judge, do not state that he called Newsom president. No jokes about dyslexia. Newsom's reply: 'Dyslexia isn't a weakness. It's your strength.' No diagnosis of Trump.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/DCPD-202600180/pdf/DCPD-202600180.pdf",
+    "https://www.govinfo.gov/content/pkg/DCPD-202600165/pdf/DCPD-202600165.pdf",
+    "https://www.govinfo.gov/content/pkg/DCPD-202600208/pdf/DCPD-202600208.pdf",
+    "https://www.foxnews.com/politics/trump-questions-newsoms-fitness-white-house-dyslexia.print"
+   ],
+   "footage": [
+    {
+     "url": "https://www.youtube.com/watch?v=nsjcuhIwaO4",
+     "channel": "CNN",
+     "title": "Trump says Newsom shouldn't be president because he has dyslexia",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=23aXVgTC-9I",
+     "channel": "ABC7 News Bay Area",
+     "title": "Pres. Trump repeatedly suggests Gov. Newsom can't be president because he has dyslexia",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=U0_uOAVBF2c",
+     "channel": "ABC7",
+     "title": "Trump repeatedly suggests Newsom can't be president because he has dyslexia",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Xd7LG1slyoI",
+     "channel": "New York Post",
+     "title": "Trump mocks Gavin Newsom's dyslexia with ‘low IQ’ insult #shorts",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=6In98aD2p_Q",
+     "channel": "Jimmy Kimmel Live",
+     "title": "Trump Tries to Hijack Next Election, Attacks Newsom’s Dyslexia & MAGA Official Resigns Over Iran War",
+     "kind": "satire: Kimmel"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=o_w5EZBOiAo",
+     "channel": "Late Night with Seth Meyers",
+     "title": "Trump Calls Newsom’s Learning Disability “Political Suicide”",
+     "kind": "satire: Seth Meyers"
+    }
+   ],
+   "research": "research.json -> stories -> newsom_dyslexia"
+  },
+  {
+   "id": "n5_war_meme_videos",
+   "number": 5,
+   "brief": "The White House promotes a real war with Call of Duty, SpongeBob and Wii Sports clips; Ben Stiller tells it to take his movie out.",
+   "date": "2026-03-04 to 2026-03-12",
+   "place": "Official White House accounts (X, TikTok)",
+   "angle": "Dates: Call of Duty March 4, SpongeBob and movie montage March 5, Wii Sports 'UNDEFEATED' March 12. Stiller objected ONLY to the montage (Tropic Thunder): 'War is not a movie.' Downes (voice of Master Chief): 'disgusting and juvenile war porn'. White House answer (Anna Kelly): 'The legacy media wants us to apologize...'. Joke about the office that posts this, not about people killed. Do not say Nintendo or Pokemon objected or sued. Content ID risk: use news segments that show the clips, keep film/game/music audio out. No Trump comment found.",
+   "sources": [
+    "https://www.militarytimes.com/off-duty/military-culture/2026/03/09/master-chief-actor-condemns-use-of-character-in-white-houses-iran-war-hype-video/",
+    "https://www.pcgamer.com/games/master-chief-voice-actor-demands-white-house-remove-his-voice-from-disgusting-and-juvenile-war-porn-video",
+    "https://www.nbcnews.com/politics/white-house/white-house-iran-war-social-media-videos-video-games-football-baseball-rcna263194",
+    "https://www.pbs.org/newshour/show/white-houses-use-of-internet-memes-to-promote-iran-war-sparks-criticism"
+   ],
+   "footage": [
+    {
+     "url": "https://www.youtube.com/watch?v=9OCswq_4ttI",
+     "channel": "The White House",
+     "title": "UNDEFEATED",
+     "kind": "moment: the Wii Sports video, official White House upload"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=4psgMbAEVxE",
+     "channel": "CNN",
+     "title": "White House posts video about Iran strikes using ‘Call of Duty’ video game footage",
+     "kind": "shows the Call of Duty video (CNN)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=0UA3SqBMxQA",
+     "channel": "The Independent",
+     "title": "White House posts video mixing Call of Duty gameplay with Iran missile strikes",
+     "kind": "shows the Call of Duty video (Independent)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=uQoMlYTAb3k",
+     "channel": "Financial Times",
+     "title": "What does SpongeBob SquarePants have to do with Trump's war on Iran? | FT #shorts",
+     "kind": "SpongeBob clip explainer (FT)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=AKF--eQL2Gg",
+     "channel": "Firstpost",
+     "title": "White House Uses Iran Strike Video With Nintendo’s Wii Sports Video Game | Spotlight",
+     "kind": "shows Wii video (Firstpost)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=OEDyE-uCbWU",
+     "channel": "PBS NewsHour",
+     "title": "White House's use of internet memes to promote Iran war sparks criticism",
+     "kind": "PBS segment with the clips"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=oNWTDEp-u_c",
+     "channel": "Late Night with Seth Meyers",
+     "title": "The White House Posts Video of Iran Strikes Mixed with Video Game Footage",
+     "kind": "satire: Seth Meyers"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=8BfZIMl5tQ8",
+     "channel": "The Daily Show",
+     "title": "U.S. and Iran Wage a Meme War as Pete Hegseth Blasts \"Unpatriotic\" Media | The Daily Show",
+     "kind": "satire: Daily Show (upload date not checked)"
+    }
+   ],
+   "research": "research.json -> stories -> war_meme_videos"
+  },
+  {
+   "id": "n4_strait_of_trump",
+   "number": 4,
+   "brief": "At a Saudi-backed summit in Miami Beach he asks Iran to open 'the Strait of Trump', then says there are no accidents with him.",
+   "date": "2026-03-27 (spoke 5:34 p.m.)",
+   "place": "FII Priority Miami Summit, Faena Forum, Miami Beach, Florida",
+   "angle": "Say plainly it was a joke. SOTs: 'They have to open up the Strait of Trump—I mean, Hormuz', 'I'm so sorry. Such a terrible mistake.', 'there's no accidents with me. Not too many.' Extra from the same speech: 'I always like to hang around with losers, actually, because it makes me feel better' (he adds he is only kidding, 'Eh, sort of'). DO NOT use the 'Cuba is next' line: it belongs to episode 22. The April map and the September post are outside the month.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/DCPD-202600213/pdf/DCPD-202600213.pdf",
+    "https://tribune.com.pk/story/2599742/trump-calls-strait-of-hormuz-the-strait-of-trump",
+    "https://www.lokmattimes.com/international/trump-refers-to-strait-of-hormuz-as-strait-of-trump-says-there-are-no-accidents-with-him/amp",
+    "https://www.newsweek.com/trump-strait-hormuz-rename-iran-war-12396338"
+   ],
+   "footage": [
+    {
+     "url": "https://www.youtube.com/watch?v=GW8Hc4AfTz4",
+     "channel": "LOCAL 12",
+     "title": "President Donald Trump refers to Strait of Hormuz as “Strait of Trump” during speech",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XwPS5x9P15g",
+     "channel": "ABS-CBN News",
+     "title": "'Strait of Trump': Iran must open key waterway - Trump | ABS-CBN News",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=l-7a2e6yOTI",
+     "channel": "TRT World",
+     "title": "Trump: They have to open up the strait of Trump, I mean, Hormuz",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=DAfXDKlpSuo",
+     "channel": "KUTV 2 News Salt Lake City",
+     "title": "Trump jokes after misnaming Strait of Hormuz as Strait of Trump",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KiQDrQpxdZ4",
+     "channel": "Rappler",
+     "title": "Trump: 'They have to open up the Strait of Trump, I mean, Hormuz'",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=k82QigQwEcE",
+     "channel": "The Late Show with Stephen Colbert",
+     "title": "Trump Wants To Cut And Run In Iran | Pope Responds After Hegseth Invokes Jesus | Ballroom Blocked",
+     "kind": "satire, same week; NOT confirmed to mention the line"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=_eSIYx9tKJY",
+     "channel": "Late Night with Seth Meyers",
+     "title": "Is the Strait of Hormuz open or closed? #ACloserLook",
+     "kind": "satire on Hormuz; date and relevance NOT confirmed"
+    }
+   ],
+   "research": "research.json -> stories -> strait_of_trump"
+  },
+  {
+   "id": "n3_dignified_transfer_cap",
+   "number": 3,
+   "brief": "Trump keeps a 'USA' cap on at the transfer of six fallen soldiers; Fox airs old capless footage; a PAC email raises money with the photo.",
+   "date": "2026-03-07 (Saturday)",
+   "place": "Dover Air Force Base, Delaware",
+   "angle": "NO jokes about the fallen or families, no jokes over the cases, calm tone, no reaction inserts next to the ceremony. Only his conduct, Fox and the email. March 7, Dover, six Army Reserve soldiers. A hat that looks like his was listed for $55 in the Trump store: say 'looks like'. Fox footage was from December 17, 2025, on more than one show; Fox apologised. SOTs: Jenkins' correction; Trump on March 15: 'I was at the dignified transfer, unlike a lot of other people', 'Yes, I do' (is the email appropriate), 'I didn't see it... somebody puts it out', 'there's nobody that's better... to the military than me'. He carried the cap off the plane and was bareheaded at the March 18 transfer: do not claim he always wears it. White House (Cheung, small outlets only): critics 'need their heads checked'.",
+   "sources": [
+    "https://www.militarytimes.com/news/your-military/2026/03/14/trump-fundraising-email-uses-photo-of-march-7-dignified-transfer-of-deceased-soldier/",
+    "https://kvia.com/politics/cnn-us-politics/2026/03/13/trump-fundraising-email-uses-photo-from-soldiers-dignified-transfer-and-promises-private-national-security-briefings/",
+    "https://www.thedailybeast.com/fox-news-forced-to-apologize-for-censoring-trumps-insult-to-war-dead",
+    "https://www.thewrap.com/media-platforms/politics/fox-friends-apology-old-trump-footage-march-7-dignified-transfer-video/"
+   ],
+   "footage": [
+    {
+     "url": "https://www.youtube.com/watch?v=n-BmceYQJ1w",
+     "channel": "The White House",
+     "title": "President Trump and The First Lady Participate in a Dignified Transfer Ceremony, Mar. 7, 2026",
+     "kind": "moment: official White House, March 7 (title dated)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=BhJP_B_Sgrk",
+     "channel": "FOX 5 Washington DC",
+     "title": "WATCH: Trump attends dignified transfer of soldiers killed in Kuwait",
+     "kind": "moment: March 7 transfer"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=8YHV3q0FKqQ",
+     "channel": "FOX 29 Philadelphia",
+     "title": "WATCH: Trump attends dignified transfer of soldiers killed in Kuwait",
+     "kind": "moment: March 7 transfer"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Q24RYyQh7Ps",
+     "channel": "ABC News",
+     "title": "Trump attends dignified transfer of 6 fallen service members killed in Kuwait",
+     "kind": "moment: March 7 transfer"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wWg4RYwRR0U",
+     "channel": "Forbes Breaking News",
+     "title": "Reporter Asks Trump Directly About PAC Fundraising Email That Had Photo Of Dignified Transfer",
+     "kind": "moment: Trump answers about the email"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KkjR281NFmE",
+     "channel": "Right Side Broadcasting Network",
+     "title": "FULL SPEECH: President Trump Speaks to the Press on Air Force One - 03/07/26",
+     "kind": "March 7 Air Force One remarks (not checked whether before/after transfer)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=sBv11HoDe3E",
+     "channel": "Jim Acosta",
+     "title": "Fox fake news alert! Fox and Friends plays video from last year to show Trump without hat at Dover!",
+     "kind": "shows the Fox footage swap (Jim Acosta channel, includes commentary)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=e3wN-Yn7S9A",
+     "channel": "The Bulwark",
+     "title": "Fox News shared old footage of Trump at a dignified transfer instead of the one with the hat",
+     "kind": "Fox swap clip (The Bulwark)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=yhG1XWptoak",
+     "channel": "CNN",
+     "title": "Trump PAC fundraising email uses photo of fallen soldiers’ dignified transfer",
+     "kind": "CNN report on the email"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=CRf07ag7BLk",
+     "channel": "Jimmy Kimmel Live",
+     "title": "Trump Golfs Amid Iran War, Wears His Own Merch to Honor Fallen Soldiers & Tries to Fix Next Election",
+     "kind": "satire: Kimmel"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=hdgFxZ6J5Wo",
+     "channel": "The Late Show with Stephen Colbert",
+     "title": "Iran’s New Iron Fist | Trump Under Fire For Undignified Transfer | Not Learning Your Damn Language",
+     "kind": "satire: Colbert"
+    }
+   ],
+   "research": "research.json -> stories -> dignified_transfer_cap"
+  },
+  {
+   "id": "n2_sharpie_cabinet",
+   "number": 2,
+   "brief": "In a Cabinet meeting about the Iran war and prices he spends about five minutes on Sharpies.",
+   "date": "2026-03-26",
+   "place": "Cabinet meeting, White House",
+   "angle": "'About five minutes' is AP's figure ('roughly five-minute, on-and-off'); the Federal Reserve building interrupts it. Build it as one growing story: thousand-dollar pens, 'I'll paint it black', 'I don't even know who the hell he is', 'How about five bucks a pen?', 'It's a business story', then 'Good luck, Scott' and Bessent's 'tough act to follow'. Prices are his claims. The maker (Newell) said it has no information about the conversation: not a denial, never say 'made up'. No 'napping' jokes. 208 also holds his March 26 Newsom lines: do not use them here.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/DCPD-202600208/pdf/DCPD-202600208.pdf",
+    "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-cabinet-meeting-march-26-2026/",
+    "https://transcripts.cnn.com/show/sitroom/date/2026-03-26/segment/03",
+    "https://transcripts.cnn.com/show/sitroom/date/2026-03-26/segment/04"
+   ],
+   "footage": [
+    {
+     "url": "https://www.youtube.com/watch?v=aV-stALsIGs",
+     "channel": "Associated Press",
+     "title": "Trump interrupts Cabinet meeting to talk about his Sharpie markers",
+     "kind": "moment (AP)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=hW-jGvGrUIE",
+     "channel": "C-SPAN",
+     "title": "Trump says he swapped White House thousand-dollar pens for Sharpie markers",
+     "kind": "moment (C-SPAN, 2:04)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Sse9HAmQtD0",
+     "channel": "The White House",
+     "title": "President Trump Participates in a Cabinet Meeting, Mar. 26, 2026",
+     "kind": "full meeting (White House)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=85w0OWCzNoo",
+     "channel": "CNA",
+     "title": "Trump interrupts Cabinet meeting on Iran war with unexpected Sharpie story",
+     "kind": "moment (CNA)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wxe8clkFayI",
+     "channel": "The Straits Times",
+     "title": "Trump talks at length about Sharpies during Cabinet meeting on Iran war",
+     "kind": "moment (Straits Times)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=YKNYm6DpXs4",
+     "channel": "The Daily Show",
+     "title": "No Kings Rallies Can’t Stop CPAC's Trump Glazing & Iran War Hits One Month | The Daily Show",
+     "kind": "satire: Daily Show episode from that week; NOT confirmed that it covers the Sharpie story"
+    }
+   ],
+   "research": "research.json -> stories -> sharpie_cabinet"
+  },
+  {
+   "id": "n1_pearl_harbor_joke",
+   "number": 1,
+   "brief": "Asked by a Japanese reporter why allies were not warned about the Iran strikes, he brings up Pearl Harbor next to Japan's prime minister.",
+   "date": "2026-03-19",
+   "place": "Oval Office, White House (Trump-Takaichi bilateral, before closed-door meeting)",
+   "angle": "Opening and #1. Order: 'Let me pick a beautiful-looking person... from Japan', the question, 'Who knows better about surprise than Japan?', 'Why didn't you tell me about Pearl Harbor?', her face, 'you believe in surprise, I think, much more so than us'. She did not answer. Do not say 'the room laughed' flatly: reports range from laughs to a groan. The reporter later: 'I found it extremely awkward for him to change the subject.' No jokes about the attack's dead or about Japanese people.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/DCPD-202600187/pdf/DCPD-202600187.pdf",
+    "https://www.pbs.org/newshour/amp/world/watch-why-didnt-you-tell-me-about-pearl-harbor-trump-says-when-japanese-reporter-asks-why-allies-didnt-know-about-iran-plan",
+    "https://www.pbs.org/newshour/amp/world/watch-live-trump-meets-with-japanese-prime-minister-sanae-takaichi-at-the-white-house",
+    "https://www.presidency.ucsb.edu/documents/pool-reports-march-19-2026"
+   ],
+   "footage": [
+    {
+     "url": "https://www.youtube.com/watch?v=MVg8UZ_OJxI",
+     "channel": "C-SPAN",
+     "title": "Trump: \"Why didn't you tell me about Pearl Harbor?\"",
+     "kind": "moment (C-SPAN)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=utxpPLCaX1U",
+     "channel": "PBS NewsHour",
+     "title": "WATCH: Trump cites Pearl Harbor when Japanese reporter asks why allies didn’t know about Iran plan",
+     "kind": "moment (PBS)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=1jgFkp02qFM",
+     "channel": "The White House",
+     "title": "President Trump Participates in a Bilateral Meeting, Mar. 19, 2026",
+     "kind": "full event (White House)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=fFmA0xlINGg",
+     "channel": "NBC News",
+     "title": "Trump makes a Pearl Harbor joke while meeting with the Japanese prime minister",
+     "kind": "moment (NBC)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=7c8KskKhr-w",
+     "channel": "CBS News",
+     "title": "Trump brings up Pearl Harbor while meeting with Japanese prime minister",
+     "kind": "moment (CBS)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=U1-Fe2fAxrk",
+     "channel": "FOX 11 Los Angeles",
+     "title": "Trump makes Pearl Harbor joke in front of Japan's Prime Minister | FOX 11 LA",
+     "kind": "moment (pool URL)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=MNjLuCp55EM",
+     "channel": "CNBC International Live",
+     "title": "Trump makes Pearl Harbor joke to Japanese PM",
+     "kind": "moment (pool URL)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=LN4Jih7UpZQ",
+     "channel": "The Daily Show",
+     "title": "Trump's Pearl Harbor joke in front of Japan's prime minister bombed harder than, well, you know...",
+     "kind": "satire: Daily Show"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=eMf42ppiF5o",
+     "channel": "Jimmy Kimmel Live",
+     "title": "Trump Makes a Pearl Harbor Joke In Front of Japanese Prime Minister & Is He Lying About Epstein!?",
+     "kind": "satire: Kimmel monologue"
+    }
+   ],
+   "research": "research.json -> stories -> pearl_harbor_joke"
+  }
+ ],
+ "story_order": [
+  "n8_ballroom_bunker",
+  "n7_mueller_glad",
+  "n6_newsom_dyslexia",
+  "n5_war_meme_videos",
+  "n4_strait_of_trump",
+  "n3_dignified_transfer_cap",
+  "n2_sharpie_cabinet",
+  "n1_pearl_harbor_joke"
+ ],
+ "cold_open_order": [
+  "n1_pearl_harbor_joke",
+  "n2_sharpie_cabinet",
+  "n4_strait_of_trump"
+ ],
+ "cold_open_note": "Never open with the dignified transfer.",
+ "knockouts": [
+  "n1_pearl_harbor_joke",
+  "n2_sharpie_cabinet",
+  "n3_dignified_transfer_cap"
+ ],
+ "reserves": [
+  {
+   "id": "florsheim_shoes",
+   "brief": "He buys his Cabinet the same dress shoes; Rubio is photographed in a pair with gaps at the heel.",
+   "date": "WSJ report: Monday 2026-03-09; Trump confirmation: Friday 2026-03-13",
+   "place": "The Brian Kilmeade Show (Fox News Radio interview)",
+   "angle": "First reserve. Reported by WSJ March 9, confirmed by Trump on Kilmeade's RADIO show March 13; no on-camera confirmation. $145. Rubio gave his own size (11.5, per Vance): do not say Trump guessed it. 'Everybody's afraid not to wear them' is an anonymous official. Vance's on-camera story is from December 2025. Colbert has a segment 'The Florsheim Boys'.",
+   "sources": [
+    "https://www.tovima.com/wsj/trump-is-obsessed-with-these-145-shoes-and-wont-let-anyone-leave-without-a-pair/amp/",
+    "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-brian-kilmeade-fox-news-radio-march-13-2026/",
+    "https://keyt.com/politics/cnn-us-politics/2026/03/13/trump-details-his-shoe-philosophy-i-have-fun-with-it/",
+    "https://www.wavy.com/news/national/trump-confirms-giving-officials-dress-shoes-i-dont-want-my-cabinet-members-wearing-sneakers/amp/"
+   ],
+   "footage": [
+    {
+     "url": "https://www.youtube.com/watch?v=vf_rdaIOfGM",
+     "channel": "Roll Call Factbase Videos",
+     "title": "Interview: Brian Kilmeade of Fox News Radio Interviews Donald Trump - March 13, 2026",
+     "kind": "Trump confirmation: full radio interview, Florsheim question at about 30:53; may show no footage of Trump"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=nX7Ly_FReK0",
+     "channel": "ANI News",
+     "title": "US VP JD Vance shares Oval Office BTS, Trump’s shoe story with him and Marco Rubio at Pennsylvania",
+     "kind": "Vance on camera telling the shoe story (December 2025)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=qZs7Sr-F6T0",
+     "channel": "India Today Global",
+     "title": "JD Vance Reveals How Trump Bought Him New Shoes in the White House",
+     "kind": "Vance telling the story (second upload)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=_6bzLIflp6w",
+     "channel": "CNN",
+     "title": "Rubio roasted for wearing big shoes. But who bought them?",
+     "kind": "news package on Rubio's shoes (CNN)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=nb4yK2_zgCI",
+     "channel": "Inside Edition",
+     "title": "President Trump Reportedly Gifts Advisors The Same Florsheim Shoes",
+     "kind": "news package (Inside Edition)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=5zv2WYrK0yg",
+     "channel": "The Late Show with Stephen Colbert",
+     "title": "Trump: War Is Over | Hegseth's Shellfish Splurge | The Florsheim Boys",
+     "kind": "satire: Colbert, segment \"The Florsheim Boys\""
+    }
+   ],
+   "research": "research.json -> stories -> florsheim_shoes"
+  },
+  {
+   "id": "obnoxious_reporter",
+   "brief": "On Air Force One he calls a reporter 'a very obnoxious person'.",
+   "date": "2026-03-15 (Sunday, 7:59 p.m.)",
+   "place": "Aboard Air Force One, West Palm Beach to Joint Base Andrews",
+   "angle": "Second reserve. Same gaggle as the email answers in dignified_transfer_cap, and episode 18 has its own 'obnoxious' story: use only if two stories fall. Marines question, reporter unnamed; it was not ABC's Mariam Khan.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/DCPD-202600177/pdf/DCPD-202600177.pdf",
+    "https://www.foxnews.com/media/trump-scolds-reporter-very-obnoxious-over-question-air-force-one-blasts-most-corrupt-abc-news.amp",
+    "https://www.newsweek.com/trump-has-another-clash-with-a-female-reporter-11682607",
+    "https://www.mediaite.com/media/news/trump-rages-at-reporter-when-confronted-over-troop-coffin-email-stands-by-it/"
+   ],
+   "footage": [
+    {
+     "url": "https://www.youtube.com/watch?v=RZP7LsEullQ",
+     "channel": "News24",
+     "title": "Trump snaps at ‘obnoxious’ reporter on Air Force One, blasts ABC News as ‘corrupt’",
+     "kind": "moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=hjP1u9_HDn4",
+     "channel": "The Telegraph",
+     "title": "Trump calls female reporter 'obnoxious'",
+     "kind": "moment (short)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=VGBYiLkPVmY",
+     "channel": "Arabia Developments",
+     "title": "Heated Moment: Trump Calls Reporter “Very Obnoxious” on Air Force One",
+     "kind": "moment, minor channel"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=yhG1XWptoak",
+     "channel": "CNN",
+     "title": "Trump PAC fundraising email uses photo of fallen soldiers’ dignified transfer",
+     "kind": "news on the PAC email, not the moment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=hdgFxZ6J5Wo",
+     "channel": "The Late Show with Stephen Colbert",
+     "title": "Iran’s New Iron Fist | Trump Under Fire For Undignified Transfer | Not Learning Your Damn Language",
+     "kind": "satire: Colbert, on the undignified-transfer story; not confirmed to show the obnoxious line"
+    }
+   ],
+   "research": "research.json -> stories -> obnoxious_reporter"
+  }
+ ],
+ "hook_drafts": {
+  "line": "There is a war on. The President would like to talk about his pen.",
+  "titles": [
+   {
+    "type": "search",
+    "text": "Trump to Japan's PM: \"Why Didn't You Tell Me About Pearl Harbor?\""
+   },
+   {
+    "type": "series",
+    "text": "Trump's Month: March 2026 — The 8 Dumbest Things He Did"
+   },
+   {
+    "type": "curiosity",
+    "text": "The War Meeting Trump Stopped to Talk About a Pen"
+   }
+  ],
+  "thumbnails": [
+   {
+    "variant": "A",
+    "hook": "HE SAID THAT / TO JAPAN?!",
+    "frame": "Oval Office, two faces: Trump mid-sentence and Takaichi, eyes wide. If one frame lacks both, two frames side by side.",
+    "tests": "question and a reaction face"
+   },
+   {
+    "variant": "B",
+    "hook": "5 MINUTES / ON A PEN",
+    "frame": "Trump at the Cabinet table holding up the black and gold Sharpie; the pen is the bright point, he stands on the other side from A.",
+    "tests": "number and an object",
+    "note": "AP: 'roughly five-minute'."
+   },
+   {
+    "variant": "C",
+    "hook": "\"STRAIT OF / TRUMP\"",
+    "frame": "Trump at the Miami podium, arms out; a plain map of the strait behind him instead of the red rays.",
+    "tests": "quote and a different background",
+    "note": "Exact words, March 27 transcript; hear them on the footage first."
+   }
+  ],
+  "note": "The dignified transfer never goes on a thumbnail or into a title."
+ }
+}

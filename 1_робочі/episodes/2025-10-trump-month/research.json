@@ -1,0 +1,3672 @@
+{
+ "window": "2025-10-01 to 2025-10-31",
+ "checked": "2026-12-29",
+ "method": "Source pages opened and read. Trump's spoken lines come from official GovInfo transcripts; at least one key line in every transcript-based story was re-read there a second time. YouTube titles and channels come from oEmbed. NO footage was watched: on_camera means the event was filmed, not that a given video has the line. Transcripts may be lightly edited: hear every quote on the footage before writing it in quotation marks.",
+ "stories": [
+  {
+   "id": "mri_low_iq",
+   "date": "2025-10-27",
+   "verdict": "reword",
+   "corrections": [
+    "It was NOT an MRI: on Jan 1, 2026 Trump told the WSJ and his doctor confirmed it was a CT scan. The script must say 'what he called an MRI' or add the correction.",
+    "Say 'cognitive screening (MoCA)', not IQ test. Trump did not name the test on Oct 27; MoCA comes from the April physician memo and press reporting.",
+    "He mixes up which visit: 'exams that I decided to take when I was at Walter Reed'; do not assert the cognitive test was taken in October.",
+    "Unique to October (vs the Nov 30 'no idea what they scanned'): first MRI disclosure, 'A tiger, an elephant, a giraffe', AOC/Crockett 'low IQ', 'aptitude tests', 'best reports for the age'. 'Perfect' recurs later."
+   ],
+   "facts": [
+    {
+     "claim": "Aboard Air Force One to Tokyo, 1:56 p.m., asked about advanced imaging: 'I did. I got an MRI. It was perfect. Yes.'",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501059",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501059/html/DCPD-202501059.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Yahoo (quotes CNN 'The Source')",
+       "url": "https://www.yahoo.com/news/articles/targeted-democrat-fires-back-trump-130333182.html",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Trump called Crockett and AOC low IQ and dared them to take the exams; named a tiger, an elephant, a giraffe",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501059",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501059/html/DCPD-202501059.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Yahoo (quotes CNN 'The Source')",
+       "url": "https://www.yahoo.com/news/articles/targeted-democrat-fires-back-trump-130333182.html",
+       "opened": true
+      },
+      {
+       "outlet": "Yahoo/People (quotes NBC News, MoCA creator)",
+       "url": "https://www.yahoo.com/news/articles/donald-trump-confuses-dementia-screening-205852802.html",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "MoCA is a dementia/cognitive-impairment screen, not an IQ test; creator Ziad Nasreddine told NBC it does not reflect IQ",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Yahoo/People (quotes NBC News, MoCA creator)",
+       "url": "https://www.yahoo.com/news/articles/donald-trump-confuses-dementia-screening-205852802.html",
+       "opened": true
+      },
+      {
+       "outlet": "Yahoo",
+       "url": "https://www.yahoo.com/news/articles/aoc-fires-back-trump-low-203121215.html",
+       "opened": true
+      },
+      {
+       "outlet": "TV Insider",
+       "url": "https://www.tvinsider.com/1224574/stephen-colbert-trump-mri-scan-monologue-video",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "April 2025 physician memo: 30/30 on MoCA",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Yahoo",
+       "url": "https://www.yahoo.com/news/articles/aoc-fires-back-trump-low-203121215.html",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "White House did not say why the scan was ordered (as of late October)",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "TV Insider",
+       "url": "https://www.tvinsider.com/1224574/stephen-colbert-trump-mri-scan-monologue-video",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "The scan was actually a CT scan, not an MRI (disclosed Jan 1, 2026)",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "AP via PBS",
+       "url": "https://www.pbs.org/newshour/nation/trump-defends-his-health-and-energy-while-revealing-new-details-on-medical-screenings-he-underwent",
+       "opened": true
+      },
+      {
+       "outlet": "ABC News",
+       "url": "https://abcnews.com/Politics/trump-ct-mri/story?id=128832409",
+       "opened": true
+      }
+     ]
+    }
+   ],
+   "quotes": [
+    {
+     "text": "I did. I got an MRI. It was perfect.",
+     "speaker": "Trump",
+     "date": "2025-10-27",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501059",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501059/html/DCPD-202501059.htm",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "AOL/others: 'I got an MRI, it was perfect.'"
+     ]
+    },
+    {
+     "text": "They have Jasmine Crockett, a low-IQ person. They have—A.O.C. is low IQ.",
+     "speaker": "Trump",
+     "date": "2025-10-27",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501059",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501059/html/DCPD-202501059.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Yahoo (quotes CNN 'The Source')",
+       "url": "https://www.yahoo.com/news/articles/targeted-democrat-fires-back-trump-130333182.html",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Yahoo omits the second 'They have'"
+     ]
+    },
+    {
+     "text": "A tiger, an elephant, a giraffe, you know.",
+     "speaker": "Trump",
+     "date": "2025-10-27",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501059",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501059/html/DCPD-202501059.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Yahoo (quotes CNN 'The Source')",
+       "url": "https://www.yahoo.com/news/articles/targeted-democrat-fires-back-trump-130333182.html",
+       "opened": true
+      },
+      {
+       "outlet": "Yahoo/People (quotes NBC News, MoCA creator)",
+       "url": "https://www.yahoo.com/news/articles/donald-trump-confuses-dementia-screening-205852802.html",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "they're really aptitude tests, I guess, in a certain way, but they're cognitive tests.",
+     "speaker": "Trump",
+     "date": "2025-10-27",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501059",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501059/html/DCPD-202501059.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Yahoo/People (quotes NBC News, MoCA creator)",
+       "url": "https://www.yahoo.com/news/articles/donald-trump-confuses-dementia-screening-205852802.html",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "some of the best reports—for the age, some of the best reports they've ever seen.",
+     "speaker": "Trump (attributing to the doctor)",
+     "date": "2025-10-27",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501059",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501059/html/DCPD-202501059.htm",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "Hello Mr. President! Out of curiosity, did those doctors ask you to draw a clock by any chance? Was that part hard for you, too? Asking for 340 million people.",
+     "speaker": "Alexandria Ocasio-Cortez (written post on X)",
+     "date": "2025-10-27",
+     "on_camera": false,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "IBTimes",
+       "url": "https://www.ibtimes.com/aoc-mocks-trump-over-low-iq-claim-did-those-doctors-ask-you-draw-clock-any-chance-3788582",
+       "opened": true
+      },
+      {
+       "outlet": "Yahoo",
+       "url": "https://www.yahoo.com/news/articles/aoc-fires-back-trump-low-203121215.html",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Yahoo prints 'draw a lock' (typo)"
+     ]
+    },
+    {
+     "text": "He doesn't even know what a low IQ is",
+     "speaker": "Rep. Jasmine Crockett (CNN 'The Source')",
+     "date": "2025-10-27",
+     "on_camera": true,
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "Yahoo (quotes CNN 'The Source')",
+       "url": "https://www.yahoo.com/news/articles/targeted-democrat-fires-back-trump-130333182.html",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "you have a president of the United States who consistently is obsessing over two women of color",
+     "speaker": "Rep. Jasmine Crockett (CNN)",
+     "date": "2025-10-27",
+     "on_camera": true,
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "Yahoo (quotes CNN 'The Source')",
+       "url": "https://www.yahoo.com/news/articles/targeted-democrat-fires-back-trump-130333182.html",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "It wasn't an MRI. It was less than that. It was a scan.",
+     "speaker": "Trump (Wall Street Journal interview, print)",
+     "date": "2026-01-01",
+     "on_camera": false,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "ABC News",
+       "url": "https://abcnews.com/Politics/trump-ct-mri/story?id=128832409",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/NY5AyEBBLYA",
+     "title": "Trump says he had an MRI with 'perfect' results",
+     "channel": "Reuters",
+     "upload_date": "not checked",
+     "use": "'MRI perfect'",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=SfFFLzHcGrI",
+     "title": "Trump brags about passing cognitive test during Walter Reed visit",
+     "channel": "The Independent",
+     "upload_date": "not checked",
+     "use": "gaggle (pool title for this URL was wrong)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=xaBJkWcGkzs",
+     "title": "Trump roasts 'low IQ' AOC and Jasmine Crockett",
+     "channel": "News24",
+     "upload_date": "not checked",
+     "use": "'low IQ' line",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=AywVMRkwnVw",
+     "title": "Trump Touts ‘Perfect’ MRI Results, Jokes About Third Term",
+     "channel": "New York Post",
+     "upload_date": "not checked",
+     "use": "backup gaggle",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=IQgz2rEEUHE",
+     "title": "“AOC Couldn’t Pass a Cognitive Test!” — Trump Blasts AOC & Jasmine Crockett as ‘Low IQ’ | AC1B",
+     "channel": "DWS News",
+     "upload_date": "not checked",
+     "use": "weak channel, avoid",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=xUnb_oZ3ueg",
+     "title": "Crockett responds to Trump’s ‘low IQ’ comment",
+     "channel": "CNN",
+     "upload_date": "not checked",
+     "use": "Crockett reply",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/shorts/GJjJbjUT1_w",
+     "title": "Rep. Jasmine Crockett responds to Trump saying she should take IQ test",
+     "channel": "CNN",
+     "upload_date": "not checked",
+     "use": "Crockett reply (date/segment not checked)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wsZ5v01WjDo",
+     "title": "Trump's New Military Target: You | Tariffs Send Food Prices Sky High | Fat Squirrel Week",
+     "channel": "The Late Show with Stephen Colbert",
+     "upload_date": "aired 2025-10-28 per TV Insider",
+     "use": "SATIRE: Colbert monologue on the MRI (embedded in TV Insider recap)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=RWoDkB7wkIw",
+     "title": "Trump Demolishes East Wing of White House, Reveals He Had an MRI & Jimmy Issues Him an IQ Challenge",
+     "channel": "Jimmy Kimmel Live",
+     "upload_date": "2025-10-27 per search listing",
+     "use": "SATIRE: Kimmel monologue",
+     "oembed_ok": true
+    }
+   ],
+   "strongest_visual": "Trump in the AF1 press cabin doing 'a tiger, an elephant, a giraffe'; follow with AOC's clock post as an on-screen card.",
+   "fair_use_notes": "<=5 s cuts. No diagnosis. Late-night audio is a third party's copyrighted work: short, with commentary. CNN clips carry Content ID risk.",
+   "unconfirmed": [
+    "Crockett wording rests on one written source",
+    "Kimmel segment content not watched",
+    "Which Walter Reed visit Trump meant"
+   ],
+   "role": "chosen"
+  },
+  {
+   "id": "lincoln_bathroom",
+   "date": "2025-10-31",
+   "verdict": "reword",
+   "corrections": [
+    "Pool says no video of the party exists: wrong. NBC News has a video page of the Gatsby party and pool photos/footage show guests in 1920s dress; Democracy Now! and The Daily Show segments cover it.",
+    "Do not state a photo count: reports say 8, 'two dozen' and 25.",
+    "'Chandelier over the toilet' is Reuters/RNZ wording and the photos show a silver chandelier; call it silver, not gold, and attribute. Whether the chandelier is new was not established.",
+    "The party was hosted at Mar-a-Lago the same night (Friday Oct 31); SNAP funding lapsed Nov 1. That day two federal judges ruled on SNAP, so say benefits were 'about to lapse', not 'cut'.",
+    "The historical-marble claim is Trump's; historians quoted by Reuters dispute that it looked like the 1860s."
+   ],
+   "facts": [
+    {
+     "claim": "Posted on Truth Social Friday Oct 31, 2025",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "American Presidency Project (Truth Social log)",
+       "url": "https://www.presidency.ucsb.edu/documents/truth-social-posts-october-31-2025",
+       "opened": true
+      },
+      {
+       "outlet": "ABC News",
+       "url": "https://abcnews.com/Politics/story?id=127067413",
+       "opened": true
+      },
+      {
+       "outlet": "RNZ (Reuters-based)",
+       "url": "https://www.rnz.co.nz/news/world/577678/donald-trump-renovates-white-house-lincoln-bathroom-with-marble-and-chandelier-over-toilet",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Text: 'I renovated the Lincoln Bathroom in the White House. It was renovated in the 1940s in an art deco green tile style, which was totally inappropriate for the Lincoln Era. I did it in black and white polished Statuary marble...'",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "American Presidency Project (Truth Social log)",
+       "url": "https://www.presidency.ucsb.edu/documents/truth-social-posts-october-31-2025",
+       "opened": true
+      },
+      {
+       "outlet": "ABC News",
+       "url": "https://abcnews.com/Politics/story?id=127067413",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Follow-up caption: 'The Refurbished Lincoln Bathroom in the White House — Highly polished, Statuary marble!'",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "American Presidency Project (Truth Social log)",
+       "url": "https://www.presidency.ucsb.edu/documents/truth-social-posts-october-31-2025",
+       "opened": true
+      },
+      {
+       "outlet": "Raw Story",
+       "url": "https://www.rawstory.com/trump-2674254721",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Number of photos: conflicting (8 per Raw Story; 'two dozen' per Deccan Herald/Reuters; 25 in a search summary)",
+     "status": "not confirmed",
+     "sources": [
+      {
+       "outlet": "Raw Story",
+       "url": "https://www.rawstory.com/trump-2674254721",
+       "opened": true
+      },
+      {
+       "outlet": "Deccan Herald (Reuters)",
+       "url": "https://www.deccanherald.com/world/trump-renovates-the-lincoln-bathroom-in-marble-and-gold-3782710",
+       "opened": true
+      },
+      {
+       "outlet": "Yahoo search summary (25 photos)",
+       "url": "https://www.yahoo.com/news/articles/trump-shows-off-lincoln-bathroom-172728156.html",
+       "opened": false
+      }
+     ]
+    },
+    {
+     "claim": "Chandelier over the toilet",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "RNZ (Reuters-based)",
+       "url": "https://www.rnz.co.nz/news/world/577678/donald-trump-renovates-white-house-lincoln-bathroom-with-marble-and-chandelier-over-toilet",
+       "opened": true
+      },
+      {
+       "outlet": "Indian Weekender (repeats RNZ)",
+       "url": "https://www.indianweekender.co.nz/news/trump-unveils-lavish-white-house-bathroom",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Silver chandelier",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Raw Story",
+       "url": "https://www.rawstory.com/trump-2674254721",
+       "opened": true
+      },
+      {
+       "outlet": "AOL",
+       "url": "https://www.aol.com/articles/see-trumps-lincoln-bathroom-renovation-185824499.html",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Oct 31 was day 31 of the shutdown that began Oct 1",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Daily Beast",
+       "url": "https://www.thedailybeast.com/karoline-leavitt-delivers-bonkers-defense-for-tearing-up-white-house-bathroom/",
+       "opened": true
+      },
+      {
+       "outlet": "Fox News",
+       "url": "https://www.foxnews.com/politics/its-joke-white-house-dismisses-no-kings-protests-while-nancy-pelosi-rips-crown-defiance.amp",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Gatsby-themed Halloween party at Mar-a-Lago Friday Oct 31, hours before SNAP lapsed (Nov 1); theme 'A little party never killed nobody'; Rubio, Ivanka and Tiffany Trump attended",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "ABC7 (ABC News)",
+       "url": "https://abc7news.com/post/trump-hosted-great-gatsby-party-hours-before-snap-funding-lapsed/18107470/",
+       "opened": true
+      },
+      {
+       "outlet": "GMA",
+       "url": "https://www.goodmorningamerica.com/amp/news/story/trump-hosted-great-gatsby-halloween-party-hours-snap-127091016",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Trump gave no remarks while reporters were in the room",
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "ABC7 (ABC News)",
+       "url": "https://abc7news.com/post/trump-hosted-great-gatsby-party-hours-before-snap-funding-lapsed/18107470/",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "WH official told Washington Post the renovation was privately paid for",
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "RNZ (Reuters-based)",
+       "url": "https://www.rnz.co.nz/news/world/577678/donald-trump-renovates-white-house-lincoln-bathroom-with-marble-and-chandelier-over-toilet",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "WH did not immediately answer Reuters on design/approval process",
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "RNZ (Reuters-based)",
+       "url": "https://www.rnz.co.nz/news/world/577678/donald-trump-renovates-white-house-lincoln-bathroom-with-marble-and-chandelier-over-toilet",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Video of the party exists",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "NBC News video page",
+       "url": "https://www.nbcnews.com/video/trump-hosts-gatsby-inspired-halloween-party-at-mar-a-lago-251195461692",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Video (walkthrough) of the finished bathroom",
+     "status": "not confirmed",
+     "sources": []
+    }
+   ],
+   "quotes": [
+    {
+     "text": "It's actually art deco. And art deco doesn't go with, you know, 1850 and civil wars",
+     "speaker": "Donald Trump (ballroom donor dinner)",
+     "date": "2025-10-15",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501018 (Oct 15 ballroom dinner)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501018/html/DCPD-202501018.htm",
+       "opened": true
+      },
+      {
+       "outlet": "CNN via KTVZ",
+       "url": "https://ktvz.com/politics/cnn-us-politics/2025/10/31/trump-reveals-renovated-lincoln-bedroom-bathroom-as-his-white-house-remodel-continues/",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Transcript continues 'and all of the problem'",
+      "Earlier: 'it's done as a—in a style that was not exactly Abe Lincoln. It's a style that's not good.'"
+     ]
+    },
+    {
+     "text": "So we—I ripped it apart and we built a bathroom.",
+     "speaker": "Donald Trump",
+     "date": "2025-10-15",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501018 (Oct 15 ballroom dinner)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501018/html/DCPD-202501018.htm",
+       "opened": true
+      },
+      {
+       "outlet": "CNN via KTVZ",
+       "url": "https://ktvz.com/politics/cnn-us-politics/2025/10/31/trump-reveals-renovated-lincoln-bedroom-bathroom-as-his-white-house-remodel-continues/",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "AOL: 'So I ripped it apart and we built a bathroom.'",
+      "Deccan Herald: 'built the bathroom'"
+     ]
+    },
+    {
+     "text": "It was the worst job. ... done during, actually, the Truman administration with very cheap green tile.",
+     "speaker": "Donald Trump (Kennedy Center Honors dinner)",
+     "date": "2025-12-06",
+     "on_camera": "unknown",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501173 (Kennedy Center Honors dinner)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501173/html/DCPD-202501173.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Daily Beast",
+       "url": "https://www.thedailybeast.com/trump-ridicules-truman-for-his-cheap-white-house-decor",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Daily Beast places it at an Oval Office ceremony; official transcript has it in the dinner remarks"
+     ]
+    },
+    {
+     "text": "When I first learned a toilet like that existed inside the White House, I was horrified",
+     "speaker": "Karoline Leavitt (X post)",
+     "date": "2025-10-31",
+     "on_camera": false,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Daily Beast",
+       "url": "https://www.thedailybeast.com/karoline-leavitt-delivers-bonkers-defense-for-tearing-up-white-house-bathroom/",
+       "opened": true
+      },
+      {
+       "outlet": "Mediaite",
+       "url": "https://www.mediaite.com/media/news/trumps-press-secretary-has-thoughts-on-his-bathroom-remodel-when-i-first-learned-a-toilet-like-that-existed/",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "These Democrats are full of it.",
+     "speaker": "WH spokeswoman Anna Kelly (statement)",
+     "date": "2025-11-01",
+     "on_camera": false,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "ABC7 (ABC News)",
+       "url": "https://abc7news.com/post/trump-hosted-great-gatsby-party-hours-before-snap-funding-lapsed/18107470/",
+       "opened": true
+      },
+      {
+       "outlet": "GMA",
+       "url": "https://www.goodmorningamerica.com/amp/news/story/trump-hosted-great-gatsby-halloween-party-hours-snap-127091016",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "I renovated the Lincoln Bathroom in the White House.",
+     "speaker": "Donald Trump (Truth Social)",
+     "date": "2025-10-31",
+     "on_camera": false,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "American Presidency Project (Truth Social log)",
+       "url": "https://www.presidency.ucsb.edu/documents/truth-social-posts-october-31-2025",
+       "opened": true
+      },
+      {
+       "outlet": "ABC News",
+       "url": "https://abcnews.com/Politics/story?id=127067413",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=HpUp-e38ogE",
+     "title": "WATCH LIVE: Trump hosts dinner related to White House ballroom plans",
+     "channel": "PBS NewsHour",
+     "upload_date": "2025-10-15 (event date)",
+     "use": "Trump's own on-camera 'art deco' remarks, Oct 15 dinner (PBS live stream; find timestamp)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=bg5ccAuAJoM",
+     "title": "Trump Unveils Lincoln Bathroom Renovation at White House",
+     "channel": "TODAY",
+     "upload_date": "not checked",
+     "use": "Bathroom reveal news report (TODAY)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=89Y-ELEzsO4",
+     "title": "Trump reveals before and after renovations to White House Lincoln Bathroom",
+     "channel": "USA TODAY",
+     "upload_date": "not checked",
+     "use": "Before/after (USA TODAY)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=vnX-dewffDg",
+     "title": "Trump posts photos of renovated bathroom during shutdown",
+     "channel": "The Independent",
+     "upload_date": "not checked",
+     "use": "Shutdown framing (The Independent)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=K2gdZK6Fm2Y",
+     "title": "Trump unveils Lincoln Bathroom renovations",
+     "channel": "FOX43 News",
+     "upload_date": "not checked",
+     "use": "Local news reveal (FOX43)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=0zCgdAMfFvw",
+     "title": "Trump Throws \"Great Gatsby\" Party at Mar-a-Lago as Food Stamps End for Millions",
+     "channel": "Democracy Now!",
+     "upload_date": "not checked",
+     "use": "Gatsby party vs SNAP, news (Democracy Now!)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=JWfUcyPUl48",
+     "title": "Trump Throws Gatsby Party as SNAP Funding Expires, Makes It Rain on Argentina | The Daily Show",
+     "channel": "The Daily Show",
+     "upload_date": "not checked",
+     "use": "SATIRE: The Daily Show on Gatsby party/SNAP",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Aq_Xczel7dc",
+     "title": "Trump’s Latest White House Makeover: The Lincoln Bathroom in Marble and Gold | WION",
+     "channel": "WION",
+     "upload_date": "not checked",
+     "use": "Pool URL, WION report",
+     "oembed_ok": true
+    }
+   ],
+   "strongest_visual": "Before/after stills of green tile vs marble with toilet and chandelier (stills), cut against moving Gatsby party footage of flappers.",
+   "fair_use_notes": "Bathroom material is stills posted by Trump, so shots will be static: pan/zoom inside news segments and cap at 5 s. Party footage is pool video. Film-soundtrack music may play at the party: mute.",
+   "unconfirmed": [
+    "Exact photo count",
+    "Whether Trump spoke on camera about the bathroom on Oct 31",
+    "Video walkthrough of the bathroom",
+    "Whether the Dec 6 remarks were filmed",
+    "Official-channel YouTube URLs for Colbert/Meyers bathroom jokes (only write-ups found)"
+   ],
+   "role": "chosen"
+  },
+  {
+   "id": "korea_crown",
+   "date": "2025-10-29",
+   "verdict": "reword",
+   "corrections": [
+    "KEY: 'I'd like to wear it right now' was said about the MEDAL (Grand Order of Mugunghwa), BEFORE the crown was announced. Do not attach it to the crown.",
+    "About the crown the official transcript has only '[Inaudible]—very special. Thank you very much.'",
+    "'Days after No Kings' is 11 days (Oct 18 to Oct 29).",
+    "No evidence Trump put the crown on; images of him wearing it are AI/composites. Do not say or imply he wore it."
+   ],
+   "facts": [
+    {
+     "claim": "Oct 29, 2025, about 2:30 p.m., Gyeongju National Museum",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501071 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501071/html/DCPD-202501071.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Korea Times",
+       "url": "https://www.koreatimes.co.kr/amp/foreignaffairs/20251029/protests-against-us-china-erupt-in-gyeongju-during-apec",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Gifts: Grand Order of Mugunghwa (South Korea's highest honor; first US president) and a replica Cheonmachong gold crown of the Silla kingdom",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501071 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501071/html/DCPD-202501071.htm",
+       "opened": true
+      },
+      {
+       "outlet": "PBS NewsHour (AP)",
+       "url": "https://www.pbs.org/newshour/politics/trump-scores-golden-gifts-as-united-states-and-seoul-advance-trade-talks",
+       "opened": true
+      },
+      {
+       "outlet": "The Star (Reuters)",
+       "url": "https://www.thestar.com.my/news/world/2025/10/29/south-korea-to-award-trump-its-highest-medal-gift-him-a-golden-crown",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "'I'd like to wear it right now' refers to the medal",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501071 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501071/html/DCPD-202501071.htm",
+       "opened": true
+      },
+      {
+       "outlet": "PBS NewsHour (AP)",
+       "url": "https://www.pbs.org/newshour/politics/trump-scores-golden-gifts-as-united-states-and-seoul-advance-trade-talks",
+       "opened": true
+      },
+      {
+       "outlet": "The Star (Reuters)",
+       "url": "https://www.thestar.com.my/news/world/2025/10/29/south-korea-to-award-trump-its-highest-medal-gift-him-a-golden-crown",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Working lunch: mini beef patties with ketchup, Thousand Island dressing, gold-adorned 'Peacemaker's Dessert' brownie",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "The Star (Reuters)",
+       "url": "https://www.thestar.com.my/news/world/2025/10/29/south-korea-to-award-trump-its-highest-medal-gift-him-a-golden-crown",
+       "opened": true
+      },
+      {
+       "outlet": "PBS NewsHour (AP)",
+       "url": "https://www.pbs.org/newshour/politics/trump-scores-golden-gifts-as-united-states-and-seoul-advance-trade-talks",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Leaders' dinner to serve Trump-winery Chardonnay and Cabernet",
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "The Star (Reuters)",
+       "url": "https://www.thestar.com.my/news/world/2025/10/29/south-korea-to-award-trump-its-highest-medal-gift-him-a-golden-crown",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Band played 'Y.M.C.A.' at Trump's arrival",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour (AP)",
+       "url": "https://www.pbs.org/newshour/politics/trump-scores-golden-gifts-as-united-states-and-seoul-advance-trade-talks",
+       "opened": true
+      },
+      {
+       "outlet": "Fortune (AP)",
+       "url": "https://fortune.com/2025/10/29/south-korea-pomp-trump-apec-golden-brownies-deal/",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Protests in Gyeongju with 'No Kings: Trump Not Welcome' chants; about 70 broke a police line to within ~100 m of the museum, no injuries reported",
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "Korea Times",
+       "url": "https://www.koreatimes.co.kr/amp/foreignaffairs/20251029/protests-against-us-china-erupt-in-gyeongju-during-apec",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Trump had the gifts loaded onto Air Force One",
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "Asia Business Daily",
+       "url": "https://www.asiae.co.kr/en/article/2025110110382431157",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Trump was filmed wearing the crown",
+     "status": "not confirmed",
+     "sources": []
+    }
+   ],
+   "quotes": [
+    {
+     "text": "Wow. That's as beautiful as it could possibly be. I'll always cherish it. It's very special.",
+     "speaker": "Donald Trump (on the medal)",
+     "date": "2025-10-29",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501071 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501071/html/DCPD-202501071.htm",
+       "opened": true
+      },
+      {
+       "outlet": "PBS NewsHour (AP)",
+       "url": "https://www.pbs.org/newshour/politics/trump-scores-golden-gifts-as-united-states-and-seoul-advance-trade-talks",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "PBS/AP: 'it's as beautiful as it can possibly be'"
+     ]
+    },
+    {
+     "text": "That is really beautiful. Wow. I'd like to wear it right now.",
+     "speaker": "Donald Trump (on the medal; laughter)",
+     "date": "2025-10-29",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501071 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501071/html/DCPD-202501071.htm",
+       "opened": true
+      },
+      {
+       "outlet": "PBS NewsHour (AP)",
+       "url": "https://www.pbs.org/newshour/politics/trump-scores-golden-gifts-as-united-states-and-seoul-advance-trade-talks",
+       "opened": true
+      },
+      {
+       "outlet": "The Star (Reuters)",
+       "url": "https://www.thestar.com.my/news/world/2025/10/29/south-korea-to-award-trump-its-highest-medal-gift-him-a-golden-crown",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Asiae back-translation: 'I want to put it on right away'"
+     ]
+    },
+    {
+     "text": "...very special. Thank you very much.",
+     "speaker": "Donald Trump (on the crown)",
+     "date": "2025-10-29",
+     "on_camera": true,
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501071 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501071/html/DCPD-202501071.htm",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Start inaudible"
+     ]
+    },
+    {
+     "text": "The gold crown symbolizes honor befitting the best of leaders.",
+     "speaker": "Ceremony announcer via interpreter (describing the medal's design)",
+     "date": "2025-10-29",
+     "on_camera": true,
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501071 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501071/html/DCPD-202501071.htm",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "They're literally making him the Burger King!",
+     "speaker": "Stephen Colbert",
+     "date": "2025-10-29",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "TheWrap",
+       "url": "https://www.thewrap.com/stephen-colbert-trump-south-korea-crown-menu-burger-king/",
+       "opened": true
+      },
+      {
+       "outlet": "WebSearch summary of AOL",
+       "url": "https://www.aol.com/articles/stephen-colbert-calls-donald-trump-191325403.html",
+       "opened": false
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "We have been trying real hard over here to gently steer our president away from the whole king thing.",
+     "speaker": "Desi Lydic, The Daily Show",
+     "date": "2025-10-29",
+     "on_camera": true,
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "TheWrap",
+       "url": "https://www.thewrap.com/the-daily-show-reaction-south-korea-gold-crown-gift-trump/",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Continues later: 'Not helping!'"
+     ]
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=-txyFyvgods",
+     "title": "Trump gifted golden crown by South Korea's leader",
+     "channel": "CNN",
+     "upload_date": "not checked",
+     "use": "CNN: crown presentation",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XFmqau7Ht-M",
+     "title": "Trump gets gold crown from South Korea",
+     "channel": "CNN",
+     "upload_date": "not checked",
+     "use": "CNN: gold crown",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=3dlTyPZGtJc",
+     "title": "Trump Receives Gold Crown And Top South Korean Honor From SK President Lee Jae Myung",
+     "channel": "Forbes Breaking News",
+     "upload_date": "not checked",
+     "use": "Forbes Breaking News: likely longest ceremony footage, has Trump's lines (not watched)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=h2DW-rAmGYs",
+     "title": "Donald Trump gifted replica crown by South Korean president: 'I'd like to wear it right now'",
+     "channel": "PalmBeachPost",
+     "upload_date": "not checked",
+     "use": "PalmBeachPost pool URL; title ties quote to the crown, do not copy that framing",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=-V5dA6_nJeg",
+     "title": "Trump Gifted Crown Days After 'No Kings' Protests",
+     "channel": "New York Post",
+     "upload_date": "not checked",
+     "use": "New York Post: crown after No Kings",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=i4A-fQ1DZpc",
+     "title": "Trump Presented With \"Grand Order of Mugunghwa\" and a Replica Gold Crown | Lee Jae Myung | N18G",
+     "channel": "CNBC-TV18",
+     "upload_date": "not checked",
+     "use": "CNBC-TV18 ceremony",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=6wU7nfqJ2SI",
+     "title": "Trump Is Crowned The Burger King Of South Korea | Fear Of Windmills | Herpes Monkeys On The Loose",
+     "channel": "The Late Show with Stephen Colbert",
+     "upload_date": "2025-10-29 episode",
+     "use": "SATIRE: Colbert 'Burger King'",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=1KdW6wjfTCY",
+     "title": "Trump Gets a Golden Crown in South Korea While SNAP Cutoff Causes Panic in U.S. | The Daily Show",
+     "channel": "The Daily Show",
+     "upload_date": "2025-10-29 episode",
+     "use": "SATIRE: The Daily Show, Desi Lydic",
+     "oembed_ok": true
+    }
+   ],
+   "strongest_visual": "Moving footage of the large gold crown in its case beside Trump at the ceremony, and the medal being placed on him.",
+   "fair_use_notes": "Ceremony is pool/host broadcast video; 5 s excerpts. Mute arrival music (Y.M.C.A.). Exclude AI composites of Trump wearing the crown.",
+   "unconfirmed": [
+    "Whether Trump ever tried on the crown (no source says so)",
+    "Full wording of his crown remark",
+    "Upload dates"
+   ],
+   "role": "chosen"
+  },
+  {
+   "id": "rudd_dont_like_you",
+   "date": "2025-10-20",
+   "verdict": "holds",
+   "corrections": [
+    "Pool quote is condensed. Official: 'I don't like you either. [Laughter] I don't. And I probably never will.'",
+    "The reporter's question was mainly about the 9-month wait for the meeting, Palestine and climate; the Ambassador's comments were tacked on at the end.",
+    "Albanese only said 'Yes, yes' and gestured to Rudd in the room; the next day called it banter.",
+    "Apology happened off camera (reported, and per Albanese); on Oct 24 Trump denied knowing Rudd and said 'I don't forget'. Do not state flatly that he forgave.",
+    "Oct 20 is US date (Australian outlets say Tuesday).",
+    "Mirror moment is confirmed by the official transcript (not AlterNet only); it was a short quip, not a rant."
+   ],
+   "facts": [
+    {
+     "claim": "Order: question; 'I don't know anything about him... maybe he'll like to apologize... Did an Ambassador say something bad about me? No, don't tell me... Where is he? Is he still working for you?'; Albanese 'Yes, yes' and gestures; 'You said bad?'; Rudd 'Before I took this position, Mr. President.'; 'I don't like you either...'",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501030",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501030/html/DCPD-202501030.htm",
+       "opened": true
+      },
+      {
+       "outlet": "AFP via Malay Mail",
+       "url": "https://www.malaymail.com/news/world/2025/10/21/awkward-moment-as-trump-mocks-aussie-envoy-kevin-rudd-face-to-face-pm-anthony-albanese-aides-left-laughing-it-off/195352",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Rudd had called Trump 'the most destructive president in history' and a 'traitor to the West' in posts before becoming ambassador",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "AFP via Malay Mail",
+       "url": "https://www.malaymail.com/news/world/2025/10/21/awkward-moment-as-trump-mocks-aussie-envoy-kevin-rudd-face-to-face-pm-anthony-albanese-aides-left-laughing-it-off/195352",
+       "opened": true
+      },
+      {
+       "outlet": "AAP",
+       "url": "https://aapnews.aap.com.au/news/i-don-t-like-you-either-trump-hits-back-at-rudd",
+       "opened": true
+      },
+      {
+       "outlet": "RNZ (2024)",
+       "url": "https://www.rnz.co.nz/news/top/533775/donald-trump-aide-dan-scavino-appears-to-send-warning-to-kevin-rudd-over-social-media-posts",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Posts were deleted in November 2024 after Trump's election win; Rudd's office said it did so 'out of respect for the office of President'",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Fox News (2024)",
+       "url": "https://www.foxnews.com/world/former-australian-pm-deletes-critical-tweets-trump-after-winning-election-most-destructive-president",
+       "opened": true
+      },
+      {
+       "outlet": "RNZ (2024)",
+       "url": "https://www.rnz.co.nz/news/top/533775/donald-trump-aide-dan-scavino-appears-to-send-warning-to-kevin-rudd-over-social-media-posts",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "A video of Rudd calling Trump 'a village idiot' surfaced in Nov 2024",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "RNZ (2024)",
+       "url": "https://www.rnz.co.nz/news/top/533775/donald-trump-aide-dan-scavino-appears-to-send-warning-to-kevin-rudd-over-social-media-posts",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "The 'most destructive' tweet was posted June 1, 2020",
+     "status": "snippet only",
+     "sources": [
+      {
+       "outlet": "Search summary",
+       "url": "https://www.foxnews.com/world/former-australian-pm-deletes-critical-tweets-trump-after-winning-election-most-destructive-president",
+       "opened": false
+      }
+     ]
+    },
+    {
+     "claim": "After cameras left Rudd apologised and Trump replied 'all is forgiven'",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "AAP",
+       "url": "https://aapnews.aap.com.au/news/i-don-t-like-you-either-trump-hits-back-at-rudd",
+       "opened": true
+      },
+      {
+       "outlet": "SBS News",
+       "url": "https://www.sbs.com.au/news/article/donald-trump-says-he-does-not-forget-his-critics-when-asked-about-kevin-rudd/dkpzzq88p",
+       "opened": true
+      },
+      {
+       "outlet": "Capital Brief",
+       "url": "https://www.capitalbrief.com/briefing/albanese-backs-rudd-calls-trump-moment-just-banter-credits-him-for-visit-success-28bacf49-2e0f-4522-aaa5-345a119ae33f/",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Albanese: 'just some banter'; 'President Trump said all is forgiven. He volunteered that'; Rudd an 'outstanding Australian representative'",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Capital Brief",
+       "url": "https://www.capitalbrief.com/briefing/albanese-backs-rudd-calls-trump-moment-just-banter-credits-him-for-visit-success-28bacf49-2e0f-4522-aaa5-345a119ae33f/",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Oct 24 Trump: 'No, I don't know anything about him... when they say bad about me, I don't forget.'",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501042",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501042/html/DCPD-202501042.htm",
+       "opened": true
+      },
+      {
+       "outlet": "SBS News",
+       "url": "https://www.sbs.com.au/news/article/donald-trump-says-he-does-not-forget-his-critics-when-asked-about-kevin-rudd/dkpzzq88p",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Camera hit a mirror at the start of the same meeting; Trump: 'That mirror is 400 years old'",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501030",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501030/html/DCPD-202501030.htm",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "The mirror really is 400 years old",
+     "status": "not confirmed",
+     "sources": []
+    }
+   ],
+   "quotes": [
+    {
+     "text": "Did an Ambassador say something bad about me?",
+     "speaker": "Trump",
+     "date": "2025-10-20",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501030",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501030/html/DCPD-202501030.htm",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "Where is he? Is he still working for you?",
+     "speaker": "Trump",
+     "date": "2025-10-20",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501030",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501030/html/DCPD-202501030.htm",
+       "opened": true
+      },
+      {
+       "outlet": "AFP via Malay Mail",
+       "url": "https://www.malaymail.com/news/world/2025/10/21/awkward-moment-as-trump-mocks-aussie-envoy-kevin-rudd-face-to-face-pm-anthony-albanese-aides-left-laughing-it-off/195352",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "Before I took this position, Mr. President.",
+     "speaker": "Kevin Rudd",
+     "date": "2025-10-20",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501030",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501030/html/DCPD-202501030.htm",
+       "opened": true
+      },
+      {
+       "outlet": "AFP via Malay Mail",
+       "url": "https://www.malaymail.com/news/world/2025/10/21/awkward-moment-as-trump-mocks-aussie-envoy-kevin-rudd-face-to-face-pm-anthony-albanese-aides-left-laughing-it-off/195352",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "AFP: 'That was before I took this position, Mr. President.'"
+     ]
+    },
+    {
+     "text": "I don't like you either. I don't. And I probably never will.",
+     "speaker": "Trump",
+     "date": "2025-10-20",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501030",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501030/html/DCPD-202501030.htm",
+       "opened": true
+      },
+      {
+       "outlet": "AFP via Malay Mail",
+       "url": "https://www.malaymail.com/news/world/2025/10/21/awkward-moment-as-trump-mocks-aussie-envoy-kevin-rudd-face-to-face-pm-anthony-albanese-aides-left-laughing-it-off/195352",
+       "opened": true
+      },
+      {
+       "outlet": "AAP",
+       "url": "https://aapnews.aap.com.au/news/i-don-t-like-you-either-trump-hits-back-at-rudd",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "AAP: 'I don't like you either, and I probably never will.'"
+     ]
+    },
+    {
+     "text": "That mirror is 400 years old.",
+     "speaker": "Trump",
+     "date": "2025-10-20",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501030",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501030/html/DCPD-202501030.htm",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Full: 'Watch that. You're not allowed to break that. That mirror is 400 years old. ... A camera just hit the mirror. Ai, yai, yai.' then 'I just moved it up here special from the vaults, and first thing that happens, a camera hits it.'",
+      "Headlines spell 'Ay yay yay'"
+     ]
+    },
+    {
+     "text": "You know, when they say bad about me, I don't forget.",
+     "speaker": "Trump",
+     "date": "2025-10-24",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501042",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501042/html/DCPD-202501042.htm",
+       "opened": true
+      },
+      {
+       "outlet": "SBS News",
+       "url": "https://www.sbs.com.au/news/article/donald-trump-says-he-does-not-forget-his-critics-when-asked-about-kevin-rudd/dkpzzq88p",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "It was just some banter that went on in response to a question that was asked of the president",
+     "speaker": "Anthony Albanese (ABC News Breakfast)",
+     "date": "2025-10-21",
+     "on_camera": true,
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "Capital Brief",
+       "url": "https://www.capitalbrief.com/briefing/albanese-backs-rudd-calls-trump-moment-just-banter-credits-him-for-visit-success-28bacf49-2e0f-4522-aaa5-345a119ae33f/",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=1SyY7Gfyn28",
+     "title": "'I don't like you either': Trump tells Australia ambassador over past comments",
+     "channel": "Associated Press",
+     "upload_date": "not checked",
+     "use": "primary clip",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Xmnp6Ktull0",
+     "title": "'I don't like you either': Trump chides Australian ambassador Kevin Rudd at White House meeting",
+     "channel": "Guardian Australia",
+     "upload_date": "not checked",
+     "use": "primary/backup",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/shorts/uyv7s1A9ufg",
+     "title": "Trump tells Kevin Rudd 'I don't like you either' during meeting with Albanese",
+     "channel": "SBS News",
+     "upload_date": "not checked",
+     "use": "backup",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=8-dOcBLd93A",
+     "title": "Trump tells Australian envoy ‘I don’t like you either’",
+     "channel": "Al Jazeera English",
+     "upload_date": "not checked",
+     "use": "backup",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=VmsGYdaUOks",
+     "title": "“I don’t like you either”: Humiliating moment Trump calls out Rudd",
+     "channel": "news.com.au",
+     "upload_date": "not checked",
+     "use": "backup",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=7Y9XHihMVsw",
+     "title": "Anthony Albanese stands by Kevin Rudd after Trump’s criticism",
+     "channel": "News24",
+     "upload_date": "not checked",
+     "use": "Albanese reaction",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=7n09y71190E",
+     "title": "VIRAL MOMENT: Trump Briefly Stops Meeting After Camera Hits 400-Year-Old Mirror In The White House",
+     "channel": "Forbes Breaking News",
+     "upload_date": "not checked",
+     "use": "mirror moment",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/shorts/2lMdoYtMOKs",
+     "title": "Trump stops Cabinet meeting when camera bumps into antique #shorts #foxnews #news #trump",
+     "channel": "Fox News",
+     "upload_date": "not checked",
+     "use": "mirror moment",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=LYTDc8GhcI0",
+     "title": "Donald Trump hilariously reprimands journalist for bumping 400-year-old mirror",
+     "channel": "News24",
+     "upload_date": "not checked",
+     "use": "mirror backup",
+     "oembed_ok": true
+    }
+   ],
+   "strongest_visual": "Trump asking 'Where is he?', then the cut to Rudd across the table as the room laughs.",
+   "fair_use_notes": "Excerpts <=5 s; prefer AP/Guardian/SBS. Crop broadcaster chyrons. The exchange needs 3 cuts: 'Still working for you?', 'Before I took this position', 'I don't like you either'.",
+   "unconfirmed": [
+    "No satire-show segment (Daily Show, SNL, Colbert, Kimmel, Meyers) found about this exchange",
+    "No White House statement beyond Trump's own words found",
+    "Clip contents and upload dates not watched/checked"
+   ],
+   "role": "chosen"
+  },
+  {
+   "id": "halloween_candy",
+   "date": "2025-10-30",
+   "verdict": "holds",
+   "corrections": [
+    "Costume: the best-supported description is DJ Marshmello (square white helmet). The 'minion' is the 2019 child. The mismatch is resolved; still not needed in the script.",
+    "'Candy bar' is safe (outlets say a giant/full-size bar; kids received full-size Hershey's bars and Twizzlers, but which item went on the head is not stated: do not say 'Hershey bar').",
+    "Melania did NOT copy him this time (Fox); in 2019 she did.",
+    "SNL's Jost called it 'Friday'; the event was Thursday, Oct 30."
+   ],
+   "facts": [
+    {
+     "claim": "Thursday evening, Oct 30, 2025, South Lawn",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "url": "https://www.foxnews.com/politics/trump-strikes-again-viral-candy-move-during-first-halloween-back-white-house",
+       "opened": true
+      },
+      {
+       "outlet": "Yahoo News",
+       "url": "https://www.yahoo.com/news/articles/trump-puts-candy-trick-treater-125506165.html",
+       "opened": true
+      },
+      {
+       "outlet": "CBS News photo gallery",
+       "url": "https://www.cbsnews.com/news/photos-trump-white-house-halloween-bash",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Trump placed a candy bar on top of a child's costume head, once; the child walked off with it on the head",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "url": "https://www.foxnews.com/politics/trump-strikes-again-viral-candy-move-during-first-halloween-back-white-house",
+       "opened": true
+      },
+      {
+       "outlet": "Yahoo News",
+       "url": "https://www.yahoo.com/news/articles/trump-puts-candy-trick-treater-125506165.html",
+       "opened": true
+      },
+      {
+       "outlet": "HELLO!",
+       "url": "https://www.hellomagazine.com/celebrities/864932/melania-trump-mom-mode-comforts-frightened-child-halloween-white-house-event-2025-photos",
+       "opened": true
+      },
+      {
+       "outlet": "CBS News photo gallery",
+       "url": "https://www.cbsnews.com/news/photos-trump-white-house-halloween-bash",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Costume was DJ Marshmello",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Yahoo News",
+       "url": "https://www.yahoo.com/news/articles/trump-puts-candy-trick-treater-125506165.html",
+       "opened": true
+      },
+      {
+       "outlet": "Fox News",
+       "url": "https://www.foxnews.com/politics/trump-strikes-again-viral-candy-move-during-first-halloween-back-white-house",
+       "opened": true
+      },
+      {
+       "outlet": "CBS News photo gallery",
+       "url": "https://www.cbsnews.com/news/photos-trump-white-house-halloween-bash",
+       "opened": true
+      },
+      {
+       "outlet": "HELLO!",
+       "url": "https://www.hellomagazine.com/celebrities/864932/melania-trump-mom-mode-comforts-frightened-child-halloween-white-house-event-2025-photos",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Melania was beside him and did not repeat the gesture",
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "url": "https://www.foxnews.com/politics/trump-strikes-again-viral-candy-move-during-first-halloween-back-white-house",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "In 2019 (Monday night, Oct 28, 2019) the Trumps put candy bars on the head of a child in a Minion costume",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Government Executive (2019)",
+       "url": "https://www.govexec.com/oversight/2019/10/play-day-more-trick-or-treating-white-house/160958/",
+       "opened": true
+      },
+      {
+       "outlet": "Fox News",
+       "url": "https://www.foxnews.com/politics/trump-strikes-again-viral-candy-move-during-first-halloween-back-white-house",
+       "opened": true
+      },
+      {
+       "outlet": "Yahoo News",
+       "url": "https://www.yahoo.com/news/articles/trump-puts-candy-trick-treater-125506165.html",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Federal government shutdown was on (began Oct 1; event fell on about day 30)",
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "IBTimes UK",
+       "url": "https://www.ibtimes.co.uk/trump-halloween-bash-what-treats-did-president-hand-out-white-house-1751365",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Temporary walls around the ballroom construction were visible behind the event",
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "IBTimes UK",
+       "url": "https://www.ibtimes.co.uk/trump-halloween-bash-what-treats-did-president-hand-out-white-house-1751365",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Trump said anything to the child while placing the candy",
+     "status": "not confirmed",
+     "sources": []
+    }
+   ],
+   "quotes": [
+    {
+     "text": "It's a long line. It's almost as big as the ballroom.",
+     "speaker": "Donald Trump (shouted to press at the event)",
+     "date": "2025-10-30",
+     "on_camera": "unknown",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "CBS News photo gallery",
+       "url": "https://www.cbsnews.com/news/photos-trump-white-house-halloween-bash",
+       "opened": true
+      },
+      {
+       "outlet": "IBTimes UK",
+       "url": "https://www.ibtimes.co.uk/trump-halloween-bash-what-treats-did-president-hand-out-white-house-1751365",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "Just put it the bag!",
+     "speaker": "Colin Jost, SNL Weekend Update",
+     "date": "2025-11-01",
+     "on_camera": true,
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "Rolling Stone AU (SNL recap)",
+       "url": "https://au.rollingstone.com/tv/tv-news/snl-weekend-update-trump-white-house-renovations-halloween-86552",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Printed this way by Rolling Stone; the audio likely says 'put it in the bag' - check"
+     ]
+    },
+    {
+     "text": "Why is he so weird? Even the kids is like, 'This is not right.'",
+     "speaker": "Colin Jost",
+     "date": "2025-11-01",
+     "on_camera": true,
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "Rolling Stone AU (SNL recap)",
+       "url": "https://au.rollingstone.com/tv/tv-news/snl-weekend-update-trump-white-house-renovations-halloween-86552",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "'kids' as printed; verify on audio"
+     ]
+    },
+    {
+     "text": "Like who's ever thought: 'I should just put the candy on the kid's head.'",
+     "speaker": "Colin Jost",
+     "date": "2025-11-01",
+     "on_camera": true,
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "Rolling Stone AU (SNL recap)",
+       "url": "https://au.rollingstone.com/tv/tv-news/snl-weekend-update-trump-white-house-renovations-halloween-86552",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "PART TWO: President Trump just put a candy bar on a trick-or-treaters head AGAIN",
+     "speaker": "Benny Johnson, written X post",
+     "date": "2025-10-30",
+     "on_camera": false,
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "url": "https://www.foxnews.com/politics/trump-strikes-again-viral-candy-move-during-first-halloween-back-white-house",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=UzcDxMtayS0",
+     "title": "Donald and Melania Trump hand out candy at White House Halloween event",
+     "channel": "Associated Press",
+     "upload_date": "not checked",
+     "use": "wire footage (check it includes the candy moment)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=npSX4yenFBw",
+     "title": "WATCH LIVE: Trump and first lady host Halloween trick-or-treating at the White House",
+     "channel": "PBS NewsHour",
+     "upload_date": "not checked",
+     "use": "full event source",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=YJLlrAN1_QA",
+     "title": "Trump puts candy on kid's head at White House Halloween party",
+     "channel": "The Independent",
+     "upload_date": "not checked",
+     "use": "moment clip (pool)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ClKI3hoHXWQ",
+     "title": "Trump AGAIN Puts Candy On Trick-Or-Treater's Head, Repeating VIRAL Moment From 2019",
+     "channel": "The Hill",
+     "upload_date": "not checked",
+     "use": "moment + 2019 comparison (pool)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Sfxk0ys_AXg",
+     "title": "Trump, Melania hand out Halloween candy to kids during White House trick-or-treat event",
+     "channel": "Global News",
+     "upload_date": "not checked",
+     "use": "backup",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=JkWn7I3FcgM",
+     "title": "VIRAL MOMENT: Trump Puts Candy On Trick-Or-Treater's Head Echoing Legendary 2019 Halloween Moment",
+     "channel": "Forbes Breaking News",
+     "upload_date": "not checked",
+     "use": "backup",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=lITgNesAxkg",
+     "title": "VIRAL FLASHBACK: President Trump Puts Candy On Minion Trick-Or-Treater's Head During Halloween Event",
+     "channel": "Forbes Breaking News",
+     "upload_date": "not checked",
+     "use": "2019 original",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.nbc.com/nbc-insider/watch-every-weekend-update-from-snl-season-51-2025-2026",
+     "title": "SNL Weekend Update, November 1, 2025 (candy gag led the segment)",
+     "channel": "NBC / SNL (not a YouTube URL)",
+     "upload_date": "not checked",
+     "use": "SATIRE: find the official SNL YouTube upload of this segment",
+     "oembed_ok": false
+    }
+   ],
+   "strongest_visual": "Close shot of the bar balanced on the square Marshmello helmet as the child walks away; split-screen with the 2019 Minion.",
+   "fair_use_notes": "Private minor: no name, avoid zooming on any face (helmet covers it in 2025; 2019 child's costume also masks, check), keep short. Event music included 'Thriller' (Michael Jackson): mute all original audio from the event to avoid Content ID. SNL (NBC) claims aggressively.",
+   "unconfirmed": [
+    "Any words said during the placement",
+    "Which candy brand went on the head",
+    "Official SNL YouTube URL for the Nov 1 segment (not found)",
+    "SNL exact wording not checked against audio",
+    "Whether the ballroom joke is audible on video (needed as a third audio clip)",
+    "Upload dates"
+   ],
+   "role": "chosen"
+  },
+  {
+   "id": "meloni_beautiful",
+   "date": "2025-10-13",
+   "verdict": "reword",
+   "corrections": [
+    "He did not break off a prepared argument: the remark came in the ad-libbed roll call of countries/leaders inside his speech ('Italy. We have a woman...'), before the prepared part. Say 'during his shout-outs to world leaders'.",
+    "Say 'the only woman leader on stage', not 'the only woman'. 'About 30 leaders' varies: outlets give 'more than 20' to 'more than 30'; safest is 'some two dozen-plus world leaders' or 'a stage full of world leaders'.",
+    "Meloni stood behind him; outlets differ on reaction (smiled / smiled awkwardly and nodded / laughed; NewsX says not visible on the broadcast because his back was to camera). Verify on footage; she made no found public comment on it.",
+    "Erdogan's smoking line was a separate greeting that day, not a reply to Trump."
+   ],
+   "facts": [
+    {
+     "claim": "Speech at Sharm el-Sheikh Congress Center, Oct 13, 2025, 7:57 p.m.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501009 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501009/html/DCPD-202501009.htm",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Full Meloni passage (in order, official transcript): We have a woman—a young woman, who's—I'm not allowed to say it because usually it's the end of your political career if you say it. She's a beautiful young woman. Now, if you use the word \"beautiful\" in the United States about a woman, that's the end of your political career. But I'll take my chances. [Laughter] Where is she? There she is. You don't mind being called beautiful, right? Because you are. Thank you very much for coming. We appreciate it. She wanted to be here, and she's incredible. And they really respect her in Italy. She's a very successful—very successful politician.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501009 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501009/html/DCPD-202501009.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Raw Story",
+       "url": "https://www.rawstory.com/trump-2674180186",
+       "opened": true
+      },
+      {
+       "outlet": "Daily Beast",
+       "url": "https://www.thedailybeast.com/trump-79-awkwardly-tells-world-leader-giorgia-meloni-shes-beautiful",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Meloni stood directly behind Trump at the podium",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Raw Story",
+       "url": "https://www.rawstory.com/trump-2674180186",
+       "opened": true
+      },
+      {
+       "outlet": "NewsX",
+       "url": "https://www.newsx.com/world/i-will-take-my-chances-donald-trump-praises-giorgia-meloni-calls-her-beautiful-watch-91341/",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "She was the only female leader on stage",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "The Tribune (India)",
+       "url": "https://www.tribuneindia.com/news/trending/you-dont-mind-right-trump-calls-meloni-beautiful-young-woman-at-gaza-peace-summit",
+       "opened": true
+      },
+      {
+       "outlet": "NewsX",
+       "url": "https://www.newsx.com/world/i-will-take-my-chances-donald-trump-praises-giorgia-meloni-calls-her-beautiful-watch-91341/",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Meloni smiled in response",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "The Tribune (India)",
+       "url": "https://www.tribuneindia.com/news/trending/you-dont-mind-right-trump-calls-meloni-beautiful-young-woman-at-gaza-peace-summit",
+       "opened": true
+      },
+      {
+       "outlet": "Daily Beast",
+       "url": "https://www.thedailybeast.com/trump-79-awkwardly-tells-world-leader-giorgia-meloni-shes-beautiful",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Starmer was called forward ('Where's my friend?'), Trump said 'It's very nice that you're here' and moved on without giving him the mic",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501009 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501009/html/DCPD-202501009.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Middle East Eye",
+       "url": "https://www.middleeasteye.net/trending/trumps-gaza-ceasefire-summit-turns-viral-spectacle-gaffes-and-awkward-diplomacy",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Erdogan told Meloni he had to make her stop smoking; she answered 'I don't want to kill somebody'; Macron said 'It's impossible!'",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "IBTimes India",
+       "url": "https://www.ibtimes.co.in/i-have-make-you-stop-smoking-erdogan-tells-meloni-summit-its-impossible-quips-macron-890674",
+       "opened": true
+      },
+      {
+       "outlet": "Deccan Herald",
+       "url": "https://www.deccanherald.com/amp/story/world%2Fwatch-you-look-great-but-stop-smoking-erdogan-to-giorgia-meloni-at-peace-summit-as-trump-risks-calling-her-beautiful-3763399",
+       "opened": true
+      }
+     ]
+    }
+   ],
+   "quotes": [
+    {
+     "text": "She's a beautiful young woman.",
+     "speaker": "Donald Trump",
+     "date": "2025-10-13",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501009 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501009/html/DCPD-202501009.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Raw Story",
+       "url": "https://www.rawstory.com/trump-2674180186",
+       "opened": true
+      },
+      {
+       "outlet": "Daily Beast",
+       "url": "https://www.thedailybeast.com/trump-79-awkwardly-tells-world-leader-giorgia-meloni-shes-beautiful",
+       "opened": true
+      },
+      {
+       "outlet": "Middle East Eye",
+       "url": "https://www.middleeasteye.net/trending/trumps-gaza-ceasefire-summit-turns-viral-spectacle-gaffes-and-awkward-diplomacy",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "Now, if you use the word \"beautiful\" in the United States about a woman, that's the end of your political career. But I'll take my chances.",
+     "speaker": "Donald Trump (over 5 s: cut in two)",
+     "date": "2025-10-13",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501009 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501009/html/DCPD-202501009.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Raw Story",
+       "url": "https://www.rawstory.com/trump-2674180186",
+       "opened": true
+      },
+      {
+       "outlet": "Daily Beast",
+       "url": "https://www.thedailybeast.com/trump-79-awkwardly-tells-world-leader-giorgia-meloni-shes-beautiful",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Middle East Eye paraphrase: \"...but I'll risk it\""
+     ]
+    },
+    {
+     "text": "You don't mind being called beautiful, right? Because you are.",
+     "speaker": "Donald Trump",
+     "date": "2025-10-13",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501009 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501009/html/DCPD-202501009.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Raw Story",
+       "url": "https://www.rawstory.com/trump-2674180186",
+       "opened": true
+      },
+      {
+       "outlet": "NewsX",
+       "url": "https://www.newsx.com/world/i-will-take-my-chances-donald-trump-praises-giorgia-meloni-calls-her-beautiful-watch-91341/",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Daily Beast: \"You won't be offended if I say you're beautiful, right? Because you are.\"",
+      "Middle East Eye: \"You don't mind me calling you beautiful, do you?\""
+     ]
+    },
+    {
+     "text": "I have a couple I don't like in particular, but I'll—I won't tell you who. I have, actually, a few of them I don't like at all, but I—you'll never find out who they are.",
+     "speaker": "Donald Trump",
+     "date": "2025-10-13",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501009 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501009/html/DCPD-202501009.htm",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "CTV headline: \"A few of them I don't like at all\""
+     ]
+    },
+    {
+     "text": "Where is Canada, by the way? Where are you?",
+     "speaker": "Donald Trump (after saying 'the President called'; he calls Carney 'Mr. President')",
+     "date": "2025-10-13",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501009 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501009/html/DCPD-202501009.htm",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Sisi answers: \"Behind you, sir.\""
+     ]
+    },
+    {
+     "text": "Right behind you, as usual.",
+     "speaker": "Keir Starmer",
+     "date": "2025-10-13",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501009 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501009/html/DCPD-202501009.htm",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Trump then: \"Come here. Is everything going good?\" ... \"It's very nice that you're here.\""
+     ]
+    },
+    {
+     "text": "I know a lot of people don't agree with me, but I'd—I'm the only one that matters when it—you are fantastic.",
+     "speaker": "Donald Trump to Orban",
+     "date": "2025-10-13",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501009 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501009/html/DCPD-202501009.htm",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "And also, I have to say, my favorite field marshal from Pakistan, who's not here",
+     "speaker": "Donald Trump (with PM Sharif)",
+     "date": "2025-10-13",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501009 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501009/html/DCPD-202501009.htm",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "You look great. But I have to make you stop smoking.",
+     "speaker": "Recep Tayyip Erdogan to Meloni (audio from room, check audibility; may be via interpreter)",
+     "date": "2025-10-13",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "IBTimes India",
+       "url": "https://www.ibtimes.co.in/i-have-make-you-stop-smoking-erdogan-tells-meloni-summit-its-impossible-quips-macron-890674",
+       "opened": true
+      },
+      {
+       "outlet": "Deccan Herald",
+       "url": "https://www.deccanherald.com/amp/story/world%2Fwatch-you-look-great-but-stop-smoking-erdogan-to-giorgia-meloni-at-peace-summit-as-trump-risks-calling-her-beautiful-3763399",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Preceded by \"I saw you coming down from the plane.\""
+     ]
+    },
+    {
+     "text": "I know, I know. I don't want to kill somebody.",
+     "speaker": "Giorgia Meloni",
+     "date": "2025-10-13",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "IBTimes India",
+       "url": "https://www.ibtimes.co.in/i-have-make-you-stop-smoking-erdogan-tells-meloni-summit-its-impossible-quips-macron-890674",
+       "opened": true
+      },
+      {
+       "outlet": "Deccan Herald",
+       "url": "https://www.deccanherald.com/amp/story/world%2Fwatch-you-look-great-but-stop-smoking-erdogan-to-giorgia-meloni-at-peace-summit-as-trump-risks-calling-her-beautiful-3763399",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=ZK2rJqFQv9k",
+     "title": "WATCH LIVE: Trump speaks after participating in Israel-Hamas ceasefire deal signing ceremony",
+     "channel": "PBS NewsHour",
+     "upload_date": "not checked",
+     "use": "primary source for the speech",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=8wl3j-ayOJg",
+     "title": "Trump Calls Italian PM 'Beautiful' During Gaza Summit",
+     "channel": "New York Post",
+     "upload_date": "not checked",
+     "use": "moment clip",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=fs2mAqVYkI8",
+     "title": "WATCH: Italy PM Giorgia Meloni's Viral Reaction After President Trump Calls Her \"Beautiful\"",
+     "channel": "CNBC-TV18",
+     "upload_date": "not checked",
+     "use": "Meloni reaction (check footage)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=M9hUPKc3-GM",
+     "title": "Trump Jokes Calling Meloni 'Beautiful' Could End Political Career | Gaza Summit, Egypt",
+     "channel": "Mint",
+     "upload_date": "not checked",
+     "use": "moment clip (pool)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/shorts/EhN1jyeJpKk",
+     "title": "Donald Trump Calls Italy's Meloni 'A Beautiful Young Woman' During Egypt Summit",
+     "channel": "Hindustan Times",
+     "upload_date": "not checked",
+     "use": "vertical clip (pool)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=qwolkpR4Mto",
+     "title": "Trump's Compliment, Erdogan's Advice: Giorgia Meloni Steals Show At Gaza Peace Meet",
+     "channel": "Business Today",
+     "upload_date": "not checked",
+     "use": "has both the compliment and the smoking exchange",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=uc941rTuKYU",
+     "title": "'You don't mind, right?': Trump praises Italian PM Meloni as 'young beautiful woman' at Gaza summit",
+     "channel": "The Economic Times",
+     "upload_date": "not checked",
+     "use": "backup",
+     "oembed_ok": true
+    }
+   ],
+   "strongest_visual": "Trump turning from the podium to find Meloni standing right behind him; her face if a second angle shows it.",
+   "fair_use_notes": "Max 5 s per excerpt; split the two-sentence 'take my chances' line. Prefer PBS pool footage; crop third-party chyrons.",
+   "unconfirmed": [
+    "Exact number of leaders on stage",
+    "Meloni's facial reaction and whether 'nodded' (no footage viewed)",
+    "No satire-show segment (Daily Show, SNL, Colbert, Kimmel, Meyers) about the Meloni remark was found",
+    "Wording differences between audio and the official transcript (official text may be lightly edited)",
+    "Upload dates"
+   ],
+   "role": "chosen"
+  },
+  {
+   "id": "japan_wander",
+   "date": "2025-10-28",
+   "verdict": "reword",
+   "corrections": [
+    "Do not say he saluted both flags and left her to bow (AOL/Independent only). Korean outlets and Colbert's description say he saluted the US flag, then walked past the Japanese flag although Takaichi gestured to it. Check this frame by frame on the White House video before scripting.",
+    "Safe wording: during the honor guard review at Akasaka Palace Trump paused by the band, walked on past a spot where Takaichi was signalling him, and she guided him back to the dais. 'Drifts ahead' and 'she steers him' are fair; 'lost', 'confused' are opinion and must be voiced as such. No medical claims (do not link to the MRI).",
+    "The White House response was a reply from the official @RapidResponse47 account on X (written, no named spokesperson): \"Why didn't you share the full video, dumbass?\" to user Acyn, with a longer clip. Outlets censor it as 'dumba--'.",
+    "Tribune India's 'White House insists he is sharp as ever / found the dais on the second try' has no traceable source and reads as a joke. Do not use."
+   ],
+   "facts": [
+    {
+     "claim": "Welcome ceremony with Self-Defense Forces honor guard at Akasaka Palace, Tokyo, Oct 28, 2025",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Daily Beast",
+       "url": "https://www.thedailybeast.com/donald-trump-79-guided-around-room-by-japans-new-pm",
+       "opened": true
+      },
+      {
+       "outlet": "GovInfo DCPD-202501061 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501061/html/DCPD-202501061.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Kyunghyang Shinmun (English)",
+       "url": "https://www.khan.co.kr/en/article/202510291549137",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "After the presentation Takaichi led a clockwise walk; Trump stopped by the band and she put out her arm to move him on; he paused in front of his own delegation and she held out her hand to guide him back to the platform",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Daily Beast",
+       "url": "https://www.thedailybeast.com/donald-trump-79-guided-around-room-by-japans-new-pm",
+       "opened": true
+      },
+      {
+       "outlet": "AOL (aggregator)",
+       "url": "https://www.aol.com/articles/confused-donald-trump-trolled-looking-155056641.html",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Trump saluted the American flag during the walk",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "AOL (aggregator)",
+       "url": "https://www.aol.com/articles/confused-donald-trump-trolled-looking-155056641.html",
+       "opened": true
+      },
+      {
+       "outlet": "Asia Business Daily",
+       "url": "https://cm.asiae.co.kr/en/article/2025102908323213106",
+       "opened": true
+      },
+      {
+       "outlet": "TheWrap (Colbert monologue)",
+       "url": "https://www.thewrap.com/stephen-colbert-trump-japan-prime-minister-ceremony-reaction/",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Trump walked past the Japanese flag without acknowledging it although Takaichi gestured to it",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Kyunghyang Shinmun (English)",
+       "url": "https://www.khan.co.kr/en/article/202510291549137",
+       "opened": true
+      },
+      {
+       "outlet": "Asia Business Daily",
+       "url": "https://cm.asiae.co.kr/en/article/2025102908323213106",
+       "opened": true
+      },
+      {
+       "outlet": "TheWrap (Colbert monologue)",
+       "url": "https://www.thewrap.com/stephen-colbert-trump-japan-prime-minister-ceremony-reaction/",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Trump saluted BOTH flags and kept walking, leaving Takaichi to bow alone",
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "AOL (Independent reprint)",
+       "url": "https://www.aol.com/news/trump-wanders-off-during-walk-154115619.html",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Trump walked ahead and left Takaichi trailing",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Daily Beast (Daily Show recap)",
+       "url": "https://www.thedailybeast.com/daily-show-skewers-trump-being-led-around-japan-by-takaichi-like-a-dog",
+       "opened": true
+      },
+      {
+       "outlet": "AOL (Independent reprint)",
+       "url": "https://www.aol.com/news/trump-wanders-off-during-walk-154115619.html",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Official RapidResponse47 account replied 'Why didn't you share the full video, dumbass?' with a longer version",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Daily Beast",
+       "url": "https://www.thedailybeast.com/donald-trump-79-guided-around-room-by-japans-new-pm",
+       "opened": true
+      },
+      {
+       "outlet": "AOL (aggregator)",
+       "url": "https://www.aol.com/articles/confused-donald-trump-trolled-looking-155056641.html",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "The longer White House version shows Takaichi doing even more guiding (Daily Beast's assessment)",
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "Daily Beast",
+       "url": "https://www.thedailybeast.com/donald-trump-79-guided-around-room-by-japans-new-pm",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "A benign explanation (arranged gesture, different protocol) was given by either government",
+     "status": "not confirmed",
+     "sources": []
+    },
+    {
+     "claim": "Press Secretary Leavitt told reporters Takaichi would nominate Trump for the Nobel Peace Prize",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "url": "https://www.npr.org/2025/10/28/g-s1-95314/trump-japan-visit",
+       "opened": true
+      },
+      {
+       "outlet": "PBS/AP",
+       "url": "https://www.pbs.org/newshour/politics/trump-bonds-with-japans-new-prime-minister-unveils-major-japanese-investment-projects-in-the-u-s",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Trump said he would sign an executive order to return carriers to steam catapults and hydraulic elevators (saying it only; signing not checked)",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501066 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501066/html/DCPD-202501066.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Yahoo (article on the carrier speech)",
+       "url": "https://www.yahoo.com/news/articles/trump-rips-good-looking-people-175207780.html",
+       "opened": true
+      }
+     ]
+    }
+   ],
+   "quotes": [
+    {
+     "text": "That's a very strong handshake.",
+     "speaker": "Donald Trump",
+     "date": "2025-10-28",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "url": "https://www.npr.org/2025/10/28/g-s1-95314/trump-japan-visit",
+       "opened": true
+      },
+      {
+       "outlet": "PBS/AP",
+       "url": "https://www.pbs.org/newshour/politics/trump-bonds-with-japans-new-prime-minister-unveils-major-japanese-investment-projects-in-the-u-s",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Reuters-based copy on Yahoo: \"It's a very strong handshake,\""
+     ]
+    },
+    {
+     "text": "I'd also like to congratulate you on being the first woman Prime Minister. That's a big deal.",
+     "speaker": "Donald Trump",
+     "date": "2025-10-28",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501061 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501061/html/DCPD-202501061.htm",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "You will be one of the great Prime Ministers.",
+     "speaker": "Donald Trump",
+     "date": "2025-10-28",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501061 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501061/html/DCPD-202501061.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Daily Beast",
+       "url": "https://www.thedailybeast.com/donald-trump-79-guided-around-room-by-japans-new-pm",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Official transcript: \"I think you will be one of the great—everything I know, from Shinzo and others, you will be one of the great Prime Ministers.\""
+     ]
+    },
+    {
+     "text": "This woman is a winner.",
+     "speaker": "Donald Trump (on USS George Washington, Takaichi on stage)",
+     "date": "2025-10-28",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501066 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501066/html/DCPD-202501066.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Rev transcript",
+       "url": "https://www.rev.com/transcripts/trump-addresses-navy-in-japan",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "I don't like good-looking people.",
+     "speaker": "Donald Trump (carrier speech, joking)",
+     "date": "2025-10-28",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501066 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501066/html/DCPD-202501066.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Yahoo (article on the carrier speech)",
+       "url": "https://www.yahoo.com/news/articles/trump-rips-good-looking-people-175207780.html",
+       "opened": true
+      },
+      {
+       "outlet": "Rev transcript",
+       "url": "https://www.rev.com/transcripts/trump-addresses-navy-in-japan",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "Catapults. Which is better, the electric or the steam?",
+     "speaker": "Donald Trump (crew shouts 'Steam!')",
+     "date": "2025-10-28",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501066 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501066/html/DCPD-202501066.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Rev transcript",
+       "url": "https://www.rev.com/transcripts/trump-addresses-navy-in-japan",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Rev: \"catapults, which is better, the electric or the steam?\""
+     ]
+    },
+    {
+     "text": "You take a little glass of water and you drop it on magnets, I don't know what's going to happen.",
+     "speaker": "Donald Trump",
+     "date": "2025-10-28",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501066 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501066/html/DCPD-202501066.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Yahoo (article on the carrier speech)",
+       "url": "https://www.yahoo.com/news/articles/trump-rips-good-looking-people-175207780.html",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "The steam, they said they can fix it with a hammer and a blowtorch.",
+     "speaker": "Donald Trump",
+     "date": "2025-10-28",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501066 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501066/html/DCPD-202501066.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Rev transcript",
+       "url": "https://www.rev.com/transcripts/trump-addresses-navy-in-japan",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Rev: \"they say they can fix it\""
+     ]
+    },
+    {
+     "text": "She's tough to negotiate with, I want to tell you.",
+     "speaker": "Donald Trump",
+     "date": "2025-10-28",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501066 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501066/html/DCPD-202501066.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Rev transcript",
+       "url": "https://www.rev.com/transcripts/trump-addresses-navy-in-japan",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "Why didn't you share the full video, dumbass?",
+     "speaker": "@RapidResponse47 (White House), written X post",
+     "date": "2025-10-28",
+     "on_camera": false,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Daily Beast",
+       "url": "https://www.thedailybeast.com/donald-trump-79-guided-around-room-by-japans-new-pm",
+       "opened": true
+      },
+      {
+       "outlet": "AOL (aggregator)",
+       "url": "https://www.aol.com/articles/confused-donald-trump-trolled-looking-155056641.html",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=Ub0Vf1Js-eE",
+     "title": "President Trump joins Japanese Prime Minister Sanae Takaichi for welcome ceremony at Akasaka Palace",
+     "channel": "The White House",
+     "upload_date": "not checked",
+     "use": "primary footage of the whole review (official)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=2sI90aNNZF4",
+     "title": "Donald Trump Appearing To Wander Ahead Of Takaichi During Ceremonial Inspection Of Guards | 4K",
+     "channel": "CNN-News18",
+     "upload_date": "not checked",
+     "use": "short version of the moment (pool URL)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ctg95WhBys8",
+     "title": "LIVE: U.S. President Trump Receives Military Honour Guard at Akasaka Palace, Tokyo |Japan | Takaichi",
+     "channel": "NEWS9 Live",
+     "upload_date": "not checked",
+     "use": "backup full ceremony (pool URL)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=7jms_gtixHo",
+     "title": "Trump Tells Japan's First Woman Prime Minister She Has A 'Very Strong Handshake' In Tokyo Meeting",
+     "channel": "CNN-News18",
+     "upload_date": "not checked",
+     "use": "handshake line",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=UoWDOnfXAUQ",
+     "title": "'That's A Strong Handshake': Trump Meets First Japanese Female PM Sanae Takaichi",
+     "channel": "MIRROR NOW",
+     "upload_date": "not checked",
+     "use": "handshake line backup",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Z--oGOGFKu8",
+     "title": "Moments from Trump's speech to US Navy personnel on board aircraft carrier in Japan",
+     "channel": "Associated Press",
+     "upload_date": "not checked",
+     "use": "carrier lines (check which are included)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=f6lWvoXDlkg",
+     "title": "Speech: Donald Trump Addresses the Troops on the USS George Washington in Japan - October 28, 2025",
+     "channel": "Roll Call Factbase Videos",
+     "upload_date": "not checked",
+     "use": "full speech, find exact timestamps",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=GpBZA9Vz0Y0",
+     "title": "FULL REMARKS: President Trump speaks to US troops in Japan",
+     "channel": "LiveNOW from FOX",
+     "upload_date": "not checked",
+     "use": "full speech backup",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=S25WKHrzY6w",
+     "title": "Trump Puppy-Dogs Japan's New PM and Rants About Magnets to U.S. Troops | The Daily Show",
+     "channel": "The Daily Show",
+     "upload_date": "not checked",
+     "use": "SATIRE: Daily Show segment on both moments",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wsZ5v01WjDo",
+     "title": "Trump's New Military Target: You | Tariffs Send Food Prices Sky High | Fat Squirrel Week",
+     "channel": "The Late Show with Stephen Colbert",
+     "upload_date": "not checked",
+     "use": "SATIRE: monologue with the 'taking grandpa to the mall' bit (embedded by TheWrap)",
+     "oembed_ok": true
+    }
+   ],
+   "strongest_visual": "White House wide shot: Takaichi stops and gestures at the Japanese flag while Trump keeps walking, then she guides him back to the dais.",
+   "fair_use_notes": "Excerpts max 5 s. The ceremony has a live military band (anthems/marches): lower or mute under narration to reduce Content ID risk. Colbert/Daily Show clips are commonly claimed; keep very short and check after upload. Bleep 'dumbass' if shown or read for monetization.",
+   "unconfirmed": [
+    "Exact order of salute vs. flag pass (not watched: no footage viewed)",
+    "Whether he saluted the Japanese flag",
+    "Any benign explanation from the Japanese or US side",
+    "Associated Press original text on the walk (only quoted second-hand by Asiae)",
+    "Upload dates of videos",
+    "Daily Show air date (Oct 28 per search snippets only)"
+   ],
+   "role": "chosen"
+  },
+  {
+   "id": "no_kings_poop_jet",
+   "date": "2025-10-18",
+   "verdict": "holds",
+   "corrections": [
+    "Say 'what appears to be feces' / 'brown sludge'; it is never confirmed as anything.",
+    "The video was not made by Trump or the White House: it carries an @XERIAS_X watermark and Trump reposted it on Truth Social late Saturday Oct 18.",
+    "Trump's 'I'm not a king' quotes are NOT a response to the video: the Fox interview was recorded before the rallies, and the Air Force One remark (Oct 19) is about the protests. No comment by Trump about the video itself was found.",
+    "Vance's 'I'll ask him for you Harry' is a written post, not on camera."
+   ],
+   "facts": [
+    {
+     "claim": "Posted to Truth Social late Saturday Oct 18, 2025, after the rallies",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-posts-ai-video-dumping-no-kings-protesters-rcna238521",
+       "opened": true
+      },
+      {
+       "outlet": "The Hill via AOL",
+       "url": "https://www.aol.com/articles/trump-posts-ai-video-dumping-114539192.html",
+       "opened": true
+      },
+      {
+       "outlet": "Variety AU",
+       "url": "https://au.variety.com/2025/digital/news/trump-ai-video-no-kings-fighter-jet-brown-sludge-protestors-29101/",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "19-second AI video; Trump wears a crown in a fighter jet labeled 'King Trump' over what looks like Times Square; set to 'Danger Zone'",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-posts-ai-video-dumping-no-kings-protesters-rcna238521",
+       "opened": true
+      },
+      {
+       "outlet": "Variety AU",
+       "url": "https://au.variety.com/2025/digital/news/trump-ai-video-no-kings-fighter-jet-brown-sludge-protestors-29101/",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Creator: account @XERIAS_X (watermark); Daily Beast (Feb 2026) says Xerias 'appears to be' the maker, also of the later racist Obama video",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Variety AU",
+       "url": "https://au.variety.com/2025/digital/news/trump-ai-video-no-kings-fighter-jet-brown-sludge-protestors-29101/",
+       "opened": true
+      },
+      {
+       "outlet": "Daily Beast",
+       "url": "https://www.thedailybeast.com/xerias-troll-who-created-trumps-racist-obama-video-was-behind-another-viral-outrage/",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Influencer in the video: NBC says it 'looks like' Harry Sisson",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-posts-ai-video-dumping-no-kings-protesters-rcna238521",
+       "opened": true
+      },
+      {
+       "outlet": "Daily Beast",
+       "url": "https://www.thedailybeast.com/xerias-troll-who-created-trumps-racist-obama-video-was-behind-another-viral-outrage/",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Outlet wording for the substance: NBC 'what appears to be feces'; Variety 'brown sludge' / 'fecal matter'; The Hill 'brown liquid'; Salon 'liquid human waste'",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-posts-ai-video-dumping-no-kings-protesters-rcna238521",
+       "opened": true
+      },
+      {
+       "outlet": "Variety AU",
+       "url": "https://au.variety.com/2025/digital/news/trump-ai-video-no-kings-fighter-jet-brown-sludge-protestors-29101/",
+       "opened": true
+      },
+      {
+       "outlet": "The Hill via AOL",
+       "url": "https://www.aol.com/articles/trump-posts-ai-video-dumping-114539192.html",
+       "opened": true
+      },
+      {
+       "outlet": "Salon",
+       "url": "https://www.salon.com/2025/10/20/using-satire-to-make-a-point-johnson-defends-trumps-no-kings-dump-video",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Organizers: nearly 7 million at more than 2,700 events (organizers' figure, not independent)",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-posts-ai-video-dumping-no-kings-protesters-rcna238521",
+       "opened": true
+      },
+      {
+       "outlet": "Variety AU",
+       "url": "https://au.variety.com/2025/digital/news/trump-ai-video-no-kings-fighter-jet-brown-sludge-protestors-29101/",
+       "opened": true
+      },
+      {
+       "outlet": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/October_2025_No_Kings_protests",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Independent estimate (G. Elliott Morris with The Xylom): 5 to 6.5 million",
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/October_2025_No_Kings_protests",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Kenny Loggins (Monday Oct 20, statement) asked for his recording to be removed immediately",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-posts-ai-video-dumping-no-kings-protesters-rcna238521",
+       "opened": true
+      },
+      {
+       "outlet": "Salon",
+       "url": "https://www.salon.com/2025/10/20/using-satire-to-make-a-point-johnson-defends-trumps-no-kings-dump-video",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "White House did not immediately respond to NBC's request for comment on the video",
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-posts-ai-video-dumping-no-kings-protesters-rcna238521",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Before/around the rallies WH spokeswoman Abigail Jackson answered a press query with 'Who cares?' (about the protests, not the video; written)",
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "Margaret Sullivan (Substack)",
+       "url": "https://margaretsullivan.substack.com/p/who-cares-about-7-million-people",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Trump also reposted Vance's AI clip of Trump putting on a crown and drawing a sword; White House X posted a crown image",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Variety AU",
+       "url": "https://au.variety.com/2025/digital/news/trump-ai-video-no-kings-fighter-jet-brown-sludge-protestors-29101/",
+       "opened": true
+      },
+      {
+       "outlet": "The Hill via AOL",
+       "url": "https://www.aol.com/articles/trump-posts-ai-video-dumping-114539192.html",
+       "opened": true
+      },
+      {
+       "outlet": "Fox News",
+       "url": "https://www.foxnews.com/politics/its-joke-white-house-dismisses-no-kings-protests-while-nancy-pelosi-rips-crown-defiance.amp",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Colbert aired the AI clip on The Late Show (Oct 20)",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "AOL",
+       "url": "https://www.aol.com/entertainment/stephen-colbert-roasts-donald-trump-154038806.html",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Other news broadcasts showing the clip on screen (CNN, The Independent, NewsX uploads)",
+     "status": "not confirmed",
+     "sources": []
+    }
+   ],
+   "quotes": [
+    {
+     "text": "I'm not a king. I work my ass off to make our country great. That's all it is. I'm not a king at all.",
+     "speaker": "Donald Trump (Air Force One)",
+     "date": "2025-10-19",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501029 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501029/html/DCPD-202501029.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Fox News",
+       "url": "https://www.foxnews.com/politics/its-joke-white-house-dismisses-no-kings-protests-while-nancy-pelosi-rips-crown-defiance.amp",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Official transcript begins 'By the way, I'm not a king. I'm not a king.'",
+      "Fox: 'I work my ass off'"
+     ]
+    },
+    {
+     "text": "I think it's a joke. I looked at the people. They're not representative of this country.",
+     "speaker": "Donald Trump (Air Force One)",
+     "date": "2025-10-19",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo DCPD-202501029 (official transcript)",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501029/html/DCPD-202501029.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Fox News",
+       "url": "https://www.foxnews.com/politics/its-joke-white-house-dismisses-no-kings-protests-while-nancy-pelosi-rips-crown-defiance.amp",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Continues: 'The demonstrations were very small, very ineffective, and the people were whacked out.'"
+     ]
+    },
+    {
+     "text": "They're referring to me as a king. I'm not a king.",
+     "speaker": "Donald Trump (Fox, Maria Bartiromo; recorded before the rallies)",
+     "date": "aired 2025-10-19 (clip released earlier)",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "The Hill via Yahoo",
+       "url": "https://www.yahoo.com/news/articles/trump-protests-m-not-king-185511975.html",
+       "opened": true
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-posts-ai-video-dumping-no-kings-protesters-rcna238521",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "NBC: 'You know, they're saying they're referring to me as a king. I'm not.'"
+     ]
+    },
+    {
+     "text": "The president uses social media to make a point.",
+     "speaker": "Speaker Mike Johnson (press conference)",
+     "date": "2025-10-20",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Daily Beast",
+       "url": "https://www.thedailybeast.com/mike-johnson-confronted-over-trumps-ai-video-dumping-on-protesters/",
+       "opened": true
+      },
+      {
+       "outlet": "Salon",
+       "url": "https://www.salon.com/2025/10/20/using-satire-to-make-a-point-johnson-defends-trumps-no-kings-dump-video",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Daily Beast adds: 'You can argue he's probably the most effective person who's ever used social media for that.'"
+     ]
+    },
+    {
+     "text": "He is using satire to make a point. He is not calling for the murder of his political opponents.",
+     "speaker": "Speaker Mike Johnson",
+     "date": "2025-10-20",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Salon",
+       "url": "https://www.salon.com/2025/10/20/using-satire-to-make-a-point-johnson-defends-trumps-no-kings-dump-video",
+       "opened": true
+      },
+      {
+       "outlet": "Daily Beast",
+       "url": "https://www.thedailybeast.com/mike-johnson-confronted-over-trumps-ai-video-dumping-on-protesters/",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Daily Beast paraphrases: using 'satire to make a point'"
+     ]
+    },
+    {
+     "text": "Can a reporter please ask Trump why he posted an AI video of himself dropping poop on me from a fighter jet?",
+     "speaker": "Harry Sisson (post)",
+     "date": "2025-10-19",
+     "on_camera": false,
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-posts-ai-video-dumping-no-kings-protesters-rcna238521",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "I'll ask him for you Harry.",
+     "speaker": "JD Vance (post)",
+     "date": "2025-10-19",
+     "on_camera": false,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-posts-ai-video-dumping-no-kings-protesters-rcna238521",
+       "opened": true
+      },
+      {
+       "outlet": "NBC Washington",
+       "url": "https://www.nbcwashington.com/news/national-international/trump-ai-video-dumping-no-kings-protesters/4003953/",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "This is an unauthorized use of my performance of 'Danger Zone.'",
+     "speaker": "Kenny Loggins (statement)",
+     "date": "2025-10-20",
+     "on_camera": false,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "Salon",
+       "url": "https://www.salon.com/2025/10/20/using-satire-to-make-a-point-johnson-defends-trumps-no-kings-dump-video",
+       "opened": true
+      },
+      {
+       "outlet": "Daily Beast",
+       "url": "https://www.thedailybeast.com/xerias-troll-who-created-trumps-racist-obama-video-was-behind-another-viral-outrage/",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "He's attacking me in a petty, gross, disgusting way.",
+     "speaker": "Harry Sisson on The Don Lemon Show",
+     "date": "2025-10-20",
+     "on_camera": true,
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "AOL (Daily Caller story)",
+       "url": "https://www.aol.com/news/harry-sisson-whines-don-lemon-132854616.html",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Full: 'So he's attacking me in a petty, gross, disgusting way.'"
+     ]
+    },
+    {
+     "text": "There it is: King Trump crapping on America. Which is insane, though I will grant, factually accurate.",
+     "speaker": "Stephen Colbert",
+     "date": "2025-10-20",
+     "on_camera": true,
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "AOL",
+       "url": "https://www.aol.com/entertainment/stephen-colbert-roasts-donald-trump-154038806.html",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=6UfXF2gAug4",
+     "title": "Johnson calls Trump AI video 'satire'",
+     "channel": "CNN",
+     "upload_date": "not checked",
+     "use": "Johnson's 'satire' defense; news footage (check whether AI clip is shown)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=nKvXUox-KVs",
+     "title": "Trump AI video defended by Speaker Mike Johnson as 'satire'",
+     "channel": "The Independent",
+     "upload_date": "not checked",
+     "use": "Johnson defense, news upload (not watched)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=f9AGNFMOOLI",
+     "title": "Trump says \"I'm not a king\" after nationwide protests",
+     "channel": "CBS News",
+     "upload_date": "not checked",
+     "use": "Trump 'I'm not a king' (CBS)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=i1UQjAZVScQ",
+     "title": "'I'm Not A King—I Work My A-- Off To Make Our Country Great': Trump Responds To 'No Kings' Protests",
+     "channel": "Forbes Breaking News",
+     "upload_date": "not checked",
+     "use": "Trump AF1 gaggle, fuller",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XEIigNbPWx8",
+     "title": "Trump posts AI video of ‘King Trump’ jet dumping sludge on ‘No Kings’ protesters",
+     "channel": "Daily Mail World",
+     "upload_date": "not checked",
+     "use": "Short showing/reporting the post (not watched)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=jkpEbRIExO4",
+     "title": "7M Attend Peaceful \"No Kings\" Rallies | Trump Dumps On Times Square | George Santos Is A Free Man",
+     "channel": "The Late Show with Stephen Colbert",
+     "upload_date": "2025-10-20 episode",
+     "use": "SATIRE: Colbert Late Show; reported to play the clip",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ggIBtdtypCw",
+     "title": "\"No Kings\" Protests Defy GOP Expectations & Jon Gives Trump a Royal Inspection | The Daily Show",
+     "channel": "The Daily Show",
+     "upload_date": "2025-10-20 episode (per search summary)",
+     "use": "SATIRE: The Daily Show, Jon Stewart on No Kings",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=lwj5dAqrp_8",
+     "title": "The Pentagon’s Press Purge | The Weekly Show with Jon Stewart",
+     "channel": "The Weekly Show with Jon Stewart",
+     "upload_date": "Thursday after the rallies",
+     "use": "SATIRE: The Weekly Show with Jon Stewart, 'diarrhea plane' remarks (podcast)",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=6SYarJTeT0g",
+     "title": "Trump Shares AI Video Showing Himself as ‘King Trump’ Amid Massive Protests | NewsX",
+     "channel": "NewsX Live",
+     "upload_date": "not checked",
+     "use": "Pool URL; NewsX report, secondary outlet",
+     "oembed_ok": true
+    }
+   ],
+   "strongest_visual": "The AI clip itself (moving), shown inside a news or Colbert excerpt; then real moving rally crowds and Johnson on camera.",
+   "fair_use_notes": "Do not use the clip's original audio (Loggins song, Content ID). Prefer the clip as shown on screen with anchor commentary, muted under the music if audible. Source clip is a third-party creator's work. No lyrics.",
+   "unconfirmed": [
+    "Any comment by Trump himself about the video",
+    "Which non-satire broadcasts show the clip on screen (videos not watched)",
+    "Independent attendance estimate beyond Wikipedia's citation",
+    "Exact upload dates"
+   ],
+   "role": "chosen"
+  },
+  {
+   "id": "doj_230m",
+   "date": "2025-10-21",
+   "verdict": "holds",
+   "corrections": [
+    "Trump did not name $230M himself: the figure is the NYT's (two administrative claims, 2023 and 2024); asked, he said 'It could be.'",
+    "Call it claims for compensation, not a lawsuit or an approved payment. He also said 'I'm not looking for money' and pledged charity or the White House restoration.",
+    "Pool said no video: on-camera YouTube footage exists (Oval Office Diwali event)."
+   ],
+   "facts": [
+    {
+     "claim": "NYT reported Oct 21 that Trump filed administrative claims (2023, 2024) seeking about $230M over the Russia probe and classified-documents case",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-money-damages-doj-rcna239020",
+       "opened": true
+      },
+      {
+       "outlet": "ABC7 / ABC News",
+       "url": "https://abc7news.com/post/trump-wants-doj-pay-230-million-previous-investigations-sources/18052929/",
+       "opened": true
+      },
+      {
+       "outlet": "ABC News",
+       "url": "https://abcnews.com/US/trump-seeking-230m-settlement-doj/story?id=126772259",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Trump answered on camera in the Oval Office during the Diwali celebration, Oct 21",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501037",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501037/html/DCPD-202501037.htm",
+       "opened": true
+      },
+      {
+       "outlet": "ABC News",
+       "url": "https://abcnews.com/US/trump-seeking-230m-settlement-doj/story?id=126772259",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Said he would give any money to charity, or 'charity or give it to the White House while we restore the White House'",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501037",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501037/html/DCPD-202501037.htm",
+       "opened": true
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-money-damages-doj-rcna239020",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "White House referred comment to DOJ; DOJ spokesperson: officials follow guidance of career ethics officials",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-money-damages-doj-rcna239020",
+       "opened": true
+      },
+      {
+       "outlet": "ABC News",
+       "url": "https://abcnews.com/US/trump-seeking-230m-settlement-doj/story?id=126772259",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Approval would fall to deputy/associate AG who had defended Trump or allies",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-money-damages-doj-rcna239020",
+       "opened": true
+      },
+      {
+       "outlet": "ABC7 / ABC News",
+       "url": "https://abc7news.com/post/trump-wants-doj-pay-230-million-previous-investigations-sources/18052929/",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Later outcome of the claims",
+     "status": "not confirmed",
+     "sources": []
+    }
+   ],
+   "quotes": [
+    {
+     "text": "they probably owe me a lot of money.",
+     "speaker": "Trump",
+     "date": "2025-10-21",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501037",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501037/html/DCPD-202501037.htm",
+       "opened": true
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-money-damages-doj-rcna239020",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "It could be, yes.",
+     "speaker": "Trump (on the $230M figure)",
+     "date": "2025-10-21",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501037",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501037/html/DCPD-202501037.htm",
+       "opened": true
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-money-damages-doj-rcna239020",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "NBC: 'It could be.'"
+     ]
+    },
+    {
+     "text": "it's awfully strange to make a decision where I'm paying myself.",
+     "speaker": "Trump",
+     "date": "2025-10-21",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501037",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501037/html/DCPD-202501037.htm",
+       "opened": true
+      },
+      {
+       "outlet": "ABC News",
+       "url": "https://abcnews.com/US/trump-seeking-230m-settlement-doj/story?id=126772259",
+       "opened": true
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-money-damages-doj-rcna239020",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "did you ever have one of those cases where you have to decide how much you're paying yourself in damages?",
+     "speaker": "Trump",
+     "date": "2025-10-21",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501037",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501037/html/DCPD-202501037.htm",
+       "opened": true
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-money-damages-doj-rcna239020",
+       "opened": true
+      },
+      {
+       "outlet": "ABC7 / ABC News",
+       "url": "https://abc7news.com/post/trump-wants-doj-pay-230-million-previous-investigations-sources/18052929/",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "any money that I would get, I would give to charity.",
+     "speaker": "Trump",
+     "date": "2025-10-21",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501037",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501037/html/DCPD-202501037.htm",
+       "opened": true
+      },
+      {
+       "outlet": "ABC News",
+       "url": "https://abcnews.com/US/trump-seeking-230m-settlement-doj/story?id=126772259",
+       "opened": true
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-money-damages-doj-rcna239020",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "In any circumstance, all officials at the Department of Justice follow the guidance of career ethics officials.",
+     "speaker": "DOJ spokesperson (written)",
+     "date": "2025-10-21",
+     "on_camera": false,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/politics/donald-trump/trump-money-damages-doj-rcna239020",
+       "opened": true
+      },
+      {
+       "outlet": "ABC News",
+       "url": "https://abcnews.com/US/trump-seeking-230m-settlement-doj/story?id=126772259",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=9v9_z_JqCpY",
+     "title": "‘They probably owe me a lot of money,’ Trump says about DOJ",
+     "channel": "NBC News",
+     "upload_date": "not checked",
+     "use": "primary",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=cnuYMl5woCg",
+     "title": "Trump responds to report he's demanding $230 million from DOJ, says he was 'damaged very greatly'",
+     "channel": "PalmBeachPost",
+     "upload_date": "not checked",
+     "use": "long answer",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=C5j9neOEs34",
+     "title": "Trump wants Justice Department to pay him $230M for previous investigations: Sources",
+     "channel": "ABC News",
+     "upload_date": "not checked",
+     "use": "news wrap",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=DrM4aOoOVFI",
+     "title": "Trump says he ‘could be’ seeking massive payout from DOJ",
+     "channel": "MS NOW",
+     "upload_date": "not checked",
+     "use": "backup",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wxt43wOzPpY",
+     "title": "Trump has asked Justice Dept. for $230 million for claims involving past criminal cases against him",
+     "channel": "CBS19",
+     "upload_date": "not checked",
+     "use": "backup",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=RtSVBbf_khE",
+     "title": "Trump Extorts DOJ for $230M While Gov’t Workers Scramble to Make Ends Meet | The Daily Show",
+     "channel": "The Daily Show",
+     "upload_date": "not checked",
+     "use": "SATIRE",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=iZYolssub5Y",
+     "title": "How Low Can Donald Trump Go? | A Dubious Peace Prize | Failing The ICE Fitness Test",
+     "channel": "The Late Show with Stephen Colbert",
+     "upload_date": "not checked",
+     "use": "SATIRE; that it covers the $230M is snippet only",
+     "oembed_ok": true
+    }
+   ],
+   "strongest_visual": "Trump at the Resolute desk during the Diwali event saying he is 'paying myself'.",
+   "fair_use_notes": "<=5 s cuts; 'paying myself' line needs trimming. NBC/ABC carry Content ID risk.",
+   "unconfirmed": [
+    "NYT original not opened (paywalled; cited via NBC/ABC)",
+    "Which video contains which line (not watched)"
+   ],
+   "role": "reserve"
+  },
+  {
+   "id": "third_rate_reporter",
+   "date": "2025-10-22",
+   "verdict": "holds",
+   "corrections": [
+    "Quote and date are now confirmed by the official transcript (no longer single-source).",
+    "The NPR URL (Nov 20, 2025) does not mention Mason, third-rate or the East Wing: drop it as a source.",
+    "Setting: Oval Office meeting with NATO chief Mark Rutte, while showing ballroom renderings.",
+    "Official transcript labels the questioner 'Q.'; the Mason/Reuters identification comes from Mediaite."
+   ],
+   "facts": [
+    {
+     "claim": "Exchange: '...say that you haven't been transparent enough about this?' / 'I haven't been transparent? Really?' / 'some of your critics feel that' / 'Really? I've shown this to everybody that would listen. Third-rate reporters didn't see it because they didn't look. You're a third-rate reporter, always have been.' / 'I'm just asking about your' / 'So third-rate reporters didn't look...' / 'I think we've been more transparent than anybody's ever been.'",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501038",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501038/html/DCPD-202501038.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Mediaite via Yahoo",
+       "url": "https://www.yahoo.com/news/articles/trump-dresses-down-third-rate-222250999.html",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "The reporter was Jeff Mason of Reuters",
+     "status": "single source",
+     "sources": [
+      {
+       "outlet": "Mediaite via Yahoo",
+       "url": "https://www.yahoo.com/news/articles/trump-dresses-down-third-rate-222250999.html",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "Trump said the ballroom costs about $300 million, paid by him and donors",
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501038",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501038/html/DCPD-202501038.htm",
+       "opened": true
+      }
+     ]
+    },
+    {
+     "claim": "NPR Nov 20 article mentions this exchange",
+     "status": "false",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "url": "https://www.npr.org/2025/11/20/nx-s1-5615143/trump-lashes-out-at-reporter-highlighting-a-pattern-of-attacking-press-he-dislikes",
+       "opened": true
+      }
+     ]
+    }
+   ],
+   "quotes": [
+    {
+     "text": "I haven't been transparent? Really?",
+     "speaker": "Trump",
+     "date": "2025-10-22",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501038",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501038/html/DCPD-202501038.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Mediaite via Yahoo",
+       "url": "https://www.yahoo.com/news/articles/trump-dresses-down-third-rate-222250999.html",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "You're a third-rate reporter, always have been.",
+     "speaker": "Trump",
+     "date": "2025-10-22",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501038",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501038/html/DCPD-202501038.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Mediaite via Yahoo",
+       "url": "https://www.yahoo.com/news/articles/trump-dresses-down-third-rate-222250999.html",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    },
+    {
+     "text": "I'm just asking about your——",
+     "speaker": "Reporter (Mason)",
+     "date": "2025-10-22",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501038",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501038/html/DCPD-202501038.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Mediaite via Yahoo",
+       "url": "https://www.yahoo.com/news/articles/trump-dresses-down-third-rate-222250999.html",
+       "opened": true
+      }
+     ],
+     "wording_variants": [
+      "Mediaite: 'I'm just asking—' (faint, off mic)"
+     ]
+    },
+    {
+     "text": "I think we've been more transparent than anybody's ever been.",
+     "speaker": "Trump",
+     "date": "2025-10-22",
+     "on_camera": true,
+     "status": "confirmed",
+     "sources": [
+      {
+       "outlet": "GovInfo (official presidential transcript) DCPD-202501038",
+       "url": "https://www.govinfo.gov/content/pkg/DCPD-202501038/html/DCPD-202501038.htm",
+       "opened": true
+      },
+      {
+       "outlet": "Mediaite via Yahoo",
+       "url": "https://www.yahoo.com/news/articles/trump-dresses-down-third-rate-222250999.html",
+       "opened": true
+      }
+     ],
+     "wording_variants": []
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=RERLOUPpdzw",
+     "title": "Trump Left Fuming After East Wing Demolition Question, Dresses Down Reporter With ‘Third-Rate’ Jibe",
+     "channel": "Hindustan Times",
+     "upload_date": "not checked",
+     "use": "primary",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ZqujYtxX8QI",
+     "title": "'Third-Rate Reporter': Trump SLAMS Journalist Over White House Ballroom Question",
+     "channel": "New York Post",
+     "upload_date": "not checked",
+     "use": "primary/backup",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=D71A-8hGkGc",
+     "title": "Trump Erupts At Reporter Over East Wing Row | ‘You’re A Third Rate Reporter’",
+     "channel": "Mint",
+     "upload_date": "not checked",
+     "use": "backup",
+     "oembed_ok": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=1J_JkRylScw",
+     "title": "TRUMP BLASTS REPORTER JEFF MASON",
+     "channel": "Real America's Voice",
+     "upload_date": "not checked",
+     "use": "backup",
+     "oembed_ok": true
+    }
+   ],
+   "strongest_visual": "Trump holding up the gilded ballroom renderings, then turning on the reporter.",
+   "fair_use_notes": "<=5 s cuts; avoid channel music and burned-in captions.",
+   "unconfirmed": [
+    "No satire-show segment about this exchange found",
+    "No White House follow-up statement found",
+    "No AP/Reuters YouTube upload found"
+   ],
+   "role": "reserve"
+  }
+ ]
+}

@@ -1,0 +1,639 @@
+{
+ "slug": "2025-10-trump-month",
+ "title": "Trump's Month: October 2025",
+ "period": "2025-10-01..2025-10-31",
+ "folder": "20_Trump_October_2025",
+ "status": "phase A done 2026-12-29; no footage watched or downloaded; waiting for the go-ahead for phase B",
+ "voice": {
+  "voice": "kokoro:am_michael",
+  "rate": "-5%"
+ },
+ "stories": [
+  {
+   "id": "n8_mri_low_iq",
+   "number": 8,
+   "research_id": "mri_low_iq",
+   "brief": "Trump reveals a \"perfect\" scan, then dares two congresswomen to beat him at a test that begins with animals.",
+   "date": "2025-10-27",
+   "facts": "Aboard Air Force One on October 27, 2025 Trump told reporters \"I got an MRI. It was perfect.\" Then he called Jasmine Crockett \"a low-IQ person\", said \"A.O.C. is low IQ\", and dared them to pass the exams he took at Walter Reed: \"The first couple of questions are easy. A tiger, an elephant, a giraffe, you know.\" The test his physician reported in April (30 out of 30) is the MoCA, a cognitive screening, not an IQ test, as its creator told NBC. Ocasio-Cortez answered in a written post asking whether the doctors had him draw a clock. On January 1, 2026 Trump and his doctor said the scan was a CT, not an MRI.",
+   "sources": [
+    {
+     "outlet": "GovInfo (official presidential transcript)",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202501059/html/DCPD-202501059.htm"
+    },
+    {
+     "outlet": "Yahoo (quotes CNN 'The Source')",
+     "url": "https://www.yahoo.com/news/articles/targeted-democrat-fires-back-trump-130333182.html"
+    },
+    {
+     "outlet": "Yahoo/People (quotes NBC News, MoCA creator)",
+     "url": "https://www.yahoo.com/news/articles/donald-trump-confuses-dementia-screening-205852802.html"
+    },
+    {
+     "outlet": "Yahoo",
+     "url": "https://www.yahoo.com/news/articles/aoc-fires-back-trump-low-203121215.html"
+    }
+   ],
+   "video_candidates": [
+    {
+     "url": "https://www.youtube.com/shorts/NY5AyEBBLYA",
+     "channel": "Reuters",
+     "title": "Trump says he had an MRI with 'perfect' results",
+     "use": "'MRI perfect'"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=SfFFLzHcGrI",
+     "channel": "The Independent",
+     "title": "Trump brags about passing cognitive test during Walter Reed visit",
+     "use": "gaggle (pool title for this URL was wrong)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=xaBJkWcGkzs",
+     "channel": "News24",
+     "title": "Trump roasts 'low IQ' AOC and Jasmine Crockett",
+     "use": "'low IQ' line"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=xUnb_oZ3ueg",
+     "channel": "CNN",
+     "title": "Crockett responds to Trump’s ‘low IQ’ comment",
+     "use": "Crockett reply"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=RWoDkB7wkIw",
+     "channel": "Jimmy Kimmel Live",
+     "title": "Trump Demolishes East Wing of White House, Reveals He Had an MRI & Jimmy Issues Him an IQ Challenge",
+     "use": "SATIRE: Kimmel monologue"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wsZ5v01WjDo",
+     "channel": "The Late Show with Stephen Colbert",
+     "title": "Trump's New Military Target: You | Tariffs Send Food Prices Sky High | Fat Squirrel Week",
+     "use": "SATIRE: Colbert monologue on the MRI (embedded in TV Insider recap)"
+    }
+   ],
+   "footage_ideas": "SOTs: \"I got an MRI. It was perfect.\" / \"A.O.C. is low IQ.\" / \"A tiger, an elephant, a giraffe, you know.\" / Crockett on CNN. Punch: the test starts with a tiger.",
+   "careful": "Say \"what he called an MRI\" or add the CT correction. No diagnosis, no guess about why he was scanned. He did not name the test that day. Do not use the Nov 30 \"no idea what they scanned\" line: episode 19 has it."
+  },
+  {
+   "id": "n7_lincoln_bathroom",
+   "number": 7,
+   "research_id": "lincoln_bathroom",
+   "brief": "Day 31 of the government shutdown: the President unveils a marble bathroom, then hosts a Great Gatsby party.",
+   "date": "2025-10-31",
+   "facts": "On October 31, 2025, day 31 of the shutdown, Trump posted before-and-after photos on Truth Social: \"I renovated the Lincoln Bathroom in the White House... black and white polished Statuary marble\". Reuters-based reports noted a chandelier over the toilet. On camera he had previewed it on October 15 at the ballroom donors dinner: \"art deco doesn't go with, you know, 1850 and civil wars\", \"I ripped it apart and we built a bathroom.\" The same Friday night he hosted a Great Gatsby-themed Halloween party at Mar-a-Lago, hours before SNAP food aid funding lapsed on November 1.",
+   "sources": [
+    {
+     "outlet": "GovInfo (official presidential transcript)",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202501018/html/DCPD-202501018.htm"
+    },
+    {
+     "outlet": "American Presidency Project (Truth Social log)",
+     "url": "https://www.presidency.ucsb.edu/documents/truth-social-posts-october-31-2025"
+    },
+    {
+     "outlet": "ABC News",
+     "url": "https://abcnews.com/Politics/story?id=127067413"
+    },
+    {
+     "outlet": "RNZ (Reuters-based)",
+     "url": "https://www.rnz.co.nz/news/world/577678/donald-trump-renovates-white-house-lincoln-bathroom-with-marble-and-chandelier-over-toilet"
+    }
+   ],
+   "video_candidates": [
+    {
+     "url": "https://www.youtube.com/watch?v=HpUp-e38ogE",
+     "channel": "PBS NewsHour",
+     "title": "WATCH LIVE: Trump hosts dinner related to White House ballroom plans",
+     "use": "Trump's own on-camera 'art deco' remarks, Oct 15 dinner (PBS live stream; find timestamp)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=bg5ccAuAJoM",
+     "channel": "TODAY",
+     "title": "Trump Unveils Lincoln Bathroom Renovation at White House",
+     "use": "Bathroom reveal news report (TODAY)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=89Y-ELEzsO4",
+     "channel": "USA TODAY",
+     "title": "Trump reveals before and after renovations to White House Lincoln Bathroom",
+     "use": "Before/after (USA TODAY)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=K2gdZK6Fm2Y",
+     "channel": "FOX43 News",
+     "title": "Trump unveils Lincoln Bathroom renovations",
+     "use": "Local news reveal (FOX43)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=0zCgdAMfFvw",
+     "channel": "Democracy Now!",
+     "title": "Trump Throws \"Great Gatsby\" Party at Mar-a-Lago as Food Stamps End for Millions",
+     "use": "Gatsby party vs SNAP, news (Democracy Now!)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=JWfUcyPUl48",
+     "channel": "The Daily Show",
+     "title": "Trump Throws Gatsby Party as SNAP Funding Expires, Makes It Rain on Argentina | The Daily Show",
+     "use": "SATIRE: The Daily Show on Gatsby party/SNAP"
+    }
+   ],
+   "footage_ideas": "SOTs: the two October 15 dinner lines (PBS stream) / a news anchor on the reveal / The Daily Show on the Gatsby party. Stills only inside news segments, with movement; moving party footage carries the story.",
+   "careful": "Say the bathroom lines are from two weeks earlier. No photo count (reports conflict). Say \"marble bathroom\", not \"gold bathroom\": the chandelier is described as silver; check the photos before calling any fixture gold. SNAP was \"about to lapse\", not \"cut\". Mute party music."
+  },
+  {
+   "id": "n6_korea_crown",
+   "number": 6,
+   "research_id": "korea_crown",
+   "brief": "Ten days after \"I'm not a king\", South Korea hands Trump a golden crown.",
+   "date": "2025-10-29",
+   "facts": "On October 29, 2025, at the Gyeongju National Museum, President Lee Jae Myung gave Trump South Korea's highest order, the Grand Order of Mugunghwa, and a replica of a golden Silla crown. It was 11 days after the No Kings rallies and 10 days after he said \"I'm not a king\". Of the MEDAL he said: \"That is really beautiful. Wow. I'd like to wear it right now.\" The crown came right after. Lunch had mini beef patties with ketchup and a gold-decorated \"Peacemaker's Dessert\" brownie.",
+   "sources": [
+    {
+     "outlet": "GovInfo (official presidential transcript)",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202501071/html/DCPD-202501071.htm"
+    },
+    {
+     "outlet": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/amp/foreignaffairs/20251029/protests-against-us-china-erupt-in-gyeongju-during-apec"
+    },
+    {
+     "outlet": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/politics/trump-scores-golden-gifts-as-united-states-and-seoul-advance-trade-talks"
+    },
+    {
+     "outlet": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/news/world/2025/10/29/south-korea-to-award-trump-its-highest-medal-gift-him-a-golden-crown"
+    }
+   ],
+   "video_candidates": [
+    {
+     "url": "https://www.youtube.com/watch?v=3dlTyPZGtJc",
+     "channel": "Forbes Breaking News",
+     "title": "Trump Receives Gold Crown And Top South Korean Honor From SK President Lee Jae Myung",
+     "use": "Forbes Breaking News: likely longest ceremony footage, has Trump's lines (not watched)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=-txyFyvgods",
+     "channel": "CNN",
+     "title": "Trump gifted golden crown by South Korea's leader",
+     "use": "CNN: crown presentation"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XFmqau7Ht-M",
+     "channel": "CNN",
+     "title": "Trump gets gold crown from South Korea",
+     "use": "CNN: gold crown"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=i4A-fQ1DZpc",
+     "channel": "CNBC-TV18",
+     "title": "Trump Presented With \"Grand Order of Mugunghwa\" and a Replica Gold Crown | Lee Jae Myung | N18G",
+     "use": "CNBC-TV18 ceremony"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=6wU7nfqJ2SI",
+     "channel": "The Late Show with Stephen Colbert",
+     "title": "Trump Is Crowned The Burger King Of South Korea | Fear Of Windmills | Herpes Monkeys On The Loose",
+     "use": "SATIRE: Colbert 'Burger King'"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=1KdW6wjfTCY",
+     "channel": "The Daily Show",
+     "title": "Trump Gets a Golden Crown in South Korea While SNAP Cutoff Causes Panic in U.S. | The Daily Show",
+     "use": "SATIRE: The Daily Show, Desi Lydic"
+    }
+   ],
+   "footage_ideas": "SOTs: \"I'd like to wear it right now\" (medal) / the announcer introducing the crown / Colbert \"They're literally making him the Burger King!\" / Desi Lydic. Visual: the crown in its case next to him.",
+   "careful": "KEY: \"I'd like to wear it right now\" is about the medal, before the crown. Most headlines get it wrong; we must not. He was not seen wearing the crown; pictures of that are fake. Mute the Y.M.C.A. arrival music."
+  },
+  {
+   "id": "n5_rudd_dont_like_you",
+   "number": 5,
+   "research_id": "rudd_dont_like_you",
+   "brief": "Trump asks where the ambassador who insulted him is. The ambassador is sitting across the table.",
+   "date": "2025-10-20",
+   "facts": "On October 20, 2025, in the Cabinet Room with Australian PM Albanese, a reporter raised Ambassador Kevin Rudd's old criticism. Trump: \"Did an Ambassador say something bad about me?... Where is he? Is he still working for you?\" Rudd, at the table: \"Before I took this position, Mr. President.\" Trump: \"I don't like you either. I don't. And I probably never will.\" Rudd had called him \"the most destructive president in history\" and deleted the posts in November 2024. Rudd apologised after the cameras left; Albanese said Trump replied \"all is forgiven\". Four days later Trump said: \"when they say bad about me, I don't forget.\" At the same meeting a camera hit a mirror: \"That mirror is 400 years old.\"",
+   "sources": [
+    {
+     "outlet": "GovInfo (official presidential transcript)",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202501030/html/DCPD-202501030.htm"
+    },
+    {
+     "outlet": "GovInfo (official presidential transcript)",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202501042/html/DCPD-202501042.htm"
+    },
+    {
+     "outlet": "AFP via Malay Mail",
+     "url": "https://www.malaymail.com/news/world/2025/10/21/awkward-moment-as-trump-mocks-aussie-envoy-kevin-rudd-face-to-face-pm-anthony-albanese-aides-left-laughing-it-off/195352"
+    },
+    {
+     "outlet": "AAP",
+     "url": "https://aapnews.aap.com.au/news/i-don-t-like-you-either-trump-hits-back-at-rudd"
+    }
+   ],
+   "video_candidates": [
+    {
+     "url": "https://www.youtube.com/watch?v=1SyY7Gfyn28",
+     "channel": "Associated Press",
+     "title": "'I don't like you either': Trump tells Australia ambassador over past comments",
+     "use": "primary clip"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Xmnp6Ktull0",
+     "channel": "Guardian Australia",
+     "title": "'I don't like you either': Trump chides Australian ambassador Kevin Rudd at White House meeting",
+     "use": "primary/backup"
+    },
+    {
+     "url": "https://www.youtube.com/shorts/uyv7s1A9ufg",
+     "channel": "SBS News",
+     "title": "Trump tells Kevin Rudd 'I don't like you either' during meeting with Albanese",
+     "use": "backup"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=VmsGYdaUOks",
+     "channel": "news.com.au",
+     "title": "“I don’t like you either”: Humiliating moment Trump calls out Rudd",
+     "use": "backup"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=7Y9XHihMVsw",
+     "channel": "News24",
+     "title": "Anthony Albanese stands by Kevin Rudd after Trump’s criticism",
+     "use": "Albanese reaction"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=7n09y71190E",
+     "channel": "Forbes Breaking News",
+     "title": "VIRAL MOMENT: Trump Briefly Stops Meeting After Camera Hits 400-Year-Old Mirror In The White House",
+     "use": "mirror moment"
+    }
+   ],
+   "footage_ideas": "SOTs: \"Where is he? Is he still working for you?\" / Rudd \"Before I took this position, Mr. President\" / \"I don't like you either\" / the mirror line. Reaction insert: the table laughing (same footage).",
+   "careful": "Do not present the forgiveness as heard on camera. Quote as spoken, not the condensed headline version. The mirror was a quip, not a rant. The mirror's age is his claim."
+  },
+  {
+   "id": "n4_halloween_candy",
+   "number": 4,
+   "research_id": "halloween_candy",
+   "brief": "Hand the child the candy. Hand. The child. The candy.",
+   "date": "2025-10-30",
+   "facts": "On October 30, 2025, at the South Lawn trick-or-treat, Trump placed a candy bar on top of a child's costume helmet, and the child walked away with it balanced there. He did the same in October 2019 to a child in a Minion costume. The shutdown was in its 30th day and the ballroom construction site stood behind the event. According to CBS, he called out that the line was \"almost as big as the ballroom\".",
+   "sources": [
+    {
+     "outlet": "Fox News",
+     "url": "https://www.foxnews.com/politics/trump-strikes-again-viral-candy-move-during-first-halloween-back-white-house"
+    },
+    {
+     "outlet": "Yahoo News",
+     "url": "https://www.yahoo.com/news/articles/trump-puts-candy-trick-treater-125506165.html"
+    },
+    {
+     "outlet": "CBS News photo gallery",
+     "url": "https://www.cbsnews.com/news/photos-trump-white-house-halloween-bash"
+    },
+    {
+     "outlet": "HELLO!",
+     "url": "https://www.hellomagazine.com/celebrities/864932/melania-trump-mom-mode-comforts-frightened-child-halloween-white-house-event-2025-photos"
+    }
+   ],
+   "video_candidates": [
+    {
+     "url": "https://www.youtube.com/watch?v=UzcDxMtayS0",
+     "channel": "Associated Press",
+     "title": "Donald and Melania Trump hand out candy at White House Halloween event",
+     "use": "wire footage (check it includes the candy moment)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=npSX4yenFBw",
+     "channel": "PBS NewsHour",
+     "title": "WATCH LIVE: Trump and first lady host Halloween trick-or-treating at the White House",
+     "use": "full event source"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=YJLlrAN1_QA",
+     "channel": "The Independent",
+     "title": "Trump puts candy on kid's head at White House Halloween party",
+     "use": "moment clip (pool)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ClKI3hoHXWQ",
+     "channel": "The Hill",
+     "title": "Trump AGAIN Puts Candy On Trick-Or-Treater's Head, Repeating VIRAL Moment From 2019",
+     "use": "moment + 2019 comparison (pool)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=JkWn7I3FcgM",
+     "channel": "Forbes Breaking News",
+     "title": "VIRAL MOMENT: Trump Puts Candy On Trick-Or-Treater's Head Echoing Legendary 2019 Halloween Moment",
+     "use": "backup"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=lITgNesAxkg",
+     "channel": "Forbes Breaking News",
+     "title": "VIRAL FLASHBACK: President Trump Puts Candy On Minion Trick-Or-Treater's Head During Halloween Event",
+     "use": "2019 original"
+    }
+   ],
+   "footage_ideas": "SOTs: \"It's almost as big as the ballroom\" (first check it is audible) / Colin Jost on SNL Weekend Update, Nov 1 (find the official SNL upload) / a news anchor on the moment. Visual: 2025 next to 2019.",
+   "careful": "WEAKEST story for original audio. If fewer than 3 usable SOTs are found, replace it with reserve doj_230m and keep the candy shot as a cold-open or punch insert. Minor in frame: no name, no face, short shots. Mute event music. Do not name the candy brand."
+  },
+  {
+   "id": "n3_meloni_beautiful",
+   "number": 3,
+   "research_id": "meloni_beautiful",
+   "brief": "Trump says calling a woman beautiful ends a political career. Then he does it, at a peace summit, to a prime minister.",
+   "date": "2025-10-13",
+   "facts": "At the Gaza summit in Sharm el-Sheikh on October 13, 2025, going through the leaders behind him, Trump reached Italy: \"She's a beautiful young woman. Now, if you use the word beautiful in the United States about a woman, that's the end of your political career. But I'll take my chances... You don't mind being called beautiful, right? Because you are.\" Giorgia Meloni, the only woman leader on that stage, stood right behind him. In the same roll call: \"I have, actually, a few of them I don't like at all\", and Britain's Keir Starmer, looked for by Trump, answered \"Right behind you, as usual.\"",
+   "sources": [
+    {
+     "outlet": "GovInfo (official presidential transcript)",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202501009/html/DCPD-202501009.htm"
+    },
+    {
+     "outlet": "Raw Story",
+     "url": "https://www.rawstory.com/trump-2674180186"
+    },
+    {
+     "outlet": "Daily Beast",
+     "url": "https://www.thedailybeast.com/trump-79-awkwardly-tells-world-leader-giorgia-meloni-shes-beautiful"
+    },
+    {
+     "outlet": "NewsX",
+     "url": "https://www.newsx.com/world/i-will-take-my-chances-donald-trump-praises-giorgia-meloni-calls-her-beautiful-watch-91341/"
+    }
+   ],
+   "video_candidates": [
+    {
+     "url": "https://www.youtube.com/watch?v=ZK2rJqFQv9k",
+     "channel": "PBS NewsHour",
+     "title": "WATCH LIVE: Trump speaks after participating in Israel-Hamas ceasefire deal signing ceremony",
+     "use": "primary source for the speech"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=8wl3j-ayOJg",
+     "channel": "New York Post",
+     "title": "Trump Calls Italian PM 'Beautiful' During Gaza Summit",
+     "use": "moment clip"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=fs2mAqVYkI8",
+     "channel": "CNBC-TV18",
+     "title": "WATCH: Italy PM Giorgia Meloni's Viral Reaction After President Trump Calls Her \"Beautiful\"",
+     "use": "Meloni reaction (check footage)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=qwolkpR4Mto",
+     "channel": "Business Today",
+     "title": "Trump's Compliment, Erdogan's Advice: Giorgia Meloni Steals Show At Gaza Peace Meet",
+     "use": "has both the compliment and the smoking exchange"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=M9hUPKc3-GM",
+     "channel": "Mint",
+     "title": "Trump Jokes Calling Meloni 'Beautiful' Could End Political Career | Gaza Summit, Egypt",
+     "use": "moment clip (pool)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=uc941rTuKYU",
+     "channel": "The Economic Times",
+     "title": "'You don't mind, right?': Trump praises Italian PM Meloni as 'young beautiful woman' at Gaza summit",
+     "use": "backup"
+    }
+   ],
+   "footage_ideas": "SOTs: \"that's the end of your political career\" / \"But I'll take my chances\" / \"You don't mind being called beautiful, right? Because you are.\" / Starmer \"Right behind you, as usual.\" Optional: Erdogan telling Meloni to stop smoking (separate greeting).",
+   "careful": "He did not break off his speech: it was in his roll call of leaders. Say \"the only woman leader on stage\". No exact number of leaders. Look at her face on the footage before describing her reaction. Episode 09 had a different Meloni story (June 2026): a one-line callback is possible."
+  },
+  {
+   "id": "n2_japan_wander",
+   "number": 2,
+   "research_id": "japan_wander",
+   "brief": "An honor guard, a red carpet, one prime minister pointing the way, and one president going another.",
+   "date": "2025-10-28",
+   "facts": "At the welcome ceremony at Akasaka Palace, Tokyo, on October 28, 2025, PM Sanae Takaichi led Trump along the honor guard. He stopped by the band and she put out her arm to move him on; he walked ahead past a spot where she was gesturing; she held out her hand to guide him back to the platform. When the clip spread, the official White House @RapidResponse47 account replied in writing: \"Why didn't you share the full video, dumbass?\" The same day, on USS George Washington, he told sailors: \"you take a little glass of water and you drop it on magnets, I don't know what's going to happen\", and that steam catapults can be fixed \"with a hammer and a blowtorch\".",
+   "sources": [
+    {
+     "outlet": "GovInfo (official presidential transcript)",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202501061/html/DCPD-202501061.htm"
+    },
+    {
+     "outlet": "GovInfo (official presidential transcript)",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202501066/html/DCPD-202501066.htm"
+    },
+    {
+     "outlet": "Daily Beast",
+     "url": "https://www.thedailybeast.com/donald-trump-79-guided-around-room-by-japans-new-pm"
+    },
+    {
+     "outlet": "Kyunghyang Shinmun (English)",
+     "url": "https://www.khan.co.kr/en/article/202510291549137"
+    }
+   ],
+   "video_candidates": [
+    {
+     "url": "https://www.youtube.com/watch?v=Ub0Vf1Js-eE",
+     "channel": "The White House",
+     "title": "President Trump joins Japanese Prime Minister Sanae Takaichi for welcome ceremony at Akasaka Palace",
+     "use": "primary footage of the whole review (official)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=2sI90aNNZF4",
+     "channel": "CNN-News18",
+     "title": "Donald Trump Appearing To Wander Ahead Of Takaichi During Ceremonial Inspection Of Guards | 4K",
+     "use": "short version of the moment (pool URL)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=f6lWvoXDlkg",
+     "channel": "Roll Call Factbase Videos",
+     "title": "Speech: Donald Trump Addresses the Troops on the USS George Washington in Japan - October 28, 2025",
+     "use": "full speech, find exact timestamps"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Z--oGOGFKu8",
+     "channel": "Associated Press",
+     "title": "Moments from Trump's speech to US Navy personnel on board aircraft carrier in Japan",
+     "use": "carrier lines (check which are included)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=7jms_gtixHo",
+     "channel": "CNN-News18",
+     "title": "Trump Tells Japan's First Woman Prime Minister She Has A 'Very Strong Handshake' In Tokyo Meeting",
+     "use": "handshake line"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=S25WKHrzY6w",
+     "channel": "The Daily Show",
+     "title": "Trump Puppy-Dogs Japan's New PM and Rants About Magnets to U.S. Troops | The Daily Show",
+     "use": "SATIRE: Daily Show segment on both moments"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wsZ5v01WjDo",
+     "channel": "The Late Show with Stephen Colbert",
+     "title": "Trump's New Military Target: You | Tariffs Send Food Prices Sky High | Fat Squirrel Week",
+     "use": "SATIRE: monologue with the 'taking grandpa to the mall' bit (embedded by TheWrap)"
+    }
+   ],
+   "footage_ideas": "The walk is silent, so SOTs come from the same day: \"That's a very strong handshake\" / water on magnets / hammer and blowtorch / The Daily Show or Colbert on the walk. Main source: the White House's own full video.",
+   "careful": "Describe the walk, not the man: no health hints, no \"lost\" or \"confused\" as fact, no link to the scan story. Outlets disagree on which flags he saluted: check frame by frame before writing. The White House reply is a text post, not speech."
+  },
+  {
+   "id": "n1_no_kings_poop_jet",
+   "number": 1,
+   "research_id": "no_kings_poop_jet",
+   "brief": "Millions march under \"No Kings\". The President answers with an AI video of himself in a crown, bombing them with sludge.",
+   "date": "2025-10-18",
+   "facts": "Late on October 18, 2025, after the No Kings rallies (organizers claim nearly 7 million people at more than 2,700 events), Trump posted a 19-second AI video on Truth Social: he wears a crown in a jet marked \"King Trump\" and drops what NBC described as \"what appears to be feces\" on protesters. It carries the watermark of another account, @XERIAS_X. Next day on Air Force One, about the protests: \"I'm not a king. I work my ass off to make our country great.\" Speaker Mike Johnson defended the video on October 20: \"He is using satire to make a point.\" Kenny Loggins asked for his recording to be removed from it.",
+   "sources": [
+    {
+     "outlet": "GovInfo (official presidential transcript)",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202501029/html/DCPD-202501029.htm"
+    },
+    {
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/politics/donald-trump/trump-posts-ai-video-dumping-no-kings-protesters-rcna238521"
+    },
+    {
+     "outlet": "The Hill via AOL",
+     "url": "https://www.aol.com/articles/trump-posts-ai-video-dumping-114539192.html"
+    },
+    {
+     "outlet": "Variety AU",
+     "url": "https://au.variety.com/2025/digital/news/trump-ai-video-no-kings-fighter-jet-brown-sludge-protestors-29101/"
+    }
+   ],
+   "video_candidates": [
+    {
+     "url": "https://www.youtube.com/watch?v=f9AGNFMOOLI",
+     "channel": "CBS News",
+     "title": "Trump says \"I'm not a king\" after nationwide protests",
+     "use": "Trump 'I'm not a king' (CBS)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=i1UQjAZVScQ",
+     "channel": "Forbes Breaking News",
+     "title": "'I'm Not A King—I Work My A-- Off To Make Our Country Great': Trump Responds To 'No Kings' Protests",
+     "use": "Trump AF1 gaggle, fuller"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=6UfXF2gAug4",
+     "channel": "CNN",
+     "title": "Johnson calls Trump AI video 'satire'",
+     "use": "Johnson's 'satire' defense; news footage (check whether AI clip is shown)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=nKvXUox-KVs",
+     "channel": "The Independent",
+     "title": "Trump AI video defended by Speaker Mike Johnson as 'satire'",
+     "use": "Johnson defense, news upload (not watched)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XEIigNbPWx8",
+     "channel": "Daily Mail World",
+     "title": "Trump posts AI video of ‘King Trump’ jet dumping sludge on ‘No Kings’ protesters",
+     "use": "Short showing/reporting the post (not watched)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=jkpEbRIExO4",
+     "channel": "The Late Show with Stephen Colbert",
+     "title": "7M Attend Peaceful \"No Kings\" Rallies | Trump Dumps On Times Square | George Santos Is A Free Man",
+     "use": "SATIRE: Colbert Late Show; reported to play the clip"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ggIBtdtypCw",
+     "channel": "The Daily Show",
+     "title": "\"No Kings\" Protests Defy GOP Expectations & Jon Gives Trump a Royal Inspection | The Daily Show",
+     "use": "SATIRE: The Daily Show, Jon Stewart on No Kings"
+    }
+   ],
+   "footage_ideas": "SOTs: \"I'm not a king. I work my ass off\" / Johnson \"satire to make a point\" / \"I think it's a joke\" / Colbert or Jon Stewart. AI video only as in fair_use_plan.",
+   "careful": "He posted it, he did not make it. \"I'm not a king\" is about the protests, not about the video. Never say it is feces as fact: \"sludge\" or \"what appears to be\". Mute the video's song.",
+   "fair_use_plan": [
+    "Take the AI video only from news or satire broadcasts that show it on screen (candidates: Daily Mail World XEIigNbPWx8, CNN 6UfXF2gAug4, The Independent nKvXUox-KVs, Colbert jkpEbRIExO4). Never from Truth Social, the creator's account or a re-upload.",
+    "First step of phase B: check which of these really show it. Nobody has watched them yet.",
+    "At most 3 excerpts, 2-4 s each, never two in a row, from at least 2 outlets, no shot repeated. Together about 10 s of the 19: never the whole video.",
+    "The host speaks over every one of them and comments on what is seen; Johnson's defense or 'I'm not a king' follows directly.",
+    "Original sound always off: it carries a commercial song (its performer objected publicly). An anchor's voice over it only if the song is not audible.",
+    "On-screen label 'AI video posted by Trump', plus 'via <Outlet>'. Outlet logo stays visible.",
+    "Not in the cold open's first shot, and never on a thumbnail (rule: only real frames).",
+    "No outlet shows it: use real rally footage, the headline on a news page and Johnson, and describe the video in words."
+   ]
+  }
+ ],
+ "story_order": [
+  "n8_mri_low_iq",
+  "n7_lincoln_bathroom",
+  "n6_korea_crown",
+  "n5_rudd_dont_like_you",
+  "n4_halloween_candy",
+  "n3_meloni_beautiful",
+  "n2_japan_wander",
+  "n1_no_kings_poop_jet"
+ ],
+ "cold_open_order": [
+  "n1_no_kings_poop_jet",
+  "n3_meloni_beautiful",
+  "n2_japan_wander",
+  "n5_rudd_dont_like_you",
+  "n6_korea_crown",
+  "n8_mri_low_iq",
+  "n4_halloween_candy",
+  "n7_lincoln_bathroom"
+ ],
+ "knockouts": [
+  "n1_no_kings_poop_jet",
+  "n2_japan_wander",
+  "n3_meloni_beautiful"
+ ],
+ "reserves": [
+  {
+   "research_id": "doj_230m",
+   "replaces_first": "n4_halloween_candy",
+   "why": "Checked: 5 on-camera lines, e.g. \"it's awfully strange to make a decision where I'm paying myself\". The $230 million figure is the New York Times'; he said \"It could be, yes.\""
+  },
+  {
+   "research_id": "third_rate_reporter",
+   "why": "Checked against the official transcript: \"You're a third-rate reporter, always have been.\""
+  }
+ ],
+ "hook_drafts": {
+  "line": "He said he's not a king. Ten days later he had a crown.",
+  "titles": [
+   {
+    "type": "search",
+    "text": "Trump Posts AI Video Dumping Sludge on \"No Kings\" Protesters"
+   },
+   {
+    "type": "series",
+    "text": "Trump's Month: October 2025 — The 8 Dumbest Things He Did"
+   },
+   {
+    "type": "curiosity",
+    "text": "He Said He's Not a King. Then Korea Gave Him a Crown"
+   }
+  ],
+  "thumbnails": [
+   {
+    "variant": "A",
+    "hook": "\"I'M NOT / A KING\"",
+    "frame": "Trump at the Gyeongju ceremony with the real golden crown in its case beside him.",
+    "tests": "contrast: his exact words against a real object",
+    "note": "Exact words, Oct 19 transcript; hear them on the footage first. Never place the crown on his head. Use with title 1 or 2, not 3."
+   },
+   {
+    "variant": "B",
+    "hook": "WRONG / WAY?",
+    "frame": "Akasaka Palace: Trump walking ahead, Takaichi behind him with her arm out. Two full figures, not a big face.",
+    "tests": "question plus visual gag",
+    "note": "A frame that shows walking, not one that makes him look ill."
+   },
+   {
+    "variant": "C",
+    "hook": "\"I'LL TAKE / MY CHANCES\"",
+    "frame": "Trump turned from the podium, Meloni behind him, both faces large.",
+    "tests": "quote plus curiosity: chances with what?",
+    "note": "Exact words, Oct 13 transcript. Needs a frame with both faces; otherwise two frames side by side."
+   }
+  ]
+ }
+}

@@ -1,0 +1,2039 @@
+{
+ "window": "2025-12-01 to 2025-12-31",
+ "checked": "2026-12-29",
+ "method_note": "Phase A. Source pages were opened (sources_opened) and quotes compared with official transcripts where they exist. 'page_opened': false means search summary only. No video was watched or downloaded: every caption still has to be checked by ear, and 'full event' flags come from titles.",
+ "swap": "walk_of_fame_plaques -> trump_kennedy_center",
+ "order": [
+  "bad_santa_coal",
+  "rachel_scott_obnoxious",
+  "trump_kennedy_center",
+  "fifa_peace_prize",
+  "dolls_and_pencils",
+  "leavitt_lips",
+  "rob_reiner_post",
+  "somali_garbage"
+ ],
+ "reserves": [
+  "walk_of_fame_plaques",
+  "trump_class_battleship",
+  "cabinet_dozing"
+ ],
+ "candidates": [
+  {
+   "id": "bad_santa_coal",
+   "date": "2025-12-24",
+   "place": "Mar-a-Lago, Palm Beach, Florida",
+   "verdict": "holds with changes",
+   "pool_errors": [
+    "'warns a child': he was not warning; a child asked why Santa has a tracker and Trump said they make sure a 'bad Santa' is not being brought into the country.",
+    "'hours later' is loose: the post's ID decodes to 7:02 pm ET on 24 Dec; CNN's story on the calls was published 6:49 pm ET; military.com and Euronews say 'shortly after'. Say 'that evening'."
+   ],
+   "facts": [
+    {
+     "claim": "Calls video/transcript runs 21:17; Trump and Melania on separate lines",
+     "source_url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-santa-norad-tracking-calls-mar-a-lago-december-24-2025/",
+     "page_opened": true
+    },
+    {
+     "claim": "'Bad Santa' call: children aged 4 and 10 from Oklahoma (CNN: near Tulsa)",
+     "source_url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-santa-norad-tracking-calls-mar-a-lago-december-24-2025/",
+     "page_opened": true
+    },
+    {
+     "claim": "Coal call: 8-year-old girl in Kansas",
+     "source_url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-santa-norad-tracking-calls-mar-a-lago-december-24-2025/",
+     "page_opened": true
+    },
+    {
+     "claim": "Other calls: 8-year-old in North Carolina (cookies), 5-year-old in Pennsylvania, 10- and 6-year-olds near Tacoma, Washington",
+     "source_url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-santa-norad-tracking-calls-mar-a-lago-december-24-2025/",
+     "page_opened": true
+    },
+    {
+     "claim": "Melania took her own calls on a separate handset; she did not speak to the coal child",
+     "source_url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-santa-norad-tracking-calls-mar-a-lago-december-24-2025/",
+     "page_opened": true
+    },
+    {
+     "claim": "Radical Left Scum post: Truth Social id 115777270368444049 (link on UCSB page) decodes to 2025-12-24 19:02:26 ET (own calculation)",
+     "source_url": "https://www.presidency.ucsb.edu/node/393892",
+     "page_opened": true
+    },
+    {
+     "claim": "Political Wire shows 9:37 pm ET (probably its own publish time; conflicts with the ID)",
+     "source_url": "https://politicalwire.com/2025/12/24/trumps-christmas-message/",
+     "page_opened": true
+    },
+    {
+     "claim": "Post text continues with claims on borders, stock market, crime, inflation, 4.3 GDP, tariffs, ends 'God Bless America!!!'",
+     "source_url": "https://www.foxnews.com/politics/trump-lists-accomplishments-says-radical-left-scum-failing-badly-christmas-message",
+     "page_opened": true
+    }
+   ],
+   "quotes": [
+    {
+     "text": "We want to make sure that he's not infiltrated, that we're not infiltrating into our country a bad Santa.",
+     "speaker": "Donald Trump",
+     "context": "Before: 'Well, we track Santa all over the world. We want to make sure that Santa is being good. Santa is a very good person.' After: 'So we found out that Santa is good, Santa loves you, Santa loves Oklahoma like I do. You know, Oklahoma was very good to me in the election'. About 00:03:10-00:03:36",
+     "source_url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-santa-norad-tracking-calls-mar-a-lago-december-24-2025/",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "Not coal. No, you don't want -- well, coal is -- you mean clean, beautiful coal.",
+     "speaker": "Donald Trump",
+     "context": "Child answered 'Not coal.' Then: 'I had to do that. I'm sorry. No, coal is clean and beautiful. Please remember that at all costs, but you don't want clean, beautiful coal, right?' About 00:09:55. CNN/CBS shorten to 'You mean clean, beautiful coal?'",
+     "source_url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-santa-norad-tracking-calls-mar-a-lago-december-24-2025/",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "Please remember that at all costs, but you don't want clean, beautiful coal, right?",
+     "speaker": "Donald Trump",
+     "context": "Same call",
+     "source_url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-santa-norad-tracking-calls-mar-a-lago-december-24-2025/",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "You know what cherubic means, a little on the heavy side? I think Santa would like some cookies.",
+     "speaker": "Donald Trump",
+     "context": "Cookie question from 8-year-old; about 00:07:10",
+     "source_url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-santa-norad-tracking-calls-mar-a-lago-december-24-2025/",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "I think Santa has a serious appetite.",
+     "speaker": "Donald Trump",
+     "context": "Cookie call",
+     "source_url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-santa-norad-tracking-calls-mar-a-lago-december-24-2025/",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "She's able to focus totally without listening to this.",
+     "speaker": "Donald Trump",
+     "context": "About Melania; about 00:05:39",
+     "source_url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-santa-norad-tracking-calls-mar-a-lago-december-24-2025/",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "You must be a high IQ person. We need more high IQ people in the country.",
+     "speaker": "Donald Trump",
+     "context": "To a child who asked for a Kindle; about 00:18:58",
+     "source_url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-santa-norad-tracking-calls-mar-a-lago-december-24-2025/",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "Oh, Pennsylvania is great. We won Pennsylvania, actually three times",
+     "speaker": "Donald Trump",
+     "context": "To a 5-year-old; continues 'but we won Pennsylvania. We won it in a landslide.' About 00:13:15",
+     "source_url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-santa-norad-tracking-calls-mar-a-lago-december-24-2025/",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "I'll bet your mom voted properly.",
+     "speaker": "Donald Trump",
+     "context": "Same Pennsylvania call, about 00:14:19",
+     "source_url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-santa-norad-tracking-calls-mar-a-lago-december-24-2025/",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "No ceiling height problem. Plenty of room",
+     "speaker": "Donald Trump",
+     "context": "To the press while waiting for a call, about 00:12:31",
+     "source_url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-santa-norad-tracking-calls-mar-a-lago-december-24-2025/",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "4.3 GDP yesterday. That was two points more than they thought.",
+     "speaker": "Donald Trump",
+     "context": "Between calls; then 'I don't think the kids are too interested in that.' About 00:15:48",
+     "source_url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-santa-norad-tracking-calls-mar-a-lago-december-24-2025/",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "Merry Christmas to all, including the Radical Left Scum that is doing everything possible to destroy our Country",
+     "speaker": "Donald Trump",
+     "context": "Written post, not on camera; continues 'but are failing badly.'",
+     "source_url": "https://www.foxnews.com/politics/trump-lists-accomplishments-says-radical-left-scum-failing-badly-christmas-message",
+     "verified_in": "article"
+    }
+   ],
+   "responses": [
+    "No formal political response researched; coverage treated the calls as jovial and the post as an attack on opponents (CNN, military.com, Fox)"
+   ],
+   "sources_opened": [
+    "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-santa-norad-tracking-calls-mar-a-lago-december-24-2025/",
+    "https://www.cnn.com/2025/12/24/politics/trump-santa-norad-calls (Playwright; fetch returned 451)",
+    "https://www.military.com/daily-news/2025/12/25/trump-warns-against-infiltration-bad-santa-defends-coal-jovial-christmas-calls-kids.html",
+    "https://euronews.com/2025/12/25/trump-warns-against-bad-santa-and-defends-coal-in-christmas-call-with-kids",
+    "https://www.cbsnews.com/amp/colorado/news/trump-norad-santa-tracker-calls-bad-santa-clean-coal-christmas-eve",
+    "https://www.foxnews.com/politics/trump-lists-accomplishments-says-radical-left-scum-failing-badly-christmas-message",
+    "https://www.presidency.ucsb.edu/node/393892",
+    "https://politicalwire.com/2025/12/24/trumps-christmas-message/"
+   ],
+   "sources_not_opened": [
+    "https://gazette.com/2025/12/24/trump-warns-against-infiltration-by-a-bad-santa-in-norad-calls-with-kids/ (403)",
+    "https://www.axios.com/2025/12/25/turmp-bad-santa-coal-christmas-calls-norad (403)",
+    "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-holds-santa-norad-calls-at-mar-a-lago-122425 (not fetched; site refused other pages)",
+    "https://www.al.com/politics/2025/12/trump-wishes-merry-christmas-to-radical-left-scum-before-trashing-them-in-holiday-message.html (403)",
+    "https://www.forbes.com/sites/siladityaray/2025/12/25/trumps-wild-christmas-eve-truth-social-barrage-of-grievances-and-warning-kids-about-bad-santa/ (403)"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=w2a0e6QflXA",
+     "channel": "Roll Call Factbase Videos",
+     "title": "Remarks: Donald Trump Holds Santa NORAD Calls at Mar-a-Lago - December 24, 2025",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=K_CVha5Wi8A",
+     "channel": "NTD",
+     "title": "LIVE: Trump Participates in NORAD Santa Calls",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=T36QEEuKpOs",
+     "channel": "CNBC-TV18",
+     "title": "LIVE: President Trump Participates in NORAD Santa Calls and Service Member Calls | Christmas | N18G",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wjtEp6iqE5c",
+     "channel": "not returned by oEmbed",
+     "title": "‘You don’t want coal?’: Trump comforts worried child as he takes NORAD Santa calls with kids",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KONY1OxJtK4",
+     "channel": "MIRROR NOW",
+     "title": "Trump Warns Against Infiltration By 'Bad Santa,' Defends Coal In A Jovial Christmas Calls With Kids",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=UcQqQYpEMtY",
+     "channel": "The Economic Times",
+     "title": "Trump and Melania join NORAD Santa calls, joke about ‘Bad Santa’ infiltrating US",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=VtRUy7y06PI",
+     "channel": "DRM News",
+     "title": "President Trump Cracks Jokes About Cookies, Coal, Santa in NORAD Christmas Eve Calls | AQ1G",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    }
+   ],
+   "unconfirmed": [
+    "Exact start and end time of the calls",
+    "Transcript is Factba.se machine-assisted text; check timestamps and wording against audio before cutting (the NC child's name differs between CNN and Factbase)",
+    "Factba.se page header also shows 'December 23, 2025'; outlets all date the calls 24 December"
+   ],
+   "picked": true,
+   "number": 8,
+   "script_limits": "Say 'that evening', not 'hours later'. He was not warning or scaring the child: joke only about his answers. No child's name or face. The post is text, not audio."
+  },
+  {
+   "id": "rachel_scott_obnoxious",
+   "date": "2025-12-08",
+   "place": "White House roundtable on federal relief for farmers (with exchange with reporters)",
+   "verdict": "holds",
+   "pool_errors": [
+    "No error. Official transcript reads 'You're the most obnoxious reporter...', many outlets write 'You are'. Official transcript marks questions as 'Q.' and does not name Scott; the name comes from press reports."
+   ],
+   "facts": [
+    {
+     "claim": "Dec 3 (CAFE standards event) Trump said he'd release the second-strike video: 'whatever they have, we'd certainly release. No problem.' Outlets often write 'we'll'. Use 'we'd' unless the audio says otherwise.",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501158/html/DCPD-202501158.htm",
+     "page_opened": true
+    },
+    {
+     "claim": "Dec 8 he said 'I didn't say that. You said that.' Five days after Dec 3.",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501176/html/DCPD-202501176.htm",
+     "page_opened": true
+    },
+    {
+     "claim": "Scott posted the clip of the earlier comment on her Instagram.",
+     "source_url": "https://ca.news.yahoo.com/rachel-scott-parries-posting-video-035055753.html",
+     "page_opened": true
+    },
+    {
+     "claim": "White House spokeswoman Abigail Jackson: 'This has nothing to do with gender.'",
+     "source_url": "https://www.aol.com/news/trump-rips-female-reporter-most-215127969.html",
+     "page_opened": true
+    }
+   ],
+   "quotes": [
+    {
+     "text": "I don't know what they have, but whatever they have, we'd certainly release. No problem.",
+     "speaker": "Donald Trump",
+     "context": "Dec 3. Q: 'Will you release video of that strike so that the American people can see for themselves what happened?'",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501158/html/DCPD-202501158.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "I didn't say that. That's—you said that. I didn't say that. This is ABC fake news.",
+     "speaker": "Donald Trump",
+     "context": "Dec 8. Q: 'Mr. President, you said you would have no problem with releasing the full video of that strike on September 2...'",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501176/html/DCPD-202501176.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "No, I—whatever Hegseth wants to do is okay with me.",
+     "speaker": "Donald Trump",
+     "context": "Dec 8",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501176/html/DCPD-202501176.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "Oh, whatever he decides is okay with me.",
+     "speaker": "Donald Trump",
+     "context": "Dec 8. Q: 'Are you ordering the Secretary to release that full video?'",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501176/html/DCPD-202501176.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "That was a boat loaded up with drugs. I saw the video.",
+     "speaker": "Donald Trump",
+     "context": "Dec 8",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501176/html/DCPD-202501176.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "Didn't I just tell you that?",
+     "speaker": "Donald Trump",
+     "context": "Q: 'Are you committed to releasing the full video?'",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501176/html/DCPD-202501176.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "You're the most obnoxious reporter in the whole place.",
+     "speaker": "Donald Trump",
+     "context": "Reporter: 'You said that it was up to Secretary Hegseth.'",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501176/html/DCPD-202501176.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "Let me just tell you, you are an obnoxious—a terrible—actually, a terrible reporter.",
+     "speaker": "Donald Trump",
+     "context": "Immediately after",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501176/html/DCPD-202501176.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "And it's always the same thing with you.",
+     "speaker": "Donald Trump",
+     "context": "Immediately after",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501176/html/DCPD-202501176.htm",
+     "verified_in": "transcript"
+    }
+   ],
+   "responses": [
+    {
+     "who": "White House (Abigail Jackson)",
+     "text": "'This has nothing to do with gender.'",
+     "source_url": "https://www.aol.com/news/trump-rips-female-reporter-most-215127969.html"
+    },
+    {
+     "who": "Rachel Scott",
+     "text": "Posted the earlier clip on Instagram",
+     "source_url": "https://ca.news.yahoo.com/rachel-scott-parries-posting-video-035055753.html"
+    },
+    {
+     "who": "Nicolle Wallace (MS NOW)",
+     "text": "Said the exchange should never be normalized ('verbal assault on another female journalist')",
+     "source_url": "https://ca.news.yahoo.com/rachel-scott-parries-posting-video-035055753.html"
+    }
+   ],
+   "sources_opened": [
+    "https://www.govinfo.gov/content/pkg/DCPD-202501176/html/DCPD-202501176.htm",
+    "https://www.govinfo.gov/content/pkg/DCPD-202501158/html/DCPD-202501158.htm",
+    "https://www.aol.com/news/trump-rips-female-reporter-most-215127969.html",
+    "https://ca.news.yahoo.com/rachel-scott-parries-posting-video-035055753.html",
+    "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-roundtable-american-farm-relief-december-8-2025/ (downloaded; exchange not in the text)"
+   ],
+   "sources_not_opened": [
+    "cnn.com fact check (451)",
+    "democrats.senate.gov (403)",
+    "thewrap.com, mediaite.com, democracynow.org from the pool"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=4M2ZrMTc2Hs",
+     "channel": "DWS News",
+     "title": "ICYMI FULL MEETING: Trump Hosts Roundtable to Announce $12 Billion in Aid for American Farmers |AC1E",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.c-span.org/program/white-house-event/president-trump-announces-12-billion-in-aid-for-farmers-at-white-house-roundtable/670103",
+     "channel": "C-SPAN",
+     "title": "President Trump Announces $12 Billion in Aid for Farmers at White House Roundtable",
+     "link_status": "not checked",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=vunwi3U2fG0",
+     "channel": "C-SPAN",
+     "title": "President Trump on Releasing Boat Strike Video",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=n9TMoPxFLZc",
+     "channel": "The Independent",
+     "title": "Trump rips into female reporter and insists he never said he’d release double-tap boat strike video",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=pMOT2NZRQZU",
+     "channel": "Times Radio",
+     "title": "Trump Calls Reporter 'Obnoxious' Following Question On Venezuela Boat Strike",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=hqZmCwz_PNQ",
+     "channel": "The Independent",
+     "title": "Trump said on camera he'd release 'double tap' video. Now he denies he ever did",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=YCHT9L38xRo",
+     "channel": "NBC News",
+     "title": "Trump has 'no problem' with releasing video of second strike on alleged drug boat",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    }
+   ],
+   "unconfirmed": [
+    "No ABC News corporate statement found",
+    "The Jonathan Karl comment appears only in a search summary",
+    "Which C-SPAN clip date vunwi3U2fG0 covers (title only)"
+   ],
+   "picked": true,
+   "number": 7,
+   "script_limits": "Cut as 'he said / he now says'. Do not joke about the people killed in the strike. The official transcript marks questions as 'Q.'; Scott's name comes from press reports."
+  },
+  {
+   "id": "trump_kennedy_center",
+   "date": "2025-12-18",
+   "place": "Board vote announced Dec 18; Trump asked in the Oval Office at the marijuana rescheduling order signing (1:43 p.m.)",
+   "verdict": "holds",
+   "pool_errors": [
+    "Pool note that the removal ruling appears only on Wikipedia is out of date: confirmed by PBS, CNBC, NPR.",
+    "Name went up on the facade Friday Dec 19 (confirmed).",
+    "If scripting 'the law': the 1964 act made it the JFK memorial; the ban on added memorials is a clause dating from after Dec 2, 1983, not 1964."
+   ],
+   "facts": [
+    {
+     "claim": "Board announced vote to name it 'The Donald J. Trump and The John F. Kennedy Memorial Center for the Performing Arts'; spokesperson Roma Daravi called it unanimous.",
+     "source_url": "https://www.pbs.org/newshour/nation/trumps-handpicked-board-votes-to-rename-performing-arts-center-the-trump-kennedy-center",
+     "page_opened": true
+    },
+    {
+     "claim": "Leavitt posted on X that the board voted unanimously (read to Trump by a reporter).",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501205/html/DCPD-202501205.htm",
+     "page_opened": true
+    },
+    {
+     "claim": "Rep. Joyce Beatty says she was on the call and muted; 'This was not unanimous.'",
+     "source_url": "https://www.yahoo.com/news/articles/kennedy-center-board-member-says-225814635.html",
+     "page_opened": true
+    },
+    {
+     "claim": "Public Law 88-260 (Jan 23, 1964) renamed the National Cultural Center the John F. Kennedy Center; 20 U.S.C. 76h calls it a living memorial to Kennedy.",
+     "source_url": "https://www.law.cornell.edu/uscode/text/20/76h",
+     "page_opened": true
+    },
+    {
+     "claim": "20 U.S.C. 76j(b): after December 2, 1983, no additional memorials or plaques in the nature of memorials shall be designated or installed in public areas (with exceptions).",
+     "source_url": "https://www.law.cornell.edu/uscode/text/20/76j",
+     "page_opened": true
+    },
+    {
+     "claim": "Trump's name added to the facade Dec 19.",
+     "source_url": "https://www.cnbc.com/2025/12/19/trump-kennedy-center-added-signage.html",
+     "page_opened": true
+    },
+    {
+     "claim": "May 29, 2026: Judge Christopher Cooper ruled the renaming exceeded the board's authority: 'Congress gave the Kennedy Center its name, and only Congress can change it.' Also halted the closure plan.",
+     "source_url": "https://www.pbs.org/newshour/politics/judge-says-kennedy-center-board-violated-law-putting-trumps-name-on-building-blocks-closure",
+     "page_opened": true
+    },
+    {
+     "claim": "June 2026: appeals panel refused to block removal; name came off (covered with tarp and scaffolding since June 13).",
+     "source_url": "https://www.cnbc.com/2026/06/12/trump-loses-kennedy-center-name.html",
+     "page_opened": true
+    },
+    {
+     "claim": "July 8, 2026: D.C. Circuit denied a stay pending appeal; appeal continues.",
+     "source_url": "https://www.npr.org/2026/07/08/nx-s1-5886099/appeals-court-denies-president-trumps-request-to-halt-removing-his-name-from-the-kennedy-center",
+     "page_opened": true
+    },
+    {
+     "claim": "Sept 15, 2026: Cooper blocked new 'Restored and Renovated By President Donald J. Trump' inscription.",
+     "source_url": "https://www.news4jax.com/news/politics/2026/09/15/judge-blocks-kennedy-center-board-from-putting-trumps-name-on-the-building-or-grounds-in-any-way/",
+     "page_opened": true
+    }
+   ],
+   "quotes": [
+    {
+     "text": "Well, I was honored by it.",
+     "speaker": "Donald Trump",
+     "context": "Q: Board voted unanimously to rename it the Trump-Kennedy Center. What is your reaction?",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501205/html/DCPD-202501205.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "It's—the Board is a very distinguished Board, most distinguished people in the country. And I was surprised by it. I was honored by it.",
+     "speaker": "Donald Trump",
+     "context": "Same answer",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501205/html/DCPD-202501205.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "We—you know, we've—we're saving the building. We saved the building.",
+     "speaker": "Donald Trump",
+     "context": "Same answer",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501205/html/DCPD-202501205.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "So we saved the Kennedy Center.",
+     "speaker": "Donald Trump",
+     "context": "Same answer",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501205/html/DCPD-202501205.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "this was brought up by one of the very distinguished Board members, and they voted on it.",
+     "speaker": "Donald Trump",
+     "context": "Same answer",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501205/html/DCPD-202501205.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "And there's a lot of Board members, and they voted unanimously. So I was very honored by it.",
+     "speaker": "Donald Trump",
+     "context": "End of answer",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501205/html/DCPD-202501205.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "Each time I tried to speak I was muted.",
+     "speaker": "Rep. Joyce Beatty",
+     "context": "Video posted on X",
+     "source_url": "https://www.yahoo.com/news/articles/kennedy-center-board-member-says-225814635.html",
+     "verified_in": "article"
+    }
+   ],
+   "responses": [
+    {
+     "who": "Rep. Joyce Beatty",
+     "text": "'For the record. This was not unanimous. I was muted on the call...'",
+     "source_url": "https://www.yahoo.com/news/articles/kennedy-center-board-member-says-225814635.html"
+    },
+    {
+     "who": "Maria Shriver",
+     "text": "Called it 'beyond comprehension'",
+     "source_url": "https://www.pbs.org/newshour/nation/trumps-handpicked-board-votes-to-rename-performing-arts-center-the-trump-kennedy-center"
+    },
+    {
+     "who": "Tim Shriver",
+     "text": "'an insult to a great president'",
+     "source_url": "https://www.yahoo.com/news/articles/kennedy-center-board-member-says-225814635.html"
+    },
+    {
+     "who": "Joe Kennedy III",
+     "text": "Said it can no sooner be renamed than the Lincoln Memorial",
+     "source_url": "https://www.cnbc.com/2025/12/18/trump-renaming-kennedy-center.html"
+    },
+    {
+     "who": "Donald Ritchie, former Senate historian",
+     "text": "Congress named it, so Congress would have to amend the law",
+     "source_url": "https://www.pbs.org/newshour/nation/trumps-handpicked-board-votes-to-rename-performing-arts-center-the-trump-kennedy-center"
+    },
+    {
+     "who": "Hakeem Jeffries",
+     "text": "Legislative action needed",
+     "source_url": "https://www.pbs.org/newshour/nation/trumps-handpicked-board-votes-to-rename-performing-arts-center-the-trump-kennedy-center"
+    }
+   ],
+   "sources_opened": [
+    "https://www.govinfo.gov/content/pkg/DCPD-202501205/html/DCPD-202501205.htm",
+    "https://www.pbs.org/newshour/nation/trumps-handpicked-board-votes-to-rename-performing-arts-center-the-trump-kennedy-center",
+    "https://www.yahoo.com/news/articles/kennedy-center-board-member-says-225814635.html",
+    "https://www.law.cornell.edu/uscode/text/20/76h",
+    "https://www.law.cornell.edu/uscode/text/20/76j",
+    "https://www.cnbc.com/2025/12/19/trump-kennedy-center-added-signage.html",
+    "https://www.pbs.org/newshour/politics/judge-says-kennedy-center-board-violated-law-putting-trumps-name-on-building-blocks-closure",
+    "https://www.cnbc.com/2026/06/12/trump-loses-kennedy-center-name.html",
+    "https://www.npr.org/2026/07/08/nx-s1-5886099/appeals-court-denies-president-trumps-request-to-halt-removing-his-name-from-the-kennedy-center",
+    "https://www.news4jax.com/news/politics/2026/09/15/judge-blocks-kennedy-center-board-from-putting-trumps-name-on-the-building-or-grounds-in-any-way/",
+    "https://www.cnbc.com/2025/12/18/trump-renaming-kennedy-center.html",
+    "https://www.cbsnews.com/news/kennedy-center-judge-blocks-closure-trump-name-change/"
+   ],
+   "sources_not_opened": [
+    "cnn.com",
+    "washingtonpost.com",
+    "bloomberglaw.com",
+    "abcnews.com removal article (redirect not followed)"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=t9eetk6YE5w",
+     "channel": "DWS News",
+     "title": "FULL EVENT: President Donald Trump Signs Landmark Marijuana Executive Order | Oval Office | AC15",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=5klV-9YB8ks",
+     "channel": "DWS News",
+     "title": "FULL Q&A: U.S. President Donald Trump Signs Historic Marijuana Executive Order | Oval Office | AC15",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=P0_f0y7Ker0",
+     "channel": "Associated Press",
+     "title": "Trump responds after board renames arts center the Trump-Kennedy Center",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=aDFP-gntOok",
+     "channel": "AP Archive",
+     "title": "Workers add Donald Trump's name to the Kennedy Center building",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=3Jmj3rImjlA",
+     "channel": "MS NOW",
+     "title": "Ohio House Democrat says she was forcibly muted during vote to rename Kennedy Center",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=DH8F-K83aWA",
+     "channel": "The Economic Times",
+     "title": "Trump-Kennedy Center row: Joyce Beatty questions ‘unanimous’ vote claim, says ‘I was muted’",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=b3Q02qY7V7c",
+     "channel": "MS NOW",
+     "title": "'It's all about the rule of law': Rep. Beatty on watching Trump's name come off the Kennedy Center",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    }
+   ],
+   "unconfirmed": [
+    "D.C. Circuit merits ruling: none found in coverage through mid-September 2026; status after that unknown",
+    "Whether a bill passed Congress: none found"
+   ],
+   "picked": true,
+   "number": 6,
+   "script_limits": "Replaces walk_of_fame_plaques. The ban on added memorials is a later clause (after December 2, 1983), not the 1964 law. The appeal was continuing in July 2026; no ruling on the merits found: recheck before publishing."
+  },
+  {
+   "id": "fifa_peace_prize",
+   "date": "2025-12-05",
+   "place": "Kennedy Center, Washington DC (FIFA World Cup 2026 Final Draw)",
+   "verdict": "holds",
+   "pool_errors": [
+    "Pool quote is a fragment; full sentence: 'This is truly one of the great honors of my life.'",
+    "'YMCA closed the show': the Village People performance is confirmed, but that it closed the show was not confirmed."
+   ],
+   "facts": [
+    {
+     "claim": "Trump put the medal on himself: photo caption says he places it 'around his own neck'",
+     "source_url": "https://gizmodo.com/trumps-fifa-peace-prize-ceremony-is-the-new-touching-the-orb-meme-2000696409",
+     "page_opened": true
+    },
+    {
+     "claim": "Fortune: Trump put the medal on himself right after Infantino handed it over",
+     "source_url": "https://fortune.com/2025/12/05/trump-fifa-peace-prize-world-cup-gianni-infantino/",
+     "page_opened": true
+    },
+    {
+     "claim": "Also received a gold trophy (hands holding the world) and a certificate",
+     "source_url": "https://www.pbs.org/newshour/politics/trump-awarded-new-fifa-peace-prize",
+     "page_opened": true
+    },
+    {
+     "claim": "FIFA gave no details of how the winner was chosen",
+     "source_url": "https://fortune.com/2025/12/05/trump-fifa-peace-prize-world-cup-gianni-infantino/",
+     "page_opened": true
+    },
+    {
+     "claim": "HRW wrote to Infantino asking for nominees, judges, criteria; FIFA had issued no nomination/selection criteria",
+     "source_url": "https://www.hrw.org/news/2025/12/10/fifas-sportswashing-peace-prize",
+     "page_opened": true
+    },
+    {
+     "claim": "Prize announced 5 November 2025 (search summary of NPR/Reuters/AP only; NPR page timed out)",
+     "source_url": "https://www.npr.org/2025/11/06/g-s1-96755/fifa-new-peace-prize",
+     "page_opened": false
+    },
+    {
+     "claim": "Nobel Peace Prize 2025 went to Maria Corina Machado, who dedicated it partly to Trump; Infantino had said Trump should have won",
+     "source_url": "https://www.pbs.org/newshour/politics/trump-awarded-new-fifa-peace-prize",
+     "page_opened": true
+    },
+    {
+     "claim": "Village People performed on stage; Trump stood and danced, Carney and Sheinbaum stayed seated",
+     "source_url": "https://www.france24.com/en/live-news/20251205-peace-medal-and-ymca-trump-steals-the-show-at-world-cup-draw",
+     "page_opened": true
+    },
+    {
+     "claim": "FairSquare filed an ethics complaint (about 8 Dec 2025) over FIFA political neutrality; FIFA does not comment on potential cases",
+     "source_url": "https://www.aljazeera.com/news/2025/12/10/fifas-gianni-infantino-faces-ethics-complaint-over-trump-peace-prize",
+     "page_opened": true
+    },
+    {
+     "claim": "No ruling on the FairSquare complaint found; CP24 (16 Dec 2026) only says a complaint has been filed",
+     "source_url": "https://www.cp24.com/news/sports/2026/12/16/fifa-to-continue-with-peace-prize-first-awarded-to-trump-but-with-clearer-rules-and-focus-on-soccer/",
+     "page_opened": true
+    },
+    {
+     "claim": "10 Dec 2026: reports the prize will not be awarded in 2026; Trump could be its only recipient",
+     "source_url": "https://www.aljazeera.com/sports/2026/12/10/fifa-peace-prize-wont-be-awarded-this-year-amid-uncertain-future-reports",
+     "page_opened": true
+    },
+    {
+     "claim": "December 2026 FIFA Council: prize to be 'revamped and relaunched' with football-linked criteria, possibly split into more than one award",
+     "source_url": "https://www.cp24.com/news/sports/2026/12/16/fifa-to-continue-with-peace-prize-first-awarded-to-trump-but-with-clearer-rules-and-focus-on-soccer/",
+     "page_opened": true
+    },
+    {
+     "claim": "3 January 2026: US strikes on Caracas and capture of Maduro (29 days after the prize)",
+     "source_url": "https://www.pbs.org/newshour/world/us-strikes-venezuela-and-says-its-leader-maduro-has-been-captured-and-flown-out-of-the-country",
+     "page_opened": true
+    },
+    {
+     "claim": "15 January 2026: Machado gave Trump her actual Nobel medal at the White House; Nobel committee says the prize cannot be transferred",
+     "source_url": "https://www.cbsnews.com/news/venezuela-maria-machado-meets-trump-white-house-2026-01-15",
+     "page_opened": true
+    },
+    {
+     "claim": "April 2026: White House spokesperson Davis Ingle said no one is more deserving of the prize",
+     "source_url": "https://whtc.com/2026/04/28/soccer-none-more-deserving-of-fifa-peace-prize-than-trump-says-white-house/",
+     "page_opened": false
+    }
+   ],
+   "quotes": [
+    {
+     "text": "Mr. President, this is your prize. This is your peace prize.",
+     "speaker": "Gianni Infantino",
+     "context": "Handing over the trophy",
+     "source_url": "https://www.rev.com/transcripts/fifa-world-cup-drawing",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "There is also a beautiful medal for you that you can wear everywhere you want to go.",
+     "speaker": "Gianni Infantino",
+     "context": "Medal handover. Fortune and ESPN quote the shorter form 'beautiful medal for you that you can wear everywhere you want to go'",
+     "source_url": "https://www.rev.com/transcripts/fifa-world-cup-drawing",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "I'm going to wear it right now.",
+     "speaker": "Donald Trump",
+     "context": "As he takes the medal; also in France24",
+     "source_url": "https://www.rev.com/transcripts/fifa-world-cup-drawing",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "This is truly one of the great honors of my life.",
+     "speaker": "Donald Trump",
+     "context": "Acceptance remarks; next: 'And beyond awards, Gianni and I were discussing this, we saved millions and millions of lives.'",
+     "source_url": "https://www.rev.com/transcripts/fifa-world-cup-drawing",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "The world is a safer place now.",
+     "speaker": "Donald Trump",
+     "context": "End of acceptance remarks",
+     "source_url": "https://www.rev.com/transcripts/fifa-world-cup-drawing",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "I have never seen anything like it.",
+     "speaker": "Donald Trump",
+     "context": "Acceptance remarks",
+     "source_url": "https://www.rev.com/transcripts/fifa-world-cup-drawing",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "And you definitely deserve the first FIFA Peace Prize for your action",
+     "speaker": "Gianni Infantino",
+     "context": "Excerpt, sentence continues",
+     "source_url": "https://www.rev.com/transcripts/fifa-world-cup-drawing",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "I don't need prizes. I just want to save lives.",
+     "speaker": "Donald Trump",
+     "context": "ESPN wording; a USA Today video title has 'I need to save lives'. Probably said before the ceremony, not on stage: check audio",
+     "source_url": "https://www.espn.com/soccer/story/_/id/47213127/new-fifa-peace-prize-us-president-donald-trump",
+     "verified_in": "article"
+    }
+   ],
+   "responses": [
+    "Human Rights Watch criticised the lack of criteria and transparency (HRW page)",
+    "FairSquare: ethics complaint against Infantino (Al Jazeera)",
+    "Office of California Governor Newsom mocked it with a child's participation medal (France24)",
+    "White House (April 2026, search summary only): no one more deserving",
+    "Norway FA president Lise Klaveness called for the prize to be abolished (search summary only)"
+   ],
+   "sources_opened": [
+    "https://www.rev.com/transcripts/fifa-world-cup-drawing",
+    "https://www.france24.com/en/live-news/20251205-peace-medal-and-ymca-trump-steals-the-show-at-world-cup-draw",
+    "https://gizmodo.com/trumps-fifa-peace-prize-ceremony-is-the-new-touching-the-orb-meme-2000696409",
+    "https://fortune.com/2025/12/05/trump-fifa-peace-prize-world-cup-gianni-infantino/",
+    "https://www.espn.com/soccer/story/_/id/47213127/new-fifa-peace-prize-us-president-donald-trump",
+    "https://www.pbs.org/newshour/politics/trump-awarded-new-fifa-peace-prize",
+    "https://www.hrw.org/news/2025/12/10/fifas-sportswashing-peace-prize",
+    "https://www.aljazeera.com/news/2025/12/10/fifas-gianni-infantino-faces-ethics-complaint-over-trump-peace-prize",
+    "https://www.aljazeera.com/sports/2026/12/10/fifa-peace-prize-wont-be-awarded-this-year-amid-uncertain-future-reports",
+    "https://www.cp24.com/news/sports/2026/12/16/fifa-to-continue-with-peace-prize-first-awarded-to-trump-but-with-clearer-rules-and-focus-on-soccer/",
+    "https://www.pbs.org/newshour/world/us-strikes-venezuela-and-says-its-leader-maduro-has-been-captured-and-flown-out-of-the-country",
+    "https://www.cbsnews.com/news/venezuela-maria-machado-meets-trump-white-house-2026-01-15",
+    "https://inside.fifa.com/en/news/president-trump-peace-prize-football-unites-the-world"
+   ],
+   "sources_not_opened": [
+    "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-receives-the-newly-established-fifa-peace-prize-12525 (403)",
+    "https://www.npr.org/2025/11/06/g-s1-96755/fifa-new-peace-prize (timeout)",
+    "https://www.c-span.org/clip/white-house-event/president-trump-receives-fifa-peace-prize/5183133 (redirects bots to tollbit; not followed)",
+    "https://www.nj.com/politics/2025/12/trump-couldnt-wait-to-put-on-his-gold-medal-as-fifa-created-a-special-peace-prize-just-in-time-for-the-world-cup-draw.html (403)"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=xruia1Co3VM",
+     "channel": "The White House",
+     "title": "President Donald J. Trump wins the inaugural 2025 FIFA Peace Prize",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Ei35PMvdpPM",
+     "channel": "Forbes Breaking News",
+     "title": "BREAKING NEWS: President Trump Receives FIFA Peace Prize During World Cup Draw At The Kennedy Center",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=FH0U1ct3Kbg",
+     "channel": "Roll Call Factbase Videos",
+     "title": "Remarks: Donald Trump Receives the Newly-Established FIFA Peace Prize - December 5, 2025",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XGf2N7JQ5tg",
+     "channel": "Diario AS",
+     "title": "Trump’s Full Speech After Receiving FIFA Peace Prize at 2026 World Cup Draw",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=hTqNBKvxWxo",
+     "channel": "PalmBeachPost",
+     "title": "At 2026 World Cup draw, Trump receives FIFA peace prize: 'One of the great honors of my life'",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=1ljvnPQ7e1w",
+     "channel": "USA TODAY",
+     "title": "Trump on receiving the FIFA peace prize: 'I don't need prizes. I need to save lives'",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=bthkxz8YhXk",
+     "channel": "CP24",
+     "title": "Trump wins first-ever FIFA peace prize for 'saving millions and millions of lives'",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=rPLmjL3Fr0o",
+     "channel": "APT",
+     "title": "Trump Awarded FIFA’s First-Ever Peace Prize at World Cup Draw Ceremony, Wears it Himself | APT",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=-pLWIybFudo",
+     "channel": "Newzee",
+     "title": "'One of the great honors of my life\" -Trump gets first FIFA peace prize at World Cup draw",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    }
+   ],
+   "unconfirmed": [
+    "Outcome of the FairSquare complaint",
+    "No Trump later White House remarks about the prize found",
+    "No footage was watched; which upload shows the medal moment is unchecked",
+    "Any upload of the FIFA host feed (including White House or news channels) may still carry Content ID risk; a different uploader does not change the footage",
+    "IOC rejection of a second FairSquare complaint (July 2026): search summary only"
+   ],
+   "picked": true,
+   "number": 5,
+   "script_limits": "THE HOOK. Do not say the YMCA performance closed the show (unconfirmed) and do not use its audio: music claim. No outcome of the FairSquare complaint found."
+  },
+  {
+   "id": "dolls_and_pencils",
+   "date": "2025-12-09",
+   "place": "Mount Airy Casino Resort, Mount Pocono, Pa. (spoke 7:11 p.m.)",
+   "verdict": "holds with changes",
+   "pool_errors": [
+    "'Called affordability a hoax' needs qualifying: he said 'They always have a hoax. The new word is \"affordability\"', but later 'I can't say \"affordability hoax\"... So I can't call it a hoax'. (At the Dec 2 Cabinet meeting he did say '\"affordability\" is a hoax'.)",
+    "'You can give up pencils' is Rev's wording; the official transcript reads 'You could give up pencils'.",
+    "Pool video oggUID_rST4 returns Not Found from YouTube oEmbed."
+   ],
+   "facts": [
+    {
+     "claim": "Official transcript: '37 dolls' is verbatim (said twice); context is steel and tariffs",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501179/html/DCPD-202501179.htm",
+     "page_opened": true
+    },
+    {
+     "claim": "Rev has the same passage, with 'You can give up pencils'",
+     "source_url": "https://www.rev.com/transcripts/trump-rally-in-pennsylvania-on-12-09-25",
+     "page_opened": true
+    },
+    {
+     "claim": "April 30, 2025 Cabinet meeting: 'two dolls instead of 30 dolls', costing 'a couple of bucks more'",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202500541/html/DCPD-202500541.htm",
+     "page_opened": true
+    },
+    {
+     "claim": "Dec. 11 briefing: Leavitt defended the remark, urging American-made toys and citing Trump's business background",
+     "source_url": "https://www.yahoo.com/news/articles/white-house-caught-flat-footed-194809137.html",
+     "page_opened": true
+    }
+   ],
+   "quotes": [
+    {
+     "text": "You know, you can give up certain products. You could give up pencils.",
+     "speaker": "Donald Trump",
+     "context": "Follows 'You need steel'; [Laughter] after it",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501179/html/DCPD-202501179.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "You don't need 37 dolls for your daughter.",
+     "speaker": "Donald Trump",
+     "context": "",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501179/html/DCPD-202501179.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "Two or three is nice, but you don't need 37 dolls.",
+     "speaker": "Donald Trump",
+     "context": "",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501179/html/DCPD-202501179.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "Every child can get 37 pencils. They only need one or two.",
+     "speaker": "Donald Trump",
+     "context": "Starts 'under the China policy, you know, every child...'; official text has 'you know,' only before 'every'",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501179/html/DCPD-202501179.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "But you always need—you always need steel.",
+     "speaker": "Donald Trump",
+     "context": "",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501179/html/DCPD-202501179.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "They always have a hoax. The new word is \"affordability.\"",
+     "speaker": "Donald Trump",
+     "context": "Earlier in the speech",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501179/html/DCPD-202501179.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "And I can't say \"affordability hoax,\" because I agree the prices were too high.",
+     "speaker": "Donald Trump",
+     "context": "Later in the speech",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501179/html/DCPD-202501179.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "Well, maybe the children will have two dolls instead of 30 dolls, you know?",
+     "speaker": "Donald Trump",
+     "context": "April 30, 2025 Cabinet meeting, on China tariffs",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202500541/html/DCPD-202500541.htm",
+     "verified_in": "transcript"
+    }
+   ],
+   "responses": [
+    "Leavitt, Dec. 11: 'he's a businessman who understands the economy and knows how to fix it' (The Independent via Yahoo)"
+   ],
+   "sources_opened": [
+    "https://www.govinfo.gov/content/pkg/DCPD-202501179/html/DCPD-202501179.htm",
+    "https://www.rev.com/transcripts/trump-rally-in-pennsylvania-on-12-09-25",
+    "https://www.govinfo.gov/content/pkg/DCPD-202500541/html/DCPD-202500541.htm",
+    "https://www.yahoo.com/news/articles/white-house-caught-flat-footed-194809137.html",
+    "https://www.npr.org/2025/12/10/g-s1-101506/trumps-speech-grievances-about-immigrants",
+    "https://www.news4jax.com/business/2025/05/09/two-dolls-instead-of-30-toys-become-the-latest-symbol-of-trumps-trade-war/"
+   ],
+   "sources_not_opened": [
+    "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-political-rally-mount-pocono-pennsylvania-december-9-2025/ (loaded, but text is script-rendered; not read)",
+    "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-holds-a-political-rally-in-mount-pocono-pennsylvania_-12925 (403)",
+    "https://m.washingtontimes.com/news/2025/dec/11/white-house-says-trumps-advice-limit-number-dolls-intended-urge/ (403)"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=I8WJz5A1Q7Y",
+     "channel": "The White House",
+     "title": "President Trump Delivers Remarks on the Economy",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=GjLiQz8Cd4M",
+     "channel": "Right Side Broadcasting Network",
+     "title": "FULL: President Trumps Full Speech at Rally in Mount Pocono, Pennsylvania. - 12/9/2025",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=AHNUkCvj3z8",
+     "channel": "FOX 5 New York",
+     "title": "FULL: Trump delivers remarks about the economy",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=pXJiILqiOpM",
+     "channel": "Roll Call Factbase Videos",
+     "title": "Speech: Donald Trump Holds a Political Rally in Mount Pocono, Pennsylvania - December 9, 2025",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=YnLAOQGa7e4",
+     "channel": "Forbes Breaking News",
+     "title": "Leavitt Pressed Over Trump Saying 'You Don't Need 37 Dolls': 'Is It A Good Look For Him?'",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    }
+   ],
+   "unconfirmed": [
+    "'can' vs 'could' give up pencils: check audio"
+   ],
+   "picked": true,
+   "number": 4,
+   "script_limits": "Do not say flatly 'he called affordability a hoax': he said both things, and that is the joke. Episode 05 already used 'two dolls instead of 30': one spoken callback at most ('in April it was thirty'), no repeat clip. 'can' or 'could' give up pencils: check by ear."
+  },
+  {
+   "id": "leavitt_lips",
+   "date": "2025-12-09",
+   "place": "Mount Airy Casino Resort, Mount Pocono, Pa. (spoke 7:11 p.m.)",
+   "verdict": "holds with changes",
+   "pool_errors": [
+    "'lips like machine gun' is a headline paraphrase, not the quote. He said 'those lips that don't stop... Like a little machinegun.'",
+    "One of the pool sources (govfacts) was not checked."
+   ],
+   "facts": [
+    {
+     "claim": "Leavitt was present: 'Stand up, Karoline'",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501179/html/DCPD-202501179.htm",
+     "page_opened": true
+    },
+    {
+     "claim": "Pool report places her on the trip",
+     "source_url": "https://www.presidency.ucsb.edu/documents/pool-reports-december-9-2025",
+     "page_opened": true
+    },
+    {
+     "claim": "Official transcript renders the sound 'Bap, bap, bap'; Rev renders 'pop, pop, pop'",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501179/html/DCPD-202501179.htm",
+     "page_opened": true
+    },
+    {
+     "claim": "Aug. 1, 2025 Newsmax: 'It's that face. It's that brain. It's those lips, the way they move. They move like she's a machine gun.'",
+     "source_url": "https://www.yahoo.com/news/articles/trump-gushes-over-karoline-leavitt-150645903.html",
+     "page_opened": true
+    },
+    {
+     "claim": "Oct. 13, 2025 aboard Air Force One he repeated it",
+     "source_url": "https://www.aol.com/news/trump-again-makes-weird-statement-135039070.html",
+     "page_opened": true
+    }
+   ],
+   "quotes": [
+    {
+     "text": "We even brought our superstar today, Karoline. Stand up, Karoline.",
+     "speaker": "Donald Trump",
+     "context": "",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501179/html/DCPD-202501179.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "Isn't she great? Is Karoline great?",
+     "speaker": "Donald Trump",
+     "context": "",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501179/html/DCPD-202501179.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "...with that beautiful face and those lips that don't stop. Bap, bap, bap.",
+     "speaker": "Donald Trump",
+     "context": "Full sentence starts: 'when she goes on television, Fox... they dominate when she gets up there'",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501179/html/DCPD-202501179.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "Like a little machinegun. She's got no fear.",
+     "speaker": "Donald Trump",
+     "context": "",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501179/html/DCPD-202501179.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "So she's got a little bit easier job.",
+     "speaker": "Donald Trump",
+     "context": "After the policy list",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501179/html/DCPD-202501179.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "It's that face. It's that brain. It's those lips, the way they move.",
+     "speaker": "Donald Trump",
+     "context": "Aug. 1, 2025 Newsmax",
+     "source_url": "https://www.yahoo.com/news/articles/trump-gushes-over-karoline-leavitt-150645903.html",
+     "verified_in": "article"
+    },
+    {
+     "text": "That face... and those lips. They move like a machine gun, right?",
+     "speaker": "Donald Trump",
+     "context": "Oct. 13, 2025, Air Force One",
+     "source_url": "https://www.aol.com/news/trump-again-makes-weird-statement-135039070.html",
+     "verified_in": "article"
+    }
+   ],
+   "responses": [
+    "Online critics called the August remark 'creepy' (Yahoo/Independent). No opened source had a White House response to the Dec. 9 lines"
+   ],
+   "sources_opened": [
+    "https://www.govinfo.gov/content/pkg/DCPD-202501179/html/DCPD-202501179.htm",
+    "https://www.rev.com/transcripts/trump-rally-in-pennsylvania-on-12-09-25",
+    "https://www.presidency.ucsb.edu/documents/pool-reports-december-9-2025",
+    "https://www.yahoo.com/news/articles/trump-gushes-over-karoline-leavitt-150645903.html",
+    "https://www.aol.com/news/trump-again-makes-weird-statement-135039070.html"
+   ],
+   "sources_not_opened": [
+    "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-political-rally-mount-pocono-pennsylvania-december-9-2025/ (loaded, but text is script-rendered; not read)",
+    "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-holds-a-political-rally-in-mount-pocono-pennsylvania_-12925 (403)",
+    "https://govfacts.org/money/broader-economy/monetary-fiscal-policy/trump-called-the-affordability-crisis-a-hoax-heres-why-that-backfired/ (not tried)",
+    "https://www.mediaite.com/media/tv/those-lips-the-way-they-move-trump-gushes-over-his-press-secretarys-looks/ (403)"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=I8WJz5A1Q7Y",
+     "channel": "The White House",
+     "title": "President Trump Delivers Remarks on the Economy",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=GjLiQz8Cd4M",
+     "channel": "Right Side Broadcasting Network",
+     "title": "FULL: President Trumps Full Speech at Rally in Mount Pocono, Pennsylvania. - 12/9/2025",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=AHNUkCvj3z8",
+     "channel": "FOX 5 New York",
+     "title": "FULL: Trump delivers remarks about the economy",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=pXJiILqiOpM",
+     "channel": "Roll Call Factbase Videos",
+     "title": "Speech: Donald Trump Holds a Political Rally in Mount Pocono, Pennsylvania - December 9, 2025",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=7Ugbiwg4_pY",
+     "channel": "The Independent",
+     "title": "Trump praises Karoline Leavitt’s 'beautiful face' and 'lips' during rally",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=A38uWkP0tmQ",
+     "channel": "The Economic Times",
+     "title": "‘Beautiful face, lips like machine gun’: Trump gushes over Leavitt’s ‘beauty’, calls her ‘superstar’",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    }
+   ],
+   "unconfirmed": [
+    "Exact mouth sound ('bap' vs 'pop'): check audio"
+   ],
+   "picked": true,
+   "number": 3,
+   "script_limits": "Never quote 'lips like machine gun': that is a headline. 'Bap' (official) or 'pop' (Rev): check by ear before captions. The target is his remark, never Leavitt's looks. Say 'then press secretary'. No White House response to the December remark found."
+  },
+  {
+   "id": "rob_reiner_post",
+   "date": "2025-12-15",
+   "place": "Truth Social (Monday morning); on camera that afternoon in the Oval Office, Mexican Border Defense Medal presentation",
+   "verdict": "holds",
+   "pool_errors": [
+    "No factual error found. The pool quote matches the official transcript. 'A deranged person' is Trump's answer to a question about the post."
+   ],
+   "facts": [
+    {
+     "claim": "Rob and Michele Reiner were found dead at their Brentwood home on Sunday Dec 14, 2025; son Nick was arrested that night. The post and remarks came the next day.",
+     "source_url": "https://en.wikipedia.org/wiki/Killing_of_Rob_and_Michele_Reiner",
+     "page_opened": true
+    },
+    {
+     "claim": "Post dated Monday morning Dec 15. 'Shortly before 10 a.m.' appears only in a search summary.",
+     "source_url": "https://www.npr.org/2025/12/15/nx-s1-5644927/trump-rob-reiner-death-truth-social",
+     "page_opened": true
+    },
+    {
+     "claim": "Full key post text: 'A very sad thing happened last night in Hollywood. Rob Reiner, a tortured and struggling, but once very talented movie director and comedy star, has passed away, together with his wife, Michele, reportedly due to the anger he caused others through his massive, unyielding, and incurable affliction with a mind crippling disease known as TRUMP DERANGEMENT SYNDROME, sometimes referred to as TDS.' Later: '...with the Golden Age of America upon us, perhaps like never before.' Ends 'May Rob and Michele rest in peace!' (ending from KPBS). The whole post was not seen on Truth Social.",
+     "source_url": "https://www.npr.org/2025/12/15/nx-s1-5644927/trump-rob-reiner-death-truth-social",
+     "page_opened": true
+    },
+    {
+     "claim": "Nick Reiner pleaded not guilty (Feb 2026), was indicted by grand jury and pleaded not guilty again (Aug 2026) to two counts of first-degree murder with special circumstances (multiple murders, lying in wait).",
+     "source_url": "https://en.wikipedia.org/wiki/Killing_of_Rob_and_Michele_Reiner",
+     "page_opened": true
+    },
+    {
+     "claim": "Sept 15, 2026: DA Hochman said the death penalty will not be sought; no trial date; trial not expected before 2027.",
+     "source_url": "https://www.nbcnewyork.com/news/national-international/nick-rob-reiner-murder-hearing-indictment/6547546/",
+     "page_opened": true
+    },
+    {
+     "claim": "Oct 21, 2026 pretrial conference: next hearing set for Jan 13, 2027 (page says January 13). NOT convicted; charged and pending.",
+     "source_url": "https://www.yahoo.com/entertainment/celebrity/articles/nick-reiner-appears-court-judge-172110513.html",
+     "page_opened": true
+    }
+   ],
+   "quotes": [
+    {
+     "text": "Well, I wasn't a fan of his at all. He was a deranged person, as far as Trump is concerned.",
+     "speaker": "Donald Trump",
+     "context": "Q: 'Mr. President, a number of Republicans have denounced your statement on Truth Social after the murder of Rob Reiner. Do you stand by that post?'",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501195/html/DCPD-202501195.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "He said—he liked—he knew it was false; in fact, it's the exact opposite—that I was a friend of Russia, controlled by Russia. You know, it was the Russia hoax. He was one of the people behind it.",
+     "speaker": "Donald Trump",
+     "context": "Same answer, continues",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501195/html/DCPD-202501195.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "I think he hurt himself in—career wise.",
+     "speaker": "Donald Trump",
+     "context": "Same answer",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501195/html/DCPD-202501195.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "He became, like, a deranged person—Trump derangement syndrome.",
+     "speaker": "Donald Trump",
+     "context": "Same answer",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501195/html/DCPD-202501195.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "So I was not a fan of Rob Reiner at all in any way, shape, or form. I thought he was very bad for our country.",
+     "speaker": "Donald Trump",
+     "context": "End of answer; next question is on blue slips",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501195/html/DCPD-202501195.htm",
+     "verified_in": "transcript"
+    }
+   ],
+   "responses": [
+    {
+     "who": "Rep. Thomas Massie (R-KY)",
+     "text": "'inappropriate and disrespectful discourse about a man who was just brutally murdered'; 'I guess my elected GOP colleagues, the VP, and White House staff will just ignore it because they're afraid? I challenge anyone to defend it'",
+     "source_url": "https://www.notus.org/donald-trump/trump-rob-reiner-republicans-capitol-hill-ted-cruz-mike-johnson"
+    },
+    {
+     "who": "Rep. Marjorie Taylor Greene (R-GA)",
+     "text": "'This is a family tragedy, not about politics or political enemies'",
+     "source_url": "https://www.notus.org/donald-trump/trump-rob-reiner-republicans-capitol-hill-ted-cruz-mike-johnson"
+    },
+    {
+     "who": "Rep. Mike Lawler (R-NY)",
+     "text": "'This statement is wrong. Regardless of one's political views, no one should be subjected to violence, let alone at the hands of their own son.' (his wording presumes the accusation; do not use the second sentence)",
+     "source_url": "https://www.notus.org/donald-trump/trump-rob-reiner-republicans-capitol-hill-ted-cruz-mike-johnson"
+    },
+    {
+     "who": "Rep. Don Bacon (R-NE)",
+     "text": "'It is not Presidential' (statement to Axios). The 'drunk guy at a bar' line to CNN is search summary only.",
+     "source_url": "https://www.notus.org/donald-trump/trump-rob-reiner-republicans-capitol-hill-ted-cruz-mike-johnson"
+    },
+    {
+     "who": "Rep. Stephanie Bice (R-OK)",
+     "text": "'We should be lifting the family up in prayer, not making this about politics'",
+     "source_url": "https://www.notus.org/donald-trump/trump-rob-reiner-republicans-capitol-hill-ted-cruz-mike-johnson"
+    },
+    {
+     "who": "Speaker Mike Johnson",
+     "text": "Did not directly criticize Trump",
+     "source_url": "https://abcnews.com/Politics/trumps-harsh-comments-rob-reiners-murder-spark-rare/story?id=128421268"
+    }
+   ],
+   "sources_opened": [
+    "https://www.govinfo.gov/content/pkg/DCPD-202501195/html/DCPD-202501195.htm",
+    "https://www.npr.org/2025/12/15/nx-s1-5644927/trump-rob-reiner-death-truth-social",
+    "https://en.wikipedia.org/wiki/Killing_of_Rob_and_Michele_Reiner",
+    "https://www.notus.org/donald-trump/trump-rob-reiner-republicans-capitol-hill-ted-cruz-mike-johnson",
+    "https://abcnews.com/Politics/trumps-harsh-comments-rob-reiners-murder-spark-rare/story?id=128421268",
+    "https://www.yahoo.com/entertainment/celebrity/articles/nick-reiner-appears-court-judge-172110513.html",
+    "https://www.nbcnewyork.com/news/national-international/nick-rob-reiner-murder-hearing-indictment/6547546/",
+    "https://www.kpbs.org/news/politics/2025/12/15/trump-says-rob-reiner-had-trump-derangement-syndrome-in-post-on-his-death",
+    "https://www.yahoo.com/news/articles/trump-bashes-director-rob-reiner-195838998.html"
+   ],
+   "sources_not_opened": [
+    "deadline.com article (redirect, not followed)",
+    "Truth Social post itself",
+    "democrats.senate.gov (403)"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=H4xPpiUFNXs",
+     "channel": "Roll Call Factbase Videos",
+     "title": "Remarks: Donald Trump Presents Mexican Border Defense Medals to Service Members - December 15, 2025",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=GNhXK6uxaiY",
+     "channel": "DWS News",
+     "title": "FULL EVENT: Trump Attends Mexican Border Defense Medal Ceremony at the White House | DWS News | AC1Z",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=EfAbtXzo8Zk",
+     "channel": "Right Side Broadcasting Network",
+     "title": "LIVE REPLAY: President Trump Participates in a Mexican Border Defense Medal Presentation - 12/15/25",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=mPgxGU61Yro",
+     "channel": "C-SPAN",
+     "title": "President Trump: \"I was not a fan of Rob Reiner...I thought he was very bad for our country.\"",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Xyo6xr15CoE",
+     "channel": "FOX 9 Minneapolis-St. Paul",
+     "title": "President Trump on Rob Reiner: 'He was a deranged person'",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=0Fh1TWs__hY",
+     "channel": "KHOU 11",
+     "title": "President Trump on Rob Reiner: 'I wasn't a fan of his at all'",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    }
+   ],
+   "unconfirmed": [
+    "Exact post time",
+    "Exact clock time of the on-camera answer",
+    "Anything after Oct 2026 in the court case (the Jan 13 hearing is scheduled, outcome unknown); check again before publishing",
+    "Videos not watched; full-event status is from titles"
+   ],
+   "picked": true,
+   "number": 2,
+   "script_limits": "NO jokes about the killings, the family or the case. Only Trump's words. Nick Reiner is charged, pleaded not guilty and is not convicted; next hearing January 13, 2027: best not mentioned, and never use Rep. Lawler's second sentence. No comic reaction inserts here; Republican reactions instead. No red carpet or film clips."
+  },
+  {
+   "id": "somali_garbage",
+   "date": "2025-12-02",
+   "place": "Cabinet Room, White House (meeting began 11:49 a.m. per official transcript)",
+   "verdict": "holds with changes",
+   "pool_errors": [
+    "Incomplete target: 'garbage' was said both of the Somali intake ('keep taking in garbage into our country') and of Ilhan Omar and 'her friends' by name. It was in the closing remarks before reporter questions."
+   ],
+   "facts": [
+    {
+     "claim": "Official transcript has the 'taking in garbage' and 'Ilhan Omar is garbage' lines, in the closing remarks",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501155/html/DCPD-202501155.htm",
+     "page_opened": true
+    },
+    {
+     "claim": "AP: he said 'garbage' four times in seven seconds; Vance pumped a fist; Hegseth said 'Well said'",
+     "source_url": "https://www.news4jax.com/news/politics/2025/12/05/trump-ventures-deeper-into-anti-immigrant-language-by-calling-people-from-somalia-garbage/",
+     "page_opened": true
+    },
+    {
+     "claim": "Reuters (via The Star): Vance banged the table in agreement. Differs from AP's 'fist pump'; official transcript shows 'Hear! Hear!' from Hegseth and Rollins",
+     "source_url": "https://www.thestar.com.my/news/world/2025/12/04/trump-039garbage039-rhetoric-about-somalis-draws-cheers-from-administration-silence-from-republicans-and-alarm-from-critics",
+     "page_opened": true
+    },
+    {
+     "claim": "PBS: 2024 ACS, about 260,000 people of Somali descent in US; in the Minneapolis-St. Paul area about 84,000, most US citizens",
+     "source_url": "https://www.pbs.org/newshour/nation/5-things-to-know-about-the-somali-community-in-minnesota-after-trumps-attacks",
+     "page_opened": true
+    },
+    {
+     "claim": "PBS: almost 58% of Somalis in Minnesota were born in the US; 87% of the foreign-born are naturalized citizens (implies roughly 95% citizens: our arithmetic, not a PBS figure)",
+     "source_url": "https://www.pbs.org/newshour/nation/5-things-to-know-about-the-somali-community-in-minnesota-after-trumps-attacks",
+     "page_opened": true
+    },
+    {
+     "claim": "Omar came to the US as a refugee as a child and is a naturalized citizen",
+     "source_url": "https://www.thestar.com.my/news/world/2025/12/04/trump-039garbage039-rhetoric-about-somalis-draws-cheers-from-administration-silence-from-republicans-and-alarm-from-critics",
+     "page_opened": true
+    }
+   ],
+   "quotes": [
+    {
+     "text": "We could go one way or the other, and we're going to go the wrong way if we keep taking in garbage into our country.",
+     "speaker": "Donald Trump",
+     "context": "Right after 'Their country stinks' about Somalia",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501155/html/DCPD-202501155.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "Ilhan Omar is garbage. She's garbage. Her friends are garbage.",
+     "speaker": "Donald Trump",
+     "context": "Immediately after the line above",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501155/html/DCPD-202501155.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "I don't want them in our country, I'll be honest with you.",
+     "speaker": "Donald Trump",
+     "context": "About Somalis, after claiming they 'contribute nothing'",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501155/html/DCPD-202501155.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "Their country stinks, and we don't want them in our country.",
+     "speaker": "Donald Trump",
+     "context": "Preceded by 'Their country is no good for a reason.'",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501155/html/DCPD-202501155.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "Some of you'll say, \"Oh, that's not politically correct.\" I don't care.",
+     "speaker": "Donald Trump",
+     "context": "Rev has 'Somebody would say' instead of 'Some of you'll say': check audio",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501155/html/DCPD-202501155.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "Let them go back to where they came from and fix it.",
+     "speaker": "Donald Trump",
+     "context": "Last line before 'Thank you'; preceded by '...do nothing but bitch, we don't want them in our country'",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501155/html/DCPD-202501155.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "These are people that do nothing but complain.",
+     "speaker": "Donald Trump",
+     "context": "After the 'garbage' lines",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501155/html/DCPD-202501155.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "They contribute nothing.",
+     "speaker": "Donald Trump",
+     "context": "His claim; not true as stated (do not present as fact)",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501155/html/DCPD-202501155.htm",
+     "verified_in": "transcript"
+    }
+   ],
+   "responses": [
+    "Omar (Al Jazeera): 'His obsession with me is creepy. I hope he gets the help he desperately needs.'",
+    "Press secretary Leavitt called the closing remarks 'amazing' and an 'epic moment' that put 'an exclamation point' on the meeting (Daily Beast statement quoted in New Republic/others; Reuters via The Star; Washington Post via Inquirer)",
+    "Reuters: Sen. Jeanne Shaheen and other Democrats called the comments 'xenophobic and unacceptable'; Republican members of Congress stayed quiet",
+    "Reuters: on Dec. 3 Trump said Omar 'should be thrown the hell out of our country'"
+   ],
+   "sources_opened": [
+    "https://www.govinfo.gov/content/pkg/DCPD-202501155/html/DCPD-202501155.htm",
+    "https://www.rev.com/transcripts/presidential-cabinet-meeting-12-02-25",
+    "https://www.news4jax.com/news/politics/2025/12/05/trump-ventures-deeper-into-anti-immigrant-language-by-calling-people-from-somalia-garbage/",
+    "https://www.thestar.com.my/news/world/2025/12/04/trump-039garbage039-rhetoric-about-somalis-draws-cheers-from-administration-silence-from-republicans-and-alarm-from-critics",
+    "https://www.aljazeera.com/news/2025/12/3/ilhan-omar-denounces-donald-trump-for-calling-somali-immigrants-garbage",
+    "https://www.pbs.org/newshour/nation/5-things-to-know-about-the-somali-community-in-minnesota-after-trumps-attacks",
+    "https://www.inquirer.com/news/nation-world/president-trump-sleepy-cabinet-meeting-oval-office-eyes-closed-20251202.html",
+    "https://newrepublic.com/article/204077/trump-press-sec-goes-full-cult-spin-mental-state-flies-off-rails"
+   ],
+   "sources_not_opened": [
+    "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-cabinet-meeting-december-2-2025/ (not tried)",
+    "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-holds-a-cabinet-meeting-at-the-white-house-12225 (not tried; same site returned 403 for Dec 9)",
+    "https://politifact.com/factchecks/2026/feb/02/donald-trump/bongino-minnesota-somali-employment-poverty-benefi/ (403)",
+    "https://minnesotareformer.com/briefs/most-somali-people-in-america-and-minnesota-are-citizens/ (403)"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=pZSd7jn9CSc",
+     "channel": "The White House",
+     "title": "President Trump Hosts a Cabinet Meeting, Dec. 2, 2025",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=CAn5OhATc1U",
+     "channel": "PBS NewsHour",
+     "title": "WATCH LIVE: Trump holds a Cabinet meeting",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=d-qV0vOBrag",
+     "channel": "Face the Nation",
+     "title": "Trump holds ninth Cabinet meeting of second term | full video",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=lfT4EUEDx9o",
+     "channel": "Reuters",
+     "title": "Trump on Somali immigrants: 'their country stinks, we don't want them' | REUTERS",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=iasmkt6-Cds",
+     "channel": "Global News",
+     "title": "Trump calls Ilhan Omar, US Somalis \"garbage,\" claims they've ripped off Minnesota for billions",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=DnkecT7mSmM",
+     "channel": "Milwaukee Journal Sentinel",
+     "title": "Donald Trump calls Ilhan Omar 'garbage.' See Trump's full Somali comments and Rep.'s response",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    }
+   ],
+   "unconfirmed": [
+    "Table banging: Reuters says yes, AP describes a fist pump; confirm on video before saying it",
+    "His 'billions every year' and '88% welfare' claims are unsupported; no opened fact-check verified them"
+   ],
+   "picked": true,
+   "number": 1,
+   "script_limits": "Attack the remark, never the group. Vance: Reuters says banged the table, AP says pumped a fist: describe only what the footage shows. 'They contribute nothing' and his 'billions' are his claims, not facts. The 95% citizen figure is our arithmetic: do not use."
+  },
+  {
+   "id": "walk_of_fame_plaques",
+   "date": "2025-12-17",
+   "place": "White House West Colonnade, Presidential Walk of Fame",
+   "verdict": "holds with changes",
+   "pool_errors": [
+    "Pool wording is right. Change for the script: the autopen 'portrait' is not new on Dec 17 (it went up in September 2025); Dec 17 added the plaques.",
+    "No on-camera Trump reaction to the Dec 17 plaques was found. The plaque quote is written text, not speech."
+   ],
+   "facts": [
+    {
+     "claim": "Biden plaque: 'Sleepy Joe Biden was, by far, the worst President in American History. Taking office as a result of the most corrupt Election ever seen in the United States...' also: 'his unprecedented use of the Autopen'; 'Following his humiliating debate loss... forced to withdraw... in disgrace.'",
+     "source_url": "https://en.wikipedia.org/wiki/Presidential_Walk_of_Fame",
+     "page_opened": true
+    },
+    {
+     "claim": "Obama: 'Barack Hussein Obama was the first Black President, a community organizer, one term Senator from Illinois, and one of the most divisive political figures in American History.' also 'the highly ineffective \"Unaffordable\" Care Act' and 'Obama also spied on the 2016 Presidential Campaign of Donald J. Trump... Russia, Russia, Russia Hoax'.",
+     "source_url": "https://en.wikipedia.org/wiki/Presidential_Walk_of_Fame",
+     "page_opened": true
+    },
+    {
+     "claim": "George W. Bush: '...created the Department of Homeland Security, but started wars in Afghanistan and Iraq, both of which should not have happened.'",
+     "source_url": "https://en.wikipedia.org/wiki/Presidential_Walk_of_Fame",
+     "page_opened": true
+    },
+    {
+     "claim": "Clinton: 'He approved NAFTA, which President Donald J. Trump would later terminate as being bad for the United States...' ends 'In 2016, President Clinton's wife, Hillary, lost the Presidency to President Donald J. Trump!'",
+     "source_url": "https://en.wikipedia.org/wiki/Presidential_Walk_of_Fame",
+     "page_opened": true
+    },
+    {
+     "claim": "Reagan: 'He was a fan of President Donald J. Trump long before President Trump's Historic run for the White House. Likewise, President Trump was a fan of his!'",
+     "source_url": "https://en.wikipedia.org/wiki/Presidential_Walk_of_Fame",
+     "page_opened": true
+    },
+    {
+     "claim": "Trump second-term plaque: 'Overcoming unprecedented Weaponization of Law Enforcement against him, as well as two assassination attempts...'; 'ending eight wars in his first eight months'; 'has built... the magnificent Trump Presidential Ballroom after a 225 year wait — but THE BEST IS YET TO COME!' The ballroom was not finished at the time (East Wing demolished in Oct 2025; our inference, check).",
+     "source_url": "https://en.wikipedia.org/wiki/Presidential_Walk_of_Fame",
+     "page_opened": true
+    },
+    {
+     "claim": "Trump first-term plaque: '...created the Greatest Economy in the History of the World.'",
+     "source_url": "https://en.wikipedia.org/wiki/Presidential_Walk_of_Fame",
+     "page_opened": true
+    },
+    {
+     "claim": "AP (via KSAT): Biden plaque asserts falsely that he was elected fraudulently. Leavitt: 'The plaques are eloquently written descriptions of each President and the legacy they left behind.' 'As a student of history, many were written directly by the President himself.'",
+     "source_url": "https://www.ksat.com/news/politics/2025/12/17/trump-writes-partisan-plaques-for-predecessors-in-his-newly-installed-presidential-walk-of-fame/",
+     "page_opened": true
+    },
+    {
+     "claim": "Biden is represented by an image of an autopen instead of a portrait.",
+     "source_url": "https://www.ksat.com/news/politics/2025/12/17/trump-writes-partisan-plaques-for-predecessors-in-his-newly-installed-presidential-walk-of-fame/",
+     "page_opened": true
+    },
+    {
+     "claim": "Nov 11, 2025, Fox's Ingraham Angle tour, before installation, Trump on camera about the coming plaques.",
+     "source_url": "https://www.thedailybeast.com/trump-makes-awkward-gaffe-as-he-unveils-plan-to-make-white-house-even-tackier",
+     "page_opened": true
+    },
+    {
+     "claim": "Sept 24, 2026: showing the walk to Xi Jinping, Trump said 'Trump, and then Trump, and this is the autopen' as Xi laughed (White House aide's video).",
+     "source_url": "https://www.clickondetroit.com/news/politics/2026/09/24/trump-relishes-showing-xi-his-marine-one-chopper-and-new-white-house-helipad/",
+     "page_opened": true
+    }
+   ],
+   "quotes": [
+    {
+     "text": "by far, the worst President in American History",
+     "speaker": "Plaque text (not spoken)",
+     "context": "Biden plaque",
+     "source_url": "https://www.ksat.com/news/politics/2025/12/17/trump-writes-partisan-plaques-for-predecessors-in-his-newly-installed-presidential-walk-of-fame/",
+     "verified_in": "article"
+    },
+    {
+     "text": "The plaques are eloquently written descriptions of each President and the legacy they left behind.",
+     "speaker": "Karoline Leavitt",
+     "context": "Written statement; no audio found",
+     "source_url": "https://www.ksat.com/news/politics/2025/12/17/trump-writes-partisan-plaques-for-predecessors-in-his-newly-installed-presidential-walk-of-fame/",
+     "verified_in": "article"
+    },
+    {
+     "text": "They are beautiful, beautiful bronze plaques, goes up under each picture.",
+     "speaker": "Donald Trump",
+     "context": "Ingraham Angle, Nov 11, 2025",
+     "source_url": "https://www.thedailybeast.com/trump-makes-awkward-gaffe-as-he-unveils-plan-to-make-white-house-even-tackier",
+     "verified_in": "article"
+    },
+    {
+     "text": "My idea. Everything is my idea, sadly.",
+     "speaker": "Donald Trump",
+     "context": "Same tour: who thought of the Walk of Fame (article splits it as two fragments)",
+     "source_url": "https://www.thedailybeast.com/trump-makes-awkward-gaffe-as-he-unveils-plan-to-make-white-house-even-tackier",
+     "verified_in": "article"
+    },
+    {
+     "text": "Trump, and then Trump, and this is the autopen",
+     "speaker": "Donald Trump",
+     "context": "Xi tour, Sept 24, 2026",
+     "source_url": "https://www.clickondetroit.com/news/politics/2026/09/24/trump-relishes-showing-xi-his-marine-one-chopper-and-new-white-house-helipad/",
+     "verified_in": "article"
+    }
+   ],
+   "responses": [
+    {
+     "who": "White House (Leavitt)",
+     "text": "Defended the plaques",
+     "source_url": "https://www.ksat.com/news/politics/2025/12/17/trump-writes-partisan-plaques-for-predecessors-in-his-newly-installed-presidential-walk-of-fame/"
+    },
+    {
+     "who": "National Trust for Historic Preservation and other critics",
+     "text": "Criticized an attempt to politicize the historic fabric of the White House (as summarised on Wikipedia; scope includes East Wing)",
+     "source_url": "https://en.wikipedia.org/wiki/Presidential_Walk_of_Fame"
+    }
+   ],
+   "sources_opened": [
+    "https://www.ksat.com/news/politics/2025/12/17/trump-writes-partisan-plaques-for-predecessors-in-his-newly-installed-presidential-walk-of-fame/",
+    "https://en.wikipedia.org/wiki/Presidential_Walk_of_Fame",
+    "https://www.thedailybeast.com/trump-makes-awkward-gaffe-as-he-unveils-plan-to-make-white-house-even-tackier",
+    "https://www.clickondetroit.com/news/politics/2026/09/24/trump-relishes-showing-xi-his-marine-one-chopper-and-new-white-house-helipad/"
+   ],
+   "sources_not_opened": [
+    "cbc.ca (403)",
+    "snopes.com (402)",
+    "cnn.com"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=xDjQU0heSdc",
+     "channel": "Associated Press",
+     "title": "Trump's new plaques on Presidential Walk of Fame describe Biden as 'sleepy'",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=5OExAzynqOw",
+     "channel": "Reuters",
+     "title": "Trump's new White House plaques ditch tradition, stir controversy | REUTERS",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=H02A7cs-etE",
+     "channel": "FRANCE 24 English",
+     "title": "Donald Trump mocks former US presidents in White House plaques • FRANCE 24 English",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=A321ujIMqHg",
+     "channel": "MS NOW",
+     "title": "'Vulgar, repulsive': Trump receives backlash for mocking Biden, Obama in new White House plaques",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=uL4WGm_xv8w",
+     "channel": "AFP News Agency",
+     "title": "Trump trolls Biden with White House 'autopen' portrait | AFP",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KnyIWkPy6y4",
+     "channel": "ANI News",
+     "title": "‘This is Autopen… It’s Biden’: Trump’s funny moment with Xi during tour of Presidential walk of fame",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    }
+   ],
+   "unconfirmed": [
+    "Full plaque texts come from Wikipedia's table; verify against photos before showing them on screen",
+    "Which of these videos carry usable anchor or natural sound (not watched)",
+    "Whether Leavitt said anything on camera about the plaques",
+    "No video URL found for the Ingraham segment",
+    "George W. Bush etc: independent check only through KSAT quotes"
+   ],
+   "picked": false,
+   "reserve_note": "First reserve. Swapped out: no on-camera Trump remark about the December 17 plaques found, so three SOTs with his voice are not possible from the period; full plaque texts were read only on Wikipedia."
+  },
+  {
+   "id": "trump_class_battleship",
+   "date": "2025-12-22",
+   "place": "Mar-a-Lago, Palm Beach, Florida (5:10 pm)",
+   "verdict": "holds",
+   "pool_errors": [
+    "The line is 'because I'm a very aesthetic person', not 'I am very aesthetic' (video title paraphrase).",
+    "He claimed more than 'largest built by the US': 'the largest battleship in the history of the world ever built'."
+   ],
+   "facts": [
+    {
+     "claim": "Two ships to start, then 10, ultimately 20 to 25",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501217/pdf/DCPD-202501217.pdf",
+     "page_opened": true
+    },
+    {
+     "claim": "30,000 to 40,000 tons plus; hypersonics, rail guns, lasers, nuclear sea-launched cruise missile (still in development)",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501217/pdf/DCPD-202501217.pdf",
+     "page_opened": true
+    },
+    {
+     "claim": "Trump gave start 'almost immediately' and 'probably talking about 2½ years'; no total cost stated in the remarks",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501217/pdf/DCPD-202501217.pdf",
+     "page_opened": true
+    },
+    {
+     "claim": "'100 times more powerful than any battleship ever built'",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501217/pdf/DCPD-202501217.pdf",
+     "page_opened": true
+    },
+    {
+     "claim": "Lead ship USS Defiant (named by Navy Secretary Phelan at the event)",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501217/pdf/DCPD-202501217.pdf",
+     "page_opened": true
+    },
+    {
+     "claim": "Experts: Cancian (CSIS) 'this ship will never sail'; Bernard Loo (RSIS) 'a prestige project more than anything else', 'bomb magnet'",
+     "source_url": "https://www.cnbc.com/2025/12/26/trump-class-battleship-uss-defiant-golden-fleet-rail-gun-laser-reality-defense-war-experts-skeptical.html",
+     "page_opened": true
+    },
+    {
+     "claim": "August 2026 CBO: lead ship about $23.4bn, about $6bn above Navy projection; 15 ships over $275bn; nuclear powered; built 2028-2056",
+     "source_url": "https://www.defensenews.com/news/your-military/2026/08/05/trump-class-battleship-program-will-cost-275-billion-cbo-report-says/",
+     "page_opened": true
+    },
+    {
+     "claim": "2026: House and Senate drafts require prototype testing of weapons before construction; Senate appropriations draft would gut funding; lead ship not in service until 2036",
+     "source_url": "https://www.twz.com/sea/trump-class-battleship-faces-new-hurdles-in-dueling-defense-policy-bills",
+     "page_opened": true
+    },
+    {
+     "claim": "As of 28 December 2026 the FY2027 NDAA has not passed either chamber (December compromise text supports the programme)",
+     "source_url": "https://ndaa.ai/updates/2026-12-08",
+     "page_opened": true
+    },
+    {
+     "claim": "Navy FY2027 request of about $17bn for the first ship, procurement in FY2028",
+     "source_url": "https://www.armyrecognition.com/news/navy-news/2026/us-navy-requests-17-billion-for-first-trump-class-battleship-to-lead-future-naval-warfare",
+     "page_opened": false
+    }
+   ],
+   "quotes": [
+    {
+     "text": "The U.S. Navy will lead the design of these ships along with me, because I'm a very aesthetic person",
+     "speaker": "Donald Trump",
+     "context": "Official GovInfo transcript; continues 'alongside our partners in American industry.' For a clip: 'along with me, because I'm a very aesthetic person'",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501217/pdf/DCPD-202501217.pdf",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "They'll be the fastest, the biggest, and, by far, 100 times more powerful than any battleship ever built.",
+     "speaker": "Donald Trump",
+     "context": "Official GovInfo transcript; before: 'these are the best in the world.'",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501217/pdf/DCPD-202501217.pdf",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "the largest battleship in the history of the world ever built",
+     "speaker": "Donald Trump",
+     "context": "Official GovInfo transcript; 'Each one of these will be the largest battleship in the history of our country, ...'",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501217/pdf/DCPD-202501217.pdf",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "Those battleships are incredible. These have 100 times the power. Think of that.",
+     "speaker": "Donald Trump",
+     "context": "Official GovInfo transcript; Q&A",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501217/pdf/DCPD-202501217.pdf",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "I said, \"Why aren't we doing battleships like we used to?\"",
+     "speaker": "Donald Trump",
+     "context": "Official GovInfo transcript; about his first term",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501217/pdf/DCPD-202501217.pdf",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "They're going to be beautiful.",
+     "speaker": "Donald Trump",
+     "context": "Official GovInfo transcript; closing line: 'I hope you're going to enjoy the battleships.'",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501217/pdf/DCPD-202501217.pdf",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "these ships are made of steel as opposed to aluminum. It's a big difference",
+     "speaker": "Donald Trump",
+     "context": "Official GovInfo transcript; Q&A portion",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501217/pdf/DCPD-202501217.pdf",
+     "verified_in": "transcript"
+    }
+   ],
+   "responses": [
+    "Mark Cancian (CSIS), 23 Dec 2025: the ship will never sail; a future administration will cancel it (CNBC)",
+    "China state media called it an easier target (Defense News, search summary only)",
+    "Congress 2026: testing restrictions and proposed appropriations cuts (TWZ)"
+   ],
+   "sources_opened": [
+    "https://www.govinfo.gov/content/pkg/DCPD-202501217/pdf/DCPD-202501217.pdf (official transcript, text extracted)",
+    "https://www.cnbc.com/2025/12/26/trump-class-battleship-uss-defiant-golden-fleet-rail-gun-laser-reality-defense-war-experts-skeptical.html",
+    "https://www.defensenews.com/news/your-military/2026/08/05/trump-class-battleship-program-will-cost-275-billion-cbo-report-says/",
+    "https://www.twz.com/sea/trump-class-battleship-faces-new-hurdles-in-dueling-defense-policy-bills",
+    "https://ndaa.ai/updates/2026-12-08"
+   ],
+   "sources_not_opened": [
+    "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-announces-a-new-class-of-naval-vessel-in-mar-a-lago-122225 (403)",
+    "https://news.usni.org/2025/12/22/trump-unveils-new-battleship-class-proposed-uss-defiant-will-be-largest-u-s-surface-combatant-since-wwii (403)",
+    "https://news.usni.org/2026/12/09/house-senate-back-60b-navy-shipbuilding-budget-in-2027-ndaa-cr-funds-new-sub-work (403)",
+    "https://www.csis.org/analysis/golden-fleets-battleship-will-never-sail (403)",
+    "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4366856/president-trump-announces-new-battleship/ (403)",
+    "https://singjupost.com/transcript-trump-on-navy-golden-fleet-mar-a-lago-press-conference/ (timeout)"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=2PaTDop0ZtA",
+     "channel": "Fox News",
+     "title": "‘Trump class’ battleships will ‘help maintain American military supremacy,’ President says",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wy8bYeg2a7U",
+     "channel": "CNN-News18",
+     "title": "President Trump Announces 'Golden Fleet' And New 'Trump-Class' Battleships | U.S News | N18G |",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=knUjGDPCokE",
+     "channel": "Hindustan Times",
+     "title": "US President Unveils New ‘Trump-Class’ Battleship Named After Himself; 'I Am Very Aesthetic…'",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=iIUmxIPC7ys",
+     "channel": "Times Radio",
+     "title": "Donald Trump Unveils ‘Golden Fleet’ Of $5bn Warships",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=AF5U2vjdZ3I",
+     "channel": "India Today",
+     "title": "US President Donald Trump Announces 'Golden Fleet' With New Battleships 100 Times More Powerful",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    }
+   ],
+   "unconfirmed": [
+    "Final fate of FY2027 battleship funding (NDAA and appropriations still open as of late December 2026; continuing-resolution treatment unknown)",
+    "'$5bn' in the Times Radio title matches no other source",
+    "full_event flags are judged from titles only"
+   ],
+   "picked": false,
+   "reserve_note": "Second reserve. Exact words: 'because I'm a very aesthetic person'; '100 times more powerful than any battleship ever built'."
+  },
+  {
+   "id": "cabinet_dozing",
+   "date": "2025-12-02",
+   "place": "Cabinet Room, White House (meeting began 11:49 a.m. per official transcript)",
+   "verdict": "holds with changes",
+   "pool_errors": [
+    "Length: WaPo (via Inquirer) and AP: a little over two hours (2h17m); Leavitt's statement says 'three-hour'. Use 'more than two hours'."
+   ],
+   "facts": [
+    {
+     "claim": "Washington Post analysis: nine instances of eyes closed for long stretches or struggling to stay open, nearly six minutes in total",
+     "source_url": "https://www.inquirer.com/news/nation-world/president-trump-sleepy-cabinet-meeting-oval-office-eyes-closed-20251202.html",
+     "page_opened": true
+    },
+    {
+     "claim": "Eyes shut during Rubio's remarks",
+     "source_url": "https://www.inquirer.com/news/nation-world/president-trump-sleepy-cabinet-meeting-oval-office-eyes-closed-20251202.html",
+     "page_opened": true
+    },
+    {
+     "claim": "AP: eyes occasionally drooping and sometimes shutting completely",
+     "source_url": "https://fortune.com/2025/12/03/did-trump-fall-asleep-cabinet-meeting-new-york-times-reporting/",
+     "page_opened": true
+    },
+    {
+     "claim": "A White House official first told the Post he was not sleeping; Leavitt's later statement did not address dozing",
+     "source_url": "https://www.inquirer.com/news/nation-world/president-trump-sleepy-cabinet-meeting-oval-office-eyes-closed-20251202.html",
+     "page_opened": true
+    },
+    {
+     "claim": "Jan. 29, 2026: Trump said he did not fall asleep and the December meeting was 'a little bit on the boring side'",
+     "source_url": "https://www.pbs.org/newshour/politics/watch-trump-says-he-closed-his-eyes-in-the-last-cabinet-meeting-because-it-got-pretty-boring",
+     "page_opened": true
+    }
+   ],
+   "quotes": [
+    {
+     "text": "President Trump was listening attentively and running the entire three-hour marathon Cabinet meeting",
+     "speaker": "Karoline Leavitt",
+     "context": "Statement to the Daily Beast; not on camera",
+     "source_url": "https://www.yahoo.com/news/articles/see-every-angle-donald-trump-093741728.html",
+     "verified_in": "article"
+    },
+    {
+     "text": "But right now I think I'm sharper than I was 25 years ago.",
+     "speaker": "Donald Trump",
+     "context": "Earlier in the same meeting, about a New York Times story on his age",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501155/html/DCPD-202501155.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "Trump is sharp, but they're not sharp.",
+     "speaker": "Donald Trump",
+     "context": "Same passage",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501155/html/DCPD-202501155.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "I'll let you know when there's something wrong.",
+     "speaker": "Donald Trump",
+     "context": "Same passage",
+     "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202501155/html/DCPD-202501155.htm",
+     "verified_in": "transcript"
+    },
+    {
+     "text": "It was a little bit on the boring side.",
+     "speaker": "Donald Trump",
+     "context": "Jan. 29, 2026 Cabinet meeting, looking back",
+     "source_url": "https://www.pbs.org/newshour/politics/watch-trump-says-he-closed-his-eyes-in-the-last-cabinet-meeting-because-it-got-pretty-boring",
+     "verified_in": "article"
+    }
+   ],
+   "responses": [
+    "Leavitt's statement (above), also citing his 'amazing final answer' about Somalis",
+    "Jan. 2026: Trump attributed closed eyes to boredom (PBS)"
+   ],
+   "sources_opened": [
+    "https://www.inquirer.com/news/nation-world/president-trump-sleepy-cabinet-meeting-oval-office-eyes-closed-20251202.html",
+    "https://fortune.com/2025/12/03/did-trump-fall-asleep-cabinet-meeting-new-york-times-reporting/",
+    "https://www.govinfo.gov/content/pkg/DCPD-202501155/html/DCPD-202501155.htm",
+    "https://www.pbs.org/newshour/politics/watch-trump-says-he-closed-his-eyes-in-the-last-cabinet-meeting-because-it-got-pretty-boring",
+    "https://newrepublic.com/article/204077/trump-press-sec-goes-full-cult-spin-mental-state-flies-off-rails",
+    "https://www.yahoo.com/news/articles/see-every-angle-donald-trump-093741728.html"
+   ],
+   "sources_not_opened": [
+    "https://www.wlbt.com/2025/12/03/doodling-drowsiness-conspicuous-misspelling-highlight-trumps-last-cabinet-meeting-2025/ (not tried; same AP story read via Fortune)",
+    "https://m.washingtontimes.com/news/2026/jan/26/trump-says-closes-eyes-cabinet-meetings-theyre-boring-hell/ (403)"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=pZSd7jn9CSc",
+     "channel": "The White House",
+     "title": "President Trump Hosts a Cabinet Meeting, Dec. 2, 2025",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=CAn5OhATc1U",
+     "channel": "PBS NewsHour",
+     "title": "WATCH LIVE: Trump holds a Cabinet meeting",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=d-qV0vOBrag",
+     "channel": "Face the Nation",
+     "title": "Trump holds ninth Cabinet meeting of second term | full video",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Jg0DbauGDvo",
+     "channel": "CTV News",
+     "title": "Watch the moment Trump appears to doze off during cabinet meeting",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=E0kyDnrpHmQ",
+     "channel": "NDTV Profit",
+     "title": "Trump Dozes Off Multiple Times In His Own Marathon Cabinet Meeting As Marco Rubio Speaks",
+     "link_status": "opens (oEmbed)",
+     "full_event_from_title_only": false
+    }
+   ],
+   "unconfirmed": [
+    "Whether he was actually asleep; say 'appears to'. No footage was watched"
+   ],
+   "picked": false,
+   "reserve_note": "Third reserve. Same meeting as #1. 'Appears to' only, with the White House answer; at most one mention per episode."
+  }
+ ]
+}
