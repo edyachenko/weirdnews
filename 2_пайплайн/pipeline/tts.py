@@ -22,6 +22,22 @@ from common import wrap_caption, loudnorm_filter, run  # noqa: E402
 VOICE = "en-US-AndrewNeural"
 
 
+KOKORO_PY = os.path.join(os.environ.get("WEIRDNEWS_KOKORO_DIR", os.path.expanduser("~/pet-projects/weirdnews-kokoro")), ".venv", "bin", "python")
+
+
+def synth_kokoro(text, voice, mp3_path, rate=None):
+    """voice 'kokoro:am_michael'. rate '-8%' -> speed 0.92 (pitch is not supported). Returns word timings."""
+    speed = 0.95 if not rate else 1 + float(rate.rstrip("%")) / 100
+    wav, wj = mp3_path + ".wav", mp3_path + ".words.json"
+    run(["nice", "-n", "10", KOKORO_PY, "-I", os.path.join(os.path.dirname(__file__), "kokoro_synth.py"),
+         "--text", text, "--voice", voice.split(":", 1)[1], "--speed", f"{speed:.3f}", "--wav", wav, "--words", wj])
+    run(["ffmpeg", "-y", "-i", wav, "-ar", "48000", "-ac", "2", "-b:a", "192k", mp3_path])
+    words = json.load(open(wj))
+    os.remove(wav)
+    os.remove(wj)
+    return words
+
+
 async def synth(text, voice, mp3_path, rate=None, pitch=None):
     import edge_tts
 
@@ -91,7 +107,10 @@ def main():
     import time
     for attempt in range(4):
         try:
-            words = asyncio.run(synth(args.text, args.voice, args.out, rate=args.rate, pitch=args.pitch))
+            if args.voice.startswith("kokoro:"):
+                words = synth_kokoro(args.text, args.voice, args.out, rate=args.rate)
+            else:
+                words = asyncio.run(synth(args.text, args.voice, args.out, rate=args.rate, pitch=args.pitch))
             break
         except Exception as e:  # noqa: BLE001
             if attempt == 3:

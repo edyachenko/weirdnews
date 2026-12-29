@@ -1,0 +1,121 @@
+{
+  "id": "n4_birthright_citizenship",
+  "number": 4,
+  "headline": "Birthright citizenship: order vs the Court",
+  "sources": [
+    {
+      "outlet": "Roll Call Factbase, Agenda47 video, May 30 2023 (YouTube upload)",
+      "url": "https://www.youtube.com/watch?v=xfoLiu1b6bE"
+    },
+    {
+      "outlet": "U.S. Supreme Court, Trump v. Barbara, No. 25-365 (opinion and syllabus, decided Jun 30 2026)",
+      "url": "https://www.supremecourt.gov/opinions/25pdf/25-365_4hdj.pdf"
+    },
+    {
+      "outlet": "WCNC, anchor reads Trump's Truth Social post (Jun 30 2026)",
+      "url": "https://www.youtube.com/watch?v=HBgHMAB_faU"
+    },
+    {
+      "outlet": "Fox News, Supreme Court ruling coverage with Shannon Bream, Jonathan Turley, Hugh Hewitt (Jun 30 2026)",
+      "url": "https://www.youtube.com/watch?v=nK0ANFAalRM"
+    },
+    {
+      "outlet": "CBS Evening News, Jan Crawford on the ruling (Jun 30 2026)",
+      "url": "https://www.youtube.com/watch?v=N2gGcmkXmP0"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "In a May 2023 campaign video, Trump promised to change who gets automatic citizenship at birth in the United States.",
+      "visuals": [
+        "n4_vis_rc_title",
+        "n4_vis_rc_a",
+        "n4_vis_rc_b"
+      ],
+      "plate": "Promise: Day One order on birthright citizenship (Agenda47 video, May 30 2023)"
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_promise_day1",
+      "caption": "On day one ... I will sign an executive order.",
+      "label": "via Roll Call Factbase",
+      "plate": "Trump, Agenda47 campaign video, May 30 2023"
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_promise_children",
+      "caption": "The future children of illegal aliens will not receive automatic U.S. citizenship.",
+      "label": "via Roll Call Factbase",
+      "plate": "Trump, Agenda47 campaign video, May 30 2023"
+    },
+    {
+      "type": "narr",
+      "text": "He signed the order on January 20, 2025, and courts blocked it. On June 30, 2026, in Trump versus Barbara, the Supreme Court held it unconstitutional, six to three on the judgment.",
+      "visuals": [
+        "n4_vis_cbs_inaug",
+        "n4_vis_cbs_sign",
+        "n4_vis_wcnc_a",
+        "n4_vis_cbs_court"
+      ],
+      "plate": "Executive Order 14160 signed Jan 20 2025; Supreme Court, Trump v. Barbara, Jun 30 2026: held unconstitutional (judgment 6-3)"
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_trump_post",
+      "caption": "The Supreme Court upheld birthright citizenship, which is too bad for our country.",
+      "label": "via WCNC (anchor reads Trump's post)",
+      "plate": "Trump's Truth Social post after the ruling, Jun 30 2026"
+    },
+    {
+      "type": "narr",
+      "text": "Chief Justice Roberts wrote for five justices, citing the Fourteenth Amendment. Justice Kavanaugh agreed on statutory grounds. Justices Thomas, Alito and Gorsuch dissented.",
+      "visuals": [
+        "n4_vis_abc_obrien",
+        "n4_vis_cbs_roberts",
+        "n4_vis_abc_signs",
+        "n4_vis_cbs_court",
+        "n4_vis_wcnc_c"
+      ],
+      "plate": "Trump v. Barbara (No. 25-365): 5 on the Fourteenth Amendment, Kavanaugh concurring in the judgment on statute, 3 dissents"
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_alito",
+      "caption": "In my judgment, the court has made a mistake that will seriously affect the country's future.",
+      "label": "via Fox News (reads Justice Alito's dissent)",
+      "plate": "Justice Alito, dissent, as read on Fox News, Jun 30 2026"
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_hewitt",
+      "caption": "Text, history, and tradition, in fact, affirm, if you're born in the United States, you're a citizen.",
+      "label": "via Fox News",
+      "plate": "Hugh Hewitt, Fox News contributor, on the ruling, Jun 30 2026"
+    },
+    {
+      "type": "narr",
+      "text": "Analyst's take, analysis not fact: five justices read the Constitution itself as guaranteeing citizenship at birth, so a statute alone may not change it. Justice Kavanaugh left that door open for Congress.",
+      "visuals": [
+        "n4_vis_wcnc_b",
+        "n4_vis_cbs_crawford",
+        "n4_vis_abc_born",
+        "n4_vis_nbc_anchor",
+        "n4_vis_abc_signs"
+      ],
+      "plate": "Analyst's take (analysis, not fact): what the ruling rests on"
+    },
+    {
+      "type": "narr",
+      "text": "Analyst's take, analysis not fact: the ruling addressed birthright citizenship only, not other immigration actions. Trump has asked Congress to act, and Justice Kavanaugh's opinion suggests the debate may not be over.",
+      "visuals": [
+        "n4_vis_cbs_liberty",
+        "n4_vis_abc_crowd",
+        "n4_vis_rc_c",
+        "n4_vis_wcnc_c",
+        "n4_vis_cbs_roberts"
+      ],
+      "plate": "Analyst's take (analysis, not fact): scope and what could change"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+[
+ {
+  "t_a": 55.13333,
+  "t_b": 59.6,
+  "frames": 134,
+  "file": "patch_0057_00.mp4",
+  "caption": "I would leave that out of it. I don't|really understand what that's trying to",
+  "url": "https://www.youtube.com/watch?v=6vS_6XEfsEY",
+  "src_start": "00:05:43",
+  "src_end": "00:05:55",
+  "cap_y": 545
+ },
+ {
+  "t_a": 107.83333,
+  "t_b": 112.76667,
+  "frames": 148,
+  "file": "patch_0110_00.mp4",
+  "caption": "The president just told The Hill's Julia|Manchester that Wright is totally wrong",
+  "url": "https://www.youtube.com/watch?v=zaY3yC0sNw4",
+  "src_start": "00:01:26",
+  "src_end": "00:01:40",
+  "cap_y": 610
+ },
+ {
+  "t_a": 117.5,
+  "t_b": 122.36667,
+  "frames": 146,
+  "file": "patch_0120_00.mp4",
+  "caption": "I don't know the future of energy prices.|Often I will speculate or look at those",
+  "url": "https://www.youtube.com/watch?v=LPnpy-nbvz4",
+  "src_start": "00:00:06",
+  "src_end": "00:00:18",
+  "cap_y": 530
+ },
+ {
+  "t_a": 127.43333,
+  "t_b": 130.56667,
+  "frames": 94,
+  "file": "patch_0129_00.mp4",
+  "caption": "As soon as the war's over, it'll drop like|a rock. There's so much of it.",
+  "url": "https://www.youtube.com/watch?v=9nMd5w62-HI",
+  "src_start": "00:00:38",
+  "src_end": "00:00:50",
+  "cap_y": 560
+ }
+]

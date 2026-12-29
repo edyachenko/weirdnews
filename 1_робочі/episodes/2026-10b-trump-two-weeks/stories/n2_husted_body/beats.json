@@ -1,0 +1,22 @@
+{"id":"n2_husted_body","number":2,"headline":"Trump Scouts Senator Husted, Thrice","sources":[
+{"outlet":"Newsweek","url":"https://www.newsweek.com/donald-trump-gushes-over-jon-husted-body-again-ohio-senate-race-midterms-12597420"},
+{"outlet":"IBTimes UK","url":"https://www.ibtimes.co.uk/trump-comments-jon-husted-physique-rally-1826960"},
+{"outlet":"Atlanta Black Star","url":"https://atlantablackstar.com/2026/10/13/trump-makes-bonkers-admission-about-gop-senators-body/"},
+{"outlet":"The Daily Beast","url":"https://www.thedailybeast.com/obsessed/jimmy-fallon-spots-the-wildest-part-of-trumps-thirsty-rant"},
+{"outlet":"New York Post (video)","url":"https://www.youtube.com/watch?v=tmJ3FyLaLIk"},
+{"outlet":"New York Post (video)","url":"https://www.youtube.com/watch?v=vml6lEt29Tc"},
+{"outlet":"19 News (video)","url":"https://www.youtube.com/watch?v=2SxFUL5w368"},
+{"outlet":"C-SPAN (video)","url":"https://www.youtube.com/watch?v=fchWBtmgh0o"},
+{"outlet":"The Daily Show (video)","url":"https://www.youtube.com/watch?v=ymQhixom0g0"},
+{"outlet":"The Tonight Show (video)","url":"https://www.youtube.com/watch?v=339-czfSS5s"}],
+"beats":[
+{"type":"narr","text":"Three rallies, nine days, one recurring review. Newsweek reports Donald Trump keeps describing how he inspected Ohio Senator Jon Husted. Stop one, Youngstown, October twelfth.","visuals":["n2_vis_cspan1","n2_vis_yt_gesture","n2_vis_cspan2","n2_vis_yt_crowd"]},
+{"type":"sot","clip":"n2_sot_youngstown","caption":"and I looked and I watched up and down. I looked at his ass, and I looked at the whole","label":"via New York Post"},
+{"type":"sot","clip":"n2_sot_dailyshow","caption":"You find a man with a nice tight ass and take him dancing in your big gay ballroom","label":"via The Daily Show"},
+{"type":"narr","text":"In Youngstown, he said he doesn't do this with men very often. Five days later, Northern Kentucky, he told it again.","visuals":["n2_vis_ky1","n2_vis_yt_wide","n2_vis_ky2"]},
+{"type":"sot","clip":"n2_sot_kentucky","caption":"I never did that with... no, I never did that with a man before","label":"via New York Post"},
+{"type":"narr","text":"Same stumble, new crowd. October twentieth, Greenville, North Carolina. Take three, now with the legs.","visuals":["n2_vis_gv1","n2_vis_ky3","n2_vis_gv4"]},
+{"type":"sot","clip":"n2_sot_greenville","caption":"I said, his ass is shit. It's like a pile of muscle","label":"via 19 News"},
+{"type":"sot","clip":"n2_sot_fallon","caption":"Honestly, it's nice to see that Trump can make men just as uncomfortable as women. Isn't it nice?","label":"via The Tonight Show"},
+{"type":"narr","text":"Trump claims the story lifted Husted from ten points down to two up. He didn't name the poll. Scouting reports are the new stump speech.","visuals":["n2_vis_gv2","n2_vis_gv3","n2_vis_cspan3","n2_vis_yt_4"]}
+]}

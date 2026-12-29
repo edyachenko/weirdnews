@@ -1,0 +1,23 @@
+# n2_tariffs_who_pays notes
+
+Verified from sources fetched in this session:
+- NY Fed Liberty Street (Feb 12 2026, Amiti/Flanagan/Heise/Weinstein; import data through Nov 2025): nearly 90% of the 2025 tariff burden fell on US firms and consumers; 94% in first 8 months, 92% Sep-Oct, 86% Nov (foreign share 14% by Nov). Source: libertystreeteconomics.newyorkfed.org/2026/02/who-is-paying-for-the-2025-u-s-tariffs/ (confirmed via search; the ?p=43545 URL in research.json is a July 8 2026 post that cites "nearly 90 percent" and a May 2026 survey, so the Feb URL is used).
+- Supreme Court, Learning Resources v. Trump, Feb 20 2026, 6-3, IEEPA does not authorize tariffs (law-firm alerts + CNN/Scripps coverage; CNN lists the 6 justices).
+- Refunds: Newsweek (citing Treasury monthly statement) says just over $77.1B refunded in calendar 2026 through June ($49.2B in June alone; $81B for Oct-Jun FY2026). Narr says "over 77 billion dollars refunded by June". The research.json figure "$130B of $166B paid (CBO Sep 2026)" could NOT be verified (CBO PDF returned 403, search found nothing), so it is NOT used.
+- Replacement tariffs: Section 301 forced-labor tariffs 10%/12.5% on 60 economies from Jul 24 2026, Section 122 10% surcharge expired (law-firm alerts). Section 232 50% steel rate not verified, not stated. Section 301 stated in narr only as "began July 24".
+- Hassett called the NY Fed paper "an embarrassment" (CNBC, aired Feb 19 2026). Reporter in CNBC piece says the study found the exporters' share rose slightly over time and cited other studies (Kiel 96%, Yale 96%, NBER 94%, Goldman 88%); not used as SOT, available as extra.
+- CBO ~5% foreign absorption and JPMorgan 1/3 consumers (research.json) not independently fetched, not used.
+
+Promise clips (judgement calls):
+- The exact research.json quote "the countries will pay" (Chicago Oct 15 2024) could NOT be verified: auto-subs/Whisper of the Bloomberg interview are garbled at that exchange (crosstalk). Not used.
+- n2_sot_chi: Bloomberg/Chicago interview Oct 15 2024, Trump says to foreign sellers (hypothetical about carmakers) "you're going to pay 100% tariff". It is a pre-election statement that foreign sellers pay, but it is NOT a literal "Americans won't pay" claim; narr frames it as the promise but plate/caption do not add words. Whisper heard "tax" at the end once and "tariff" the other time; subtitles and the longer Whisper pass say "tariff".
+- n2_sot_wb: Trump clip appears inside a CBS News fact-check segment (uploaded Feb 6 2025). On-screen graphic says Wilkes-Barre PA, Aug 17 2024 (60 Minutes graphic), so it is campaign-era; CBS reporter says he made the claim a lot on the campaign trail and since taking office. We dated the clip only via that on-screen date. The CBS segment itself is Feb 2025 (Tarrant SOT), do not caption Tarrant with a campaign date.
+- n2_sot_charge: ABC News, Feb 20 2026 White House briefing; Trump is reading Kavanaugh's dissent and says "it doesn't [constrain], he's right. In fact, I can charge much more than I was charging." Caption starts "It doesn't." and omits "and"; the subtitle track says "charge" (Whisper heard "judge").
+- Tarrant: Rhona Tarrant, executive editor, CBS News Confirmed (lower third).
+
+Visual caveats: no stock, 100% real footage. Port footage is CBS b-roll (ship Yang Ming, cranes) used as generic importer imagery, not tied to a specific tariff payer. Hassett visual (n2_vis_cnbc_hassett) is a muted continuation of his CNBC remarks. CBS rally visuals carry the 60 Minutes / CBS graphics. The CNBC bar-chart segment (static, NY Fed shares 94/92/86%) was deliberately NOT used to avoid freezes.
+Reaction inserts: none (neutral episode).
+
+Runtime estimate: SOT 4.43+4.9+4.93+4.4+4.53 = 23.2 s; narr 137 words ~ 59.6 s; total ~83 s (just under 85); SOT ~28%. Narr beats: n1 7.0s/9.7 vis, n2 5.7s/4.8 vis (assembler may cycle), n3 11.3/11.3, n4 13.0/14.5, n5 11.3/10.9, n6 11.3/13.1. If a shorter cut is needed, drop n2_sot_tarrant? No (it is the fact-check), drop the narr sentence "Kevin Hassett disputed it" is not advisable either; better trim narr n4.
+Stock 0%. Source videos: Bloomberg CskSQrYJOs0 (6 excerpts), CBS WhR3i2UAGSQ (5), CBS port 7WUHWCXFB0I (3), CNBC JwlYWQ1PZoQ (2), Scripps i7T-_Pe6W74 (4), CNN B4PmR-bPMFk (2), ABC Gfd5bNGT318 (3).
+Only 5 SOTs; extra candidates not cut: CBS port director Gene Seroka (7WUHWCXFB0I ~37.3-41.95: "specific tariffs that account for about two-thirds of all that have been assessed over the last year", his estimate), Bloomberg 2:52 "most beautiful word in the dictionary is tariff" (Oct 15 2024, already downloaded in tmp only).

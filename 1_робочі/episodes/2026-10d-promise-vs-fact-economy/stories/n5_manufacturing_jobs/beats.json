@@ -1,0 +1,139 @@
+{
+ "id": "n5_manufacturing_jobs",
+ "number": 5,
+ "headline": "Factory jobs: promise vs BLS",
+ "sources": [
+  {
+   "outlet": "BLS CES3000000001 (FRED MANEMP), Sep 2026 data, released Oct 2 2026",
+   "url": "https://data.bls.gov/timeseries/CES3000000001"
+  },
+  {
+   "outlet": "LiveNOW from FOX, Detroit Economic Club Oct 10 2024",
+   "url": "https://www.youtube.com/watch?v=Oh2c5SETIIU"
+  },
+  {
+   "outlet": "One America News Network, Oct 2 2026",
+   "url": "https://www.youtube.com/watch?v=9X1qdR7FvSk"
+  },
+  {
+   "outlet": "PBS NewsHour, Mar 20 2026",
+   "url": "https://www.youtube.com/watch?v=GsDsaQ1NtC0"
+  },
+  {
+   "outlet": "Fox Business Clips, Oct 2 2026",
+   "url": "https://www.youtube.com/watch?v=n9-Bb3J0G04"
+  },
+  {
+   "outlet": "Fox Business (Century Aluminum), Mar 14 2026",
+   "url": "https://www.youtube.com/watch?v=_1VIv1jWvO8"
+  },
+  {
+   "outlet": "FOX66/NBC25 Mid-Michigan, Ford plant visit Jan 2026",
+   "url": "https://www.youtube.com/watch?v=6jBgmLp7CTY"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Detroit Economic Club, October 2024: Donald Trump's manufacturing pledge.",
+   "visuals": [
+    "n5_v_det_podium",
+    "n5_v_det_crowd"
+   ],
+   "plate": "Promise: Detroit Economic Club, Oct 10 2024"
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_detroit_build",
+   "caption": "You don't have any tariffs. Build it right here in Detroit. You don't have any tariffs.",
+   "label": "via LiveNOW from FOX"
+  },
+  {
+   "type": "narr",
+   "text": "Same speech, a bigger promise.",
+   "visuals": [
+    "n5_v_det_podium2"
+   ],
+   "plate": "Same speech, Oct 10 2024"
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_detroit_factories",
+   "caption": "Thousands of factories will open up all across our land.",
+   "label": "via LiveNOW from FOX"
+  },
+  {
+   "type": "narr",
+   "text": "Bureau of Labor Statistics: manufacturing employment was twelve point six seven million in January 2025, twelve point five eight in December, and twelve point six five in September 2026. Net, down twenty-one thousand.",
+   "visuals": [
+    "n5_v_cen_floor1",
+    "n5_v_cen_floor2",
+    "n5_v_pbs_torch",
+    "n5_v_cen_molten",
+    "n5_v_cen_floor3"
+   ],
+   "plate": "BLS manufacturing employment (CES3000000001, seasonally adjusted): Jan 2025 12,673k; Dec 2025 12,580k; Sep 2026 12,652k (prelim.). Net -21k",
+   "source": "https://data.bls.gov/timeseries/CES3000000001"
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_trump_60k",
+   "caption": "This year, the United States has added 60,000 new manufacturing jobs.",
+   "label": "via OAN, Oct 1 2026"
+  },
+  {
+   "type": "narr",
+   "text": "BLS counts seventy-two thousand added since December. Still, in March, PBS reported an Ohio brass-instrument plant planning to close.",
+   "visuals": [
+    "n5_v_pbs_sign",
+    "n5_v_pbs_work2",
+    "n5_v_pbs_work"
+   ],
+   "plate": "BLS: +72k Dec 2025 to Sep 2026 (12,580k to 12,652k)",
+   "source": "https://data.bls.gov/timeseries/CES3000000001"
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_worker_limbo",
+   "caption": "I don't know what I'm gonna do. We're all left in a limbo right now.",
+   "label": "via PBS NewsHour, Mar 2026"
+  },
+  {
+   "type": "narr",
+   "text": "On Fox Business, former Trump economic adviser Steve Moore, on hiring generally:",
+   "visuals": [
+    "n5_v_fox_studio",
+    "n5_v_ford_exec"
+   ],
+   "plate": "Fox Business, Oct 2 2026"
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_moore_skills",
+   "caption": "Not a shortage of jobs. We have a shortage of skilled workers to fill the jobs.",
+   "label": "via Fox Business"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: a mixed record. Factory jobs fell ninety-three thousand in 2025, then regained seventy-two thousand, still twenty-one thousand short of January 2025.",
+   "visuals": [
+    "n5_v_ford_walk1",
+    "n5_v_ford_walk2",
+    "n5_v_cen_molten2",
+    "n5_v_ford_floor1"
+   ],
+   "plate": "Analyst's take: analysis, not fact"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: employment was already falling in 2024, tariffs may raise costs, and Middle East conflict lifted energy prices. Sustained gains would close the gap; a slowdown would not.",
+   "visuals": [
+    "n5_v_ford_floor2",
+    "n5_v_ford_walk3",
+    "n5_v_oan_trump",
+    "n5_v_oan_trump2"
+   ],
+   "plate": "Analyst's take: analysis, not a forecast"
+  }
+ ]
+}

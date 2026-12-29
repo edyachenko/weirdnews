@@ -1,0 +1,133 @@
+{
+ "id": "n6_zero_releases",
+ "number": 6,
+ "headline": "'End catch and release' vs DHS data",
+ "sources": [
+  {
+   "outlet": "DHS press release, Sep 16 2026 (Aug 2026: zero Border Patrol releases vs 10,186 in Aug 2024)",
+   "url": "https://www.dhs.gov/news/2026/09/16/trump-administration-delivers-16-straight-months-zero-releases-border"
+  },
+  {
+   "outlet": "DHS FY2026 claim (first full fiscal year with no Border Patrol releases; Sep = 17th month), reported by Voz (Oct 19 2026) linking DHS release of Oct 16 2026",
+   "url": "https://voz.us/en/society/261019/40092/september-marked-the-end-of-the-first-fiscal-year-in-history-with-releases-of-undocumented-immigrants-at-the-border.html"
+  },
+  {
+   "outlet": "CBP Custody and Transfer Statistics (USBP transfer destinations, Aug 2026)",
+   "url": "https://www.cbp.gov/newsroom/stats/custody-and-transfer-statistics"
+  },
+  {
+   "outlet": "LiveNOW from FOX, Trump rally Aurora CO (Oct 11 2024)",
+   "url": "https://www.youtube.com/watch?v=qgf_EZVzOqU"
+  },
+  {
+   "outlet": "New York Post, DHS Sec. Mullin (Oct 16 2026)",
+   "url": "https://www.youtube.com/watch?v=Dm8uyViQxeY"
+  },
+  {
+   "outlet": "Scripps News/Newsy (Apr 2018)",
+   "url": "https://www.youtube.com/watch?v=NZ8mUtB6bvY"
+  },
+  {
+   "outlet": "The Hill, House hearing (Jun 25 2026)",
+   "url": "https://www.youtube.com/watch?v=IE7hpjKFNLY"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Trump promised to end 'catch and release.' Here is that promise, and what DHS reports.",
+   "visuals": [
+    "n6_vis_rally_a",
+    "n6_vis_aerial_a",
+    "n6_vis_rally_b"
+   ],
+   "plate": "Promise: 'end catch and release' (rally, Aurora, Colorado, Oct 11 2024)"
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_promise",
+   "caption": "I will end catch and release.",
+   "label": "via LiveNOW from FOX (Trump rally, Aurora, Colorado, Oct 11 2024)"
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_scripps",
+   "caption": "Catch-and-release allows authorities to free immigrants after arrest if they're not deemed a flight risk.",
+   "label": "via Scripps News (Apr 2018 explainer of the term)"
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_scripps_b",
+   "caption": "Due to the immense backlog of court cases, it can sometimes take years before their court date comes up.",
+   "label": "via Scripps News (Apr 2018)"
+  },
+  {
+   "type": "narr",
+   "text": "DHS says Border Patrol released zero migrants in August 2026, versus 10,186 on the southwest border in August 2024. DHS says fiscal 2026 was the first full year with none.",
+   "visuals": [
+    "n6_vis_ap_buoys",
+    "n6_vis_ap_heli",
+    "n6_vis_aerial_b",
+    "n6_vis_aerial_c"
+   ],
+   "plate": "Border Patrol releases (DHS claim): Aug 2024 = 10,186 | Aug 2026 = 0 | FY2026 = first full year with none"
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_mullin",
+   "caption": "And we've had zero releases in 17 months.",
+   "label": "via New York Post (DHS Secretary Markwayne Mullin, Oct 16 2026)"
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_mullin_b",
+   "caption": "That's what border security looks like.",
+   "label": "via New York Post (DHS Secretary Markwayne Mullin, Oct 16 2026)"
+  },
+  {
+   "type": "narr",
+   "text": "CBP's custody table shows 8,142 transfers out of Border Patrol custody in August 2026, 4,583 to federal agencies such as ICE. Its 11 'provisional releases' are federal handovers.",
+   "visuals": [
+    "n6_vis_smart_a",
+    "n6_vis_smart_b",
+    "n6_vis_ap_bp",
+    "n6_vis_smart_c"
+   ],
+   "plate": "CBP, Aug 2026: 8,142 transferred out of USBP custody | 4,583 to federal agencies (ICE, HHS, other) | 11 'provisional releases'"
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_underwood",
+   "caption": "That more detainees died in ICE custody in 2025 than ever before.",
+   "label": "via The Hill (Rep. Lauren Underwood, House hearing, Jun 25 2026)"
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_mullin_reply",
+   "caption": "Ma'am, your numbers just aren't accurate.",
+   "label": "via The Hill (DHS Secretary Mullin, same hearing)"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: zero releases is a real shift for Border Patrol, but August 2024 is not like for like: far fewer people now cross, and ICE handles what follows.",
+   "visuals": [
+    "n6_vis_ap_boat",
+    "n6_vis_hill_a",
+    "n6_vis_dig",
+    "n6_vis_mullin_wall"
+   ],
+   "plate": "Unfair comparison: Aug 2024 crossings were far higher; ICE handles cases after Border Patrol"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: this could change if crossings rise, detention space runs short, or courts limit holding migrants. CBP's custody page has no September data yet.",
+   "visuals": [
+    "n6_vis_aerial_d",
+    "n6_vis_smart_d",
+    "n6_vis_ap_atv",
+    "n6_vis_hill_b"
+   ],
+   "plate": "Open question: Sep 2026 custody data not yet reported (CBP)"
+  }
+ ]
+}

@@ -12,16 +12,18 @@ cache), `2_пайплайн/` (render code + brand assets), `4_доки/` (rules
 
 ```bash
 git clone git@github.com:edyachenko/weirdnews.git && cd weirdnews
-2_пайплайн/scripts/setup.sh    # brew ffmpeg/yt-dlp/uv, clones MoneyPrinterTurbo, creates .env
+2_пайплайн/scripts/setup.sh     # ffmpeg/yt-dlp/uv, MoneyPrinterTurbo venv, Kokoro voice, .env
+2_пайплайн/scripts/doctor.sh    # checks everything and speaks one test line
 ```
 
-Fill in `.env` (`PEXELS_API_KEY`, `GEMINI_API_KEY`) — see `.env.example`. Never commit `.env`.
-macOS only (Homebrew). MoneyPrinterTurbo is cloned to `~/pet-projects/weirdnews-mpt/` (override with
-`WEIRDNEWS_MPT_DIR`); it's used only for its edge-tts venv and fonts.
+`.env` keys are optional (`PEXELS_API_KEY` for stock, `GEMINI_API_KEY` for month research). Never commit `.env`.
+macOS only: Homebrew, Impact font, and Xcode command line tools (`xcode-select --install`) for thumbnails.
+Then open Claude Code in the repo and write: *"Прочитай 4_доки/STATE.md і продовжуй"*. MoneyPrinterTurbo is cloned to `~/pet-projects/weirdnews-mpt/` (override with
+`WEIRDNEWS_MPT_DIR`); it's used only for its Python venv and fonts.
 
 **What a clone does not contain** (all git-ignored, so copy them over separately if you want them):
 
-- `3_продакшн/*/video.mp4` — the finished renders (100–150 MB each). Everything else for each episode
+- `3_продакшн/*/*.mp4` — the finished renders (100–370 MB each). Everything else for each episode
   (`thumbnail.jpg`, `seo.md`, `credits.txt`) is in git.
 - `1_робочі/episodes/*/stories/*/clips/` — downloaded footage. Reproducible from each story's `clips.json`
   (source URL + in/out timestamps), but a re-render needs them back on disk.
@@ -32,9 +34,8 @@ macOS only (Homebrew). MoneyPrinterTurbo is cloned to `~/pet-projects/weirdnews-
 
 ```bash
 uv run --project ~/pet-projects/weirdnews-mpt/MoneyPrinterTurbo python 2_пайплайн/pipeline/run_all.py \
-  --episode 1_робочі/episodes/2026-09-trump-month \
-  --voice en-US-BrianMultilingualNeural --rate=-8% --pitch=-2Hz \
-  --out 1_робочі/render_cache/2026-09-trump-month/render_out/video.mp4
+  --episode 1_робочі/episodes/<slug> --voice kokoro:am_michael --rate=-5% --max-parallel 2 \
+  --out 1_робочі/render_cache/<slug>/render_out/video.mp4
 ```
 
 TTS is cached (`1_робочі/render_cache/tts_cache/`), so re-running with a different
@@ -42,10 +43,9 @@ voice/rate/pitch only re-renders the narration, never footage. Everything episod
 (story order, title/period, voice defaults, intro/outro text + visuals) lives in the
 episode's `episode.json` — see `1_робочі/episodes/2026-09-trump-month/`.
 
-The command above produces (next to `video.mp4`) `video_youtube.mp4` — the file that
-actually ships. Once it passes verify, copy it to `3_продакшн/<slug>/video.mp4` alongside a
-`thumbnail.jpg` and `seo.md` (see `4_доки/docs/seo-playbook.md`) — that folder is the only
-one that matters for uploading.
+The command produces `video_youtube.mp4` next to `video.mp4`. Then come music and on-screen plates
+(`music_mix.py`, `build_plate_labels.py`, `annotate.py`; commands in `.claude/agents/episode-assembler.md`). The result goes to
+`3_продакшн/<folder>/<folder>.mp4` with `thumbnail*.jpg`, `seo.md` and `credits.txt`. Only that folder matters for uploading.
 
 ## Making a new episode
 

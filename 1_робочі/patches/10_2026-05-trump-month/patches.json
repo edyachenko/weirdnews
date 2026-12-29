@@ -1,0 +1,46 @@
+[
+ {
+  "t_a": 270.36667,
+  "t_b": 273.86667,
+  "frames": 105,
+  "file": "patch_0271_50.mp4",
+  "caption": "I hate good-looking men.",
+  "url": "https://www.youtube.com/watch?v=dtoIKtwGPPY",
+  "src_start": "00:16:22",
+  "src_end": "00:16:35",
+  "cap_y": 700
+ },
+ {
+  "t_a": 279.2,
+  "t_b": 283.5,
+  "frames": 129,
+  "file": "patch_0281_00.mp4",
+  "caption": "I'm not... This is not UFC. Please|understand that, Thomas.",
+  "url": "https://www.youtube.com/watch?v=dtoIKtwGPPY",
+  "src_start": "00:17:06",
+  "src_end": "00:17:26",
+  "cap_y": 700
+ },
+ {
+  "t_a": 285.5,
+  "t_b": 289.1,
+  "frames": 108,
+  "file": "patch_0287_50.mp4",
+  "caption": "Just hit him in the shoulder. I hurt my|hand. It's like hitting a rock.",
+  "url": "https://www.youtube.com/watch?v=dtoIKtwGPPY",
+  "src_start": "00:17:26",
+  "src_end": "00:17:40",
+  "cap_y": 700
+ },
+ {
+  "t_a": 299.86667,
+  "t_b": 304.46667,
+  "frames": 138,
+  "file": "patch_0301_00.mp4",
+  "caption": "Competition for me, too. I have to compete|with you now. I'm not liking that.",
+  "url": "https://www.youtube.com/watch?v=dtoIKtwGPPY",
+  "src_start": "00:18:02",
+  "src_end": "00:18:14",
+  "cap_y": 700
+ }
+]

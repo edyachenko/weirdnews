@@ -13,20 +13,14 @@ sys.path.insert(0, os.path.dirname(__file__))
 from common import run, ffprobe_duration  # noqa: E402
 
 
-def download_section(video_id, start, end, out_path, retry_web_safari=False):
+def download_section(video_id, start, end, out_path):
     cmd = [
         "yt-dlp", "--download-sections", f"*{start}-{end}",
         "-f", "bv*[height<=1080]+ba/b", "--merge-output-format", "mp4",
         "--force-keyframes-at-cuts", "--sleep-requests", "1", "-o", out_path,
     ]
-    if retry_web_safari:
-        cmd += ["--extractor-args", "youtube:player_client=web_safari"]
     cmd.append(f"https://www.youtube.com/watch?v={video_id}")
     p = subprocess.run(cmd, capture_output=True, text=True)
-    blocked = ("403" in p.stderr or "Sign in to confirm" in p.stderr or
-               "403" in p.stdout or "Sign in to confirm" in p.stdout)
-    if p.returncode != 0 and blocked and not retry_web_safari:
-        return download_section(video_id, start, end, out_path, retry_web_safari=True)
     return p.returncode, p.stdout + p.stderr
 
 

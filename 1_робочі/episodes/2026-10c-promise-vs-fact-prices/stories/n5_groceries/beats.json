@@ -1,0 +1,126 @@
+{
+ "id": "n5_groceries",
+ "number": 5,
+ "headline": "Groceries: promise vs fact",
+ "sources": [
+  {
+   "outlet": "BLS CPI release, Sep 2026 (food at home), released 2026-10-14",
+   "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+  },
+  {
+   "outlet": "BLS average price, ground beef (APU0000703112) via FRED",
+   "url": "https://fred.stlouisfed.org/series/APU0000703112"
+  },
+  {
+   "outlet": "WFAA, Trump Pittsburgh speech, Nov 4 2024",
+   "url": "https://www.youtube.com/watch?v=mBy0AnRuzxQ"
+  },
+  {
+   "outlet": "ABC15 Arizona, Oct 14 2026",
+   "url": "https://www.youtube.com/watch?v=xyBplCogotc"
+  },
+  {
+   "outlet": "CNBC, Jul 2 2026",
+   "url": "https://www.youtube.com/watch?v=n1bF_8yC8QM"
+  },
+  {
+   "outlet": "CNBC, Jul 19 2026",
+   "url": "https://www.youtube.com/watch?v=5FZhlylr_y0"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Groceries were a core pledge. On the eve of the 2024 election, Donald Trump told a Pittsburgh crowd what his win meant at checkout.",
+   "visuals": [
+    "n5_v_trump_a",
+    "n5_v_trump_b",
+    "n5_v_trump_c",
+    "n5_v_trump_d"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_promise",
+   "caption": "A vote for Trump means your groceries will be cheaper.",
+   "label": "via WFAA"
+  },
+  {
+   "type": "narr",
+   "text": "BLS says food at home prices are up 3.3 percent since January 2025, but only 1.8 percent over twelve months, and down 0.1 percent in September.",
+   "plate": "Food at home CPI, Sep 2026: +3.3% since Jan 2025, +1.8% y/y, -0.1% m/m (BLS)",
+   "source": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "visuals": [
+    "n5_v_costco_carts",
+    "n5_v_aisle",
+    "n5_v_cheese",
+    "n5_v_wm_checkout"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_300",
+   "caption": "That cost you $300 in 2019, now costing you $400.",
+   "label": "via CNBC"
+  },
+  {
+   "type": "narr",
+   "text": "ABC fifteen in Arizona counted from September 2024 instead, a different baseline.",
+   "plate": "ABC15 measure: since Sep 2024 (not the BLS Jan 2025 baseline)",
+   "source": "https://www.youtube.com/watch?v=xyBplCogotc",
+   "visuals": [
+    "n5_v_tomatoes",
+    "n5_v_archer"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_abc15",
+   "caption": "Groceries up 4.5%, but beef up 19%.",
+   "label": "via ABC15 Arizona"
+  },
+  {
+   "type": "narr",
+   "text": "BLS puts ground beef at 6.79 dollars a pound in September, versus 5.55 in January 2025. That is average price, a different measure from the index.",
+   "plate": "Ground beef avg price: $6.79/lb Sep 2026 vs $5.55 Jan 2025 (BLS)",
+   "source": "https://fred.stlouisfed.org/series/APU0000703112",
+   "visuals": [
+    "n5_v_meatcut",
+    "n5_v_shopper_meat",
+    "n5_v_meatpack",
+    "n5_v_burgers"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_cnbc_record",
+   "caption": "This Fourth of July, Americans are paying some of the highest beef prices ever recorded.",
+   "label": "via CNBC"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: groceries did not get cheaper, but price growth cooled. Cattle cycles are slow, and tariffs and Iran-related energy costs muddy the comparison.",
+   "visuals": [
+    "n5_v_cattle_pen",
+    "n5_v_cheese",
+    "n5_v_aisle"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_cnbc_cycle",
+   "caption": "But cattle cycles move slowly and take years to rebuild herds.",
+   "label": "via CNBC"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: prices rarely fall, so the pledge was a high bar, and one cool month proves little. Cheaper energy or a rebuilt herd could change this.",
+   "visuals": [
+    "n5_v_costco_carts",
+    "n5_v_wm_checkout",
+    "n5_v_meatpack",
+    "n5_v_shopper_meat"
+   ]
+  }
+ ]
+}

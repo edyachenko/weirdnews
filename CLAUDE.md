@@ -6,11 +6,25 @@ Automated English news-commentary YouTube episodes built from **real footage**: 
 official videos, a sarcastic TTS host, and the channel's own brand transitions. The first episode ("Trump's Month",
 Aug 14 – Sep 14 2026) was built on 2026-09-14. The plan is a series where each video covers one month of Trump's 2nd term.
 
+- **Start here: `4_доки/STATE.md`** — what is finished, what is next, open decisions. Update it at the end of every session:
+  chat memory does not travel to another account or machine, this file does.
 - Format bible (read before making anything): `4_доки/docs/format.md`
 - SEO packages (titles/description/tags/chapters/thumbnail): `4_доки/docs/seo-playbook.md`
 - Channel identity (name, logo, avatar, banner, description): `4_доки/channel/branding.md`
 - What worked, what failed, and why: `4_доки/docs/retrospective-2026-09-14.md`
-- How to make an episode end to end: skill `.claude/skills/new-episode/SKILL.md`
+- Series "Promise vs Fact" (neutral, explanatory): `4_доки/docs/series-promise-vs-fact.md`
+
+## Skills (use the matching one before the work, not after)
+
+| Work | Skill in `.claude/skills/` |
+|---|---|
+| A whole episode, end to end | `new-episode` |
+| Finding, cutting, replacing clips; Content ID claims; blocked downloads | `fair-use-footage` |
+| Checking a beat sheet before the render and the video after it | `episode-qa` |
+| Titles, description, chapters, tags, keyword check | `seo-package` |
+| Thumbnails A/B/C | `news-thumbnails` |
+| Filling and scheduling a video in Studio, after the user's yes | `youtube-studio-upload` |
+| Why views went up or down, last N videos | `youtube-channel-analytics` |
 
 ## The rules everything rests on
 
@@ -22,6 +36,11 @@ Aug 14 – Sep 14 2026) was built on 2026-09-14. The plan is a series where each
 5. **Thumbnails use real freeze-frames of the actual people involved, never an AI-generated likeness of a real person**
    — same fair-use logic as the video itself. Crop out the source's own chyron before adding our own text.
 6. **Nothing is published without the user's explicit ✅.**
+
+## Length target
+
+Episodes 01–12 run ~6–7 min (6 stories) and stay as they are. **Every NEW episode after 12 should be 8+ minutes (ideal 9–10)**:
+plan 8+ stories or longer stories (~65–85 s each) when making the episode spec, not 6 × 55 s. Don't re-cut finished episodes to stretch them.
 
 ## Working style (the user's limits matter)
 
@@ -35,10 +54,12 @@ Aug 14 – Sep 14 2026) was built on 2026-09-14. The plan is a series where each
 ## Layout — 4 top-level groups, nothing else at repo root
 
 ```
-3_продакшн/<slug>/       ⭐ FINISHED, ready to upload. The only folder that matters for shipping a video: video.mp4,
+3_продакшн/<slug>/       ⭐ FINISHED, ready to upload. The only folder that matters for shipping a video: <folder name>.mp4,
                          thumbnail.jpg, seo.md, credits.txt. One episode = one folder here, nothing work-in-progress.
-                         video.mp4 is git-ignored (large); thumbnail.jpg/seo.md/credits.txt are committed.
-                         Folder names are prefixed by release order (01_, 02_, ...), not just the content-period slug.
+                         the .mp4 (named like its folder, e.g. 08_Trump_July_2026.mp4) is git-ignored (large); thumbnail.jpg/seo.md/credits.txt are committed.
+                         Folder names: `NN_Trump_<Month>_<Year>` (release order + the period the video covers, e.g. `09_Trump_June_2026`);
+                         the video file inside is named exactly like the folder (`09_Trump_June_2026.mp4`), no `video.mp4`/`video_final.mp4`.
+                         Keep only the final video there: delete intermediates (originals, `_music_test`, old renders).
 
 1_робочі/                Working/production material — never shipped, never uploaded.
   episodes/<slug>/       episode.json, research.json, stories/<id>/{beats.json,clips.json,notes.md}
@@ -48,9 +69,10 @@ Aug 14 – Sep 14 2026) was built on 2026-09-14. The plan is a series where each
 
 2_пайплайн/              The machinery — code and the fixed assets it consumes.
   pipeline/              render code: common, tts, render_beat, plates, assemble, verify, drift_check, run_all,
-                         build_beats, build_intro_outro, build_brand_bumpers
-  scripts/               setup.sh
-  brand/                 user's fixed brand clips (committed): ymca_*.mp4 transitions, biden_end.mp4
+                         build_beats, build_intro_outro, build_brand_bumpers, kokoro_synth, music_mix, segments,
+                         build_plate_labels, annotate, recaption_sot, apply_patches, thumb_sunburst
+  scripts/               setup.sh, doctor.sh, requirements-kokoro.txt
+  brand/                 user's fixed brand clips (committed): ymca_*.mp4 transitions, biden_end.mp4, music/*.m4a (channel's own tracks)
 
 4_доки/                  Reference material — rules, docs, channel identity. Consulted, not executed or shipped.
   docs/                  format bible, SEO playbook, retrospectives
@@ -67,17 +89,19 @@ tooling convention (Claude Code loads `.claude/` and `CLAUDE.md` from cwd root) 
 ## Commands
 
 ```bash
-2_пайплайн/scripts/setup.sh                          # clone MPT + uv sync, brew yt-dlp/ffmpeg
+2_пайплайн/scripts/setup.sh                          # tools, MPT venv, Kokoro voice, .env (safe to re-run)
+2_пайплайн/scripts/doctor.sh                         # is this machine ready? speaks one test line
 uv run --project ~/pet-projects/weirdnews-mpt/MoneyPrinterTurbo python 2_пайплайн/pipeline/build_brand_bumpers.py      # re-roll transition order
 uv run --project ~/pet-projects/weirdnews-mpt/MoneyPrinterTurbo python 2_пайплайн/pipeline/run_all.py \
-  --episode 1_робочі/episodes/2026-09-trump-month \
-  --voice en-US-BrianMultilingualNeural --rate=-8% --pitch=-2Hz \
-  --out 1_робочі/render_cache/2026-09-trump-month/render_out/video.mp4   # TTS (cached) → beats → assemble → phone+youtube copies → credits → verify
+  --episode 1_робочі/episodes/<slug> --voice kokoro:am_michael --rate=-5% --max-parallel 2 \
+  --out 1_робочі/render_cache/<slug>/render_out/video.mp4   # TTS (cached) → beats → assemble → phone+youtube copies → credits → verify
 ```
 
 That `--out` command produces, next to `video.mp4`: `video_youtube.mp4` (the one that actually ships), `video_phone.mp4`
 (<29 MB, for review), `video_credits.txt`. The `episode-assembler` agent's job is to then copy just
-`video_youtube.mp4` → `3_продакшн/<slug>/video.mp4` and `video_credits.txt` → `3_продакшн/<slug>/credits.txt` once verify passes.
+`video_youtube.mp4` → `3_продакшн/<NN_Trump_Month_Year>/<NN_Trump_Month_Year>.mp4` and `video_credits.txt` → `3_продакшн/<slug>/credits.txt` once verify passes.
+
+Then post-production: `music_mix.py` → `build_plate_labels.py` + `annotate.py` (only if beats have plates). Exact commands: `.claude/agents/episode-assembler.md`.
 
 `--rate=` and `--pitch=` need the `=` form, because argparse misreads a leading `-`.
 
@@ -85,7 +109,8 @@ That `--out` command produces, next to `video.mp4`: `video_youtube.mp4` (the one
 
 - **YouTube downloads:** run one yt-dlp process per agent, with `--sleep-requests 1 --sleep-interval 2`, and download **only sections**
   (`--download-sections "*START-END"`). Find timestamps from auto-subs (`--skip-download --write-auto-subs`).
-  If blocked, try `--extractor-args "youtube:player_client=web_safari"`. If still blocked, write MANUAL_DOWNLOADS.md for the user.
+  If blocked (429, 403, "confirm you're not a bot"), do not work around it: wait, retry once with the default client, then write
+  MANUAL_DOWNLOADS.md for the user. Missing subtitles: transcribe locally (skill `fair-use-footage`).
 - **Never print song lyrics** (subs of music videos included). The output filter kills the agent mid-task.
 - **CNN pages return HTTP 451 to WebFetch.** Use the Playwright MCP browser to read them.
 - **Pexels/urllib needs an explicit User-Agent** (Cloudflare 403). Keys live in `.env` (see `.env.example`), never print them.
@@ -128,7 +153,4 @@ That `--out` command produces, next to `video.mp4`: `video_youtube.mp4` (the one
   consolidated into one `videos/<slug>/` per episode; then that whole tree regrouped into the 4 top-level categories
   above). If you're reading an older transcript or a stale doc that says `out/`, `work/`, or bare `episodes/`/`pipeline/`/
   `brand/`/`docs/`/`channel/`/`research/` at repo root, trust the Layout section here instead — it's current.
-- **Episode status:** four episodes shipped and living in `3_продакшн/`: `01_2026-09-trump-month`, `02_2025-08-trump-month`,
-  `03_2025-09-trump-month`, `04_2026-01-trump-month` — each has `video.mp4`, `thumbnail.jpg`, `seo.md`, `credits.txt`, all
-  reviewed and approved. No episode is in progress right now. Next step: pick month 5 from
-  `4_доки/research/trump_months_ranking.md` (April 2025, ranked #4) and run the `new-episode` skill.
+- **Episode status** lives in `4_доки/STATE.md`, not here.

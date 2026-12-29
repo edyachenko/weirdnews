@@ -60,6 +60,46 @@
     "source_url": ""
   },
   {
+    "id": "ymca_gap6",
+    "file": "rendered/ymca_gap6.mp4",
+    "kind": "bumper",
+    "duration": 1.5,
+    "source": "ymca_3.mp4",
+    "channel": "",
+    "title": "",
+    "source_url": ""
+  },
+  {
+    "id": "ymca_gap7",
+    "file": "rendered/ymca_gap7.mp4",
+    "kind": "bumper",
+    "duration": 2.966667,
+    "source": "ymca_2.mp4",
+    "channel": "",
+    "title": "",
+    "source_url": ""
+  },
+  {
+    "id": "ymca_gap8",
+    "file": "rendered/ymca_gap8.mp4",
+    "kind": "bumper",
+    "duration": 2.133333,
+    "source": "ymca_4.mp4",
+    "channel": "",
+    "title": "",
+    "source_url": ""
+  },
+  {
+    "id": "ymca_gap9",
+    "file": "rendered/ymca_gap9.mp4",
+    "kind": "bumper",
+    "duration": 1.5,
+    "source": "ymca_3.mp4",
+    "channel": "",
+    "title": "",
+    "source_url": ""
+  },
+  {
     "id": "ymca_close",
     "file": "rendered/ymca_close.mp4",
     "kind": "bumper",

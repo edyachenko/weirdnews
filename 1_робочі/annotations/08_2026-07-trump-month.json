@@ -1,0 +1,247 @@
+{
+ "items": [
+  {
+   "t0": 48.6,
+   "t1": 51.0,
+   "type": "stamp",
+   "text": "OLD NEWS",
+   "pos": [
+    1450,
+    560
+   ],
+   "angle": 6,
+   "size": 110
+  },
+  {
+   "t0": 56.4,
+   "t1": 59.2,
+   "type": "label",
+   "text": "NO EVIDENCE",
+   "pos": [
+    60,
+    330
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 64
+  },
+  {
+   "t0": 96.0,
+   "t1": 97.9,
+   "type": "stamp",
+   "text": "MOVE ON",
+   "pos": [
+    1450,
+    560
+   ],
+   "angle": -6,
+   "size": 110
+  },
+  {
+   "t0": 103.4,
+   "t1": 106.3,
+   "type": "label",
+   "text": "STORM DELAY",
+   "pos": [
+    60,
+    300
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 64
+  },
+  {
+   "t0": 109.9,
+   "t1": 112.1,
+   "type": "label",
+   "text": "SPOKE AFTER\n11 PM",
+   "pos": [
+    960,
+    230
+   ],
+   "anchor": "tc",
+   "style": "black",
+   "size": 64
+  },
+  {
+   "t0": 140.6,
+   "t1": 142.6,
+   "type": "label",
+   "text": "FLAGGED ON X",
+   "pos": [
+    60,
+    150
+   ],
+   "anchor": "tl",
+   "style": "white",
+   "size": 60
+  },
+  {
+   "t0": 160.8,
+   "t1": 163.8,
+   "type": "label",
+   "text": "74 MINUTES",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 74
+  },
+  {
+   "t0": 181.3,
+   "t1": 183.3,
+   "type": "stamp",
+   "text": "FULLY COMMITTED",
+   "pos": [
+    1500,
+    330
+   ],
+   "angle": 6,
+   "size": 100
+  },
+  {
+   "t0": 208.9,
+   "t1": 211.5,
+   "type": "label",
+   "text": "UNDER 400 BALLOTS",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 60,
+   "tag": "ACTUALLY"
+  },
+  {
+   "t0": 226.0,
+   "t1": 228.2,
+   "type": "label",
+   "text": "OLD LAWMAKERS\nJOKE",
+   "pos": [
+    60,
+    300
+   ],
+   "anchor": "tl",
+   "style": "black",
+   "size": 58
+  },
+  {
+   "t0": 245.4,
+   "t1": 248.2,
+   "type": "label",
+   "text": "DO YOU EVER SMILE?",
+   "pos": [
+    960,
+    170
+   ],
+   "anchor": "tc",
+   "style": "red",
+   "size": 56,
+   "tag": "HE SAID TO HER"
+  },
+  {
+   "t0": 257.2,
+   "t1": 259.8,
+   "type": "stamp",
+   "text": "THREE TIMES?",
+   "pos": [
+    420,
+    500
+   ],
+   "angle": -7,
+   "size": 100
+  },
+  {
+   "t0": 280.6,
+   "t1": 283.1,
+   "type": "label",
+   "text": "DEAFENING\nJEERS",
+   "pos": [
+    40,
+    300
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 64
+  },
+  {
+   "t0": 284.4,
+   "t1": 287.3,
+   "type": "stamp",
+   "text": "BOOED",
+   "pos": [
+    420,
+    400
+   ],
+   "angle": -8,
+   "size": 130
+  },
+  {
+   "t0": 296.4,
+   "t1": 299.2,
+   "type": "label",
+   "text": "WON'T LEAVE",
+   "pos": [
+    60,
+    200
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 64
+  },
+  {
+   "t0": 320.5,
+   "t1": 323.3,
+   "type": "label",
+   "text": "DISGRACED HIMSELF",
+   "pos": [
+    60,
+    150
+   ],
+   "anchor": "tl",
+   "style": "black",
+   "size": 56,
+   "tag": "JEFFRIES SAID"
+  },
+  {
+   "t0": 342.2,
+   "t1": 345.2,
+   "type": "stamp",
+   "text": "JAPAN?!",
+   "pos": [
+    430,
+    260
+   ],
+   "angle": -7,
+   "size": 130
+  },
+  {
+   "t0": 352.0,
+   "t1": 354.6,
+   "type": "stamp",
+   "text": "NOT EDITED",
+   "pos": [
+    430,
+    260
+   ],
+   "angle": 6,
+   "size": 100
+  },
+  {
+   "t0": 368.2,
+   "t1": 371.0,
+   "type": "label",
+   "text": "ZELENSKY GRINS",
+   "pos": [
+    1880,
+    140
+   ],
+   "anchor": "tr",
+   "style": "white",
+   "size": 60
+  }
+ ]
+}

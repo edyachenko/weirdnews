@@ -1,0 +1,158 @@
+{
+  "id": "n5_alien_enemies_act",
+  "number": 5,
+  "headline": "Alien Enemies Act: promise, courts",
+  "sources": [
+    {
+      "outlet": "LiveNOW from FOX, Trump rally in Aurora, CO (Oct 11 2024)",
+      "url": "https://www.youtube.com/watch?v=qgf_EZVzOqU"
+    },
+    {
+      "outlet": "Reason / Volokh Conspiracy, en banc Fifth Circuit dismisses AEA case as moot (Aug 13 2026)",
+      "url": "https://reason.com/volokh/2026/08/13/en-banc-fifth-circuit-dismisses-alien-enemies-act-case-as-moot/"
+    },
+    {
+      "outlet": "ABC News, appeals court dismisses case challenging Alien Enemies Act (Aug 14 2026)",
+      "url": "https://www.goodmorningamerica.com/news/story/appeals-court-dismisses-case-challenging-alien-enemies-act-135626524"
+    },
+    {
+      "outlet": "ACLU, comment on Fifth Circuit ruling (Aug 13 2026)",
+      "url": "https://aclu.org/press-releases/aclu-comment-on-federal-appeals-court-ruling-in-alien-enemies-act-challenge"
+    },
+    {
+      "outlet": "Steve Vladeck, One First, procedural timeline (Aug 2026)",
+      "url": "https://www.stevevladeck.com/p/244-the-end-of-the-alien-enemies"
+    },
+    {
+      "outlet": "LiveNOW from FOX, Supreme Court order (Apr 7 2025)",
+      "url": "https://www.youtube.com/watch?v=WK7GGiM0IHo"
+    },
+    {
+      "outlet": "Fox News, Rep. Chip Roy interview (Apr 8 2025)",
+      "url": "https://www.youtube.com/watch?v=K-kxySjWk0w"
+    },
+    {
+      "outlet": "ABC News, ACLU attorney Lee Gelernt (Mar 17 2025)",
+      "url": "https://www.youtube.com/watch?v=WMyNZTzCcC0"
+    },
+    {
+      "outlet": "CBS News, Fifth Circuit panel ruling (Sep 3 2025)",
+      "url": "https://www.youtube.com/watch?v=xmXjGw0373w"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "In October 2024 in Aurora, Colorado, Trump promised to use the 1798 Alien Enemies Act against gang members.",
+      "visuals": [
+        "n5_vis_aur",
+        "n5_vis_liveT",
+        "n5_vis_cbsT1"
+      ],
+      "plate": "Promise: invoke the Alien Enemies Act of 1798 (Aurora, CO rally, Oct 11 2024)"
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_aurora",
+      "caption": "And I will invoke the Alien Enemies Act of 1798.",
+      "label": "via LiveNOW from FOX",
+      "plate": "Trump, Aurora, CO rally, Oct 11 2024"
+    },
+    {
+      "type": "narr",
+      "text": "He invoked it in March 2025 against alleged Tren de Aragua members. On April 7, the Supreme Court split five to four.",
+      "visuals": [
+        "n5_vis_wh1",
+        "n5_vis_sc4",
+        "n5_vis_sc5"
+      ],
+      "plate": "Apr 7 2025: Supreme Court, 5-4, lifts order; notice and chance to challenge required (AP via LiveNOW)"
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_scotus_notice",
+      "caption": "Must get a chance to challenge their deportation before they are taken out of the country.",
+      "label": "via LiveNOW from FOX",
+      "plate": "LiveNOW from FOX anchor on the Supreme Court order, Apr 7 2025"
+    },
+    {
+      "type": "narr",
+      "text": "Supporters, like Republican Representative Chip Roy, backed presidential discretion.",
+      "visuals": [
+        "n5_vis_roy1",
+        "n5_vis_roy2"
+      ],
+      "plate": "Rep. Chip Roy (R-TX), Fox News interview, Apr 8 2025"
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_roy",
+      "caption": "This is real, and the president deserves great latitude to remove these individuals.",
+      "label": "via Fox News",
+      "plate": "Rep. Chip Roy (R-TX), Apr 8 2025"
+    },
+    {
+      "type": "narr",
+      "text": "The ACLU, which sued, disputes that it was lawfully used.",
+      "visuals": [
+        "n5_vis_gel1",
+        "n5_vis_gel2"
+      ],
+      "plate": "ACLU attorney Lee Gelernt, ABC News interview, Mar 17 2025"
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_gelernt",
+      "caption": "President Trump has lawfully used the Alien Enemies Act, and we think clearly not.",
+      "label": "via ABC News",
+      "plate": "ACLU attorney Lee Gelernt, Mar 17 2025"
+    },
+    {
+      "type": "narr",
+      "text": "A Fifth Circuit panel ruled against the administration in September 2025.",
+      "visuals": [
+        "n5_vis_pbsA",
+        "n5_vis_cam2"
+      ],
+      "plate": "Sep 2025: Fifth Circuit panel finds no 'invasion or predatory incursion' (CBS News)"
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_cbs_panel",
+      "caption": "But in a new ruling, the judges found no invasion or predatory incursion.",
+      "label": "via CBS News",
+      "plate": "CBS News on the Fifth Circuit panel ruling, Sep 3 2025"
+    },
+    {
+      "type": "narr",
+      "text": "The full court vacated that ruling. On August 13, 2026, it dismissed the case as moot after the named plaintiffs were removed under other laws, without deciding the merits.",
+      "visuals": [
+        "n5_vis_sc2",
+        "n5_vis_sc3",
+        "n5_vis_wh2",
+        "n5_vis_sc6"
+      ],
+      "plate": "Aug 13 2026: en banc Fifth Circuit dismisses W.M.M. v. Trump as moot; merits not decided (Reason, ABC News)"
+    },
+    {
+      "type": "narr",
+      "text": "Analyst's take, analysis not fact: Mootness is not a merits ruling, so neither side can claim the courts settled it.",
+      "visuals": [
+        "n5_vis_wh3",
+        "n5_vis_trumpC",
+        "n5_vis_cbsT2"
+      ],
+      "plate": "Analysis, not fact"
+    },
+    {
+      "type": "narr",
+      "text": "Analyst's take, analysis not fact: The invasion question could return in a new case, perhaps decided differently. We found no reported Supreme Court petition.",
+      "visuals": [
+        "n5_vis_pbsA",
+        "n5_vis_pbsB",
+        "n5_vis_aurB"
+      ],
+      "plate": "Analysis, not fact"
+    }
+  ]
+}

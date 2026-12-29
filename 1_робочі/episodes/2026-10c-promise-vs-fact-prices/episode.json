@@ -1,0 +1,337 @@
+{
+ "slug": "2026-10c-promise-vs-fact-prices",
+ "title": "Promise vs Fact: Prices & Your Wallet",
+ "period": "campaign 2024 vs data to Oct 2026",
+ "tone": "neutral explanatory (see 4_доки/docs/series-promise-vs-fact.md)",
+ "voice": {
+  "voice": "kokoro:am_michael",
+  "rate": "-5%"
+ },
+ "stories": [
+  {
+   "id": "n8_no_tax_on_social_security",
+   "number": 8,
+   "research_id": "p10_no_tax_on_social_security",
+   "brief": "'No tax on Social Security'",
+   "promise": {
+    "date": "2024-08-17 (announced at Wilkes-Barre; verify date)",
+    "venue": "Pennsylvania rally (Wilkes-Barre per search; one YouTube result says 'Pennsylvania rally')",
+    "quote": "UNVERIFIED exact words. Reported pledge: 'no tax on Social Security' for seniors. Find verbatim in subs of the Wilkes-Barre speech.",
+    "video_urls": [
+     {
+      "url": "https://www.youtube.com/watch?v=Z2ACEVWKaCs",
+      "title": "Donald Trump full speech at campaign rally in Wilkes-Barre, PA (Aug. 17, 2024)",
+      "channel": "as listed",
+      "approx_timestamp": "TO FIND ('Social Security')"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=QZH_QRkczFI",
+      "title": "Former President Donald Trump just introduced 'no tax on social security'",
+      "channel": "as listed",
+      "approx_timestamp": "clip - near start"
+     },
+     {
+      "url": "https://www.youtube.com/shorts/nnAZnEZ7NP4",
+      "title": "Trump: 'No Tax On Social Security' And 'No Tax On Tips' If I Am Elected In 2024",
+      "channel": "as listed (Short)",
+      "approx_timestamp": "Short <60s"
+     }
+    ]
+   },
+   "fact": {
+    "metric": "Whether benefits remain taxable; new enhanced senior deduction",
+    "value_then": "Promise: no tax on Social Security",
+    "value_now": "Treasury official preview (AP): ~30 million older Americans claimed the enhanced deduction in the 2026 filing season; the law created a deduction (not repeal of tax on benefits). Verify amount ($6,000 per senior, 2025-2028) from IRS before use",
+    "as_of_date": "April 2026 filing season",
+    "source_name": "AP / Treasury (see p09 link); IRS for deduction amount",
+    "source_url": "https://www.wabe.org/its-tax-day-treasury-says-53-million-filers-used-new-trump-tax-breaks-before-the-deadline/"
+   },
+   "caveats": "MIXED: delivered as a deduction that cuts or zeroes tax for many seniors, but tax on benefits was not repealed and the deduction is temporary and income-phased (verify with IRS/JCT). Do not call it 'broken' or 'kept' - state both.",
+   "footage_ideas": "The Villages (FL) seniors event clips (2026), Social Security 90th-anniversary event, IRS/Treasury statements."
+  },
+  {
+   "id": "n7_no_tax_on_tips_overtime",
+   "number": 7,
+   "research_id": "p09_no_tax_on_tips_overtime",
+   "brief": "'No tax on tips' (and overtime) - promise delivered",
+   "promise": {
+    "date": "2024-06-09",
+    "venue": "Las Vegas NV rally (Sunset Park)",
+    "quote": "'When I get to office, we are going to not charge taxes on tips' [VERIFIED-SECONDARY: wire coverage/CBS]; said it would come 'right away first thing in office' [secondary]. Overtime pledge came later in 2024 (search another rally).",
+    "video_urls": [
+     {
+      "url": "https://www.youtube.com/watch?v=nAjiQG4c9qM",
+      "title": "Trump says he'll eliminate taxes on tips if reelected during Las Vegas rally",
+      "channel": "as listed",
+      "approx_timestamp": "TO FIND via subs ('tips')"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=jhXAFOAmMtE",
+      "title": "Donald Trump tells Nevada rally he won't tax tips",
+      "channel": "as listed (likely Reuters)",
+      "approx_timestamp": "short clip - likely near start"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=AZnvdqEU7S0",
+      "title": "Trump's Pledge at Nevada Rally: No Tax on Tips",
+      "channel": "as listed",
+      "approx_timestamp": "short clip"
+     }
+    ]
+   },
+   "fact": {
+    "metric": "Taxpayers claiming the new deductions, tax year 2025 (filed 2026)",
+    "value_then": "Promise: no tax on tips",
+    "value_now": "Per Treasury Secretary Bessent's Apr 22 2026 Senate testimony (secondary summary): >7 million claimed the tips deduction, >28 million the overtime deduction; caps $25,000 tips / $12,500 overtime ($25,000 joint), both phase out at higher incomes. IRS: ~$296B refunds issued as of Apr 17 2026, +17% y/y, average refund $3,275. Treasury official preview (anonymous) gave 6M tips / 21M overtime / 30M seniors",
+    "as_of_date": "2026-04-22 (testimony); IRS as of 2026-04-17",
+    "source_name": "Treasury / IRS (via AP and testimony summary - confirm in IRS filing-season statistics)",
+    "source_url": "https://www.wabe.org/its-tax-day-treasury-says-53-million-filers-used-new-trump-tax-breaks-before-the-deadline/"
+   },
+   "caveats": "WIN. It is a federal income-tax deduction, not removal of payroll (FICA) tax; capped and income-limited; counts differ across sources (7M vs 6M). Law = One Big Beautiful Bill Act (July 2025) - confirm. CBO cost not retrieved.",
+   "footage_ideas": "Bessent Senate appropriations testimony Apr 22 2026; Tax Day coverage; White House/IRS announcements."
+  },
+  {
+   "id": "n6_eggs",
+   "number": 6,
+   "research_id": "p03_eggs",
+   "brief": "Egg prices (an honest win)",
+   "promise": {
+    "date": "2024 campaign (general 'cheaper groceries' pledge; no specific egg quote found pre-presidency)",
+    "venue": "Same as p02 - use as the grocery promise",
+    "quote": "Reuse p02 quote. No campaign-era egg-specific quote verified; do not invent one.",
+    "video_urls": [
+     {
+      "url": "https://www.youtube.com/watch?v=mBy0AnRuzxQ",
+      "title": "Donald Trump full speech at campaign event in Pittsburgh, PA (Nov. 4, 2024)",
+      "channel": "as listed",
+      "approx_timestamp": "TO FIND"
+     }
+    ]
+   },
+   "fact": {
+    "metric": "BLS average price, eggs Grade A large, per dozen",
+    "value_then": "$4.953 (Jan 2025); peak $6.227 (Mar 2025); $3.370 (Oct 2024)",
+    "value_now": "$2.272 (Sep 2026)",
+    "as_of_date": "Sep 2026, FRED updated 2026-10-14",
+    "source_name": "BLS APU0000708111 via FRED",
+    "source_url": "https://fred.stlouisfed.org/series/APU0000708111"
+   },
+   "caveats": "Drop is largely the end of the avian-flu supply shock, not a policy lever (note neutral). Still the headline number is down 63% from the Mar 2025 peak and 54% from Jan 2025.",
+   "footage_ideas": "News b-roll of egg aisle / USDA egg-market segments; any Trump or Agriculture Secretary remarks on egg prices."
+  },
+  {
+   "id": "n5_groceries",
+   "number": 5,
+   "research_id": "p02_groceries",
+   "brief": "Grocery prices ('groceries will be cheaper')",
+   "promise": {
+    "date": "2024-11-04",
+    "venue": "Pittsburgh PA rally (day before election)",
+    "quote": "'A vote for Trump means your groceries will be cheaper.' [VERIFIED-SECONDARY via IBTimes; year/venue only loosely attributed - confirm in video]",
+    "video_urls": [
+     {
+      "url": "https://www.youtube.com/watch?v=mBy0AnRuzxQ",
+      "title": "Donald Trump full speech at campaign event in Pittsburgh, PA (Nov. 4, 2024)",
+      "channel": "as listed (likely Fox News/Forbes Breaking News)",
+      "approx_timestamp": "TO FIND via auto-subs ('groceries')"
+     }
+    ]
+   },
+   "fact": {
+    "metric": "CPI food at home (SA index) and 12-month change",
+    "value_then": "310.817 (Jan 2025)",
+    "value_now": "321.111 (Sep 2026) = +3.3% since Jan 2025; +1.8% over the 12 months to Sep 2026; -0.1% in Sep 2026 m/m",
+    "as_of_date": "Sep 2026, released 2026-10-14",
+    "source_name": "BLS CPI release / FRED CUSR0000SAF11",
+    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+   },
+   "caveats": "MIXED: prices did not fall, but the rate of increase is now low (1.8% y/y, below overall CPI) and last month fell. Ground beef average $6.79/lb Sep 2026 vs $5.55 Jan 2025 (+22%) - BLS APU0000703112. Eggs fell (see p03).",
+   "footage_ideas": "Grocery-store b-roll in news reports; USDA/ERS or news segments on beef prices; supermarket shoppers (AP/Reuters/CNBC)."
+  },
+  {
+   "id": "n4_mortgage_rates",
+   "number": 4,
+   "research_id": "p06_mortgage_rates",
+   "brief": "Mortgage rates ('back to 2-3%')",
+   "promise": {
+    "date": "2024-09-12 (Tucson AZ rally) per IBTimes; Economic Club of NY 2024-09-05 per another summary",
+    "venue": "Tucson, Arizona 'economics' speech; Economic Club of New York",
+    "quote": "IBTimes: at Tucson on Sept 12 2024 he said mortgage rates could fall to 2 percent (paraphrase, NOT verbatim). Another summary: 'back down to, we think, 3%, maybe even lower' [UNVERIFIED - sources conflict 2% vs 3%]. Must read the official ECNY transcript (econclubny.org PDF link 404'd for us) or video subs.",
+    "video_urls": [
+     {
+      "url": "https://www.youtube.com/watch?v=9nfm-6_8mWg",
+      "title": "LIVE REPLAY: President Trump Delivers Remarks in Tucson, Arizona - 9/12/24",
+      "channel": "Right Side Broadcasting (as listed)",
+      "approx_timestamp": "TO FIND ('mortgage', 'two percent')"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=XvH9yCneWiY",
+      "title": "Trump speech on economics - live from Tucson, Arizona",
+      "channel": "as listed",
+      "approx_timestamp": "TO FIND"
+     }
+    ]
+   },
+   "fact": {
+    "metric": "Freddie Mac PMMS 30-year fixed average",
+    "value_then": "6.79% (week of 2024-11-07); 6.95% (2025-01-30); 6.72% (2024-10-31)",
+    "value_now": "7.24% (week ending 2026-10-29); 7.40% on Oct 8 and 15; 7.32% Oct 22; 6.19% a year earlier (Oct 2025)",
+    "as_of_date": "2026-10-29",
+    "source_name": "Freddie Mac PMMS via FRED MORTGAGE30US",
+    "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+   },
+   "caveats": "MIXED/FAIRNESS: rates were lower earlier in 2026 (IBTimes cites 5.98% on Feb 26 2026 - verify against Freddie Mac) and rose with the oil shock/inflation. New-home median price (Census) is $393,300 Q3 2026 vs $423,100 Q1 2025 (down) - a genuine positive datapoint on housing cost.",
+   "footage_ideas": "Freddie Mac weekly rate coverage (CNBC/Bloomberg), Fed rate-decision pressers, realtor/home-buyer segments."
+  },
+  {
+   "id": "n3_energy_in_half_electricity",
+   "number": 3,
+   "research_id": "p05_energy_in_half_electricity",
+   "brief": "'Cut your energy prices in half within 12 months' / electricity bills",
+   "promise": {
+    "date": "2024-10-18 (FactCheck.org); also Economic Club of NY 2024-09-05; late Aug 2024 Michigan",
+    "venue": "Detroit MI rally (per FactCheck.org); Economic Club of New York",
+    "quote": "'I will cut your energy prices in half within 12 months.' [VERIFIED-SECONDARY: FactCheck.org]. Economic Club version per Bloomberg/NSJ: 'in half or more than that within 12 months of taking office'. Michigan late Aug: 'Your heating and air conditioning, electricity, gasoline - all can be cut down in half.' Sources disagree on 12 vs 18 months and on exact venue - confirm in video.",
+    "video_urls": [
+     {
+      "url": "https://www.youtube.com/watch?v=ekGoeX5AW4w",
+      "title": "Former President Donald Trump speaks at the Economic Club of New York - 9/5/2024",
+      "channel": "as listed",
+      "approx_timestamp": "TO FIND ('half', 'twelve months'); Axios/NSJ place the energy segment well into the speech"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=3BA0Bw7ncdM",
+      "title": "LIVE: Trump Rallies in Wilmington, North Carolina (Sept 21 2024)",
+      "channel": "as listed",
+      "approx_timestamp": "UNCONFIRMED that he says it here - check subs"
+     }
+    ]
+   },
+   "fact": {
+    "metric": "BLS average price of electricity, $/kWh; CPI electricity 12-month",
+    "value_then": "$0.177 (Oct 2024); $0.179 (Jan 2025)",
+    "value_now": "$0.196 (Aug and Sep 2026) = +9.5% vs Jan 2025; CPI electricity +4.4% over 12 months to Sep 2026; CPI energy overall +20.4% y/y",
+    "as_of_date": "Sep 2026, released 2026-10-14",
+    "source_name": "BLS APU000072610 via FRED; BLS CPI release",
+    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+   },
+   "caveats": "12-month deadline after Jan 20 2025 expired Jan 2026. Data-center demand and utility rates are largely state-regulated. Residential EIA: 17.55 -> 18.83 c/kWh Apr 2025 -> Apr 2026 (+7.3%, via Newsweek citing EIA) - get EIA primary if used. Advocacy sources (Evergreen Action) excluded.",
+   "footage_ideas": "Utility-bill / data-center rate hearings (state PUC), Energy Secretary or EIA briefings, news segments on electric bills."
+  },
+  {
+   "id": "n2_gas_2_dollars",
+   "number": 2,
+   "research_id": "p04_gas_2_dollars",
+   "brief": "Gasoline: 'below $2 a gallon'",
+   "promise": {
+    "date": "2024-09-05 (also Aug 2024 rallies)",
+    "venue": "Economic Club of New York",
+    "quote": "Pledged to 'push gasoline below $2' a gallon [VERIFIED-SECONDARY: IBTimes; PolitiFact lists it as 'Reduce the cost of gasoline below $2 a gallon'; exact verbatim wording UNVERIFIED]. Also referenced at Wilkes-Barre Aug 17 2024 rally per a forum citing a PBS NewsHour upload.",
+    "video_urls": [
+     {
+      "url": "https://www.youtube.com/watch?v=ekGoeX5AW4w",
+      "title": "Former President Donald Trump speaks at the Economic Club of New York - 9/5/2024",
+      "channel": "as listed (likely PBS NewsHour/Forbes)",
+      "approx_timestamp": "TO FIND via auto-subs ('gasoline', 'two dollars')"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=EXXZMFKsF8s",
+      "title": "LIVE REPLAY: President Trump Gives Remarks at The Economic Club of New York - 9/5/24",
+      "channel": "Right Side Broadcasting (as listed)",
+      "approx_timestamp": "TO FIND"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=Z2ACEVWKaCs",
+      "title": "Donald Trump full speech at campaign rally in Wilkes-Barre, PA (Aug. 17, 2024)",
+      "channel": "as listed",
+      "approx_timestamp": "TO FIND"
+     }
+    ]
+   },
+   "fact": {
+    "metric": "BLS average price, unleaded regular gasoline, $/gal (monthly); AAA national avg as cross-check",
+    "value_then": "$3.279 (Oct 2024); $3.211 (Jan 2025)",
+    "value_now": "$4.482 (Sep 2026, BLS); AAA $4.27-4.29 late Oct 2026 (Oct 22: $4.27, Oct 27: $4.2661)",
+    "as_of_date": "Sep 2026 (BLS, released 2026-10-14); AAA Oct 27 2026",
+    "source_name": "BLS via FRED APU000074714; AAA Gas Prices",
+    "source_url": "https://fred.stlouisfed.org/series/APU000074714"
+   },
+   "caveats": "In July 2025 PolitiFact rated the promise 'Stalled' at $3.16 national avg (EIA). The 2026 spike follows an Iran-related oil disruption - state it. Gasoline CPI +34.2% y/y (BLS). Need an EIA weekly figure for exactness (not retrieved).",
+   "footage_ideas": "Gas-station pump b-roll from news (AAA/CNN/Fox/CBS); AAA spokesperson clips; EIA/AAA record-September reports."
+  },
+  {
+   "id": "n1_prices_day_one",
+   "number": 1,
+   "research_id": "p01_prices_day_one",
+   "brief": "Overall prices: 'bring prices down' / inflation",
+   "promise": {
+    "date": "2024-08 (press events) / 2024-09 rallies",
+    "venue": "Bedminster NJ press conference Aug 15 2024; later rallies",
+    "quote": "BBC Verify (via AOL) reports: 'When I win, I will immediately bring prices down, starting on Day One.' [VERIFIED-SECONDARY, exact venue/date UNCONFIRMED]. Roll Call transcript of Bedminster Aug 15 2024 shows NO clear day-one price pledge by Trump (only Harris's day-one pledge) - do NOT assume this quote is from Bedminster. Safer quote: Sept 2024 rally 'We're going to get the prices down... groceries, cars, everything' [VERIFIED-SECONDARY].",
+    "video_urls": [
+     {
+      "url": "https://www.youtube.com/watch?v=3gYZUqBTe10",
+      "title": "WATCH: President Trump Full Remarks at Press Conference in Bedminster, N.J. - 8/15/24",
+      "channel": "Right Side Broadcasting Network (as listed)",
+      "approx_timestamp": "TO FIND via auto-subs (search 'prices', 'day one')"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=mZFjBFrYGhY",
+      "title": "Former President Donald Trump full press conference on the economy (Aug. 15, 2024)",
+      "channel": "unknown (likely PBS NewsHour/other)",
+      "approx_timestamp": "TO FIND"
+     }
+    ]
+   },
+   "fact": {
+    "metric": "CPI-U all items: 12-month change; and seasonally adjusted index change since Jan 2025",
+    "value_then": "Index 318.961 (Jan 2025, SA); Sep 2024 index 314.732",
+    "value_now": "+3.7% over 12 months to Sep 2026 (NSA); SA index 336.298 = +5.4% vs Jan 2025 (computed by us from FRED CPIAUCSL)",
+    "as_of_date": "Sep 2026 data, released 2026-10-14",
+    "source_name": "BLS CPI news release (Sep 2026)",
+    "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+   },
+   "caveats": "Core CPI is only +2.6% y/y (Sep 2026) and food +2.5%; the headline jump is energy-driven (+20.4%). Aug 2026 headline was 3.4%. Some of the Sep 2026 monthly rise (+0.6% SA) is gasoline. Exact 'day one' wording must be pinned to a real video before use.",
+   "footage_ideas": "BLS commissioner/Fed press-conference or cable-news clips of the Oct 14 2026 CPI print; Fed chair presser; White House briefing responding to CPI."
+  }
+ ],
+ "story_order": [
+  "n8_no_tax_on_social_security",
+  "n7_no_tax_on_tips_overtime",
+  "n6_eggs",
+  "n5_groceries",
+  "n4_mortgage_rates",
+  "n3_energy_in_half_electricity",
+  "n2_gas_2_dollars",
+  "n1_prices_day_one"
+ ],
+ "cold_open_order": [
+  "n1_prices_day_one",
+  "n3_energy_in_half_electricity",
+  "n8_no_tax_on_social_security",
+  "n2_gas_2_dollars",
+  "n4_mortgage_rates",
+  "n5_groceries",
+  "n6_eggs",
+  "n7_no_tax_on_tips_overtime"
+ ],
+ "intro": {
+  "text": "Election season means promises, and promises can be checked. In this episode we put eight campaign-era statements about prices next to the latest official numbers. We play what was said, show where the data stands today, and close each story with a short analyst's take. Some promises were kept. Some were not. Let's look at the record.",
+  "visuals": [
+   "stories/n1_prices_day_one/clips/n1_v_trump_a.mp4",
+   "stories/n5_groceries/clips/n5_v_trump_a.mp4",
+   "stories/n5_groceries/clips/n5_v_aisle.mp4",
+   "stories/n7_no_tax_on_tips_overtime/clips/n7_vis_rally_podium.mp4"
+  ]
+ },
+ "outro": {
+  "text": "That was the record on prices and your wallet. Eggs and tax breaks moved the way he said. Gas, energy and mortgage rates did not. Groceries and Social Security landed somewhere in between. These are the numbers as of late October, and analysis is only our reading of them. Check the sources in the description, and subscribe for the next comparison.",
+  "visuals": [
+   "stories/n5_groceries/clips/n5_v_trump_b.mp4",
+   "stories/n5_groceries/clips/n5_v_costco_carts.mp4",
+   "stories/n1_prices_day_one/clips/n1_v_trump_b.mp4",
+   "stories/n5_groceries/clips/n5_v_wm_checkout.mp4",
+   "stories/n7_no_tax_on_tips_overtime/clips/n7_vis_rally_speaking.mp4"
+  ]
+ }
+}

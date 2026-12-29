@@ -1,0 +1,136 @@
+{
+ "id": "n1_doge_two_trillion",
+ "number": 1,
+ "headline": "DOGE: $2 trillion vs the record",
+ "sources": [
+  {
+   "outlet": "Economic Club of New York speech, Sep 5 2024 (RSBN)",
+   "url": "https://www.youtube.com/watch?v=EXXZMFKsF8s"
+  },
+  {
+   "outlet": "Madison Square Garden rally, Oct 27 2024 (FOX 4)",
+   "url": "https://www.youtube.com/watch?v=sLiB1LUC4Fs"
+  },
+  {
+   "outlet": "The Wall Street Journal, May 30 2025 (goal cut to $1T; Boccia)",
+   "url": "https://www.youtube.com/watch?v=8yRmHoCtTg8"
+  },
+  {
+   "outlet": "DOGE claimed $215B (Fox Nashville, Aug 8 2026)",
+   "url": "https://www.youtube.com/watch?v=FXhG0K20vqw"
+  },
+  {
+   "outlet": "GAO audit of Wall of Receipts, Aug 6 2026 (via WTOP/AP)",
+   "url": "https://wtop.com/government/2026/08/doge-claims-of-saving-110-billion-are-incorrect-and-unreliable-watchdog-says/"
+  },
+  {
+   "outlet": "KTVU, Jul 7 2026 (DOGE ceases operations)",
+   "url": "https://www.youtube.com/watch?v=HcIBs1ZilTc"
+  },
+  {
+   "outlet": "CBO Monthly Budget Review, Oct 2026 (spending +$386B)",
+   "url": "https://www.cbo.gov/system/files/2026-10/61985-MBR.pdf"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Before the 2024 election, Trump and Elon Musk promised huge savings from DOGE, the Department of Government Efficiency.",
+   "visuals": [
+    "n1_v_msg_musk1",
+    "n1_v_ec_trump1",
+    "n1_v_ktvu_oval"
+   ],
+   "plate": "Promise: DOGE savings (2024)"
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_trump_trillions",
+   "caption": "This will save trillions of dollars, trillions.",
+   "label": "via RSBN"
+  },
+  {
+   "type": "narr",
+   "text": "At Madison Square Garden in October 2024, Musk was asked how much could be cut.",
+   "visuals": [
+    "n1_v_msg_wide",
+    "n1_v_msg_gest"
+   ],
+   "plate": "Rally, Oct 27 2024: Musk, not Trump, gave the number"
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_musk_2t",
+   "caption": "Well, I think we can do at least two trillion. Yeah.",
+   "label": "via FOX 4"
+  },
+  {
+   "type": "narr",
+   "text": "By March 2025 Musk's goal was one trillion. Cato analyst Romina Boccia told the Journal the first numbers seemed far-fetched.",
+   "visuals": [
+    "n1_v_wsj_cpac",
+    "n1_v_wsj_tesla",
+    "n1_v_kvue_oval"
+   ],
+   "plate": "Goal cut: $2T to $1T (Mar 2025, WSJ)"
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_boccia",
+   "caption": "The numbers that they initially threw out seemed really far-fetched.",
+   "label": "via The Wall Street Journal"
+  },
+  {
+   "type": "narr",
+   "text": "DOGE's own site claims two hundred fifteen billion dollars saved. In August 2026, the GAO reviewed one hundred ten billion of that and found errors.",
+   "visuals": [
+    "n1_v_wsj_aerial",
+    "n1_v_kvue_cabinet",
+    "n1_v_fox_cabinet",
+    "n1_v_wsj_afge"
+   ],
+   "plate": "DOGE's own claim: $215B. GAO (Aug 6 2026) reviewed $110B of claims"
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_gao_kvue",
+   "caption": "Doge posted incorrect estimates of savings or provided no evidence.",
+   "label": "via KVUE"
+  },
+  {
+   "type": "narr",
+   "text": "DOGE ended July fourth. The CBO says federal spending in fiscal 2026 rose three hundred eighty-six billion dollars.",
+   "visuals": [
+    "n1_v_ktvu_hhs",
+    "n1_v_ktvu_usaid",
+    "n1_v_wsj_house"
+   ],
+   "plate": "CBO: federal spending FY2026 +$386B (+6%)"
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_ktvu_short",
+   "caption": "$215 billion, which falls short of Elon Musk's promise to cut a trillion dollars.",
+   "label": "via KTVU FOX 2"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: claimed savings and total spending are different measures, so both can be true. Auditors doubt the savings.",
+   "visuals": [
+    "n1_v_ec_trump2",
+    "n1_v_fox_podium",
+    "n1_v_ktvu_building",
+    "n1_v_kvue_musk_cab"
+   ]
+  },
+  {
+   "type": "narr",
+   "text": "Also analysis: Musk's two trillion was a campaign estimate, not a formal target. Later audits or budgets could change the picture.",
+   "visuals": [
+    "n1_v_ec_trump3",
+    "n1_v_fox_oval",
+    "n1_v_kvue_podium"
+   ]
+  }
+ ]
+}

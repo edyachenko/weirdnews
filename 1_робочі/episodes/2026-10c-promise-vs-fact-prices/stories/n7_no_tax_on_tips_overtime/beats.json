@@ -1,0 +1,140 @@
+{
+ "id": "n7_no_tax_on_tips_overtime",
+ "number": 7,
+ "headline": "No tax on tips and overtime",
+ "sources": [
+  {
+   "outlet": "Forbes Breaking News (Las Vegas rally, June 9 2024)",
+   "url": "https://www.youtube.com/watch?v=T0yeeJdjkic"
+  },
+  {
+   "outlet": "White House briefing, Tax Day, Apr 15 2026 (via 13WHAM ABC News)",
+   "url": "https://www.youtube.com/watch?v=3PD6sZ3Jsoc"
+  },
+  {
+   "outlet": "CNBC, Dec 23 2025",
+   "url": "https://www.youtube.com/watch?v=ccz2PZGgIJU"
+  },
+  {
+   "outlet": "25 News KXXV, Jul 22 2025",
+   "url": "https://www.youtube.com/watch?v=NYemsfsg8-Y"
+  },
+  {
+   "outlet": "Treasury/IRS via AP (WABE), Tax Day 2026",
+   "url": "https://www.wabe.org/its-tax-day-treasury-says-53-million-filers-used-new-trump-tax-breaks-before-the-deadline/"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "June nine, twenty twenty-four, Las Vegas. Candidate Trump promises tipped workers a tax break.",
+   "visuals": [
+    "n7_vis_rally_crowd",
+    "n7_vis_rally_podium"
+   ],
+   "plate": "Promise: Las Vegas rally, Jun 9 2024",
+   "source_url": "https://www.youtube.com/watch?v=T0yeeJdjkic"
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_promise_tips",
+   "caption": "When I get to office, we are going to not charge taxes on tips",
+   "label": "via Forbes Breaking News"
+  },
+  {
+   "type": "narr",
+   "text": "He said he would act first thing in office. The deduction covers tax years twenty twenty-five through twenty twenty-eight, per CNBC.",
+   "visuals": [
+    "n7_vis_rally_speaking",
+    "n7_vis_casino_floor",
+    "n7_vis_burgerstand_worker"
+   ],
+   "plate": "Applies to tax years 2025-2028",
+   "source_url": "https://www.youtube.com/watch?v=ccz2PZGgIJU"
+  },
+  {
+   "type": "narr",
+   "text": "Tax Day briefing, April fifteenth, figures as of April twelfth. Treasury Secretary Bessent:",
+   "visuals": [
+    "n7_vis_leavitt_podium",
+    "n7_vis_bessent_loeffler"
+   ],
+   "plate": "White House figures as of Apr 12, 2026",
+   "source_url": "https://www.youtube.com/watch?v=3PD6sZ3Jsoc"
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_bessent_6m_tips",
+   "caption": "Over 6 million filers have claimed no tax on tips",
+   "label": "via White House briefing / 13WHAM ABC News"
+  },
+  {
+   "type": "narr",
+   "text": "Average tips deduction: seven thousand one hundred dollars. Over twenty-five million claimed overtime, averaging three thousand one hundred. Caps: twenty-five thousand and twelve thousand five hundred.",
+   "visuals": [
+    "n7_vis_bessent_briefing",
+    "n7_vis_nurses_station",
+    "n7_vis_nurse_hallway"
+   ],
+   "plate": "Tips: 6M+ filers, avg $7,100 | Overtime: 25M+, avg $3,100 | Caps: $25,000 tips, $12,500 overtime",
+   "source_url": "https://www.youtube.com/watch?v=3PD6sZ3Jsoc"
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_nurse_vacation",
+   "caption": "would make a huge difference. I mean, that's somebody's vacation every single year",
+   "label": "via 25 News KXXV"
+  },
+  {
+   "type": "narr",
+   "text": "A tipped worker in Kansas, on CNBC:",
+   "visuals": [
+    "n7_vis_burgerstand_worker"
+   ],
+   "plate": "",
+   "source_url": "https://www.youtube.com/watch?v=ccz2PZGgIJU"
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_colin_tips_enticing",
+   "caption": "So, I think the prospect of having to pay less in taxes is enticing.",
+   "label": "via CNBC"
+  },
+  {
+   "type": "narr",
+   "text": "Who it reaches, per EPI analyst Nina Mast:",
+   "visuals": [
+    "n7_vis_construction_workers"
+   ],
+   "plate": "37% of tipped workers: zero federal income tax",
+   "source_url": "https://www.youtube.com/watch?v=ccz2PZGgIJU"
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_mast_37pct",
+   "caption": "37% of tipped workers face zero federal income tax burden. So, they would receive no benefit",
+   "label": "via CNBC"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: largely delivered, but as a federal income tax deduction, with caps and phase-outs.",
+   "visuals": [
+    "n7_vis_classroom",
+    "n7_vis_nurses_station",
+    "n7_vis_leavitt_podium"
+   ],
+   "plate": "",
+   "source_url": "https://www.youtube.com/watch?v=ccz2PZGgIJU"
+  },
+  {
+   "type": "narr",
+   "text": "Payroll taxes still apply. What could differ: it runs through twenty twenty-eight unless Congress extends it.",
+   "visuals": [
+    "n7_vis_bessent_briefing",
+    "n7_vis_rally_crowd"
+   ],
+   "plate": "",
+   "source_url": "https://www.youtube.com/watch?v=ccz2PZGgIJU"
+  }
+ ]
+}

@@ -18,7 +18,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from common import run, ffprobe_duration, ffprobe_dims, has_audio_stream, load_episode, bumper_slot_names  # noqa: E402
+from common import run, exact_video_duration, ffprobe_duration, ffprobe_dims, has_audio_stream, load_episode, bumper_slot_names  # noqa: E402
 from drift_check import measure_drift  # noqa: E402
 
 
@@ -203,7 +203,7 @@ def check_freezes(final_video, workdir, n=0.0005, d=1.0):
         t = 0.0
         for entry in json.load(open(manifest_path)):
             f = entry["out"]
-            fd = ffprobe_duration(f)
+            fd = exact_video_duration(f)
             is_sot_like = entry["kind"] in ("sot", "bumper", "title")
             timeline.append((t, t + fd, is_sot_like, os.path.basename(f)))
             t += fd

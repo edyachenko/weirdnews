@@ -1,0 +1,153 @@
+{
+ "id": "n4_federal_workforce",
+ "number": 4,
+ "headline": "Federal workforce: smaller, with caveats",
+ "sources": [
+  {
+   "outlet": "Roll Call Factbase, Trump Agenda47 video (Mar 21 2023)",
+   "url": "https://www.youtube.com/watch?v=5-rNw4etZMo"
+  },
+  {
+   "outlet": "BLS CES, federal government employment (series CES9091000001), Jan 2025 and Sep 2026 preliminary",
+   "url": "https://data.bls.gov/timeseries/CES9091000001"
+  },
+  {
+   "outlet": "Pew Research Center, analysis of OPM data (Mar 13 2026)",
+   "url": "https://www.pewresearch.org/short-reads/2026/03/13/federal-workforce-shrank-10-in-trumps-first-year-back-in-office/"
+  },
+  {
+   "outlet": "NBC News Nightly News, USAID report (Feb 28 2025)",
+   "url": "https://www.youtube.com/watch?v=-c3Et1KPxv8"
+  },
+  {
+   "outlet": "WTOP News, OPM Director Scott Kupor interview (Aug 2025)",
+   "url": "https://www.youtube.com/watch?v=gisja8InhF4"
+  },
+  {
+   "outlet": "NBC News, A year later, federal workers fired by DOGE (Apr 22 2026)",
+   "url": "https://www.youtube.com/watch?v=0a1ZmmPMuXE"
+  },
+  {
+   "outlet": "Federal News Network (Partnership for Public Service service-delay findings, Jan 26 2026)",
+   "url": "https://www.youtube.com/watch?v=SJUv6I9xQx0"
+  },
+  {
+   "outlet": "CBO Monthly Budget Review: September 2026 (Oct 8 2026)",
+   "url": "https://www.cbo.gov/publication/61985"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Promise: shrink the federal bureaucracy. In a 2023 campaign video, Donald Trump vowed to remove rogue bureaucrats.",
+   "visuals": [
+    "n4_vis_trump_a1",
+    "n4_vis_trump_a2",
+    "n4_vis_trump_a3"
+   ],
+   "plate": "Promise: Agenda47 video, March 21 2023"
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_promise",
+   "caption": "remove rogue bureaucrats, and I will wield that power very aggressively.",
+   "label": "via Roll Call Factbase"
+  },
+  {
+   "type": "narr",
+   "text": "Fact: BLS counts federal jobs, Postal Service included, at three point zero one million in January 2025 and two point six eight million in September 2026, preliminary.",
+   "visuals": [
+    "n4_vis_cbs_flag2",
+    "n4_vis_cbs_bldg",
+    "n4_vis_ktla_bldg",
+    "n4_vis_nbcc_bldg"
+   ],
+   "plate": "BLS federal employment (incl. USPS): 3.010M Jan 2025 > 2.682M Sep 2026 prelim. (-328K, our calc)"
+  },
+  {
+   "type": "narr",
+   "text": "President Trump, February 2025:",
+   "visuals": [
+    "n4_vis_nbci_oval"
+   ],
+   "plate": "Trump, NBC News report, Feb 28 2025"
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_trump_slimming",
+   "caption": "We are having great success in slimming down our government.",
+   "label": "via NBC News"
+  },
+  {
+   "type": "narr",
+   "text": "Pew's OPM analysis: down ten point three percent in 2025. OPM's director projected most exits would be voluntary:",
+   "visuals": [
+    "n4_vis_wtop_kupor",
+    "n4_vis_ktla_boxes",
+    "n4_vis_cbs_cart",
+    "n4_vis_ktla_sign"
+   ],
+   "plate": "OPM data via Pew: -10.3% in 2025 (Dec 2024 to Dec 2025; excl. USPS)"
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_kupor_voluntary",
+   "caption": "The vast majority of that comes through basically voluntary retirement programs.",
+   "label": "via WTOP (Aug 2025)"
+  },
+  {
+   "type": "narr",
+   "text": "Some were fired. A USAID worker, criticizing Elon Musk's DOGE, February 2025:",
+   "visuals": [
+    "n4_vis_nbci_line",
+    "n4_vis_nbci_boxes"
+   ],
+   "plate": "USAID HQ, Feb 2025 (NBC News)"
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_usaid_worker",
+   "caption": "He's tearing down our institutions for fun. It's a game.",
+   "label": "via NBC News"
+  },
+  {
+   "type": "narr",
+   "text": "NBC, April 2026: more than half of former workers it interviewed remained unemployed. One, ex-FDA:",
+   "visuals": [
+    "n4_vis_nbcc_sign",
+    "n4_vis_nbcc_carp",
+    "n4_vis_nbcc_tape",
+    "n4_vis_nbcc_walk"
+   ],
+   "plate": "NBC News, Apr 22 2026"
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_hardbort",
+   "caption": "to feel that you've suddenly lost your ability to provide for your family.",
+   "label": "via NBC News"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: the workforce did shrink. But his 2023 words were about removing rogue bureaucrats, not a headcount target, so the comparison is imperfect.",
+   "visuals": [
+    "n4_vis_cbs_cart2",
+    "n4_vis_ktla_crowd",
+    "n4_vis_ktla_walk",
+    "n4_vis_wtop_kupor3"
+   ],
+   "plate": "Analyst's take: analysis, not fact"
+  },
+  {
+   "type": "narr",
+   "text": "It could turn out differently if courts reverse firings or agencies rehire. Partnership for Public Service warns of service delays, and CBO shows a larger deficit than last year.",
+   "visuals": [
+    "n4_vis_cbs_woman",
+    "n4_vis_cbs_flag",
+    "n4_vis_ktla_woman",
+    "n4_vis_wtop_kupor2"
+   ],
+   "plate": "Analyst's take: analysis, not a forecast"
+  }
+ ]
+}

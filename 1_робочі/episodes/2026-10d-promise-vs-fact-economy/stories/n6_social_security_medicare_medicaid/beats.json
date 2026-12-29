@@ -1,0 +1,35 @@
+{
+ "id": "n6_social_security_medicare_medicaid",
+ "number": 6,
+ "headline": "Pledge: no cuts to SS, Medicare",
+ "sources": [
+  {"outlet": "Forbes Breaking News, Trump rally in Chesapeake VA (late June 2024, uploaded Jul 1 2024)", "url": "https://www.youtube.com/watch?v=f60LBRd0E9E"},
+  {"outlet": "CRS: Social Security, Selected Findings of the 2026 Annual Report (Jun 25 2026)", "url": "https://www.everycrsreport.com/files/2026-06-25_IF13256_e1a3332f1a9ae29c3698a1f2e5a5a1d598ec6c57.html"},
+  {"outlet": "NTU Foundation: Social Security and Medicare trust fund depletion dates move closer (2026 Trustees)", "url": "https://econstandard.com/story/social-security-and-medicare-trust-fund-depletion-dates-move-closer"},
+  {"outlet": "CRS: Health Provisions in P.L. 119-21 (CBO Medicaid estimate)", "url": "https://www.everycrsreport.com/files/2025-08-18_R48633_dd1f8bf5a84dd58c9a76878582aec05cd8903a0b.html"},
+  {"outlet": "CBS Mornings, Jun 10 2026", "url": "https://www.youtube.com/watch?v=j_6zmYJtP2U"},
+  {"outlet": "CNN, Sep 10 2026", "url": "https://www.youtube.com/watch?v=pvt8sL3yQiY"},
+  {"outlet": "CNBC Television, May 15 2026", "url": "https://www.youtube.com/watch?v=TG8-clKafRg"}
+ ],
+ "beats": [
+  {"type": "narr", "text": "In June 2024, at a rally in Chesapeake, Virginia, Donald Trump made a pledge on retirement programs. Here it is.",
+   "visuals": ["n6_vis_trump_a", "n6_vis_trump_b", "n6_vis_trump_c"], "plate": "Promise: Chesapeake, VA rally, late June 2024"},
+  {"type": "sot", "clip": "n6_sot_penny", "caption": "I will not cut one penny from Social Security or Medicare", "label": "via Forbes Breaking News"},
+  {"type": "sot", "clip": "n6_sot_kept", "caption": "I kept that promise for four straight years and I'll keep it again.", "label": "via Forbes Breaking News"},
+  {"type": "narr", "text": "We found no enacted cut to either. But June 2026 Trustees reports moved depletion closer: Social Security's retirement fund, late 2032; Medicare's hospital fund, second quarter 2033.",
+   "visuals": ["n6_vis_cbs_wide1", "n6_vis_cbs_schles1", "n6_vis_cbs_wide2", "n6_vis_cbs_schles2"],
+   "plate": "Trustees reports, June 2026: Social Security OASI late 2032 (CRS); Medicare HI Q2 2033 (NTU Foundation)"},
+  {"type": "sot", "clip": "n6_sot_cbs78", "caption": "The fund will only have enough money to pay 78% of its scheduled benefits.", "label": "via CBS Mornings"},
+  {"type": "narr", "text": "Medicaid is separate. CBO estimates the 2025 law cuts federal Medicaid outlays about nine hundred ninety billion dollars, fiscal 2025 to 2034. CNN on coverage.",
+   "visuals": ["n6_vis_nd_hosp1", "n6_vis_nd_hosp2", "n6_vis_nd_hosp3", "n6_vis_nd_hosp4"],
+   "plate": "CBO: Medicaid outlays down $989.7B, FY2025-2034 (P.L. 119-21, via CRS)"},
+  {"type": "sot", "clip": "n6_sot_cnn_uninsured", "caption": "and increase the number of uninsured people by 7.5 million people", "label": "via CNN"},
+  {"type": "narr", "text": "In May, CMS chief Doctor Oz made this case on Medicare's finances.",
+   "visuals": ["n6_vis_oz_a", "n6_vis_oz_b"], "plate": "Dr. Mehmet Oz, CNBC, May 15 2026"},
+  {"type": "sot", "clip": "n6_sot_oz", "caption": "If we could fix the fraud in Medicare just by itself, we would double the life expectancy.", "label": "via CNBC"},
+  {"type": "narr", "text": "Analyst's take, analysis not fact: on its words, the pledge holds; benefits are intact. But depletion dates moved closer, partly due to the 2025 law, per CRS.",
+   "visuals": ["n6_vis_cbs_wide3", "n6_vis_nd_hosp5", "n6_vis_cnn_a", "n6_vis_cnn_b"]},
+  {"type": "narr", "text": "Analyst's take, analysis not fact: Medicaid is not Social Security or Medicare, and we found no Trump pledge on it. Congress could still change these dates.",
+   "visuals": ["n6_vis_cnn_c", "n6_vis_trump_a", "n6_vis_nd_hosp3", "n6_vis_cbs_wide3"]}
+ ]
+}

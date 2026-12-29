@@ -1,0 +1,104 @@
+Sources / credits for 2026-10d-promise-vs-fact-economy
+
+[intro]  — 
+    https://www.youtube.com/watch?v=WhR3i2UAGSQ
+[n6_social_security_medicare_medicaid] Forbes Breaking News, Trump rally in Chesapeake VA (late June 2024, uploaded Jul 1 2024) — Pledge: no cuts to SS, Medicare
+    https://www.youtube.com/watch?v=f60LBRd0E9E
+[n6_social_security_medicare_medicaid] CRS: Social Security, Selected Findings of the 2026 Annual Report (Jun 25 2026) — Pledge: no cuts to SS, Medicare
+    https://www.everycrsreport.com/files/2026-06-25_IF13256_e1a3332f1a9ae29c3698a1f2e5a5a1d598ec6c57.html
+[n6_social_security_medicare_medicaid] NTU Foundation: Social Security and Medicare trust fund depletion dates move closer (2026 Trustees) — Pledge: no cuts to SS, Medicare
+    https://econstandard.com/story/social-security-and-medicare-trust-fund-depletion-dates-move-closer
+[n6_social_security_medicare_medicaid] CRS: Health Provisions in P.L. 119-21 (CBO Medicaid estimate) — Pledge: no cuts to SS, Medicare
+    https://www.everycrsreport.com/files/2025-08-18_R48633_dd1f8bf5a84dd58c9a76878582aec05cd8903a0b.html
+[n6_social_security_medicare_medicaid] CBS Mornings, Jun 10 2026 — Pledge: no cuts to SS, Medicare
+    https://www.youtube.com/watch?v=j_6zmYJtP2U
+[n6_social_security_medicare_medicaid] CNN, Sep 10 2026 — Pledge: no cuts to SS, Medicare
+    https://www.youtube.com/watch?v=pvt8sL3yQiY
+[n6_social_security_medicare_medicaid] CNBC Television, May 15 2026 — Pledge: no cuts to SS, Medicare
+    https://www.youtube.com/watch?v=TG8-clKafRg
+[n6_social_security_medicare_medicaid] The National Desk — Medicaid work requirements will begin in 2027
+    https://www.youtube.com/watch?v=Uhmhz21Ej5Y
+[n5_manufacturing_jobs] BLS CES3000000001 (FRED MANEMP), Sep 2026 data, released Oct 2 2026 — Factory jobs: promise vs BLS
+    https://data.bls.gov/timeseries/CES3000000001
+[n5_manufacturing_jobs] LiveNOW from FOX, Detroit Economic Club Oct 10 2024 — Factory jobs: promise vs BLS
+    https://www.youtube.com/watch?v=Oh2c5SETIIU
+[n5_manufacturing_jobs] One America News Network, Oct 2 2026 — Factory jobs: promise vs BLS
+    https://www.youtube.com/watch?v=9X1qdR7FvSk
+[n5_manufacturing_jobs] PBS NewsHour, Mar 20 2026 — Factory jobs: promise vs BLS
+    https://www.youtube.com/watch?v=GsDsaQ1NtC0
+[n5_manufacturing_jobs] Fox Business Clips, Oct 2 2026 — Factory jobs: promise vs BLS
+    https://www.youtube.com/watch?v=n9-Bb3J0G04
+[n5_manufacturing_jobs] Fox Business (Century Aluminum), Mar 14 2026 — Factory jobs: promise vs BLS
+    https://www.youtube.com/watch?v=_1VIv1jWvO8
+[n5_manufacturing_jobs] FOX66/NBC25 Mid-Michigan, Ford plant visit Jan 2026 — Factory jobs: promise vs BLS
+    https://www.youtube.com/watch?v=6jBgmLp7CTY
+[n4_federal_workforce] Roll Call Factbase, Trump Agenda47 video (Mar 21 2023) — Federal workforce: smaller, with caveats
+    https://www.youtube.com/watch?v=5-rNw4etZMo
+[n4_federal_workforce] BLS CES, federal government employment (series CES9091000001), Jan 2025 and Sep 2026 preliminary — Federal workforce: smaller, with caveats
+    https://data.bls.gov/timeseries/CES9091000001
+[n4_federal_workforce] Pew Research Center, analysis of OPM data (Mar 13 2026) — Federal workforce: smaller, with caveats
+    https://www.pewresearch.org/short-reads/2026/03/13/federal-workforce-shrank-10-in-trumps-first-year-back-in-office/
+[n4_federal_workforce] NBC News Nightly News, USAID report (Feb 28 2025) — Federal workforce: smaller, with caveats
+    https://www.youtube.com/watch?v=-c3Et1KPxv8
+[n4_federal_workforce] WTOP News, OPM Director Scott Kupor interview (Aug 2025) — Federal workforce: smaller, with caveats
+    https://www.youtube.com/watch?v=gisja8InhF4
+[n4_federal_workforce] NBC News, A year later, federal workers fired by DOGE (Apr 22 2026) — Federal workforce: smaller, with caveats
+    https://www.youtube.com/watch?v=0a1ZmmPMuXE
+[n4_federal_workforce] Federal News Network (Partnership for Public Service service-delay findings, Jan 26 2026) — Federal workforce: smaller, with caveats
+    https://www.youtube.com/watch?v=SJUv6I9xQx0
+[n4_federal_workforce] CBO Monthly Budget Review: September 2026 (Oct 8 2026) — Federal workforce: smaller, with caveats
+    https://www.cbo.gov/publication/61985
+[n4_federal_workforce] CBS News — Thousands of USAID workers terminated by Trump administration
+    https://www.youtube.com/watch?v=87OJ0nbYP9E
+[n4_federal_workforce] KTLA 5 — Former USAID employees return to HQ to clear out their offices
+    https://www.youtube.com/watch?v=7dRZhK4w7CA
+[n3_deficit_debt] RSBN, Trump York PA speech Aug 19 2024 — Debt: pay it off vs now
+    https://www.youtube.com/watch?v=URAbN1wR8os
+[n3_deficit_debt] Treasury Fiscal Data, Debt to the Penny — Debt: pay it off vs now
+    https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny
+[n3_deficit_debt] CNN, Aug 20 2026 — Debt: pay it off vs now
+    https://www.youtube.com/watch?v=dqKmjoKFiC0
+[n3_deficit_debt] Fox Business, Oct 9 2026 — Debt: pay it off vs now
+    https://www.youtube.com/watch?v=RD19yPDdp1o
+[n3_deficit_debt] USA TODAY — U.S. national debt tops $40 trillion as fiscal concerns grow
+    https://www.youtube.com/watch?v=4XVKP9Nf7Bg
+[n3_deficit_debt] Roll Call Factbase Videos — Speech: Donald Trump Holds a Political Rally in York, Pennsylvania - August 19, 2024
+    https://www.youtube.com/watch?v=ghGlwz8dc_0
+[n3_deficit_debt] FRANCE 24 English — US national debt tops $40 trillion for first time, dealing blow to Trump
+    https://www.youtube.com/watch?v=pibPoUEV5Iw
+[n2_tariffs_who_pays] Bloomberg Economic Club of Chicago interview, Oct 15 2024 — Tariffs: who pays?
+    https://www.youtube.com/watch?v=CskSQrYJOs0
+[n2_tariffs_who_pays] NY Fed Liberty Street Economics, Feb 12 2026 — Tariffs: who pays?
+    https://libertystreeteconomics.newyorkfed.org/2026/02/who-is-paying-for-the-2025-u-s-tariffs/
+[n2_tariffs_who_pays] CNBC, Feb 19 2026 (Hassett on NY Fed study) — Tariffs: who pays?
+    https://www.youtube.com/watch?v=JwlYWQ1PZoQ
+[n2_tariffs_who_pays] Scripps News / CNN, Feb 20 2026 (Supreme Court 6-3, Learning Resources v. Trump) — Tariffs: who pays?
+    https://www.youtube.com/watch?v=i7T-_Pe6W74
+[n2_tariffs_who_pays] Newsweek citing Treasury monthly statement (refunds over $77B through June 2026) — Tariffs: who pays?
+    https://www.newsweek.com/trump-admin-issues-77bn-in-tariff-refunds-so-far-this-year-12195141
+[n2_tariffs_who_pays] Polsinelli (Section 301 tariffs from Jul 24 2026) — Tariffs: who pays?
+    https://www.polsinelli.com/publications/administration-imposes-forced-labor-section-301-tariffs-section-122-surcharge-expires
+[n2_tariffs_who_pays] ABC News, Feb 20 2026 (Trump press briefing) — Tariffs: who pays?
+    https://www.youtube.com/watch?v=Gfd5bNGT318
+[n2_tariffs_who_pays] CBS News — Executive director of largest U.S. port on Supreme Court striking down Trump's tariffs
+    https://www.youtube.com/watch?v=7WUHWCXFB0I
+[n2_tariffs_who_pays] CNN — Supreme Court rules Trump's tariffs illegal
+    https://www.youtube.com/watch?v=B4PmR-bPMFk
+[n1_doge_two_trillion] Economic Club of New York speech, Sep 5 2024 (RSBN) — DOGE: $2 trillion vs the record
+    https://www.youtube.com/watch?v=EXXZMFKsF8s
+[n1_doge_two_trillion] Madison Square Garden rally, Oct 27 2024 (FOX 4) — DOGE: $2 trillion vs the record
+    https://www.youtube.com/watch?v=sLiB1LUC4Fs
+[n1_doge_two_trillion] The Wall Street Journal, May 30 2025 (goal cut to $1T; Boccia) — DOGE: $2 trillion vs the record
+    https://www.youtube.com/watch?v=8yRmHoCtTg8
+[n1_doge_two_trillion] DOGE claimed $215B (Fox Nashville, Aug 8 2026) — DOGE: $2 trillion vs the record
+    https://www.youtube.com/watch?v=FXhG0K20vqw
+[n1_doge_two_trillion] GAO audit of Wall of Receipts, Aug 6 2026 (via WTOP/AP) — DOGE: $2 trillion vs the record
+    https://wtop.com/government/2026/08/doge-claims-of-saving-110-billion-are-incorrect-and-unreliable-watchdog-says/
+[n1_doge_two_trillion] KTVU, Jul 7 2026 (DOGE ceases operations) — DOGE: $2 trillion vs the record
+    https://www.youtube.com/watch?v=HcIBs1ZilTc
+[n1_doge_two_trillion] CBO Monthly Budget Review, Oct 2026 (spending +$386B) — DOGE: $2 trillion vs the record
+    https://www.cbo.gov/system/files/2026-10/61985-MBR.pdf
+[n1_doge_two_trillion] KVUE — Watchdog report: DOGE overstated savings on federal 'receipts' website
+    https://www.youtube.com/watch?v=TwpxdYExYKE
+[bumper] AFGuidesHD — Joe Biden ending scene
+    https://youtu.be/Dn6wCLRVCNo

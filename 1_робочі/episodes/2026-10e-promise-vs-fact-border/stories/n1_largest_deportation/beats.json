@@ -1,0 +1,130 @@
+{
+ "id": "n1_largest_deportation",
+ "number": 1,
+ "headline": "'Largest deportation' vs the counts",
+ "sources": [
+  {
+   "outlet": "Migration Policy Institute press release, Oct 22 2026 (figures also via Newsweek, AP/Fox stations)",
+   "url": "https://www.migrationpolicy.org/press-release/deportations-during-first-18-months-trump"
+  },
+  {
+   "outlet": "ABC News / Good Morning America, Jul 21 2026 (ICE FY2026 removals 356,389)",
+   "url": "https://www.goodmorningamerica.com/news/story/ice-350000-individuals-removed-fiscal-year-2026-134948878"
+  },
+  {
+   "outlet": "Newsweek (DHS spokesperson response to MPI)",
+   "url": "https://www.newsweek.com/nearly-1-million-deported-from-us-under-trump-2-0-analysis-12605634"
+  },
+  {
+   "outlet": "AP via FOX 5 Atlanta (administration 1.2 million claim, 1.86M record, 26%)",
+   "url": "https://www.fox5atlanta.com/news/deportations-not-meeting-trumps-aggressive-targets-report-finds.amp"
+  },
+  {
+   "outlet": "ABC News video, Oct 24 2026",
+   "url": "https://www.youtube.com/watch?v=hALyKFDjWJw"
+  },
+  {
+   "outlet": "CBS News video, Oct 2 2026",
+   "url": "https://www.youtube.com/watch?v=rOwx8ll-b5c"
+  },
+  {
+   "outlet": "Roll Call Factbase, Indianola Jan 14 2024",
+   "url": "https://www.youtube.com/watch?v=-n6wwSYhWyc"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Trump promised the largest deportation operation in American history. The answer depends on what you count.",
+   "visuals": [
+    "n1_vis_nbc_rally_a",
+    "n1_vis_nbc_signs_a",
+    "n1_vis_nbc_wire"
+   ],
+   "plate": "Promise: 'largest deportation operation in American history' (Iowa, Jan 14 2024)"
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_promise",
+   "caption": "and begin the largest deportation operation in American history.",
+   "label": "via Roll Call Factbase (Iowa, Jan 14 2024)"
+  },
+  {
+   "type": "narr",
+   "text": "Through July 11, ICE posted 356,389 removals for fiscal 2026. Tom Homan says the Obama-era record is broken.",
+   "visuals": [
+    "n1_vis_nbc_icevest",
+    "n1_vis_nbc_wall",
+    "n1_vis_cm_homan_a"
+   ],
+   "plate": "ICE removals, FY2026 through Jul 11: 356,389"
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_homan",
+   "caption": "We removed 409,000 people, which was a record at the time. We've since broken that record.",
+   "label": "via CBS News"
+  },
+  {
+   "type": "narr",
+   "text": "MPI counts removals and returns from FOIA data: about 980,000 from January 20, 2025 to July 31, 2026. Its record year, 2000, was 1.86 million.",
+   "visuals": [
+    "n1_vis_abc_ros_a",
+    "n1_vis_abc_anchor",
+    "n1_vis_nbc_wire",
+    "n1_vis_nbc_wall"
+   ],
+   "plate": "MPI: ~980,000 deportations, Jan 20 2025 - Jul 31 2026 (removals + returns)"
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_mpi26",
+   "caption": "are up 26% compared to the yearly average during the Biden administration.",
+   "label": "via ABC News (MPI analysis, not verified by ABC)"
+  },
+  {
+   "type": "narr",
+   "text": "The administration says it has removed 1.2 million; MPI could not verify that. A DHS spokesperson called the MPI report fake news.",
+   "visuals": [
+    "n1_vis_cm_drive",
+    "n1_vis_nbc_bp_pod",
+    "n1_vis_nbc_wire"
+   ],
+   "plate": "Administration claim: 1.2 million removed (MPI: unverified)"
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_rosdata",
+   "caption": "source of government data, and it's unfortunate that DHS has stopped releasing reports.",
+   "label": "via ABC News"
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_rosborder",
+   "caption": "It's still the case that most people who are being deported are people who recently arrived at the border.",
+   "label": "via ABC News"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: ICE counts formal removals, MPI adds returns, so the measures differ. Also uneven: 980,000 spans 18 months; records are single-year totals.",
+   "visuals": [
+    "n1_vis_nbc_signs_a",
+    "n1_vis_cbs_reporter",
+    "n1_vis_nbc_icevest",
+    "n1_vis_nbc_wall"
+   ],
+   "plate": "Different measures: removals vs removals + returns"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: a final fiscal 2026 ICE total, or restored monthly DHS data, could narrow the gap between the counts, or widen it.",
+   "visuals": [
+    "n1_vis_cm_drive",
+    "n1_vis_nbc_wire",
+    "n1_vis_abc_ros_a",
+    "n1_vis_nbc_bp_pod"
+   ],
+   "plate": "Open question: final FY2026 ICE total"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "n6_hgtv",
+ "number": 6,
+ "headline": "Obama: Trump belongs on HGTV",
+ "sources": [
+  {
+   "outlet": "TheWrap",
+   "url": "https://www.thewrap.com/media-platforms/politics/barack-obama-roasts-trump-white-house-renovations/"
+  },
+  {
+   "outlet": "Fox 9 (Obama Ohio rally)",
+   "url": "https://www.fox9.com/news/obama-compares-trumps-white-house-renovations-saddam-hussein-opening-cheesecake-factory-ohio-rally"
+  },
+  {
+   "outlet": "Forbes Breaking News",
+   "url": "https://www.youtube.com/watch?v=m_p3xC5QBqE"
+  },
+  {
+   "outlet": "CNN",
+   "url": "https://www.youtube.com/watch?v=rBM_CxC0uQY"
+  },
+  {
+   "outlet": "The Daily Show",
+   "url": "https://www.youtube.com/watch?v=2nIS10ia0fs"
+  },
+  {
+   "outlet": "KPBS (Corinth rally)",
+   "url": "https://www.kpbs.org/news/politics/2026/10/26/trump-campaigns-in-mississippi-highlighting-republicans-challenges"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Obama campaigned in Cleveland and noticed the president seems very busy with home renovations.",
+   "visuals": [
+    "n6_vis_obama_wide",
+    "n6_vis_obama_noticed"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_obama_hgtv",
+   "caption": "He should be on HGTV?",
+   "label": "via Forbes Breaking News"
+  },
+  {
+   "type": "narr",
+   "text": "Obama's list: a giant ballroom, a paved Rose Garden, a helicopter pad, and gold everywhere.",
+   "visuals": [
+    "n6_vis_obama_ballroom",
+    "n6_vis_obama_gold"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_obama_saddam",
+   "caption": "He's got the White House looking like Saddam Hussein opened a Cheesecake Factory.",
+   "label": "via Forbes Breaking News"
+  },
+  {
+   "type": "sot",
+   "clip": "n6_react_ds_joke",
+   "caption": "Barack Obama with an illegal joke strike on an American citizen.",
+   "label": "via The Daily Show"
+  },
+  {
+   "type": "narr",
+   "text": "Trump hit back at his Mississippi rally.",
+   "visuals": [
+    "n6_vis_trump_rally1"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_trump_cheesecake",
+   "caption": "Isn't that a nice thing to do? He said, this is a cheesecake factory, can you believe it?",
+   "label": "via CNN"
+  },
+  {
+   "type": "sot",
+   "clip": "n6_react_ds_china",
+   "caption": "We do not ship cheesecake jobs to China.",
+   "label": "via The Daily Show"
+  },
+  {
+   "type": "narr",
+   "text": "He added the White House is in better shape than in 1792, the year construction began.",
+   "visuals": [
+    "n6_vis_trump_rally2",
+    "n6_vis_trump_rally3"
+   ]
+  }
+ ]
+}

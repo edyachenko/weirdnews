@@ -1,0 +1,7 @@
+{
+  "theme": ["theme_1.m4a", "theme_2.m4a"],
+  "bed_a": ["bed_a_1.m4a", "bed_a_2.m4a"],
+  "bed_b": ["bed_b_1.m4a", "bed_b_2.m4a"],
+  "outro": ["outro_1.m4a", "outro_2.m4a"],
+  "riser": ["riser_1.m4a", "riser_2.m4a"]
+}

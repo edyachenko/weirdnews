@@ -1,0 +1,108 @@
+{
+ "id": "n3_energy_in_half_electricity",
+ "number": 3,
+ "headline": "Energy bills: 'in half' vs data",
+ "sources": [
+  {
+   "outlet": "Business Today (Trump Detroit Economic Club speech, Oct 2024)",
+   "url": "https://www.youtube.com/watch?v=7y8qV4OTZgs"
+  },
+  {
+   "outlet": "BLS CPI release (Oct 14 2026)",
+   "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+  },
+  {
+   "outlet": "BLS average electricity price series APU000072610 via FRED",
+   "url": "https://fred.stlouisfed.org/series/APU000072610"
+  },
+  {
+   "outlet": "Forbes Breaking News (CPI Sep 2026, Iran war context)",
+   "url": "https://www.youtube.com/watch?v=7zlD8bAB14A"
+  },
+  {
+   "outlet": "CBS Pittsburgh / KDKA (Energy Sec. Wright, ratepayer pledge, Oct 2026)",
+   "url": "https://www.youtube.com/watch?v=gk9eJjvGRY8"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "In October 2024, at the Detroit Economic Club, Donald Trump made a promise about household energy costs. Here it is, and what official data shows after his twelve-month deadline.",
+   "visuals": [
+    "n3_v_trump_detroit_1",
+    "n3_v_trump_detroit_2",
+    "n3_v_trump_detroit_3",
+    "n3_v_trump_detroit_4"
+   ],
+   "plate": "Promise (Oct 2024): cut energy and electricity prices 'in half' within 12 months of taking office"
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_promise_half",
+   "caption": "I will cut the price of energy and electricity in half.",
+   "label": "via Business Today"
+  },
+  {
+   "type": "narr",
+   "text": "Bureau of Labor Statistics data: average electricity cost 17.9 cents per kilowatt-hour in January 2025, and 19.6 cents in September 2026, up 9.5 percent. He also promised cheaper gasoline.",
+   "visuals": [
+    "n3_v_cbs_house",
+    "n3_v_cbs_bill",
+    "n3_v_cbs_skyline",
+    "n3_v_cbs_worker"
+   ],
+   "plate": "BLS avg electricity: 17.9 c/kWh Jan 2025 -> 19.6 c/kWh Sep 2026 (+9.5%)"
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_promise_gas",
+   "caption": "For your car, it's going to be 50, 50 percent cheaper than it is right now.",
+   "label": "via Business Today"
+  },
+  {
+   "type": "narr",
+   "text": "Bureau of Labor Statistics, released October 14: over twelve months to September, electricity rose 4.4 percent and energy overall rose 20.4 percent. Forbes ties the fuel surge to the Iran war.",
+   "visuals": [
+    "n3_v_fb_road",
+    "n3_v_fb_pump",
+    "n3_v_fb_cashier",
+    "n3_v_fb_store"
+   ],
+   "plate": "CPI Sep 2026 y/y: electricity +4.4%, energy +20.4% (BLS, released Oct 14)"
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_wright_pledge",
+   "caption": "You've got to fund or build yourself more generation than you're going to consume.",
+   "label": "via CBS Pittsburgh"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take: this is analysis, not fact. One unfair factor is the Iran-related oil shock hitting fuel prices. Electricity differs: states regulate rates, and data-center demand matters.",
+   "visuals": [
+    "n3_v_pit_datacenter_aerial",
+    "n3_v_pit_datacenter_racks",
+    "n3_v_pit_terminal",
+    "n3_v_pit_linework"
+   ],
+   "plate": "Analyst's take (analysis, not fact)"
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_reporter_not_order",
+   "caption": "It's a pledge, not an order, and all states didn't sign on.",
+   "label": "via CBS Pittsburgh"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, part two: electricity is still up 9.5 percent, so that measure missed the promise. What could turn out differently: the pledge may limit data-center costs, or fuel prices may ease.",
+   "visuals": [
+    "n3_v_fb_grocery",
+    "n3_v_fb_clothes",
+    "n3_v_pit_linework",
+    "n3_v_fb_road"
+   ],
+   "plate": "Analyst's take (analysis, not fact)"
+  }
+ ]
+}

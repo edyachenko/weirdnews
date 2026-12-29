@@ -1,0 +1,206 @@
+{
+  "episode": "2026-10b-trump-two-weeks",
+  "window": "2026-10-12..2026-10-27",
+  "researched": "2026-10-27",
+  "excluded_already_covered_in_07_2026-10": [
+    "SC/Clemson rally Oct 21: Haley 'EUHHH' noise, Pulitzer/Nobel name, Halloween=Election Day (was #6 'rally sentences')",
+    "Talarico vegan vomit", "Nobel snub / Norway (also skip 'Norway sucks' Oct 25 follow-up)", "AI 'Super Intelligence'", "take out LA", "Trump Ocean / renaming bodies of water"
+  ],
+  "notes": "Upload dates/views checked with yt-dlp on 2026-10-27. View counts will grow. Exact spoken words must be verified from the clip during footage stage where marked. Satire segments are for reaction beats only (trim from the show's own upload).",
+  "proposed_order_6_to_1": ["vance_endorsement_dodge","zacharia_five_days","tiger_ai_video","alaska_two_sullivans","husted_body","minaj_backside"],
+  "candidates": [
+    {
+      "id": "minaj_backside", "rank": 1, "proposed": "#1",
+      "date": "2026-10-25 (Port Huron, MI rally)",
+      "pitch": "Mid-speech Trump stops to review Nicki Minaj's backside, asks her to stand, then hopes she's not insulted.",
+      "quote_or_action": "Calls it 'one hell of a beautiful a**' (Rolling Stone headline: 'Get a load of Nicki Minaj's butt'); asks her to stand and face the crowd; reportedly 'I've never done that with a man before' line in same rally (DRM clip title) - VERIFY exact words in clip.",
+      "sources": ["https://www.fox10tv.com/2026/10/26/trump-says-nicki-minaj-has-one-hell-beautiful-that-is-hard-miss-during-campaign-rally/", "https://www.rollingstone.com/politics/politics-news/trump-nicki-minaj-body-michigan-rally-midterms-1235647878/", "https://www.latintimes.com/trump-nicki-minaj-michigan-rally-endorsement-600604"],
+      "moment_videos": [
+        {"url": "https://www.youtube.com/watch?v=CHk0euozBc8", "channel": "Inside Edition", "date": "2026-10-26", "dur_s": 139, "views": 78437},
+        {"url": "https://www.youtube.com/watch?v=kVbNztEMr4w", "channel": "CTV News", "date": "2026-10-26", "dur_s": 119, "views": 21442},
+        {"url": "https://www.youtube.com/watch?v=mxSoPxont8A", "channel": "Forbes Breaking News", "date": "2026-10-25", "dur_s": 203, "views": 147447},
+        {"url": "https://www.youtube.com/watch?v=DXnTtwmA_2k", "channel": "Fox News (Minaj on stage)", "date": "2026-10-25", "dur_s": 221, "views": 440926}
+      ],
+      "satire_videos": [
+        {"url": "https://www.youtube.com/watch?v=2nIS10ia0fs", "show": "The Daily Show", "date": "2026-10-27", "dur_s": 1228, "views": 3570216},
+        {"url": "https://www.youtube.com/watch?v=5HNo4Cz5Yec", "show": "Jimmy Kimmel Live", "date": "2026-10-27", "dur_s": 886, "views": 3456649}
+      ],
+      "uncertainty": "Low. Facts solid across Rolling Stone/Fox/CNN. Exact words need clip check."
+    },
+    {
+      "id": "husted_body", "rank": 2, "proposed": "#2",
+      "date": "2026-10-12 Youngstown OH; 2026-10-17 N. Kentucky; 2026-10-20 Greenville NC",
+      "pitch": "Trump keeps telling rallies, in detail, how he studied Sen. Jon Husted's body - three rallies in nine days.",
+      "quote_or_action": "'I looked at his ass' (Youngstown); 'I'm studying his body'; 'It's like a pile of muscle' (Greenville); 'I never did that with a man before' (KY). Crowd laughs and applauds; Vance jokes 'I'm not talking about Jon Husted's ass'.",
+      "sources": ["https://www.newsweek.com/donald-trump-gushes-over-jon-husted-body-again-ohio-senate-race-midterms-12597420", "https://www.ibtimes.co.uk/trump-comments-jon-husted-physique-rally-1826960", "https://atlantablackstar.com/2026/10/13/trump-makes-bonkers-admission-about-gop-senators-body/", "https://www.thedailybeast.com/obsessed/jimmy-fallon-spots-the-wildest-part-of-trumps-thirsty-rant"],
+      "moment_videos": [
+        {"url": "https://www.youtube.com/watch?v=fchWBtmgh0o", "channel": "C-SPAN", "date": "2026-10-13", "dur_s": 190, "views": 150896},
+        {"url": "https://www.youtube.com/watch?v=tmJ3FyLaLIk", "channel": "New York Post", "date": "2026-10-13", "dur_s": 92, "views": 28303},
+        {"url": "https://www.youtube.com/watch?v=wmNLUt72xXw", "channel": "Forbes Breaking News (Greenville)", "date": "2026-10-21", "dur_s": 324, "views": 12547},
+        {"url": "https://www.youtube.com/watch?v=2SxFUL5w368", "channel": "19 News", "date": "2026-10-21", "dur_s": 71, "views": 57505},
+        {"url": "https://www.youtube.com/watch?v=TFeaWf5zAaU", "channel": "Forbes Breaking News (Vance joke)", "date": "2026-10-21", "dur_s": 66, "views": 24066},
+        {"url": "https://www.youtube.com/watch?v=Lj4qD6WddGI", "channel": "Fox News Clips (Husted responds)", "date": "2026-10 (verify)", "dur_s": 616, "views": 40644}
+      ],
+      "satire_videos": [
+        {"url": "https://www.youtube.com/watch?v=ymQhixom0g0", "show": "The Daily Show", "date": "2026-10-21/22", "dur_s": 625, "views": 2094256},
+        {"url": "https://www.youtube.com/watch?v=339-czfSS5s", "show": "Tonight Show (Fallon)", "date": "2026-10-23", "dur_s": 491, "views": 435583},
+        {"url": "https://www.youtube.com/watch?v=qgfq6_tdjFo", "show": "MS NOW Lawrence (commentary, not satire)", "date": "verify", "dur_s": 697, "views": 725790}
+      ],
+      "uncertainty": "Low on facts. Optional: merge with Minaj as one 'body reviews' story if two thirst stories feel repetitive."
+    },
+    {
+      "id": "alaska_two_sullivans", "rank": 3, "proposed": "#3",
+      "date": "2026-10-22/23",
+      "pitch": "Trump orders DOJ to sue to block Alaska's Senate result if a Democrat wins - because two Republicans on the ballot have almost the same name.",
+      "quote_or_action": "'I'm the one that said do it' (to reporters); Truth Social called second Sullivan on the ballot a 'scam'; 'Even 1, 2, or 3% could make the difference'.",
+      "sources": ["https://thedailyrecord.com/2026/10/23/trump-doj-lawsuit-block-alaska-senate-certification-name-confusion/", "https://www.democracydocket.com/news-alerts/trump-on-doj-challenge-to-alaska-election-im-the-one-that-said-do-it/", "https://www.joemygod.com/2026/10/trump-i-ordered-doj-to-sue-over-alaska-senate-race/"],
+      "moment_videos": [
+        {"url": "https://www.youtube.com/watch?v=ntE0hryN0OE", "channel": "CNN", "date": "2026-10-23", "dur_s": 527, "views": 555756},
+        {"url": "https://www.youtube.com/watch?v=wkdxzwA-Tb8", "channel": "CNN ('I'm the one who said do it')", "date": "2026-10-24", "dur_s": 539, "views": 537738}
+      ],
+      "satire_videos": [
+        {"url": "https://www.youtube.com/watch?v=DSuqH79btC8", "show": "Tonight Show (Fallon)", "date": "2026-10-27", "dur_s": 493, "views": 276803}
+      ],
+      "uncertainty": "Medium: less visual/funny, more legalistic; need a short Trump SOT clip. Fallon title mentions 'Don Jr. bankrolled wedding' - unverified, don't use."
+    },
+    {
+      "id": "tiger_ai_video", "rank": 4, "proposed": "#4",
+      "date": "2026-10-13",
+      "pitch": "Hours after posting footage of a fatal tiger attack ('Don't mess with nature'), Trump posts an AI video of himself wrestling and hugging a tiger to 'The Lion Sleeps Tonight'.",
+      "quote_or_action": "Caption 'Don't ever mess with nature! President DJT.' on the attack footage; second post: AI video of Trump tackling then embracing the tiger. Victim: William Chapman, 23, Yorkshire Wildlife Park. Piers Morgan: 'appallingly tasteless', 'delete it'.",
+      "sources": ["https://www.itv.com/news/calendar/2026-10-14/trump-accused-of-mocking-fatal-tiger-attack-for-a-cheap-laugh", "https://politicalwire.com/2026/10/14/trump-posts-ai-video-of-him-taming-tiger-that-killed-man/", "https://www.thewrap.com/culture-lifestyle/culture/piers-morgan-donald-trump-ai-tiger-attack-video/", "https://newsweek.com/donald-trump-big-cats-mauling-videos-truth-social-12564169"],
+      "moment_videos": [
+        {"url": "https://www.youtube.com/watch?v=PBWH2x76dto", "channel": "The Independent (shows the AI video)", "date": "2026-10-14", "dur_s": 67, "views": 188019},
+        {"url": "https://www.youtube.com/watch?v=hwOzFT_1C_0", "channel": "TalkTV", "date": "2026-10-15", "dur_s": 313, "views": 43740}
+      ],
+      "satire_videos": [
+        {"url": "https://www.youtube.com/watch?v=QKppvCsSO6Y", "show": "Jimmy Kimmel Live (tiger bit, Daily Beast: 'Kimmel Torches Trump's Tiger Fantasy')", "date": "2026-10-16", "dur_s": 984, "views": 3799489}
+      ],
+      "uncertainty": "Facts solid, but sensitive: real death, family asked people to stop sharing the attack footage. Do NOT show the attack footage, only Trump's AI clip and the post; mock Trump, not the victim. The AI clip is Trump's own post (fine to show). It may be removed from Truth Social; use news uploads."
+    },
+    {
+      "id": "zacharia_five_days", "rank": 5, "proposed": "#5",
+      "date": "2026-10-09 hired; 2026-10-13 first briefing; 2026-10-16 out",
+      "pitch": "Trump's surprise new press secretary lasts five days: shaky first briefing, 'my president... I mean my husband' slip, Trump says she's 'better off being happy'.",
+      "quote_or_action": "Slip at briefing/speech: 'My President... I mean, my husband' (CNN-News18 clip title - VERIFY words); Trump publicly doubted her future, said he'd 'have a discussion with her'; she left after ~5 days.",
+      "sources": ["https://www.kptv.com/2026/10/16/trump-casts-doubt-press-secretary-katie-zacharias-future/", "https://www.cleveland19.com/2026/10/16/trump-casts-doubt-press-secretary-katie-zacharias-future/", "https://www.bluewin.ch/en/news/u.s.-sources-trump-s-spokesperson-zacharia-steps-down-li.3638833"],
+      "moment_videos": [
+        {"url": "https://www.youtube.com/watch?v=GTOYeYAaoRA", "channel": "CNN-News18 (slip)", "date": "2026-10-13", "dur_s": 154, "views": 224791},
+        {"url": "https://www.youtube.com/watch?v=AJ6jRxHy9xc", "channel": "Associated Press (full briefing)", "date": "2026-10-13", "dur_s": 863, "views": 937909},
+        {"url": "https://www.youtube.com/watch?v=NQe35Oc6Do0", "channel": "CBS News (full briefing)", "date": "2026-10-13", "dur_s": 925, "views": 336153},
+        {"url": "https://www.youtube.com/watch?v=7bDsjufozzk", "channel": "MassLive (Trump asks her to reconsider)", "date": "2026-10 (verify)", "dur_s": 238, "views": 70386}
+      ],
+      "satire_videos": [
+        {"url": "https://www.youtube.com/watch?v=25PihIm_Nd0", "show": "Jimmy Kimmel Live", "date": "2026-10-14", "dur_s": 998, "views": 7766497},
+        {"url": "https://www.youtube.com/watch?v=4K1Cz42AYxY", "show": "Jimmy Kimmel Live", "date": "2026-10-16", "dur_s": 853, "views": 6059669},
+        {"url": "https://www.youtube.com/watch?v=aX_Yx6fAS78", "show": "22 Minutes (Canadian satire)", "date": "2026-10-19", "dur_s": 122, "views": 3423134},
+        {"url": "https://www.youtube.com/watch?v=eUlYanbzKtY", "show": "LateNight (Kimmel clip, 3rd-party channel)", "date": "2026-10-16", "dur_s": 113, "views": 1316402}
+      ],
+      "uncertainty": "Medium: the funniest gaffe is Zacharia's, not Trump's; Trump angle is hire/firing. Claims about her 'lawyer' credential are reported but keep out unless sourced again. Skip 'body language' reaction channels."
+    },
+    {
+      "id": "vance_endorsement_dodge", "rank": 6, "proposed": "#6",
+      "date": "2026-10-20 (Oval Office)",
+      "pitch": "Asked right next to his VP whether he'll endorse Vance in 2028, Trump says 'it's early' while Vance's face does the talking.",
+      "quote_or_action": "'It's early.' 'We have to get through the midterms. We'll see how it goes.' (Mediaite: 'way too early to even be thinking about that' re donor report). Vance said that week 'if I run, the president will endorse me'.",
+      "sources": ["https://www.mediaite.com/media/news/trump-denies-privately-telling-donors-hes-endorsing-jd-vance-way-too-early/", "https://news.meaww.com/trump-sidesteps-2028-endorsement-for-jd-vance-after-vice-president-predicts-his-backing", "https://abc7news.com/story/jd-vance-says-he-thinks-trump-would-endorse-ran-president/19959646/"],
+      "moment_videos": [
+        {"url": "https://www.youtube.com/watch?v=kQQdxC4ujM8", "channel": "Forbes Breaking News", "date": "2026-10-20", "dur_s": 251, "views": 57025},
+        {"url": "https://www.youtube.com/watch?v=sdGVMn83wJ8", "channel": "New York Post (Vance's face)", "date": "2026-10-21", "dur_s": 271, "views": 20469},
+        {"url": "https://www.youtube.com/watch?v=zu5SWifVuY8", "channel": "PBS NewsHour", "date": "2026-10-20", "dur_s": 32, "views": 32885}
+      ],
+      "satire_videos": [
+        {"url": "https://www.youtube.com/watch?v=_mdzG_gJ2ZU", "show": "Late Night with Seth Meyers", "date": "2026-10-22", "dur_s": 1140, "views": 2018686},
+        {"url": "https://www.youtube.com/watch?v=9cMMX1Cxk90", "show": "The Daily Show (Vance's new laugh)", "date": "2026-10-23", "dur_s": 473, "views": 2640046}
+      ],
+      "uncertainty": "Low on facts; sources differ on exact day (Tue Oct 20 vs Thu). 'Vance's face turned bright red' is NY Post's wording, check visually. Lighter comedic punch than others."
+    },
+    {
+      "id": "melania_impossible", "rank": 7, "proposed": null,
+      "date": "2026-10-19",
+      "pitch": "At a women's-health executive order signing Trump says Melania has been 'impossible to live with' since her documentary; Meyers mocks the 'actually' he tacks onto a compliment.",
+      "quote_or_action": "'Since then, she's been impossible to live with.'",
+      "sources": ["https://www.realitytea.com/2026/10/21/seth-meyers-donald-trump-melania-compliment-joke/", "https://www.yahoo.com/entertainment/tv/articles/seth-meyers-mocks-one-word-063008887.html", "https://www.mandatory.com/news/1874725-seth-meyers-donald-trump-melania-compliment-joke"],
+      "moment_videos": [{"url": "https://www.youtube.com/watch?v=H0_SxH5WT4A", "channel": "Forbes Breaking News", "date": "2026-10-22", "dur_s": 389, "views": 18159}],
+      "satire_videos": [{"url": "(Meyers monologue Oct 19/20, URL not found)", "show": "Late Night with Seth Meyers", "views": null}],
+      "uncertainty": "Quote is from Mediaite-style rundown (actually said at SC rally per that list; Seth segment tied to Oct 19 EO) - dates conflict, verify before using."
+    },
+    {
+      "id": "youngstown_fat_guy", "rank": 8, "proposed": null,
+      "date": "2026-10-12",
+      "pitch": "Protester dragged out of the Youngstown rally; Trump mocks him as a 'fat guy' who should 'go on a diet'.",
+      "quote_or_action": "'He's a fat guy', 'He's gotta go on a diet' (headline wording).",
+      "sources": ["https://www.youtube.com/watch?v=E6-BBOIDBA0 (NY Post video)", "https://www.youtube.com/watch?v=7eHTgLsMczs (WKBN27 video)"],
+      "moment_videos": [
+        {"url": "https://www.youtube.com/watch?v=E6-BBOIDBA0", "channel": "New York Post", "date": "2026-10-13", "dur_s": 119, "views": 111507},
+        {"url": "https://www.youtube.com/watch?v=7eHTgLsMczs", "channel": "WKBN27", "date": "2026-10-12/13", "dur_s": 76, "views": 60715}
+      ],
+      "satire_videos": [],
+      "uncertainty": "No written article source found yet (video only); no satire segment found. Mean-spirited angle."
+    },
+    {
+      "id": "leakers_shot", "rank": 9, "proposed": null,
+      "date": "2026-10-14 (Bullhead City, AZ)",
+      "pitch": "Trump on leakers of an Iran B-2 mission: 'leakers should be shot' - crowd cheers.",
+      "quote_or_action": "'In my opinion, leakers should be shot.'",
+      "sources": ["https://dailysignal.com/2026/10/15/trump-says-those-who-leak-military-plans-deserve-death-penalty", "https://kmph.com/news/nation-world/trump-says-military-leakers-should-be-shot-amid-iran-bomber-mission-being-compromised-arizona-rally-montana-air-force"],
+      "moment_videos": [
+        {"url": "https://www.youtube.com/watch?v=1hXxT-Q4Wik", "channel": "New York Post", "date": "2026-10-15", "dur_s": 300, "views": 67100},
+        {"url": "https://www.youtube.com/watch?v=I4FXJ4vtiuQ", "channel": "C-SPAN", "date": "2026-10-14", "dur_s": 82, "views": 10491}
+      ],
+      "satire_videos": [],
+      "uncertainty": "Newsworthy but dark, not funny; no satire segment found."
+    },
+    {
+      "id": "tim_scott_love", "rank": 10, "proposed": null,
+      "date": "2026-10-21 (Clemson/Pendleton SC rally)",
+      "pitch": "Trump declares his love for Sen. Tim Scott, with a caveat about how much he can fall for a man; critics say Kim Jong Un will be jealous.",
+      "quote_or_action": "Exact words not retrieved - verify in clip.",
+      "sources": ["https://www.ibtimes.co.uk/trump-praise-tim-scott-kim-jong-un-jokes-1827480"],
+      "moment_videos": [],
+      "satire_videos": [{"url": "https://www.youtube.com/watch?v=LTc4kp_liiI", "show": "The Daily Show (4:58 Tim Scott)", "date": "2026-10-24", "dur_s": 735, "views": 2563627}],
+      "uncertainty": "Same SC rally as the already-covered #6 in episode 07; no standalone clip found. Low priority."
+    },
+    {
+      "id": "hegseth_globe", "rank": 11, "proposed": null,
+      "date": "2026-10-22 (WaPo report)",
+      "pitch": "Hegseth's staff broke Eisenhower's WWII globe trying to move it to his office, and kept it quiet.",
+      "quote_or_action": "Pentagon: 'Accidents happen'; photos show a hole near Antarctica.",
+      "sources": ["https://newrepublic.com/post/216941/hegseth-staff-destroyed-globe-president-eisenhower", "https://jang.com.pk/en/75042-pete-hegseth-staff-breaks-historic-wwii-eisenhower-globe-while-moving-what-happened-news"],
+      "moment_videos": [{"url": "https://www.youtube.com/watch?v=i_2NIM9QiPk", "channel": "The Hill", "date": "2026-10-22", "dur_s": 191, "views": 12473}],
+      "satire_videos": [{"url": "https://www.youtube.com/watch?v=XTiftHEseWc", "show": "Tonight Show (Fallon)", "date": "2026-10-24", "dur_s": 814, "views": 1000000}],
+      "uncertainty": "Not a Trump moment (Hegseth); no footage of the event itself, only report photos; Pentagon disputes 'original vs replica'."
+    },
+    {
+      "id": "obama_hgtv_renovations", "rank": 12, "proposed": null,
+      "date": "2026-10-24..26",
+      "pitch": "Obama says Trump should be on HGTV; Trump tells Corinth rally that renovating the White House 'relaxes' him.",
+      "quote_or_action": "Obama: 'He should be on HGTV' (TheWrap). Trump (Corinth): renovating relaxes him (paraphrase).",
+      "sources": ["https://www.thewrap.com/media-platforms/politics/barack-obama-roasts-trump-white-house-renovations/", "https://www.kpbs.org/news/politics/2026/10/26/trump-campaigns-in-mississippi-highlighting-republicans-challenges"],
+      "moment_videos": [{"url": "https://www.youtube.com/watch?v=Czgee4MfD68", "channel": "RSBN full Corinth rally 10/26", "date": "2026-10-26", "dur_s": 5036, "views": 38522}],
+      "satire_videos": [
+        {"url": "https://www.youtube.com/watch?v=cOkwHPahSFc", "show": "Late Night with Seth Meyers", "date": "2026-10-27", "dur_s": 806, "views": 1461357},
+        {"url": "https://www.youtube.com/watch?v=2nIS10ia0fs", "show": "The Daily Show", "date": "2026-10-27", "dur_s": 1228, "views": 3570216}
+      ],
+      "uncertainty": "Trump's exact words not captured; very fresh. Overlaps theme of 'renaming/renovation' bits."
+    },
+    {
+      "id": "hegseth_livestream_execution", "rank": 13, "proposed": null,
+      "date": "2026-10-15",
+      "pitch": "Trump kills Hegseth's plan to livestream the firing-squad execution of Nidal Hasan: 'this event will not be livestreamed'.",
+      "sources": ["https://www.khaleejtimes.com/world/americas/trump-cancels-livestream-execution-fort-hood-killer", "https://www.thestar.com.my/news/world/2026/10/16/hegseth039s-tv-instincts-backfire-as-trump-rejects-execution-livestream"],
+      "moment_videos": [],
+      "satire_videos": [{"url": "https://www.youtube.com/watch?v=9cMMX1Cxk90", "show": "The Daily Show", "date": "2026-10-23", "dur_s": 473, "views": 2640046}],
+      "uncertainty": "Grim subject (execution); poor fit for laughs. Reject."
+    },
+    {
+      "id": "ramaswamy_ad_defense", "rank": 14, "proposed": null,
+      "date": "2026-10-22/23",
+      "pitch": "Trump defends Vivek Ramaswamy's ad featuring Amy Acton's estranged mother, twice, despite bipartisan criticism.",
+      "sources": ["https://www.youtube.com/watch?v=ePI9YkVcvOw (CNN)", "https://www.youtube.com/watch?v=AT2Ie8_YOIs (PBS)"],
+      "moment_videos": [{"url": "https://www.youtube.com/watch?v=ePI9YkVcvOw", "channel": "CNN", "date": "2026-10 (verify)", "dur_s": 918, "views": 274202}],
+      "satire_videos": [{"url": "https://www.youtube.com/watch?v=fxJpQajxrwM", "show": "Late Night with Seth Meyers (also holds the SC-rally bit, already used)", "date": "2026-10-21/22", "views": 2717508}],
+      "uncertainty": "Ugly rather than funny. Reject."
+    }
+  ]
+}

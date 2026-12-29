@@ -1,0 +1,129 @@
+{
+ "id": "n3_deficit_debt",
+ "number": 3,
+ "headline": "Debt: pay it off vs now",
+ "sources": [
+  {
+   "outlet": "RSBN, Trump York PA speech Aug 19 2024",
+   "url": "https://www.youtube.com/watch?v=URAbN1wR8os"
+  },
+  {
+   "outlet": "CBO Monthly Budget Review: September 2026 (Oct 8 2026)",
+   "url": "https://www.cbo.gov/publication/61985"
+  },
+  {
+   "outlet": "Treasury Fiscal Data, Debt to the Penny",
+   "url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny"
+  },
+  {
+   "outlet": "CNN, Aug 20 2026",
+   "url": "https://www.youtube.com/watch?v=dqKmjoKFiC0"
+  },
+  {
+   "outlet": "Fox Business, Oct 9 2026",
+   "url": "https://www.youtube.com/watch?v=RD19yPDdp1o"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "On August nineteenth, 2024, in York, Pennsylvania, Donald Trump spoke on the national debt. Here is his promise, and today's figures.",
+   "visuals": [
+    "n3_vis_york_pod",
+    "n3_vis_usat_capitol",
+    "n3_vis_york_rapidly"
+   ],
+   "plate": "Promise: York, PA, Aug 19 2024"
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_york_payoff",
+   "caption": "pay off debt of our country, because this country owes $35 trillion.",
+   "label": "via RSBN"
+  },
+  {
+   "type": "narr",
+   "text": "In the same speech, he made a second pledge.",
+   "visuals": [
+    "n3_vis_fb_pod"
+   ],
+   "plate": "Same speech, Aug 19 2024"
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_reduce",
+   "caption": "We're going to reduce our deficit. We're going to reduce our debt.",
+   "label": "via Roll Call Factbase"
+  },
+  {
+   "type": "narr",
+   "text": "CBO put the fiscal 2026 deficit near two trillion dollars. Treasury data show gross debt at forty point six trillion on October twenty-eighth, versus thirty-five point two in August 2024.",
+   "visuals": [
+    "n3_vis_fox_graphic",
+    "n3_vis_usat_money",
+    "n3_vis_usat_treasury",
+    "n3_vis_usat_columns",
+    "n3_vis_f24_money"
+   ],
+   "plate": "CBO FY2026 deficit ~$2.0T (Oct 8 2026). Gross debt $40.55T on Oct 28 2026 vs $35.18T on Aug 19 2024 (Treasury)"
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_cnn_why",
+   "caption": "Why? Because of government spending, because of tax cuts.",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "Heritage economist EJ Antoni, on Fox Business, said 1990s interest spending was relatively higher, but the trajectory worries him.",
+   "visuals": [
+    "n3_vis_antoni",
+    "n3_vis_cnn_board",
+    "n3_vis_usat_crowd"
+   ],
+   "plate": "Fox Business, Oct 9 2026"
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_antoni_crisis",
+   "caption": "So it's not necessarily that we're in crisis mode yet.",
+   "label": "via Fox Business"
+  },
+  {
+   "type": "narr",
+   "text": "A Fox Business panelist on the politics:",
+   "visuals": [
+    "n3_vis_fox_studio"
+   ],
+   "plate": "Fox Business, Oct 9 2026"
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_fox_incentive",
+   "caption": "that there is no political incentive for fiscal responsibility, period.",
+   "label": "via Fox Business"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: deficit and debt both rose, so the promise is unmet so far. But one year is a short test; debt rose under both parties.",
+   "visuals": [
+    "n3_vis_usat_capitol",
+    "n3_vis_usat_crowd",
+    "n3_vis_cnn_forty",
+    "n3_vis_usat_flag"
+   ],
+   "plate": "Analyst's take: analysis, not fact"
+  },
+  {
+   "type": "narr",
+   "text": "Older laws on Social Security and Medicare drive spending, and the 2025 tax law cut revenue. Growth or restraint could narrow the gap, though CBO says debt keeps climbing.",
+   "visuals": [
+    "n3_vis_usat_treasury",
+    "n3_vis_f24_money",
+    "n3_vis_usat_columns",
+    "n3_vis_cnn_board"
+   ],
+   "plate": "Analyst's take: analysis, not a forecast"
+  }
+ ]
+}

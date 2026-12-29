@@ -1,0 +1,267 @@
+{
+  "slug": "2026-10d-promise-vs-fact-economy",
+  "title": "Promise vs Fact: The Economy",
+  "period": "campaign 2024 vs data to Oct 2026",
+  "tone": "neutral explanatory (see 4_доки/docs/series-promise-vs-fact.md)",
+  "voice": {
+    "voice": "kokoro:am_michael",
+    "rate": "-5%"
+  },
+  "stories": [
+    {
+      "id": "n6_social_security_medicare_medicaid",
+      "number": 6,
+      "research_id": "e08_social_security_medicare_medicaid",
+      "brief": "'I will not cut one penny from Social Security or Medicare' (and Medicaid)",
+      "promise": {
+        "date": "2024-07-27",
+        "venue": "St. Cloud, Minnesota rally (Herb Brooks National Hockey Center)",
+        "quote": "'I will not cut one penny from Social Security or Medicare' [VERIFIED-SECONDARY: Scripps News 'Truth Be Told']. Axios (Mar 2024): the pledge covered Medicare and Social Security but was silent on Medicaid.",
+        "video_urls": [
+          {
+            "url": "https://www.fox9.com/video/1492029",
+            "title": "Trump speaks at rally in St. Cloud [FULL SPEECH] (Fox 9 page; YouTube mirror not confirmed)",
+            "channel": "Fox 9",
+            "approx_timestamp": "TO FIND ('Social Security', 'penny')"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=QZH_QRkczFI",
+            "title": "Former President Donald Trump just introduced 'no tax on social security' (from ep 13 file, different pledge)",
+            "channel": "as listed",
+            "approx_timestamp": "n/a here"
+          }
+        ]
+      },
+      "fact": {
+        "metric": "Benefit cuts enacted; Medicaid change in law; trust fund depletion dates",
+        "value_then": "Pledge: no cuts to SS or Medicare",
+        "value_now": "2026 Trustees reports (June 9 2026): Social Security OASI depletes late 2032 (one quarter earlier than last year); Medicare HI depletes Q2 2033 (11% payment cut then, 16% by 2040). No SS/Medicare benefit cut enacted (our reading; verify). Medicaid: One Big Beautiful Bill (signed 2025-07-04) cuts federal Medicaid spending by about $793B over 10 years (CBO, as reported) and raises uninsured by ~7.8M in 2034 (CBO range 7.8-10.9M by source); Medicaid spending still grows ($655.9B 2025 to $860.5B 2034).",
+        "as_of_date": "Trustees 2026-06-09; CBO July 2025 score",
+        "source_name": "SSA/CMS Trustees Reports 2026; CBO (OBBBA); Axios",
+        "source_url": "https://www.ssa.gov/oact/TRSUM/"
+      },
+      "caveats": "Trust-fund dates are driven by demographics and lower revenue from the senior tax deduction (taxation of benefits revenue fell) - so the new deduction (ep 13 p10) is linked. Statutory PAYGO sequester risk for Medicare from OBBBA: NOT verified, do not claim. Medicaid numbers are secondary (KFF, trade summaries); get CBO primary. Do not say Trump 'broke' a Medicaid pledge - he never made one on tape (as far as found).",
+      "footage_ideas": "Trustees report coverage (June 2026), KFF Medicaid explainers, congressional hearings on OBBBA."
+    },
+    {
+      "id": "n5_manufacturing_jobs",
+      "number": 5,
+      "research_id": "e04_manufacturing_jobs",
+      "brief": "'Bring back manufacturing' (mixed, recovering in 2026)",
+      "promise": {
+        "date": "2024-07 to 2024-10",
+        "venue": "Grand Rapids MI rally (Jul 20 2024: rebuild auto industry via tariffs); Detroit Economic Club (Oct 10 2024: 'Build it right here in Detroit, you don't have any tariffs' per Bridge Michigan); Detroit rally Oct 18 2024",
+        "quote": "'Build it right here in Detroit, you don't have any tariffs' [VERIFIED-SECONDARY: Bridge Michigan, Oct 10 2024 Detroit Economic Club]. A broader 'bring manufacturing jobs back' line: CBS paraphrase only [UNVERIFIED]. Find a verbatim 2024 line in Rev transcript https://www.rev.com/transcripts/trump-at-the-detroit-economic-club",
+        "video_urls": [
+          {
+            "url": "https://cbsnews.com/detroit/video/trump-speaks-to-detroit-economic-club-takes-jabs-at-the-city",
+            "title": "Trump speaks to Detroit Economic Club, takes jabs at the city (CBS Detroit page, not YouTube)",
+            "channel": "CBS Detroit",
+            "approx_timestamp": "TO FIND"
+          },
+          {
+            "url": "https://www.fox5atlanta.com/video/fmc-p541a7tkxydwfotx.amp",
+            "title": "President Trump gives a speech at the Detroit Economic Club (Fox 5 Atlanta page)",
+            "channel": "Fox 5",
+            "approx_timestamp": "TO FIND"
+          }
+        ]
+      },
+      "fact": {
+        "metric": "BLS Current Employment Statistics: manufacturing employment (FRED MANEMP)",
+        "value_then": "Jan 2025 level - TO FETCH from FRED MANEMP (not retrieved)",
+        "value_now": "Sep 2026: +9,000 jobs in month; August revised to +15,000; employment up 72,000 since a December 2025 low (BLS Employment Situation 2026-10-02). CNN fact-check (Daniel Dale): -77,000 manufacturing jobs from Feb 2025 through Apr 2026. White House CEA: +72,000 over first nine months of 2026, vs average -9,000/month in 2025.",
+        "as_of_date": "Sep 2026, released 2026-10-02 (next release 2026-11-06)",
+        "source_name": "BLS Employment Situation (Sep 2026); FRED MANEMP",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_10022026.htm"
+      },
+      "caveats": "Net change since Jan 2025 must be computed from MANEMP before air (likely still slightly negative or ~flat: -77k to Apr then roughly +60-70k). Economic Liberties (advocacy) says -75k; use BLS/CNN. Bridge Michigan: Michigan +5,000 mfg jobs since Jan 2025. Honest framing: down then up; tariff effect on input costs contested.",
+      "footage_ideas": "Factory floor news b-roll, BLS jobs-report coverage (Oct 2 2026), PBS NewsHour 'Manufacturing in America' segment."
+    },
+    {
+      "id": "n4_federal_workforce",
+      "number": 4,
+      "research_id": "e07_federal_workforce",
+      "brief": "Shrinking the federal government (promise delivered on headcount)",
+      "promise": {
+        "date": "2023-2024 campaign (Agenda47: dismantle 'deep state', Schedule F, hiring freeze, DOGE audit)",
+        "venue": "NOT FOUND as one clean quote",
+        "quote": "No verbatim pre-2025 headcount pledge verified. Candidate: Agenda47 'Schedule F' / 'cut the federal bureaucracy' videos; DOGE concept speech (Sept 5 2024 Economic Club of NY). Needs a clip search.",
+        "video_urls": [
+          {
+            "url": "https://www.youtube.com/watch?v=ekGoeX5AW4w",
+            "title": "Former President Donald Trump speaks at the Economic Club of New York - 9/5/2024 (DOGE segment TO FIND)",
+            "channel": "as listed",
+            "approx_timestamp": "TO FIND ('efficiency', 'government')"
+          }
+        ]
+      },
+      "fact": {
+        "metric": "BLS federal government employment (CES, incl. USPS) and OPM civilian count (excl. USPS)",
+        "value_then": "BLS federal ~3.010M (Jan 2025, per FedSmith)",
+        "value_now": "BLS federal ~2.674M (Aug 2026) = about -336,000 (secondary: FedSmith, verify on BLS series CES9091000001). OPM: workforce -10.3% in 2025 (about -238,000; separations 348,219 vs hires 116,912, Pew 2026-03-13); 2,028,138 civilians in Feb 2026, lowest since ~1966 (FedTools, citing OPM - verify). GAO-26-108583: CFO Act agencies -~256,000 (-11%) Dec 2024-Jan 2026.",
+        "as_of_date": "BLS Aug/Sep 2026; OPM Feb 2026",
+        "source_name": "BLS CES; OPM FedScope/new data; Pew Research; GAO-26-108583",
+        "source_url": "https://www.pewresearch.org/short-reads/2026/03/13/federal-workforce-shrank-10-in-trumps-first-year-back-in-office/"
+      },
+      "caveats": "Most separations were deferred resignations/voluntary, some courts reversed firings; GAO also found agencies like OPM lost >1/3 of staff, raising service questions. Headcount cut did not reduce total spending (+$386B in FY2026). Present as 'delivered, with trade-offs', not as good or bad.",
+      "footage_ideas": "Agency news coverage of layoffs/deferred resignation, GAO hearing clips, OPM Director statements."
+    },
+    {
+      "id": "n3_deficit_debt",
+      "number": 3,
+      "research_id": "e03_deficit_debt",
+      "brief": "'We're going to pay off the debt' / balance the budget",
+      "promise": {
+        "date": "2024-08-19",
+        "venue": "Economic speech, York, Pennsylvania (Precision Custom Components)",
+        "quote": "'We're going to pay off the debt of our country because this country owes $35 trillion, but that rapidly can come down.' [VERIFIED-SECONDARY: opinion piece quoting York speech; confirm in UCSB/Rev transcript https://www.presidency.ucsb.edu/node/374960 and singjupost transcript]. PolitiFact lists 'balance the federal budget fairly quickly' (Promise Broken) but date/venue are not 2024-specific.",
+        "video_urls": [
+          {
+            "url": "https://www.rawstory.com/trump-pennsylvania-economy/",
+            "title": "Watch live: Trump gives latest speech to crowd in Pennsylvania (article embeds a YouTube video, link not exposed)",
+            "channel": "Raw Story page",
+            "approx_timestamp": "TO FIND the YouTube upload by searching 'Trump York Pennsylvania economy speech August 19 2024'"
+          },
+          {
+            "url": "https://www.cbsnews.com/video/full-video-trump-speaks-to-voters-in-pennsylvania",
+            "title": "Full video: Trump speaks to voters in Pennsylvania (CBS News page; date NOT confirmed to be Aug 19 2024)",
+            "channel": "CBS News",
+            "approx_timestamp": "TO FIND; UNVERIFIED which event"
+          }
+        ]
+      },
+      "fact": {
+        "metric": "Federal deficit FY2026; gross debt; OBBBA deficit effect",
+        "value_then": "Debt ~$35T (Aug 2024 per his own quote); FY2025 deficit $1.8T",
+        "value_now": "FY2026 deficit $2.0T (6.2% of GDP), $218B above FY2025 and ~$140B above CBO baseline; third-largest nominal deficit ever after FY2020/21; spending $7.4T vs revenue $5.4T (CBO Monthly Budget Review for Sep 2026, summarized by CRFB 2026-10-08). Gross debt $40.388T on 2026-10-15 (from ep 13 file; crossed $40T Aug 18 2026) - confirm on fiscaldata.treasury.gov. CBO: One Big Beautiful Bill Act adds $3.4T to deficits 2025-34 (July 2025 score); a Feb 2026 update reportedly $4.7T through 2035 (Washington Examiner summary; UNVERIFIED).",
+        "as_of_date": "2026-10-08 (CBO); 2026-10-15 (Debt to the Penny)",
+        "source_name": "CBO Monthly Budget Review Sep 2026; Treasury Debt to the Penny",
+        "source_url": "https://www.cbo.gov/system/files/2026-10/61985-MBR.pdf"
+      },
+      "caveats": "FAIR POINTS: customs duties were refunded after the Supreme Court ruling (~$130B refunded) which worsened FY2026; corporate receipts fell from 2025 tax law; Social Security is a major spending driver (set by prior law). Debt also rose under Biden/earlier; do not frame as unique. Do not claim 'largest tax cut' as a quote without a pre-2025 clip.",
+      "footage_ideas": "CBO/Treasury briefing coverage, debt-clock b-roll (news), Bessent remarks on deficit, CRFB commentary."
+    },
+    {
+      "id": "n2_tariffs_who_pays",
+      "number": 2,
+      "research_id": "e01_tariffs_who_pays",
+      "brief": "Tariffs: 'the countries will pay' (mixed/complex)",
+      "promise": {
+        "date": "2024-10-15",
+        "venue": "Economic Club of Chicago, interview with Bloomberg editor John Micklethwait",
+        "quote": "Asked whether tariffs work like a national sales tax: 'No, because the countries will pay.' and 'They don't pay us anything.' [VERIFIED-SECONDARY: CNN rush transcript segment 2024-10-15; AP summary says he insisted tariffs are paid by foreign countries, not American consumers]. Wording to be confirmed in video.",
+        "video_urls": [
+          {
+            "url": "https://www.youtube.com/live/api9V-jaxYg",
+            "title": "Economic Club of Chicago livestream of Trump interview (link from campaign announcement; may be dead/private)",
+            "channel": "Economic Club of Chicago (per campaign page)",
+            "approx_timestamp": "TO FIND via auto-subs ('countries will pay', 'sales tax'); UNVERIFIED that link is still live"
+          },
+          {
+            "url": "https://nbcchicago.com/news/local/chicago-politics/re-watch-donald-trumps-full-interview-with-bloombergs-john-micklethwait/3574996",
+            "title": "Re-watch Trump's full interview with Bloomberg's John Micklethwait (NBC Chicago page, not YouTube)",
+            "channel": "NBC Chicago",
+            "approx_timestamp": "TO FIND"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Z2ACEVWKaCs",
+            "title": "Donald Trump full speech at campaign rally in Wilkes-Barre, PA (Aug. 17, 2024) (from ep 13 research; wording on tariffs not confirmed)",
+            "channel": "as listed",
+            "approx_timestamp": "TO FIND ('tariff')"
+          }
+        ]
+      },
+      "fact": {
+        "metric": "Share of the 2025 tariff burden borne by US firms/consumers; status of the tariffs",
+        "value_then": "Claim (Oct 2024): foreign countries pay, Americans do not",
+        "value_now": "NY Fed (Liberty Street, Feb 2026, customs data through Nov 2025): nearly 90% of the burden fell on US firms and consumers (94% in first 8 months of 2025; ~86% by Nov). CBO: only ~5% absorbed by foreign exporters. Supreme Court (Learning Resources v. Trump, Feb 2026, 6-3): IEEPA does not authorize tariffs. CBO Sep 2026 review: ~$130B of $166B eligible IEEPA refunds already paid to businesses; customs receipts fell sharply May-Sep 2026. Replacement: Section 122 10% (Feb 24 - Jul 24 2026, expired), then Section 301 10-12.5% on 60 economies from Jul 24 2026; Section 232 (steel/alu/copper 50%, autos) still in force. Yale Budget Lab: ~$1,100/household/yr under current law (Jul 24 2026, from ep 13 research).",
+        "as_of_date": "NY Fed Feb 2026; CBO MBR published 2026-10-08; Yale 2026-07-24",
+        "source_name": "NY Fed Liberty Street Economics; CBO; Supreme Court opinion; Yale Budget Lab",
+        "source_url": "https://libertystreeteconomics.newyorkfed.org/?p=43545"
+      },
+      "caveats": "White House (Hassett) disputes the NY Fed method; JPMorgan estimated consumers paid ~1/3 of the 2025 bill (from ep 13 file). Refunds go to importers of record, not consumers. Present range, not one number. Verify refund totals on CBO PDF https://www.cbo.gov/system/files/2026-10/61985-MBR.pdf. CBO tariff publication https://www.cbo.gov/publication/62704 returned 403 (not read).",
+      "footage_ideas": "Supreme Court ruling coverage (Feb 2026), port/customs b-roll, NY Fed study coverage, Hassett rebuttal."
+    },
+    {
+      "id": "n1_doge_two_trillion",
+      "number": 1,
+      "research_id": "e02_doge_two_trillion",
+      "brief": "DOGE: 'cut at least $2 trillion'",
+      "promise": {
+        "date": "2024-10-27",
+        "venue": "Madison Square Garden rally, New York (Elon Musk speaking at a Trump rally)",
+        "quote": "Musk told the rally he could cut the federal budget by 'at least $2 trillion' [VERIFIED-SECONDARY: multiple outlets]. NOTE: said by Musk on Trump's stage, not by Trump; need a Trump line too (he repeatedly endorsed the DOGE audit idea, e.g. Sept 5 2024 Economic Club NY: UNVERIFIED that he says the number).",
+        "video_urls": [
+          {
+            "url": "https://www.fox4news.com/video/1579320",
+            "title": "Elon Musk speaks at Trump rally: FULL SPEECH (NB: search result says this page is a JANUARY 2025 DC event, NOT MSG)",
+            "channel": "Fox 4",
+            "approx_timestamp": "do not use for MSG"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=ekGoeX5AW4w",
+            "title": "Former President Donald Trump speaks at the Economic Club of New York - 9/5/2024 (from ep 13 file; DOGE passage TO FIND)",
+            "channel": "as listed",
+            "approx_timestamp": "TO FIND ('efficiency', 'Elon')"
+          }
+        ]
+      },
+      "fact": {
+        "metric": "DOGE claimed savings vs $2T; GAO verification; actual federal deficit",
+        "value_then": "Promise: >= $2 trillion cut",
+        "value_now": "DOGE website: $215B claimed (unchanged since Jan 1 2026). GAO report (2026-08-06): of $110B claimed contract/grant/lease savings on the 'Wall of Receipts' (2025-01-20 to 2026-07-07), figures were incorrect/unsupported; method for 96% of grant savings could not be verified; ~2,000-2,503 'terminated' contracts weren't terminated; leases claimed $113M vs ~$53.5M. Musk himself called $2T 'best case' (Dec 2024) and cut the target to $150B for FY2026 (Apr 2025). Federal spending rose $386B (+6%) in FY2026 (CBO).",
+        "as_of_date": "GAO 2026-08-06; DOGE site 2026; CBO 2026-10-08",
+        "source_name": "GAO (report number TO FIND); CBO Monthly Budget Review Sep 2026",
+        "source_url": "https://wtop.com/government/2026/08/doge-claims-of-saving-110-billion-are-incorrect-and-unreliable-watchdog-says/"
+      },
+      "caveats": "Promise was Musk's, not Trump's; frame as 'campaign-stage pledge on the Trump rally stage'. Counts of non-terminated contracts differ by source (1,9xx vs 2,503 vs 13,476 total). Get GAO primary (gao.gov) before air. $215B is DOGE's own tally. Federal headcount fell (see e07), but spending rose.",
+      "footage_ideas": "GAO report coverage (CBS, Aug 2026), Senate HSGAC Peters/Blumenthal release, Musk 'best-case' interview clips (Dec 2024 / Apr 2025)."
+    }
+  ],
+  "story_order": [
+    "n6_social_security_medicare_medicaid",
+    "n5_manufacturing_jobs",
+    "n4_federal_workforce",
+    "n3_deficit_debt",
+    "n2_tariffs_who_pays",
+    "n1_doge_two_trillion"
+  ],
+  "cold_open_order": [
+    "n1_doge_two_trillion",
+    "n2_tariffs_who_pays",
+    "n3_deficit_debt",
+    "n6_social_security_medicare_medicaid",
+    "n5_manufacturing_jobs",
+    "n4_federal_workforce"
+  ],
+  "intro": {
+    "text": "The midterms are days away, so let's check the record. In this episode we put six campaign-era promises about the economy next to the latest official numbers. We play what was said, show where the data stands today, and add a short analyst's take on each. Tariffs, the deficit, federal jobs, factories, Social Security and DOGE. Let's look at the record.",
+    "visuals": [
+      "stories/n3_deficit_debt/clips/n3_vis_york_pod.mp4",
+      "stories/n5_manufacturing_jobs/clips/n5_v_det_podium.mp4",
+      "stories/n6_social_security_medicare_medicaid/clips/n6_vis_trump_a.mp4",
+      "stories/n1_doge_two_trillion/clips/n1_v_ec_trump1.mp4",
+      "stories/n2_tariffs_who_pays/clips/n2_vis_wh1.mp4",
+      "stories/n4_federal_workforce/clips/n4_vis_cbs_bldg.mp4",
+      "stories/n3_deficit_debt/clips/n3_vis_usat_capitol.mp4",
+      "stories/n1_doge_two_trillion/clips/n1_v_wsj_aerial.mp4",
+      "stories/n2_tariffs_who_pays/clips/n2_vis_port1.mp4"
+    ]
+  },
+  "outro": {
+    "text": "That was the record on the economy. Benefits were not cut, and the federal workforce shrank. Factory jobs ended roughly where they started, the deficit grew, and the claimed savings and the tariff costs look very different from the promises. These are the numbers as of late October, and analysis is only our reading of them. Check the sources in the description, and subscribe for the next comparison.",
+    "visuals": [
+      "stories/n6_social_security_medicare_medicaid/clips/n6_vis_trump_b.mp4",
+      "stories/n3_deficit_debt/clips/n3_vis_york_rapidly.mp4",
+      "stories/n5_manufacturing_jobs/clips/n5_v_det_podium2.mp4",
+      "stories/n1_doge_two_trillion/clips/n1_v_ec_trump2.mp4",
+      "stories/n4_federal_workforce/clips/n4_vis_trump_a2.mp4",
+      "stories/n2_tariffs_who_pays/clips/n2_vis_cbs_rally1.mp4",
+      "stories/n4_federal_workforce/clips/n4_vis_ktla_walk.mp4",
+      "stories/n3_deficit_debt/clips/n3_vis_usat_money.mp4",
+      "stories/n1_doge_two_trillion/clips/n1_v_fox_oval.mp4",
+      "stories/n5_manufacturing_jobs/clips/n5_v_det_podium.mp4"
+    ]
+  }
+}

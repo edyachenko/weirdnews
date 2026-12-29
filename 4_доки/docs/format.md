@@ -3,14 +3,14 @@
 What a finished episode must look like. Every rule here was paid for by a rejected version, see
 `docs/retrospective-2026-09-14.md`.
 
-## Shape (≈5–6.5 min, 1920x1080, 30 fps, English)
+## Shape (new episodes 8–10 min, 1920x1080, 30 fps, English)
 
 ```
 cold open: best 3 real SOT moments back to back (each ≤5 s)
 title plate (with motion)
 host intro (≤15 s)
 YMCA transition
-#6 story   → YMCA → #5 → YMCA → #4 → YMCA → #3 → YMCA → #2 → YMCA → #1
+#8 story   → YMCA → #7 → … → YMCA → #1        (8+ stories; transitions support up to 10)
 YMCA transition
 Biden end gag (2_пайплайн/brand/biden_end.mp4, identical every episode)
 outro narration + subscribe line
@@ -19,7 +19,7 @@ outro narration + subscribe line
 Transitions are the user's own clips `2_пайплайн/brand/ymca_1..4.mp4`, randomly assigned with no clip twice in a row, and used whole with
 their own audio. Never cut or source transition clips yourself.
 
-## One story (≈45–55 s)
+## One story (≈65–85 s; episodes 01–12 used ≈45–55 s)
 
 - Alternate `narr` (host voice over **real muted footage of the event**) and `sot` (real clip with original audio).
 - **≥3 SOTs per story.** SOT = 25–40% of story runtime. Across the episode SOT should be ≥25% and real footage ≥85% (target 100%).
@@ -88,7 +88,13 @@ resents being played. When in doubt, undersell.
 
 ## Voice
 
-Edge TTS `en-US-BrianMultilingualNeural`, rate `-8%`, pitch `-2Hz`.
+New episodes: local Kokoro `kokoro:am_michael`, rate `-5%` (chosen by the owner, 2026-10-28).
+Episodes 01–11 used Edge TTS `en-US-BrianMultilingualNeural`, rate `-8%`, pitch `-2Hz`.
+
+## Music
+
+The channel's own tracks in `2_пайплайн/brand/music/`, laid by `music_mix.py`: only under the host, the title plate and the outro.
+Never under a SOT, a YMCA transition or the Biden end.
 
 ## Sources of footage
 
@@ -101,3 +107,8 @@ local TV, the person's own channel). Uploads must come from the episode's period
 - Music from `MoneyPrinterTurbo/resource/songs`.
 - Printing or quoting song lyrics anywhere: it triggers the output filter and kills the agent.
 - Publishing anything without the user's explicit approval.
+
+
+## Тривалість
+
+Епізоди 01–12 (6 історій) тривають ~6–7 хв і лишаються як є. **Нові випуски — від 8 хв, ідеально 9–10:** закладати 8+ історій або довші історії (~65–85 с), а не 6 × ~55 с. Готові випуски не розтягувати.

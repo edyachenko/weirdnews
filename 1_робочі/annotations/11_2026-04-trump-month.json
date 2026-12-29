@@ -1,0 +1,297 @@
+{
+"items": [
+{
+"t0": 47.3,
+"t1": 49.8,
+"type": "label",
+"tag": "TRUTH SOCIAL",
+"text": "POWER PLANT DAY",
+"pos": [
+960,
+1062
+],
+"anchor": "bc",
+"style": "yellow",
+"size": 58
+},
+{
+"t0": 50.1,
+"t1": 52.2,
+"type": "label",
+"tag": "SAME POST",
+"text": "THREAT + BLESSING",
+"pos": [
+960,
+1062
+],
+"anchor": "bc",
+"style": "red",
+"size": 58
+},
+{
+"t0": 79.8,
+"t1": 82.4,
+"type": "stamp",
+"text": "BOMB. REBUILD.",
+"pos": [
+330,
+330
+],
+"angle": -7,
+"size": 80
+},
+{
+"t0": 100.9,
+"t1": 103.8,
+"type": "label",
+"tag": "ENERGY SECRETARY",
+"text": "NOT UNTIL NEXT YEAR?",
+"pos": [
+50,
+330
+],
+"anchor": "tl",
+"style": "black",
+"size": 58
+},
+{
+"t0": 104.4,
+"t1": 106.3,
+"type": "ring",
+"box": [
+1130,
+648,
+480,
+84
+],
+"shape": "rect",
+"color": "red"
+},
+{
+"t0": 132.2,
+"t1": 134.1,
+"type": "label",
+"tag": "HE SAID: LIKE A ROCK",
+"text": "THE ROCK: $4.46",
+"pos": [
+1550,
+700
+],
+"anchor": "c",
+"style": "yellow",
+"size": 58
+},
+{
+"t0": 152.2,
+"t1": 154.2,
+"type": "label",
+"tag": "SENATOR TILLIS",
+"text": "BLOCKING THE FED PICK",
+"pos": [
+960,
+1062
+],
+"anchor": "bc",
+"style": "black",
+"size": 56
+},
+{
+"t0": 181.3,
+"t1": 183.9,
+"type": "label",
+"tag": "WRAL FACT-CHECK",
+"text": "STILL THERE",
+"pos": [
+1000,
+690
+],
+"anchor": "c",
+"style": "red",
+"size": 60
+},
+{
+"t0": 199.9,
+"t1": 202.0,
+"type": "stamp",
+"text": "NOT RETIRED YET",
+"pos": [
+850,
+115
+],
+"angle": -4,
+"size": 90
+},
+{
+"t0": 225.0,
+"t1": 227.8,
+"type": "label",
+"tag": "ALSO PRESENT",
+"text": "THE BUNNY",
+"pos": [
+1300,
+1062
+],
+"anchor": "bc",
+"style": "yellow",
+"size": 58,
+"point_to": [
+1690,
+690
+]
+},
+{
+"t0": 240.2,
+"t1": 242.5,
+"type": "label",
+"tag": "MISSING PERSON",
+"text": "FOUND HER.",
+"pos": [
+470,
+160
+],
+"anchor": "tl",
+"style": "red",
+"size": 56
+},
+{
+"t0": 244.4,
+"t1": 247.0,
+"type": "label",
+"tag": "FIRST LADY OR...",
+"text": "MOVIE STAR?",
+"pos": [
+960,
+1062
+],
+"anchor": "bc",
+"style": "yellow",
+"size": 58
+},
+{
+"t0": 269.2,
+"t1": 271.2,
+"type": "label",
+"tag": "APRIL 12",
+"text": "FIRST AMERICAN POPE",
+"pos": [
+50,
+140
+],
+"anchor": "tl",
+"style": "white",
+"size": 56
+},
+{
+"t0": 288.8,
+"t1": 291.6,
+"type": "label",
+"tag": "HOLY SEE, UN NUKE BAN",
+"text": "RATIFIED IN 2017",
+"pos": [
+50,
+140
+],
+"anchor": "tl",
+"style": "yellow",
+"size": 56
+},
+{
+"t0": 294.0,
+"t1": 296.4,
+"type": "label",
+"tag": "TRUMP ON THE POPE",
+"text": "\"HE LIKES CRIME, I GUESS\"",
+"pos": [
+1480,
+420
+],
+"anchor": "c",
+"style": "red",
+"size": 56
+},
+{
+"t0": 316.8,
+"t1": 319.4,
+"type": "label",
+"tag": "POPE LEO'S REPLY",
+"text": "NO FEAR",
+"pos": [
+330,
+600
+],
+"anchor": "c",
+"style": "white",
+"size": 62
+},
+{
+"t0": 332.4,
+"t1": 335.4,
+"type": "label",
+"tag": "AI IMAGE, APRIL 12",
+"text": "THAT'S HIM",
+"pos": [
+330,
+430
+],
+"anchor": "c",
+"style": "red",
+"size": 62,
+"point_to": [
+975,
+365
+]
+},
+{
+"t0": 336.1,
+"t1": 338.4,
+"type": "label",
+"tag": "FROM HIS OWN SIDE",
+"text": "BACKLASH FROM THE RIGHT",
+"pos": [
+60,
+85
+],
+"anchor": "tl",
+"style": "yellow",
+"size": 46
+},
+{
+"t0": 339.4,
+"t1": 341.2,
+"type": "stamp",
+"text": "DELETED",
+"pos": [
+330,
+400
+],
+"angle": -8,
+"size": 130
+},
+{
+"t0": 356.4,
+"t1": 359.0,
+"type": "stamp",
+"text": "A DOCTOR?",
+"pos": [
+1540,
+330
+],
+"angle": -7,
+"size": 110
+},
+{
+"t0": 381.2,
+"t1": 383.2,
+"type": "label",
+"tag": "VANCE'S TAKE",
+"text": "PEOPLE MISSED THE HUMOR",
+"pos": [
+1600,
+470
+],
+"anchor": "c",
+"style": "black",
+"size": 46
+}
+]
+}

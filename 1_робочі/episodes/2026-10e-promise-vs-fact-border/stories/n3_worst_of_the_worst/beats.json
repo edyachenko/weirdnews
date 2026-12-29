@@ -1,0 +1,127 @@
+{
+ "id": "n3_worst_of_the_worst",
+ "number": 3,
+ "headline": "Criminals first? Who is detained",
+ "sources": [
+  {
+   "outlet": "LiveNOW from FOX, Trump rally in Aurora, CO (Oct 11 2024)",
+   "url": "https://www.youtube.com/watch?v=qgf_EZVzOqU"
+  },
+  {
+   "outlet": "TRAC Immigration, Detention Quick Facts (data as of Jul 11 2026)",
+   "url": "https://tracreports.org/immigration/quickfacts/"
+  },
+  {
+   "outlet": "Latin Times, ICE detainee breakdown (convictions 19,329 + pending 20,247 of 65,765)",
+   "url": "https://www.latintimes.com/ice-says-its-deported-356000-people-this-year-while-70-detainees-have-no-conviction-599101"
+  },
+  {
+   "outlet": "AP Archive, DHS Secretary Mullin, Operation Rotten Apple (Sep 1 2026)",
+   "url": "https://www.youtube.com/watch?v=2SDaufpPYBk"
+  },
+  {
+   "outlet": "CBS News, internal DHS arrest document (Feb 9 2026)",
+   "url": "https://www.youtube.com/watch?v=tYMPfUTBntg"
+  },
+  {
+   "outlet": "Fox News, The Big Weekend Show (Sep 28 2026)",
+   "url": "https://www.youtube.com/watch?v=AQu7oPSzR6g"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "In October 2024 in Aurora, Colorado, Trump pledged to begin deportations with gang members and migrant criminal networks. Who is in ICE detention?",
+   "visuals": [
+    "n3_vis_den_a",
+    "n3_vis_den_b",
+    "n3_vis_den_c"
+   ],
+   "plate": "Promise: gang members and criminals first (Aurora, CO rally, Oct 11 2024)"
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_aurora",
+   "caption": "Finding and deporting every single illegal alien gang member from our country.",
+   "label": "via LiveNOW from FOX",
+   "plate": "Trump, Aurora, CO rally, Oct 11 2024"
+  },
+  {
+   "type": "narr",
+   "text": "The research group TRAC counted 65,765 people in ICE detention on July 11, 2026. Of them, 46,436, or 70.6 percent, had no criminal conviction.",
+   "visuals": [
+    "n3_vis_scr1",
+    "n3_vis_scr2",
+    "n3_vis_scr3"
+   ],
+   "plate": "TRAC, ICE detention, data as of Jul 11 2026: no criminal conviction 46,436 of 65,765 (70.6%)"
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_mullin_wow",
+   "caption": "Off our streets. That's the worst of the worst, 2,100.",
+   "label": "via AP Archive",
+   "plate": "DHS Secretary Mullin on Operation Rotten Apple (New York), Sep 1 2026"
+  },
+  {
+   "type": "narr",
+   "text": "ICE counts differently: convictions plus pending charges. By that definition ICE says about 60 percent of detainees have a record. The next figure covers arrests, not detention.",
+   "visuals": [
+    "n3_vis_scr5",
+    "n3_vis_scr6",
+    "n3_vis_cbs1",
+    "n3_vis_scr7"
+   ],
+   "plate": "ICE definition: conviction or pending charge, about 60% of detainees (Jul 2026, as reported by Latin Times)"
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_cbs_40",
+   "caption": "About 40 percent of those 400,000 immigrants did not have any criminal record.",
+   "label": "via CBS News",
+   "plate": "DHS document on ICE arrests, Jan 21 2025 to Jan 31 2026 (CBS News, Feb 9 2026)"
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_cbs_60",
+   "caption": "About 60 percent did have some kind of criminal charge or conviction.",
+   "label": "via CBS News",
+   "plate": "Same DHS arrest document: 60% had a charge or conviction"
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_mullin_status",
+   "caption": "Regardless of your status, if you're a convicted criminal or not,",
+   "label": "via AP Archive",
+   "plate": "DHS Secretary Mullin, New York, Sep 1 2026"
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_lahren",
+   "caption": "That's semantics. Everybody should be on the table if they are an illegal alien.",
+   "label": "via Fox News",
+   "plate": "Fox News host on 'worst of the worst' prioritizing (The Big Weekend Show, Sep 2026)"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: both counts can be right, because they define criminal differently. TRAC counts convictions only, and notes many are minor offenses, such as traffic violations.",
+   "visuals": [
+    "n3_vis_cbs2",
+    "n3_vis_cbs3",
+    "n3_vis_ap1"
+   ],
+   "plate": "Analyst's take (analysis, not fact): definitions of 'criminal' differ"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: the promise named gang members, and CBS reported violent records in under 14 percent of arrests. Newer data after July 2026 could shift these shares.",
+   "visuals": [
+    "n3_vis_den_d",
+    "n3_vis_cbs4",
+    "n3_vis_ap2",
+    "n3_vis_aur1"
+   ],
+   "plate": "Analyst's take (analysis, not fact): newer data could change the picture"
+  }
+ ]
+}

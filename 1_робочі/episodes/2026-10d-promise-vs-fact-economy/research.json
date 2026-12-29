@@ -1,0 +1,307 @@
+{
+ "_meta": {
+  "compiled": "2026-10-30",
+  "episode": "14 Promise vs Fact: The Economy (not consumer prices; those were ep 13)",
+  "method": "WebSearch + WebFetch only; no downloads. Fetched directly: BLS Employment Situation Sep 2026 (archive page, release 2026-10-02), BEA GDP page (Q3 advance, 2026-10-29), CRFB summary of CBO Sep 2026 Monthly Budget Review (2026-10-08). Everything else comes from search summaries of secondary outlets and is marked. YouTube URLs: only those returned by searches or by earlier research (ep 13 file); NONE were opened/verified, NO timestamps verified (all 'TO FIND via auto-subs'). Quote tags: VERIFIED-SECONDARY = named outlet/transcript reports it; UNVERIFIED = must be confirmed in the video before use.",
+  "world_context_caveat": "Sep 2026 data sit inside an Iran-related oil shock (see ep 13) and a Fed that RAISED rates on 2026-09-16. Keep comparisons fair: promises were unconditional, but exogenous shocks and the Feb 2026 Supreme Court IEEPA ruling change what 'current policy' means.",
+  "excluded": "Consumer prices/gas/eggs/groceries/mortgages (ep 13). 'Strong dollar' (no clean pre-2025 quote or data found). Stand-alone 'largest tax cut' story (no verified pre-presidency quote; folded into e03 as a caveat). Trump 2026 statements about Fed/tariffs are as president and not usable as promises."
+ },
+ "stories": [
+  {
+   "id": "e01_tariffs_who_pays",
+   "topic": "Tariffs: 'the countries will pay' (mixed/complex)",
+   "result": "MIXED/COMPLEX (promise largely contradicted by studies; tariffs themselves later struck down)",
+   "promise": {
+    "date": "2024-10-15",
+    "venue": "Economic Club of Chicago, interview with Bloomberg editor John Micklethwait",
+    "quote": "Asked whether tariffs work like a national sales tax: 'No, because the countries will pay.' and 'They don't pay us anything.' [VERIFIED-SECONDARY: CNN rush transcript segment 2024-10-15; AP summary says he insisted tariffs are paid by foreign countries, not American consumers]. Wording to be confirmed in video.",
+    "video_urls": [
+     {"url": "https://www.youtube.com/live/api9V-jaxYg", "title": "Economic Club of Chicago livestream of Trump interview (link from campaign announcement; may be dead/private)", "channel": "Economic Club of Chicago (per campaign page)", "approx_timestamp": "TO FIND via auto-subs ('countries will pay', 'sales tax'); UNVERIFIED that link is still live"},
+     {"url": "https://nbcchicago.com/news/local/chicago-politics/re-watch-donald-trumps-full-interview-with-bloombergs-john-micklethwait/3574996", "title": "Re-watch Trump's full interview with Bloomberg's John Micklethwait (NBC Chicago page, not YouTube)", "channel": "NBC Chicago", "approx_timestamp": "TO FIND"},
+     {"url": "https://www.youtube.com/watch?v=Z2ACEVWKaCs", "title": "Donald Trump full speech at campaign rally in Wilkes-Barre, PA (Aug. 17, 2024) (from ep 13 research; wording on tariffs not confirmed)", "channel": "as listed", "approx_timestamp": "TO FIND ('tariff')"}
+    ]
+   },
+   "fact": {
+    "metric": "Share of the 2025 tariff burden borne by US firms/consumers; status of the tariffs",
+    "value_then": "Claim (Oct 2024): foreign countries pay, Americans do not",
+    "value_now": "NY Fed (Liberty Street, Feb 2026, customs data through Nov 2025): nearly 90% of the burden fell on US firms and consumers (94% in first 8 months of 2025; ~86% by Nov). CBO: only ~5% absorbed by foreign exporters. Supreme Court (Learning Resources v. Trump, Feb 2026, 6-3): IEEPA does not authorize tariffs. CBO Sep 2026 review: ~$130B of $166B eligible IEEPA refunds already paid to businesses; customs receipts fell sharply May-Sep 2026. Replacement: Section 122 10% (Feb 24 - Jul 24 2026, expired), then Section 301 10-12.5% on 60 economies from Jul 24 2026; Section 232 (steel/alu/copper 50%, autos) still in force. Yale Budget Lab: ~$1,100/household/yr under current law (Jul 24 2026, from ep 13 research).",
+    "as_of_date": "NY Fed Feb 2026; CBO MBR published 2026-10-08; Yale 2026-07-24",
+    "source_name": "NY Fed Liberty Street Economics; CBO; Supreme Court opinion; Yale Budget Lab",
+    "source_url": "https://libertystreeteconomics.newyorkfed.org/?p=43545"
+   },
+   "caveats": "White House (Hassett) disputes the NY Fed method; JPMorgan estimated consumers paid ~1/3 of the 2025 bill (from ep 13 file). Refunds go to importers of record, not consumers. Present range, not one number. Verify refund totals on CBO PDF https://www.cbo.gov/system/files/2026-10/61985-MBR.pdf. CBO tariff publication https://www.cbo.gov/publication/62704 returned 403 (not read).",
+   "footage_ideas_for_now": "Supreme Court ruling coverage (Feb 2026), port/customs b-roll, NY Fed study coverage, Hassett rebuttal.",
+   "strength_1to5": 5
+  },
+  {
+   "id": "e02_doge_two_trillion",
+   "topic": "DOGE: 'cut at least $2 trillion'",
+   "result": "BROKEN (self-reported ~10% of target; auditors dispute even that)",
+   "promise": {
+    "date": "2024-10-27",
+    "venue": "Madison Square Garden rally, New York (Elon Musk speaking at a Trump rally)",
+    "quote": "Musk told the rally he could cut the federal budget by 'at least $2 trillion' [VERIFIED-SECONDARY: multiple outlets]. NOTE: said by Musk on Trump's stage, not by Trump; need a Trump line too (he repeatedly endorsed the DOGE audit idea, e.g. Sept 5 2024 Economic Club NY: UNVERIFIED that he says the number).",
+    "video_urls": [
+     {"url": "https://www.fox4news.com/video/1579320", "title": "Elon Musk speaks at Trump rally: FULL SPEECH (NB: search result says this page is a JANUARY 2025 DC event, NOT MSG)", "channel": "Fox 4", "approx_timestamp": "do not use for MSG"},
+     {"url": "https://www.youtube.com/watch?v=ekGoeX5AW4w", "title": "Former President Donald Trump speaks at the Economic Club of New York - 9/5/2024 (from ep 13 file; DOGE passage TO FIND)", "channel": "as listed", "approx_timestamp": "TO FIND ('efficiency', 'Elon')"}
+    ]
+   },
+   "fact": {
+    "metric": "DOGE claimed savings vs $2T; GAO verification; actual federal deficit",
+    "value_then": "Promise: >= $2 trillion cut",
+    "value_now": "DOGE website: $215B claimed (unchanged since Jan 1 2026). GAO report (2026-08-06): of $110B claimed contract/grant/lease savings on the 'Wall of Receipts' (2025-01-20 to 2026-07-07), figures were incorrect/unsupported; method for 96% of grant savings could not be verified; ~2,000-2,503 'terminated' contracts weren't terminated; leases claimed $113M vs ~$53.5M. Musk himself called $2T 'best case' (Dec 2024) and cut the target to $150B for FY2026 (Apr 2025). Federal spending rose $386B (+6%) in FY2026 (CBO).",
+    "as_of_date": "GAO 2026-08-06; DOGE site 2026; CBO 2026-10-08",
+    "source_name": "GAO (report number TO FIND); CBO Monthly Budget Review Sep 2026",
+    "source_url": "https://wtop.com/government/2026/08/doge-claims-of-saving-110-billion-are-incorrect-and-unreliable-watchdog-says/"
+   },
+   "caveats": "Promise was Musk's, not Trump's; frame as 'campaign-stage pledge on the Trump rally stage'. Counts of non-terminated contracts differ by source (1,9xx vs 2,503 vs 13,476 total). Get GAO primary (gao.gov) before air. $215B is DOGE's own tally. Federal headcount fell (see e07), but spending rose.",
+   "footage_ideas_for_now": "GAO report coverage (CBS, Aug 2026), Senate HSGAC Peters/Blumenthal release, Musk 'best-case' interview clips (Dec 2024 / Apr 2025).",
+   "strength_1to5": 5
+  },
+  {
+   "id": "e03_deficit_debt",
+   "topic": "'We're going to pay off the debt' / balance the budget",
+   "result": "BROKEN so far (deficit and debt up)",
+   "promise": {
+    "date": "2024-08-19",
+    "venue": "Economic speech, York, Pennsylvania (Precision Custom Components)",
+    "quote": "'We're going to pay off the debt of our country because this country owes $35 trillion, but that rapidly can come down.' [VERIFIED-SECONDARY: opinion piece quoting York speech; confirm in UCSB/Rev transcript https://www.presidency.ucsb.edu/node/374960 and singjupost transcript]. PolitiFact lists 'balance the federal budget fairly quickly' (Promise Broken) but date/venue are not 2024-specific.",
+    "video_urls": [
+     {"url": "https://www.rawstory.com/trump-pennsylvania-economy/", "title": "Watch live: Trump gives latest speech to crowd in Pennsylvania (article embeds a YouTube video, link not exposed)", "channel": "Raw Story page", "approx_timestamp": "TO FIND the YouTube upload by searching 'Trump York Pennsylvania economy speech August 19 2024'"},
+     {"url": "https://www.cbsnews.com/video/full-video-trump-speaks-to-voters-in-pennsylvania", "title": "Full video: Trump speaks to voters in Pennsylvania (CBS News page; date NOT confirmed to be Aug 19 2024)", "channel": "CBS News", "approx_timestamp": "TO FIND; UNVERIFIED which event"}
+    ]
+   },
+   "fact": {
+    "metric": "Federal deficit FY2026; gross debt; OBBBA deficit effect",
+    "value_then": "Debt ~$35T (Aug 2024 per his own quote); FY2025 deficit $1.8T",
+    "value_now": "FY2026 deficit $2.0T (6.2% of GDP), $218B above FY2025 and ~$140B above CBO baseline; third-largest nominal deficit ever after FY2020/21; spending $7.4T vs revenue $5.4T (CBO Monthly Budget Review for Sep 2026, summarized by CRFB 2026-10-08). Gross debt $40.388T on 2026-10-15 (from ep 13 file; crossed $40T Aug 18 2026) - confirm on fiscaldata.treasury.gov. CBO: One Big Beautiful Bill Act adds $3.4T to deficits 2025-34 (July 2025 score); a Feb 2026 update reportedly $4.7T through 2035 (Washington Examiner summary; UNVERIFIED).",
+    "as_of_date": "2026-10-08 (CBO); 2026-10-15 (Debt to the Penny)",
+    "source_name": "CBO Monthly Budget Review Sep 2026; Treasury Debt to the Penny",
+    "source_url": "https://www.cbo.gov/system/files/2026-10/61985-MBR.pdf"
+   },
+   "caveats": "FAIR POINTS: customs duties were refunded after the Supreme Court ruling (~$130B refunded) which worsened FY2026; corporate receipts fell from 2025 tax law; Social Security is a major spending driver (set by prior law). Debt also rose under Biden/earlier; do not frame as unique. Do not claim 'largest tax cut' as a quote without a pre-2025 clip.",
+   "footage_ideas_for_now": "CBO/Treasury briefing coverage, debt-clock b-roll (news), Bessent remarks on deficit, CRFB commentary.",
+   "strength_1to5": 4
+  },
+  {
+   "id": "e04_manufacturing_jobs",
+   "topic": "'Bring back manufacturing' (mixed, recovering in 2026)",
+   "result": "MIXED (net loss in 2025, partial rebound in 2026)",
+   "promise": {
+    "date": "2024-07 to 2024-10",
+    "venue": "Grand Rapids MI rally (Jul 20 2024: rebuild auto industry via tariffs); Detroit Economic Club (Oct 10 2024: 'Build it right here in Detroit, you don't have any tariffs' per Bridge Michigan); Detroit rally Oct 18 2024",
+    "quote": "'Build it right here in Detroit, you don't have any tariffs' [VERIFIED-SECONDARY: Bridge Michigan, Oct 10 2024 Detroit Economic Club]. A broader 'bring manufacturing jobs back' line: CBS paraphrase only [UNVERIFIED]. Find a verbatim 2024 line in Rev transcript https://www.rev.com/transcripts/trump-at-the-detroit-economic-club",
+    "video_urls": [
+     {"url": "https://cbsnews.com/detroit/video/trump-speaks-to-detroit-economic-club-takes-jabs-at-the-city", "title": "Trump speaks to Detroit Economic Club, takes jabs at the city (CBS Detroit page, not YouTube)", "channel": "CBS Detroit", "approx_timestamp": "TO FIND"},
+     {"url": "https://www.fox5atlanta.com/video/fmc-p541a7tkxydwfotx.amp", "title": "President Trump gives a speech at the Detroit Economic Club (Fox 5 Atlanta page)", "channel": "Fox 5", "approx_timestamp": "TO FIND"}
+    ]
+   },
+   "fact": {
+    "metric": "BLS Current Employment Statistics: manufacturing employment (FRED MANEMP)",
+    "value_then": "Jan 2025 level - TO FETCH from FRED MANEMP (not retrieved)",
+    "value_now": "Sep 2026: +9,000 jobs in month; August revised to +15,000; employment up 72,000 since a December 2025 low (BLS Employment Situation 2026-10-02). CNN fact-check (Daniel Dale): -77,000 manufacturing jobs from Feb 2025 through Apr 2026. White House CEA: +72,000 over first nine months of 2026, vs average -9,000/month in 2025.",
+    "as_of_date": "Sep 2026, released 2026-10-02 (next release 2026-11-06)",
+    "source_name": "BLS Employment Situation (Sep 2026); FRED MANEMP",
+    "source_url": "https://www.bls.gov/news.release/archives/empsit_10022026.htm"
+   },
+   "caveats": "Net change since Jan 2025 must be computed from MANEMP before air (likely still slightly negative or ~flat: -77k to Apr then roughly +60-70k). Economic Liberties (advocacy) says -75k; use BLS/CNN. Bridge Michigan: Michigan +5,000 mfg jobs since Jan 2025. Honest framing: down then up; tariff effect on input costs contested.",
+   "footage_ideas_for_now": "Factory floor news b-roll, BLS jobs-report coverage (Oct 2 2026), PBS NewsHour 'Manufacturing in America' segment.",
+   "strength_1to5": 4
+  },
+  {
+   "id": "e05_jobs_unemployment",
+   "topic": "Jobs: 'the best jobs' / job creation",
+   "result": "MIXED/WEAK (hiring near stall; unemployment slightly up)",
+   "promise": {
+    "date": "2024-08",
+    "venue": "Asheville NC rally (per KPTV 2026-10-27 piece): 'If I win, you are three days away from the best jobs'; Savannah GA Sept 2024: 'we're going to take other countries' jobs'",
+    "quote": "'If I win, you are three days away from the best jobs' [VERIFIED-SECONDARY via KPTV, exact event UNCONFIRMED]. 'we're going to take other countries' jobs' [VERIFIED-SECONDARY via LBC/Hellenic Shipping; Savannah Sept 2024]. Confirm both in video.",
+    "video_urls": [
+     {"url": "https://www.lbc.co.uk/news/donald-trump-vows-to-steal-jobs-from-other-countries", "title": "Donald Trump vows to 'steal jobs from other countries' (LBC article; clip likely embedded)", "channel": "LBC", "approx_timestamp": "TO FIND the Savannah Sept 24 2024 Economic Club of Savannah? speech on YouTube"}
+    ]
+   },
+   "fact": {
+    "metric": "BLS nonfarm payrolls and unemployment rate",
+    "value_then": "Unemployment 4.0% (Jan 2025, from ep 13 file); 4.1% Oct 2024",
+    "value_now": "Sep 2026: +29,000 payrolls (forecasts 84-95k), unemployment 4.2% (up from 4.1% in Aug; range 4.1-4.3% since March). July revised to -10,000, August to +133,000. 12-month average gain 45,000/month. Total nonfarm ~159.04M. Average hourly earnings +3.0% y/y (to $37.81). BLS preliminary benchmark (Aug 2026): March 2026 level 79,000 lower than first reported. One secondary count: total jobs +260k in first 12 months of the term (UNVERIFIED).",
+    "as_of_date": "Sep 2026, released 2026-10-02; next release 2026-11-06 (after election)",
+    "source_name": "BLS Employment Situation",
+    "source_url": "https://www.bls.gov/news.release/archives/empsit_10022026.htm"
+   },
+   "caveats": "Biden's last year also saw large downward benchmark revisions (-898k Apr 2024-Mar 2025), so the base was weaker than first reported. Low hiring partly reflects lower labor-force growth (immigration). White House cites 1M+ private-sector jobs since Jan 2025 (different measure; primary source not found). The 'best jobs' line is rhetorical; weakish quantifiable promise.",
+   "footage_ideas_for_now": "Jobs-report coverage Oct 2 2026 (CNBC/Fox Business), Fed chair remarks on labor market.",
+   "strength_1to5": 3
+  },
+  {
+   "id": "e06_gdp_growth",
+   "topic": "Economic growth (honest win in the latest print)",
+   "result": "WIN/MIXED (Q3 2026 strong; full-term pledge unproven)",
+   "promise": {
+    "date": "2024 campaign (generic 'best economy' / growth pledges); historical 4% target is 2016",
+    "venue": "NOT FOUND for a specific 2024 numeric growth quote",
+    "quote": "No verified 2024 numeric GDP pledge found. First-term era: 'grow the economy by 4 percent a year' (PolitiFact Promise Broken, 2016-17) and 'GDP could be in the 5s' (2018). Use only if framed as first-term/campaign-era promise, or drop to a short beat inside e05.",
+    "video_urls": []
+   },
+   "fact": {
+    "metric": "BEA real GDP, annualized quarterly growth",
+    "value_then": "2024 full-year +2.8%; Q4 2024 +2.3% (AP via KMPH)",
+    "value_now": "Q3 2026 advance estimate +3.4% (BEA, released 2026-10-29); Q2 2026 +2.2% (third estimate, 2026-09-30). One blog said 2.5% for Q3 - disregard, BEA page shows 3.4%.",
+    "as_of_date": "2026-10-29",
+    "source_name": "BEA GDP news release (Q3 2026 advance)",
+    "source_url": "https://www.bea.gov/data/gdp/gross-domestic-product"
+   },
+   "caveats": "Advance estimate; second estimate due 2026-11-25. Contributions (net exports, inventories, AI investment, government) need the BEA table before saying why. A single strong quarter is not the 4% a year promise. FETCH Q1 2026 and 2025 annual growth for the 'then/now' line.",
+   "footage_ideas_for_now": "BEA/GDP-day coverage (CNBC, Bloomberg, Fox Business), Treasury/White House reaction clips.",
+   "strength_1to5": 3
+  },
+  {
+   "id": "e07_federal_workforce",
+   "topic": "Shrinking the federal government (promise delivered on headcount)",
+   "result": "WIN on its own terms (smaller workforce), NOT on spending",
+   "promise": {
+    "date": "2023-2024 campaign (Agenda47: dismantle 'deep state', Schedule F, hiring freeze, DOGE audit)",
+    "venue": "NOT FOUND as one clean quote",
+    "quote": "No verbatim pre-2025 headcount pledge verified. Candidate: Agenda47 'Schedule F' / 'cut the federal bureaucracy' videos; DOGE concept speech (Sept 5 2024 Economic Club of NY). Needs a clip search.",
+    "video_urls": [
+     {"url": "https://www.youtube.com/watch?v=ekGoeX5AW4w", "title": "Former President Donald Trump speaks at the Economic Club of New York - 9/5/2024 (DOGE segment TO FIND)", "channel": "as listed", "approx_timestamp": "TO FIND ('efficiency', 'government')"}
+    ]
+   },
+   "fact": {
+    "metric": "BLS federal government employment (CES, incl. USPS) and OPM civilian count (excl. USPS)",
+    "value_then": "BLS federal ~3.010M (Jan 2025, per FedSmith)",
+    "value_now": "BLS federal ~2.674M (Aug 2026) = about -336,000 (secondary: FedSmith, verify on BLS series CES9091000001). OPM: workforce -10.3% in 2025 (about -238,000; separations 348,219 vs hires 116,912, Pew 2026-03-13); 2,028,138 civilians in Feb 2026, lowest since ~1966 (FedTools, citing OPM - verify). GAO-26-108583: CFO Act agencies -~256,000 (-11%) Dec 2024-Jan 2026.",
+    "as_of_date": "BLS Aug/Sep 2026; OPM Feb 2026",
+    "source_name": "BLS CES; OPM FedScope/new data; Pew Research; GAO-26-108583",
+    "source_url": "https://www.pewresearch.org/short-reads/2026/03/13/federal-workforce-shrank-10-in-trumps-first-year-back-in-office/"
+   },
+   "caveats": "Most separations were deferred resignations/voluntary, some courts reversed firings; GAO also found agencies like OPM lost >1/3 of staff, raising service questions. Headcount cut did not reduce total spending (+$386B in FY2026). Present as 'delivered, with trade-offs', not as good or bad.",
+   "footage_ideas_for_now": "Agency news coverage of layoffs/deferred resignation, GAO hearing clips, OPM Director statements.",
+   "strength_1to5": 3
+  },
+  {
+   "id": "e08_social_security_medicare_medicaid",
+   "topic": "'I will not cut one penny from Social Security or Medicare' (and Medicaid)",
+   "result": "MIXED (SS/Medicare benefits not cut; Medicaid cut though never explicitly pledged; trust-fund dates moved closer)",
+   "promise": {
+    "date": "2024-07-27",
+    "venue": "St. Cloud, Minnesota rally (Herb Brooks National Hockey Center)",
+    "quote": "'I will not cut one penny from Social Security or Medicare' [VERIFIED-SECONDARY: Scripps News 'Truth Be Told']. Axios (Mar 2024): the pledge covered Medicare and Social Security but was silent on Medicaid.",
+    "video_urls": [
+     {"url": "https://www.fox9.com/video/1492029", "title": "Trump speaks at rally in St. Cloud [FULL SPEECH] (Fox 9 page; YouTube mirror not confirmed)", "channel": "Fox 9", "approx_timestamp": "TO FIND ('Social Security', 'penny')"},
+     {"url": "https://www.youtube.com/watch?v=QZH_QRkczFI", "title": "Former President Donald Trump just introduced 'no tax on social security' (from ep 13 file, different pledge)", "channel": "as listed", "approx_timestamp": "n/a here"}
+    ]
+   },
+   "fact": {
+    "metric": "Benefit cuts enacted; Medicaid change in law; trust fund depletion dates",
+    "value_then": "Pledge: no cuts to SS or Medicare",
+    "value_now": "2026 Trustees reports (June 9 2026): Social Security OASI depletes late 2032 (one quarter earlier than last year); Medicare HI depletes Q2 2033 (11% payment cut then, 16% by 2040). No SS/Medicare benefit cut enacted (our reading; verify). Medicaid: One Big Beautiful Bill (signed 2025-07-04) cuts federal Medicaid spending by about $793B over 10 years (CBO, as reported) and raises uninsured by ~7.8M in 2034 (CBO range 7.8-10.9M by source); Medicaid spending still grows ($655.9B 2025 to $860.5B 2034).",
+    "as_of_date": "Trustees 2026-06-09; CBO July 2025 score",
+    "source_name": "SSA/CMS Trustees Reports 2026; CBO (OBBBA); Axios",
+    "source_url": "https://www.ssa.gov/oact/TRSUM/"
+   },
+   "caveats": "Trust-fund dates are driven by demographics and lower revenue from the senior tax deduction (taxation of benefits revenue fell) - so the new deduction (ep 13 p10) is linked. Statutory PAYGO sequester risk for Medicare from OBBBA: NOT verified, do not claim. Medicaid numbers are secondary (KFF, trade summaries); get CBO primary. Do not say Trump 'broke' a Medicaid pledge - he never made one on tape (as far as found).",
+   "footage_ideas_for_now": "Trustees report coverage (June 2026), KFF Medicaid explainers, congressional hearings on OBBBA.",
+   "strength_1to5": 4
+  },
+  {
+   "id": "e09_interest_rates_fed",
+   "topic": "'Bring interest rates way down' / Fed",
+   "result": "BROKEN so far (Fed raised rates in Sept 2026)",
+   "promise": {
+    "date": "2024 campaign (exact event not pinned)",
+    "venue": "Multiple; NBC/CNBC 'Trump promises lower interest rates but the president has no direct control' piece",
+    "quote": "Reported as he would 'bring interest rates way down' if elected [VERIFIED-SECONDARY via NBC/CNBC piece; exact event/words UNVERIFIED]. Find the verbatim line (candidates: Economic Club NY Sept 5 2024, Bloomberg interview Oct 15 2024; Bedminster Aug 15 2024).",
+    "video_urls": [
+     {"url": "https://www.youtube.com/watch?v=ekGoeX5AW4w", "title": "Former President Donald Trump speaks at the Economic Club of New York - 9/5/2024", "channel": "as listed", "approx_timestamp": "TO FIND ('interest rates')"},
+     {"url": "https://www.youtube.com/watch?v=3gYZUqBTe10", "title": "WATCH: President Trump Full Remarks at Press Conference in Bedminster, N.J. - 8/15/24 (from ep 13 file)", "channel": "RSBN (as listed)", "approx_timestamp": "TO FIND ('Fed', 'interest')"}
+    ]
+   },
+   "fact": {
+    "metric": "Federal funds target range; 30-yr mortgage rate",
+    "value_then": "4.25-4.50% (Jan 2025; from our memory of the Dec 2024 cut - VERIFY on federalreserve.gov)",
+    "value_now": "3.75-4.00% after a unanimous 12-0 HIKE of 25 bp on 2026-09-16 (sources conflict; some pages still show 3.50-3.75%). So the range is lower than Jan 2025 overall, but the Fed has pivoted to raising. Sept minutes (2026-10-07): most officials see another hike as likely by year-end. Trump called for rates of 1% or less after the hike; Fed Chair Kevin Warsh (sworn in 2026-05-22) was appointed by Trump. Oct 27-28 FOMC result NOT FOUND. 30-yr mortgage 7.24% (week ending 2026-10-29, Freddie Mac) vs 6.79% on 2024-11-07 (ep 13 file).",
+    "as_of_date": "Sep 16 2026 FOMC; Freddie Mac 2026-10-29; Oct 28 FOMC UNKNOWN",
+    "source_name": "Federal Reserve FOMC statements; Freddie Mac PMMS",
+    "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   "caveats": "President does not set rates; the Fed, now led by his own appointee, cited inflation (oil shock). Note: rates did fall in 2025-early 2026 before rising. Many of my rate figures come from crypto/prediction-market blogs - must be confirmed on federalreserve.gov. Strongly confirm Oct 28 decision before scripting.",
+   "footage_ideas_for_now": "FOMC press conference (Warsh), Trump remarks on rates, mortgage-rate segments (CNBC).",
+   "strength_1to5": 4
+  },
+  {
+   "id": "e10_trade_deficit",
+   "topic": "Trade deficit (tariffs were meant to shrink it)",
+   "result": "MIXED/lean WIN in latest month (needs baseline check)",
+   "promise": {
+    "date": "2024 campaign",
+    "venue": "Not pinned; Trump repeatedly said tariffs would eliminate/shrink trade deficits",
+    "quote": "NO verified verbatim pre-2025 quote located. Needs subs search ('trade deficit', 'ripping us off') in Economic Club NY Sept 5 2024 or Chicago Oct 15 2024.",
+    "video_urls": [
+     {"url": "https://www.youtube.com/watch?v=ekGoeX5AW4w", "title": "Former President Donald Trump speaks at the Economic Club of New York - 9/5/2024", "channel": "as listed", "approx_timestamp": "TO FIND ('deficit', 'trade')"}
+    ]
+   },
+   "fact": {
+    "metric": "Census/BEA US international trade balance, goods and services",
+    "value_then": "Jan 2025 and Mar 2025 baselines TO FETCH (record-high months early 2025 from front-loading; not retrieved)",
+    "value_now": "Aug 2026: $105.6B deficit (exports $315.2B, imports $420.8B; goods deficit $136.6B, services surplus $31.0B), up $12.7B from revised July $92.8B. A Jm Financial note said $132.6B - conflicts, ignore. Next release 2026-11-04.",
+    "as_of_date": "Aug 2026, released early Oct 2026 (exact day TO FIND)",
+    "source_name": "BEA/Census U.S. International Trade in Goods and Services",
+    "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-august-2026"
+   },
+   "caveats": "Monthly figures are volatile (front-loading before tariffs, gold flows, post-court tariff changes, oil prices). Use 12-month totals if possible. Story needs a baseline and a verbatim promise; otherwise cut or merge into e01.",
+   "footage_ideas_for_now": "Trade-data day coverage, port b-roll, Commerce Secretary comments.",
+   "strength_1to5": 2
+  },
+  {
+   "id": "e11_stock_market",
+   "topic": "Stock market (warning, not promise; included as win)",
+   "result": "WIN for the opposite of the 2024 warning",
+   "promise": {
+    "date": "2024-08 to 2024-09",
+    "venue": "Press conference Aug 2024 (Mar-a-Lago/Bedminster - confirm); later Sept 2024",
+    "quote": "Predicted the market would 'spiral' / crash if Harris won; compared to 1929: 'Our country will go into a depression, the likes of which we have not seen since 1929, and maybe worse' [VERIFIED-SECONDARY: Benzinga/Quartz-type coverage; exact venue UNVERIFIED]. This is a warning about the opponent, not a promise to raise stocks - frame honestly or drop.",
+    "video_urls": []
+   },
+   "fact": {
+    "metric": "S&P 500 close",
+    "value_then": "Jan 2025 level TO FETCH (about 6,000 from memory, UNVERIFIED); Nov 5 2024 about 5,780 (UNVERIFIED)",
+    "value_now": "Record close 7,818.93 on 2026-10-06 (first close above 7,800); 7,623.68 on 2026-10-23, about 2.5% below record and +11.4% year to date. No closes for Oct 24-30 found.",
+    "as_of_date": "2026-10-23 (latest found)",
+    "source_name": "S&P Dow Jones Indices / market-data copies (secondary: Morningstar, tradejini)",
+    "source_url": "https://www.morningstar.com/news/dow-jones/202610018747/sp-500-rises-019-to-766645-data-talk"
+   },
+   "caveats": "Index gains do not equal broad prosperity (ownership concentrated; AI-driven). Need official index data (S&P DJI/FRED SP500) for exact Jan 17 2025 and Oct 29 2026 closes. Weak story because no pledge; consider a 30-s 'what he said vs what happened' beat.",
+   "footage_ideas_for_now": "NYSE floor b-roll (CNBC/Reuters), record-high coverage.",
+   "strength_1to5": 2
+  }
+ ],
+ "ranking_for_episode": [
+  "e02_doge_two_trillion",
+  "e01_tariffs_who_pays (mixed)",
+  "e03_deficit_debt",
+  "e08_social_security_medicare_medicaid (mixed)",
+  "e09_interest_rates_fed",
+  "e04_manufacturing_jobs (mixed)",
+  "e05_jobs_unemployment (mixed)",
+  "e06_gdp_growth (win)",
+  "e07_federal_workforce (win)",
+  "e10_trade_deficit (mixed)",
+  "e11_stock_market (win)"
+ ],
+ "wins_and_mixed": ["e06_gdp_growth (win)", "e07_federal_workforce (delivered)", "e11_stock_market (win, weak promise)", "e10_trade_deficit (mixed)", "e04_manufacturing_jobs (mixed)", "e08_social_security_medicare_medicaid (mixed)", "e01_tariffs_who_pays (mixed/complex)"],
+ "open_items": [
+  "NO timestamps or verbatim quotes verified for any story; all video URLs unopened. Pull auto-subs for: Economic Club of NY 2024-09-05 (ekGoeX5AW4w), Chicago 2024-10-15 (api9V-jaxYg may be dead), Wilkes-Barre 2024-08-17 (Z2ACEVWKaCs), St. Cloud 2024-07-27, York 2024-08-19, Detroit EC 2024-10-10, MSG 2024-10-27.",
+  "No confirmed YouTube URL for: York Aug 19 2024, St. Cloud Jul 27 2024 (Fox 9 page only), MSG Oct 27 2024, Detroit Economic Club Oct 10 2024. Need a YouTube search by an agent.",
+  "DOGE $2T was said by Musk on Trump's stage; find a Trump-voice line or frame accordingly.",
+  "Fetch from FRED/BLS: MANEMP Jan 2025, federal employment CES9091000001 Jan 2025 vs Sep 2026, PAYEMS Jan 2025 vs Sep 2026, UNRATE; SP500 closes Jan 17 2025 and latest; trade balance Jan/Mar 2025 baselines.",
+  "Federal funds rate: confirm Jan 2025 range (4.25-4.50) and the Sept 16 2026 hike plus the Oct 28 2026 FOMC outcome on federalreserve.gov (sources I found were crypto/prediction-market blogs and conflicting).",
+  "GAO primary report number and text for DOGE (gao.gov); CBO primary MBR PDF https://www.cbo.gov/system/files/2026-10/61985-MBR.pdf (not opened, only CRFB summary read); cbo.gov/publication/62704 returned 403.",
+  "Treasury Debt to the Penny (fiscaldata.treasury.gov) latest value; Treasury MTS customs receipts and refund total to confirm ~$130B of $166B.",
+  "Confirm Section 122 expiry (2026-07-24) and Section 301 details on USTR/CBP before stating current tariff regime; Yale Budget Lab current tracker value (latest found is Jul 24 2026, via ep 13 file).",
+  "Medicaid CBO numbers ($793B; 7.8M uninsured) from CBO primary; confirm no SS/Medicare benefit cut enacted and rule out Medicare PAYGO sequester claim.",
+  "Q3 GDP: read BEA release text for contributors; Q1 2026 and 2025 annual numbers for the then/now line.",
+  "e06, e07, e10, e11 lack a verified numeric pre-presidency promise; decide with user whether to keep, merge, or cut.",
+  "Check Sept 2026 oil-shock fairness note is applied to e04, e05, e09.",
+  "Release timing: next jobs report 2026-11-06 and trade data 2026-11-04 are after the Nov 3 election; first-estimate Q3 GDP revision 2026-11-25."
+ ]
+}

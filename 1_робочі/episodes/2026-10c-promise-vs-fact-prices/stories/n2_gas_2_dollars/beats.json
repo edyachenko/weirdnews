@@ -1,0 +1,116 @@
+{
+ "id": "n2_gas_2_dollars",
+ "number": 2,
+ "headline": "Gas: \"below $2\" vs today",
+ "sources": [
+  {
+   "outlet": "BLS via FRED (avg regular gasoline, Sep 2026 and Oct 2024)",
+   "url": "https://fred.stlouisfed.org/series/APU000074714"
+  },
+  {
+   "outlet": "ABC News, Sep 9 2026 (AAA $4.22, oil above $100)",
+   "url": "https://www.youtube.com/watch?v=iO9hjnGsFBk"
+  },
+  {
+   "outlet": "AAA Gas Prices (late Oct 2026)",
+   "url": "https://gasprices.aaa.com/"
+  },
+  {
+   "outlet": "WHAS11, Sep 19 2026 (Trump on prices, Iran war)",
+   "url": "https://www.youtube.com/watch?v=y67YN25DdA0"
+  },
+  {
+   "outlet": "Economic Club of New York speech, Sep 5 2024 (RSBN)",
+   "url": "https://www.youtube.com/watch?v=EXXZMFKsF8s"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "In September 2024, Donald Trump promised to push gasoline below two dollars a gallon. Here is that promise, and the pump price today.",
+   "visuals": [
+    "n2_vis_rsbn_podium1",
+    "n2_vis_13news_nozzle",
+    "n2_vis_abc_pilot"
+   ],
+   "plate": "Promise: gasoline below $2/gal (Economic Club of NY, Sep 5 2024)"
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_promise_below2",
+   "caption": "and getting gasoline below $2 a gallon.",
+   "label": "via RSBN"
+  },
+  {
+   "type": "narr",
+   "text": "Earlier in that speech, he cited a price from his first term.",
+   "visuals": [
+    "n2_vis_rsbn_podium2",
+    "n2_vis_abc_truck"
+   ],
+   "plate": "His claim, not verified here"
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_187",
+   "caption": "$1.87 a gallon. Doesn't that sound good right now?",
+   "label": "via RSBN"
+  },
+  {
+   "type": "narr",
+   "text": "The Bureau of Labor Statistics put regular gasoline at four dollars forty-eight a gallon in September 2026, released October fourteenth. In October 2024, it was three twenty-eight.",
+   "visuals": [
+    "n2_vis_abc_diesel",
+    "n2_vis_whas_station",
+    "n2_vis_abc_sign",
+    "n2_vis_abc_tank"
+   ],
+   "plate": "BLS avg regular gasoline: Sep 2026 $4.482 vs Oct 2024 $3.279 (released 2026-10-14)"
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_abc_422",
+   "caption": "and the national average for gas is now $4.22 a gallon.",
+   "label": "via ABC News"
+  },
+  {
+   "type": "narr",
+   "text": "AAA had it near four twenty-seven in late October. Reports tie the surge to the Iran war. WHAS11 says President Trump calls the higher prices a small price to pay.",
+   "visuals": [
+    "n2_vis_whas_flags",
+    "n2_vis_whas_harbor",
+    "n2_vis_abc_tank",
+    "n2_vis_whas_trump"
+   ],
+   "plate": "AAA national avg Oct 27 2026: about $4.27"
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_trump_vote",
+   "caption": "on lower gas prices or letting Iran have a nuclear weapon.",
+   "label": "via WHAS11"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take: this is analysis, not fact. On the numbers, the promise is unmet. But an Iran-related oil shock makes this comparison unusually harsh for any president.",
+   "visuals": [
+    "n2_vis_whas_diesel644",
+    "n2_vis_abc_truck",
+    "n2_vis_whas_station",
+    "n2_vis_abc_pilot"
+   ],
+   "plate": "Gasoline CPI Sep 2026: +34.2% y/y (BLS)"
+  },
+  {
+   "type": "narr",
+   "text": "Reopened shipping lanes could pull prices down quickly, while escalation could push them higher. Even a sharp drop would leave the pump well above two dollars.",
+   "visuals": [
+    "n2_vis_whas_harbor",
+    "n2_vis_abc_diesel",
+    "n2_vis_13news_nozzle",
+    "n2_vis_abc_sign"
+   ],
+   "plate": "Analyst's take: analysis, not a forecast"
+  }
+ ]
+}

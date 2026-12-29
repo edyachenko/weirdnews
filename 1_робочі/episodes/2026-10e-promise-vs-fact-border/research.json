@@ -1,0 +1,379 @@
+{
+ "_meta": {
+  "compiled": "2026-10-31",
+  "episode": "15 Promise vs Fact: Border and Immigration",
+  "method": "WebSearch + WebFetch only; no downloads. Fetched directly: CBP Nationwide Encounters page (updated 2026-09-16), DHS release 2026-09-16, Adam Isacson 2026-10-30, GMA 2026-07-21, VisaVerge summary of MPI 2026-10-22, Kocher Substack Jan 2026. Everything else is from search summaries (secondary) and marked. MPI page, TRAC detention page, CNN pages could not be read (403/404/451 or skipped). YouTube URLs come from search listings ONLY: none opened, none verified, no timestamps verified (all 'TO FIND via auto-subs'). Quote tags: VERIFIED-SECONDARY = named outlet reports it; UNVERIFIED = confirm in the video.",
+  "excluded": "Stand-alone 'self-deportation' story (merged into e01 as DHS claim vs MPI estimate). ICE detention population as its own story: promise side not documented (detention peaked ~73,000 mid-Jan 2026 per Vera, 68,289 TRAC early Feb, 65,765 on 2026-07-11) - used in e03 as a data point. Deaths in ICE custody (record-high per Time; no promise). Fentanyl/drugs (DHS lists Aug 2026 fentanyl 773 lbs; no clean then/now). Trump 2025-26 statements are as president and not promises.",
+  "world_context_caveat": "CBP's September 2026 monthly data and FY2026 totals were not published as of 2026-10-30 (late for the first time, per Isacson); several figures are preliminary announcements. DHS and the administration dispute MPI, TRAC and press analyses - always show both definitions. Zero-release streak and 'lowest ever' claims come from DHS."
+ },
+ "stories": [
+  {
+   "id": "e01_largest_deportation",
+   "topic": "'Largest deportation operation in American history' - how many people have actually been removed",
+   "result": "MIXED (record-level enforcement vs. a stated 1M/year goal; counts differ by source and definition)",
+   "promise": {
+    "date": "2023-09 (first wording); 2024-01-14 Indianola IA; 2024-06-06 Phoenix; 2024-10-27 Madison Square Garden",
+    "venue": "Campaign rallies (Iowa pre-caucus rally at Simpson College, Indianola; Phoenix church rally; MSG New York)",
+    "quote": "Sept 2023: 'Following the Eisenhower Model, we will carry out the largest domestic deportation operation in American history.' Phoenix, June 2024 (as reported by KJZZ/search summary): 'We will begin the largest domestic deportation operation in the history of our country.' [VERIFIED-SECONDARY: Snopes 2024-03-05, Fox News, KJZZ; exact wording varies by rally - confirm in the chosen video]. NOTE: no pre-presidency '1 million a year' quote found; that figure came from Stephen Miller/ICE in May 2025 - do not attribute it to a campaign promise.",
+    "video_urls": [
+     {
+      "url": "https://www.youtube.com/watch?v=rVzTzOOgu3M",
+      "title": "Trump Pledges To Enact 'Largest Deportation Operation In American History' At Pre-Caucus Iowa Rally (Forbes-branded per search)",
+      "channel": "channel not shown in search result; TO CONFIRM on open",
+      "approx_timestamp": "TO FIND ('largest deportation'); UNVERIFIED (not opened)"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=-n6wwSYhWyc",
+      "title": "Speech: Donald Trump Holds a Political Rally in Indianola, Iowa - January 14, 2024 (full speech)",
+      "channel": "channel not shown in search result; TO CONFIRM on open",
+      "approx_timestamp": "TO FIND ('deportation'); UNVERIFIED (not opened)"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=Z-4zAYLlzvA",
+      "title": "Donald Trump: 'We Will Begin The Largest Deportation Operation In American History' (date unknown)",
+      "channel": "channel not shown in search result; TO CONFIRM on open",
+      "approx_timestamp": "TO FIND; UNVERIFIED (not opened)"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=ftNx76VxZqM",
+      "title": "Donald Trump full speech at Madison Square Garden (Oct. 27, 2024); search says MSG used 'largest deportation program in American history'",
+      "channel": "channel not shown in search result; TO CONFIRM on open",
+      "approx_timestamp": "TO FIND ('deportation'); UNVERIFIED (not opened)"
+     }
+    ]
+   },
+   "fact": {
+    "metric": "Deportations: ICE formal removals FY2026 (official) vs. Migration Policy Institute count (removals + returns)",
+    "value_then": "Promise: 'largest' ever. Baselines: ICE removals 319,980 in FY2025 (per ICE workbook as cited by RedState - secondary); MPI: FY2021-24 average ~523k deportations/yr (derived: FY26 pace is 26% above it); record FY2000 = 1.86M (MPI); Obama FY2013 removals 438,421 (ICE-based figure cited by the Oversight Project).",
+    "value_now": "ICE: 356,389 removals FY2026 through ~2026-07-11 (ICE posted statistics, reported 2026-07-21) - ICE has not been seen to publish a later count. MPI (2026-10-22): ~980,000 deportations 2025-01-20 to 2026-07-31 (removals + returns); FY2026 pace ~660,000/yr (about 580k removals, 300k enforcement returns, 110k administrative returns in its breakdown); 69% began at the border, ~300k interior arrests; MPI says this is 26% above the FY21-24 average and short of the 1M/yr goal. DHS rejected the MPI report (reported 2026-10-25) and separately claims >2.2M 'self-deported' (MPI estimate: 310k-1.5M).",
+    "as_of_date": "ICE: 2026-07-11; MPI: released 2026-10-22 (data to 2026-07-31); DHS reply 2026-10-25",
+    "source_name": "ICE removals statistics (as reported by GMA 2026-07-21); Migration Policy Institute report released 2026-10-22",
+    "source_url": "https://www.migrationpolicy.org/press-release/deportations-during-first-18-months-trump"
+   },
+   "caveats": "Definitions drive everything: 'removals' vs 'returns' vs DHS 'deportations/self-deportations'. FY2026 ended 2026-09-30 but no official year-end ICE number was found. 'Largest' can mean absolute count or scale of operation; on counts MPI says the pace is below FY2000 (1.86M). MPI page returned 403 to WebFetch - figures via VisaVerge/Jamaica Gleaner/ground.news summaries of the MPI press release; read the original before use. FY2025 319,980 is from a secondary article.",
+   "footage_ideas_for_now": "Homan 'mass deportation is happening' remarks; DHS press conference; ICE processing b-roll (news); MPI/Rosenblum interview; DHS 'FAKE NEWS' response.",
+   "strength_1to5": 5
+  },
+  {
+   "id": "e02_close_the_border",
+   "topic": "'Close the border' - illegal crossings at the southwest border (honest WIN)",
+   "result": "WIN (crossings far below the 2023 peak; figures are preliminary and DHS-framed)",
+   "promise": {
+    "date": "2023-12-05",
+    "venue": "Fox News town hall with Sean Hannity, Davenport, Iowa",
+    "quote": "Asked if he would abuse power, Trump: 'Except for Day One.' Hannity: 'Meaning?' Trump: 'I want to close the border and I want to drill, drill, drill.' [VERIFIED-SECONDARY: CNBC 2023-12-06, Mediaite, ABC News]. The literal phrase 'I will close the border' was NOT found; use 'I want to close the border'. A better/cleaner 'seal the border' clip may exist at rallies - TO FIND.",
+    "video_urls": [
+     {
+      "url": "https://www.youtube.com/watch?v=jL9Ch_4OGI0",
+      "title": "Sean Hannity hosts town hall with former President Donald Trump in Davenport - YouTube (listing; unclear if complete)",
+      "channel": "channel not shown in search result; TO CONFIRM on open",
+      "approx_timestamp": "TO FIND ('Day One', 'close the border') - around the dictator exchange; UNVERIFIED (not opened)"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=0_yM_i_FBVE",
+      "title": "Donald Trump talks border security in exclusive 'Hannity' town hall (clip; date uncertain, may be 2023 or 2024 event)",
+      "channel": "channel not shown in search result; TO CONFIRM on open",
+      "approx_timestamp": "TO FIND; UNVERIFIED (not opened)"
+     }
+    ]
+   },
+   "fact": {
+    "metric": "Border Patrol southwest-border apprehensions (between ports of entry); FY2026 total; releases",
+    "value_then": "Dec 2023 peak (DHS: Aug 2026 SW apprehensions are 97% below it). Biden-era monthly average (DHS: Aug 2026 is 94% below). Aug 2024: 10,186 releases by BP on SW border (DHS).",
+    "value_now": "August 2026: 8,870 SW-border apprehensions (-5% vs July), 10,939 nationwide BP apprehensions (CBP/DHS release 2026-09-16). CBP table (updated 2026-09-16): nationwide BP apprehensions Oct 2025-Aug 2026 = 9,947 / 9,294 / 8,122 / 7,921 / 8,278 / 10,118 / 10,867 / 11,924 / 11,408 / 11,300 / 10,939. FY2026 PRELIMINARY (CBP/DHS announcement ~2026-10-16): 98,708 SW-border BP apprehensions, lowest annual total in agency history; 379,243 nationwide encounters, lowest on record (secondary reports; original release not seen). Note upward drift since Feb 2026 (7.9k -> 11.9k nationwide in May).",
+    "as_of_date": "Aug 2026 monthly (CBP updated 2026-09-16); FY2026 preliminary announced ~2026-10-16; Sept 2026 monthly data NOT yet published as of 2026-10-30",
+    "source_name": "CBP Nationwide Encounters page / DHS release 'Trump Administration Delivers 16 Straight Months of Zero Releases at the Border'",
+    "source_url": "https://www.cbp.gov/newsroom/stats/nationwide-encounters"
+   },
+   "caveats": "Adam Isacson (WOLA) 2026-10-30: CBP missed its usual monthly update for the first time; Sept and FY totals pending, so FY2026 figures are preliminary/unreconciled. Border Patrol apprehensions exclude port-of-entry encounters. Part of the drop is attributed by analysts to multiple factors (policy, Mexico enforcement, deterrence); causation is analysis, not fact. 'Most secure border in history' is a DHS opinion statement. Dec 2023 peak = Biden era; do not editorialize.",
+   "footage_ideas_for_now": "CBP/DHS press conferences, Border Patrol chief remarks, southwest border b-roll from news, Isacson/WOLA or CIS commentary.",
+   "strength_1to5": 5
+  },
+  {
+   "id": "e03_worst_of_the_worst",
+   "topic": "'Criminals first / worst of the worst' - who is actually being arrested and detained",
+   "result": "MIXED/CONTESTED (data depend on whether pending charges count as 'criminal')",
+   "promise": {
+    "date": "2023-2024 (repeated); exact first clip TO FIND",
+    "venue": "Campaign rallies and interviews; Aurora, CO 2024-10-11 ('Operation Aurora', targeting gang members and migrant criminal networks) is a confirmed example",
+    "quote": "Aurora: Trump pledged to 'invoke immediately the Alien Enemies Act to remove all known or suspected gang members... the drug dealers, the cartel members' [VERIFIED-SECONDARY: NBC News / Fox News coverage of Oct 2024]. The exact phrase 'worst of the worst' is widely reported as his repeated description (AP, July 2025 fact-check) but a dated pre-presidency clip was NOT confirmed - UNVERIFIED, TO FIND via auto-subs.",
+    "video_urls": [
+     {
+      "url": "https://www.youtube.com/watch?v=TrQMtoASFUs",
+      "title": "FULL SPEECH: President Trump Holds a Rally in Aurora, CO - 10/11/24 (listing)",
+      "channel": "channel not shown in search result; TO CONFIRM on open",
+      "approx_timestamp": "TO FIND ('Operation Aurora', 'gang members'); UNVERIFIED (not opened)"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=OCkSVjL4Pe4",
+      "title": "In full: Donald Trump announces 'Operation Aurora' - his plan to dismantle violent gangs",
+      "channel": "channel not shown in search result; TO CONFIRM on open",
+      "approx_timestamp": "TO FIND; UNVERIFIED (not opened)"
+     }
+    ]
+   },
+   "fact": {
+    "metric": "Share of ICE detainees with no criminal conviction; share of removals with a conviction",
+    "value_then": "Promise: focus on criminals/gang members. Reference: 71.7% of 57,861 detainees had no conviction on 2025-06-29 (AP); MPI: convicted persons were 44% of removals on average FY2009-2021.",
+    "value_now": "TRAC Quick Facts (data current to 2026-07-11): 46,436 of 65,765 (70.6%) in ICE detention have no criminal conviction (Jan 2026: 74.2%). ICE (July 2026, via GMA): 60% of the 65,765 have a 'criminal record' (convictions AND pending charges). MPI (2026-10-22): 31% of removals involved a conviction; 20% of all deportations; of deportees in the US 2+ years, 71% had no conviction. DHS data (Daily Beast): 42% of 392,619 ICE arrests Jan 21 2025-Jan 31 2026 had no prior charges/convictions; 0.5% accused/convicted of homicide.",
+    "as_of_date": "TRAC/ICE detention 2026-07-11; MPI 2026-10-22; newer detention data not found",
+    "source_name": "TRAC Immigration Detention Quick Facts; MPI; ICE detention statistics",
+    "source_url": "https://tracreports.org/immigration/quickfacts/"
+   },
+   "caveats": "FAIR: TRAC counts only convictions; ICE counts convictions + pending charges and says some have foreign crimes not in US records. Both sides' numbers are correct under their definitions - show both. Convictions include minor offences (traffic). Removals skew more toward convicted people than arrests do (CBS July 2025: 70,583 of ~100k early-2025 removals convicted per ICE document - older data). Newer-than-July detention figures not found.",
+   "footage_ideas_for_now": "ICE/DHS statements on 'worst of the worst', TRAC/Cato commentators, AP-style explainers, Homan remarks ('we prioritize the worst first').",
+   "strength_1to5": 5
+  },
+  {
+   "id": "e04_birthright_citizenship",
+   "topic": "Birthright citizenship: Day One order vs the Supreme Court (promise did not hold up in court)",
+   "result": "NOT DELIVERED (executive order struck down; administration seeking other routes)",
+   "promise": {
+    "date": "2023-05-30",
+    "venue": "Agenda47 campaign policy video (Trump campaign), 'Day One Executive Order Ending Citizenship for Children of Illegals and Outlawing Birth Tourism'",
+    "quote": "Pledged a Day One executive order directing agencies to require that at least one parent be a US citizen or lawful permanent resident for a child to receive automatic citizenship; also said such babies are 'eligible for welfare, taxpayer-funded healthcare, the right to vote, chain migration, and countless other government benefits' [VERIFIED-SECONDARY: Just the News, Denver Gazette, Daily Wire; Agenda47 text]. Confirm spoken wording in the video itself.",
+    "video_urls": [
+     {
+      "url": "https://rumble.com/v2qxy9q-agenda47-day-one-executive-order-ending-automatic-citizenship-for-children-.html",
+      "title": "Agenda47: Day One Executive Order Ending Citizenship for Children of Illegals and Outlawing Birth Tourism (Rumble listing of the original campaign video)",
+      "channel": "Donald J. Trump (Rumble) - per listing; TO CONFIRM",
+      "approx_timestamp": "video is ~3 min; whole video usable; UNVERIFIED (not opened). YouTube mirror not found - ask footage agent to search 'Agenda47 birthright' on YouTube; Rumble download may be needed (user decision)."
+     }
+    ]
+   },
+   "fact": {
+    "metric": "Supreme Court ruling on Executive Order 14160",
+    "value_then": "Promise (2023): end automatic citizenship for children of unauthorized/temporary residents by executive order.",
+    "value_now": "Trump v. Barbara (No. 25-365), argued 2026-04-01, decided 2026-06-30: Supreme Court held the order unconstitutional under the 14th Amendment, reaffirming United States v. Wong Kim Ark (1898); opinion by Chief Justice Roberts; reported as 6-3 (one outlet says only five justices joined the constitutional reasoning - check the opinion). Afterwards Trump asked Congress to end birthright citizenship and a second order on 'birth tourism' was reported (summaries only, UNVERIFIED).",
+    "as_of_date": "2026-06-30 (decision); follow-up measures after that date unverified",
+    "source_name": "CRS Legal Sidebar LSB11468 'Trump v. Barbara'; supremecourt.gov opinion",
+    "source_url": "https://www.everycrsreport.com/reports/LSB11468.html"
+   },
+   "caveats": "Neutral framing: the order was blocked/never in effect broadly (lower-court injunctions and Trump v. CASA 2025 are not covered here). Fair point: the promise was for an EXECUTIVE order; many legal scholars said in 2023 it would fail. Do not present as a personal loss; it is a court ruling. Get the exact vote split from the opinion on supremecourt.gov.",
+   "footage_ideas_for_now": "Supreme Court oral argument (audio-only on YouTube - needs visuals), news coverage of the 2026-06-30 decision, ACLU/DOJ statements, steps of the Court b-roll.",
+   "strength_1to5": 5
+  },
+  {
+   "id": "e05_deportation_cost_funding",
+   "topic": "What mass deportation costs and what Congress funded",
+   "result": "MIXED (funding delivered; actual spending/efficiency disputed)",
+   "promise": {
+    "date": "2024 (campaign); cost question asked repeatedly",
+    "venue": "Campaign rallies and interviews; no specific dated cost quote confirmed",
+    "quote": "UNVERIFIED - no pre-presidency quote on cost found. Suggested use: the 'largest deportation operation' clip from e01 as the promise, with cost as the fact. Footage agent: search auto-subs of Trump interviews (Nov-Dec 2024 NBC 'Meet the Press' as president-elect is outside 'campaign era' but before inauguration) for answers on cost and use only if clearly worded.",
+    "video_urls": [
+     {
+      "url": "https://www.youtube.com/watch?v=rVzTzOOgu3M",
+      "title": "(reuse e01) Trump Pledges To Enact 'Largest Deportation Operation In American History' At Pre-Caucus Iowa Rally",
+      "channel": "channel not shown in search result; TO CONFIRM on open",
+      "approx_timestamp": "TO FIND; UNVERIFIED (not opened)"
+     }
+    ]
+   },
+   "fact": {
+    "metric": "Federal immigration-enforcement funding (OBBBA) vs. 2024 independent cost estimates",
+    "value_then": "American Immigration Council (2024): at least $315B for a one-time operation (arrests $89.3B, detention $167.8B, legal processing $34.1B, removals $24.1B); ~$88B/yr for 1M removals/yr, ~$967.9B over 11 years.",
+    "value_now": "One Big Beautiful Bill Act (signed July 2025): ~$170B for immigration/border enforcement through FY2029 (sources range $168B-$175B): >$75B ICE, ~$65B CBP, >$45B ICE detention, ~$46B wall. A later 2026 reconciliation law ('Secure America Act' per National Priorities Project) added ~$31B ICE, $16.5B CBP, $5B DHS. Cato: CBO assumes the increase is temporary; Cato estimates ~ $1T more. Actual spending-to-date: see National Priorities Project July 2026 report (not read).",
+    "as_of_date": "OBBBA July 2025; NPP report July 2026",
+    "source_name": "American Immigration Council; National Priorities Project; CBO score (not located)",
+    "source_url": "https://www.americanimmigrationcouncil.org/fact-sheet/big-beautiful-bill-immigration-border-security/"
+   },
+   "caveats": "Estimates are not outcomes: appropriations are multi-year and not all spent. AIC is an advocacy group; Cato is a think tank. CBO's own document was NOT located - find it before using any 'CBO says'. 'Secure America Act' name from one secondary source - UNVERIFIED.",
+   "footage_ideas_for_now": "Congressional hearings on DHS funding, detention-facility openings (news), AIC/Cato experts.",
+   "strength_1to5": 3
+  },
+  {
+   "id": "e06_alien_enemies_act",
+   "topic": "Alien Enemies Act promise vs where the courts stand",
+   "result": "UNRESOLVED (used in 2025, restricted by courts; merits never decided)",
+   "promise": {
+    "date": "2024-10-11 (Aurora, CO); 2024-10-27 (Madison Square Garden)",
+    "venue": "Aurora rally ('Operation Aurora'); MSG rally ('The Alien Enemies Act of 1798, you hear that, Mr. Speaker?')",
+    "quote": "Aurora: 'I'll... invoke immediately the Alien Enemies Act to remove all known or suspected gang members... the drug dealers, the cartel members from the United States.' [VERIFIED-SECONDARY: NBC News, Fox News, Mediaite, Semafor]. MSG: Trump told Speaker Mike Johnson to prepare for use of the 1798 law [VERIFIED-SECONDARY: Mediaite]. Confirm wording in video.",
+    "video_urls": [
+     {
+      "url": "https://www.youtube.com/watch?v=wvrlGfX-IUY",
+      "title": "BREAKING: Trump Announces He Will 'Invoke The Alien Enemies Act Of 1798' To Deport Migrant Gangs",
+      "channel": "channel not shown in search result; TO CONFIRM on open",
+      "approx_timestamp": "TO FIND; UNVERIFIED (not opened)"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=TrQMtoASFUs",
+      "title": "FULL SPEECH: President Trump Holds a Rally in Aurora, CO - 10/11/24",
+      "channel": "channel not shown in search result; TO CONFIRM on open",
+      "approx_timestamp": "TO FIND; UNVERIFIED (not opened)"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=ftNx76VxZqM",
+      "title": "Donald Trump full speech at Madison Square Garden (Oct. 27, 2024)",
+      "channel": "channel not shown in search result; TO CONFIRM on open",
+      "approx_timestamp": "TO FIND ('1798'); UNVERIFIED (not opened)"
+     }
+    ]
+   },
+   "fact": {
+    "metric": "Court status of the Alien Enemies Act deportations of alleged Tren de Aragua members",
+    "value_then": "Promise: invoke immediately; remove known or suspected gang members.",
+    "value_now": "Act invoked 2025; Supreme Court (Apr 2025) required notice and a chance to challenge before removal. En banc Fifth Circuit on 2026-08-13 dismissed W.M.M. v. Trump as MOOT (all named plaintiffs had been deported under other statutes), leaving the question whether illegal migration/drug trafficking is an 'invasion' undecided. A cert petition: unconfirmed. Federal courts found the March 2025 CECOT removals unlawful and ordered judicial process (ACLU press release); men were released to Venezuela in a prisoner swap (reported). No reliable 2026 count of AEA removals found.",
+    "as_of_date": "2026-08-13",
+    "source_name": "Fifth Circuit en banc order via Reason/Volokh Conspiracy; Wikipedia W.M.M. v. Trump (stale)",
+    "source_url": "https://reason.com/volokh/2026/08/13/en-banc-fifth-circuit-dismisses-alien-enemies-act-case-as-moot/"
+   },
+   "caveats": "Mootness is not a win for either side. A 2025 panel ruling against the administration was vacated by rehearing en banc (2025-09-30). Keep neutral: courts have not ruled on the merits in the Fifth Circuit. Check A.A.R.P. v. Trump and any Supreme Court cert docket before scripting.",
+   "footage_ideas_for_now": "Court-steps coverage, DOJ statements, Tren de Aragua explainer (news), CECOT news coverage.",
+   "strength_1to5": 3
+  },
+  {
+   "id": "e07_zero_releases",
+   "topic": "'End catch-and-release' - Border Patrol releases (self-reported WIN)",
+   "result": "WIN (per DHS; official monthly data show zero releases; DHS is the main source)",
+   "promise": {
+    "date": "2023-2024 (repeated)",
+    "venue": "Campaign rallies; specific dated clip TO FIND",
+    "quote": "UNVERIFIED - 'end catch and release' / 'finish the wall' language is common in his rallies (e.g. RNC acceptance speech 2024-07-18 included a promise to complete the border wall per search summary) but no dated verbatim quote was confirmed. Footage agent to find via auto-subs.",
+    "video_urls": [
+     {
+      "url": "https://www.youtube.com/watch?v=_oy8_kk2uzs",
+      "title": "Donald Trump Full Acceptance Speech at 2024 Republican National Convention",
+      "channel": "channel not shown in search result; TO CONFIRM on open",
+      "approx_timestamp": "TO FIND ('border wall', 'catch and release'); UNVERIFIED (not opened)"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=wFPMzknVYLY",
+      "title": "WATCH: Trump vows to complete border wall (clip, RNC 2024 per search)",
+      "channel": "channel not shown in search result; TO CONFIRM on open",
+      "approx_timestamp": "TO FIND; UNVERIFIED (not opened)"
+     }
+    ]
+   },
+   "fact": {
+    "metric": "Border Patrol releases of apprehended migrants into the US interior",
+    "value_then": "10,186 releases on the SW border in Aug 2024 (DHS).",
+    "value_now": "DHS/CBP: zero Border Patrol releases in Aug 2026; DHS says 16 consecutive months as of its 2026-09-16 release, and ~17 months after September; first full fiscal year with no releases (announced ~2026-10-16-18).",
+    "as_of_date": "2026-09-16 (Aug data); FY2026 claim ~2026-10-16",
+    "source_name": "DHS press release 2026-09-16",
+    "source_url": "https://www.dhs.gov/news/2026/09/16/trump-administration-delivers-16-straight-months-zero-releases-border"
+   },
+   "caveats": "Based on DHS's own release; the 16-month streak is not itself shown by the page, and independent monthly breakdowns (nationality, sector) are currently unavailable because CBP's data update is late (Isacson, 2026-10-30). 'Zero releases' covers Border Patrol, not ICE releases or port-of-entry processing. Apprehensions still happen (8,870 in Aug).",
+   "footage_ideas_for_now": "DHS/CBP briefings, Border Patrol processing b-roll, wall-construction news footage.",
+   "strength_1to5": 3
+  },
+  {
+   "id": "e08_net_migration",
+   "topic": "Does the US population data show immigration falling? (net migration, foreign-born population)",
+   "result": "MIXED/CONTESTED (sharp decline in official estimates; survey-based figures disputed)",
+   "promise": {
+    "date": "2024-10-27 (reuse e01 MSG clip) or 2024-01-14 Indianola",
+    "venue": "Campaign rallies",
+    "quote": "Reuse the e01 deportation / closing-the-border clips as the promise ('get them out'). No standalone quote.",
+    "video_urls": [
+     {
+      "url": "https://www.youtube.com/watch?v=ftNx76VxZqM",
+      "title": "(reuse e01) Donald Trump full speech at Madison Square Garden (Oct. 27, 2024)",
+      "channel": "channel not shown in search result; TO CONFIRM on open",
+      "approx_timestamp": "TO FIND; UNVERIFIED (not opened)"
+     }
+    ]
+   },
+   "fact": {
+    "metric": "Net international migration (Census Bureau); foreign-born population (CPS)",
+    "value_then": "Net international migration ~2.7M in 2024 (Census, peak).",
+    "value_now": "Census Bureau Vintage 2025 estimates (released Jan 2026): ~1.3M for year to July 2025; could fall to ~321,000 in the year to July 2026 if trends hold; Brookings estimates calendar 2025 between -295,000 and -10,000. CPS-based analysis (CIS, advocacy group): foreign-born down ~2.9M since Jan 2025; Census warns survey figures can reflect non-response and population controls.",
+    "as_of_date": "Census release January 2026; next release (year to July 2026) pending",
+    "source_name": "US Census Bureau Vintage 2025 population estimates (NPR coverage 2026-01-27)",
+    "source_url": "https://www.census.gov/newsroom/press-releases/2026/population-estimates-2025.html (URL guessed pattern - UNVERIFIED; use NPR 2026-01-27 coverage to locate)"
+   },
+   "caveats": "Do not equate the decline with deportations alone: lower inflows at the border and legal-immigration policy also matter. Census figures are estimates with revisions. CIS is a restrictionist think tank; Brookings range is a model estimate. Not a 'promise kept' or 'broken' by itself - a context story.",
+   "footage_ideas_for_now": "Census Bureau demographers on news, NPR/PBS explainers on population slowdown.",
+   "strength_1to5": 3
+  },
+  {
+   "id": "e09_labor_and_farms",
+   "topic": "Labor force and farms: what enforcement did to foreign-born workers",
+   "result": "MIXED/CONTESTED (promise not specific; measured decline in foreign-born workers; effect on US-born workers unclear)",
+   "promise": {
+    "date": "TO FIND",
+    "venue": "Campaign statements that immigrants take American jobs / deportation will open jobs for Americans - NOT confirmed",
+    "quote": "UNVERIFIED - no verifiable pre-presidency quote located. Footage agent: search auto-subs for 'jobs for Americans' + deportation, 2024 rallies. If none is found, drop this story or run it as pure context.",
+    "video_urls": []
+   },
+   "fact": {
+    "metric": "Foreign-born civilian labor force (BLS CPS); farm labor",
+    "value_then": "BLS FRED series LNU01073395: 33,058k in Jan 2026; NFAP: peak in March 2025.",
+    "value_now": "FRED: 32,612k in May 2026 (about -450k since Jan 2026). NFAP analysis of BLS June 2026 data: -1,186,000 since Jan 2026 and -1,847,000 since March 2025 peak; US-born participation fell from 61.8% (June 2025) to 61.0% (June 2026) per NFAP. USDA ERS: about 40% of crop workers lack authorization. Farm groups report labor losses from fear; one California Farm Bureau poll of 512 farmers: 15% reported losses.",
+    "as_of_date": "BLS data to June 2026 (NFAP brief, July 2026); a Sept 2026 BLS update was not retrieved",
+    "source_name": "BLS CPS via FRED LNU01073395; NFAP Policy Brief July 2026; USDA ERS",
+    "source_url": "https://fred.stlouisfed.org/series/LNU01073395"
+   },
+   "caveats": "CPS monthly changes are noisy and BLS population controls changed; NFAP (pro-immigration think tank) itself says the BLS drop may be overstated. A claim that US-born workers did or did not gain jobs cannot be settled by this data. A July 2026 column says USDA's Farm Labor Survey was discontinued - single opinion source, UNVERIFIED.",
+   "footage_ideas_for_now": "Farm-labor coverage (NPR/Harvest Public Media), BLS jobs-report coverage, farm-bureau interviews.",
+   "strength_1to5": 2
+  },
+  {
+   "id": "e10_public_opinion",
+   "topic": "Context: what Americans say about immigration and the administration's handling of it",
+   "result": "CONTEXT (not a promise-vs-fact; no verdict)",
+   "promise": {
+    "date": "n/a",
+    "venue": "Use as an outro/context story after e01-e09",
+    "quote": "n/a - recommend the host uses no clip; or reuse a campaign clip about 'a mandate' for mass deportations if found (UNVERIFIED).",
+    "video_urls": []
+   },
+   "fact": {
+    "metric": "Gallup immigration attitudes; approval of Trump's handling of immigration",
+    "value_then": "Gallup 2025: 79% say immigration is good for the country (record).",
+    "value_now": "Gallup (June 1-15, 2026): 73% say immigration is a good thing; 31% want immigration increased, 35% kept at present level, 29% decreased; Republican positivity fell to 50% (-14), Democrats 91%, independents 73%. AP-NORC (July 23-27, 2026): 81% of Republicans / 7% of Democrats approve of his handling of immigration; 55% of adults say he has gone too far sending agents into US cities. Economist/YouGov (Aug 2026): 40% approve / 53% disapprove. Reuters/Ipsos: 39% (Jan 2026), 38% (Feb 2026).",
+    "as_of_date": "Gallup June 2026; AP-NORC July 2026; YouGov Aug 2026; no October 2026 immigration poll found",
+    "source_name": "Gallup; AP-NORC; Economist/YouGov",
+    "source_url": "https://apnorc.org/projects/trumps-approval-on-immigration-remains-steady/"
+   },
+   "caveats": "Polls are snapshots with margins of error; question wording differs. Gallup page not opened (via Fox local syndication of Gallup). Avoid election forecasting (series rule).",
+   "footage_ideas_for_now": "Poll-release coverage, pollster interviews (Gallup editor), street-interview b-roll from news.",
+   "strength_1to5": 2
+  }
+ ],
+ "ranking_for_episode": [
+  "e02_close_the_border (WIN, strongest clean data)",
+  "e01_largest_deportation",
+  "e03_worst_of_the_worst",
+  "e04_birthright_citizenship",
+  "e06_alien_enemies_act",
+  "e07_zero_releases",
+  "e05_deportation_cost_funding",
+  "e08_net_migration",
+  "e09_labor_and_farms",
+  "e10_public_opinion (outro context)"
+ ],
+ "wins_and_mixed": {
+  "wins": [
+   "e02_close_the_border",
+   "e07_zero_releases (DHS-reported)"
+  ],
+  "mixed": [
+   "e01_largest_deportation",
+   "e03_worst_of_the_worst",
+   "e05_deportation_cost_funding",
+   "e06_alien_enemies_act (unresolved)",
+   "e08_net_migration",
+   "e09_labor_and_farms"
+  ],
+  "not_delivered": [
+   "e04_birthright_citizenship (court)"
+  ],
+  "context": [
+   "e10_public_opinion"
+  ]
+ },
+ "open_items": [
+  "Sept 2026 CBP monthly data + FY2026 totals: re-check cbp.gov/newsroom/stats before scripting; verify 98,708 / 379,243 in the original CBP/DHS release (only secondary reports seen).",
+  "ICE year-end FY2026 removals: ICE posted count ends 2026-07-11 (356,389); check ice.gov statistics; verify FY2025 319,980.",
+  "Read MPI original report (page 403'd); get DHS's 'FAKE NEWS' statement text (2026-10-25).",
+  "TRAC detention newer than 2026-07-11; ICE 60% 'criminal record' claim needs the ICE source.",
+  "Birthright: exact vote split from supremecourt.gov; whether a second birth-tourism order exists. Original Agenda47 video is on Rumble; YouTube copy not found.",
+  "No pre-presidency '1 million a year' or cost quote found; e05, e07, e09 promise quotes UNVERIFIED - footage agents to find via auto-subs or drop.",
+  "Alien Enemies Act: check for a cert petition (A.A.R.P., W.M.M.).",
+  "Census 'negative net migration' wording: confirm in Census release; URL in e08 is a guessed pattern.",
+  "CBO's own immigration-enforcement score not located (OBBBA figures from AIC/NPP/press).",
+  "All YouTube IDs unopened; channel names and exact timestamps unknown."
+ ]
+}

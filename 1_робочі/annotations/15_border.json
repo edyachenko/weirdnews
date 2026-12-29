@@ -1,0 +1,459 @@
+{
+ "items": [
+  {
+   "t0": 27.77,
+   "t1": 32.57,
+   "type": "label",
+   "text": "Promise: 'end catch and release'\n(rally, Aurora, Colorado, Oct 11\n2024)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 46.8,
+   "t1": 51.6,
+   "type": "label",
+   "text": "Border Patrol releases (DHS\nclaim): Aug 2024 = 10,186\nAug 2026 = 0\nFY2026 = first full year with none",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 71.93,
+   "t1": 76.73,
+   "type": "label",
+   "text": "CBP, Aug 2026: 8,142 transferred\nout of USBP custody\n4,583 to federal agencies (ICE,\nHHS, other)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 96.97,
+   "t1": 101.77,
+   "type": "label",
+   "text": "Unfair comparison: Aug 2024\ncrossings were far higher; ICE\nhandles cases after Border Patrol",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 111.93,
+   "t1": 116.73,
+   "type": "label",
+   "text": "Open question: Sep 2026 custody\ndata not yet reported (CBP)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 127.77,
+   "t1": 132.57,
+   "type": "label",
+   "text": "Promise: invoke the Alien Enemies\nAct of 1798 (Aurora, CO rally, Oct\n11 2024)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 143.7,
+   "t1": 148.5,
+   "type": "label",
+   "text": "Apr 7 2025: Supreme Court, 5-4,\nlifts order; notice and chance to\nchallenge required (AP via\nLiveNOW)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 158.83,
+   "t1": 163.63,
+   "type": "label",
+   "text": "Rep. Chip Roy (R-TX), Fox News\ninterview, Apr 8 2025",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 169.53,
+   "t1": 173.43,
+   "type": "label",
+   "text": "ACLU attorney Lee Gelernt, ABC\nNews interview, Mar 17 2025",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 178.93,
+   "t1": 183.73,
+   "type": "label",
+   "text": "Sep 2025: Fifth Circuit panel\nfinds no 'invasion or predatory\nincursion' (CBS News)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 188.97,
+   "t1": 193.77,
+   "type": "label",
+   "text": "Aug 13 2026: en banc Fifth Circuit\ndismisses W.M.M. v. Trump as moot;\nmerits not decided (Reason, ABC\nNews)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 202.83,
+   "t1": 207.63,
+   "type": "label",
+   "text": "Analysis, not fact",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 46
+  },
+  {
+   "t0": 211.43,
+   "t1": 216.23,
+   "type": "label",
+   "text": "Analysis, not fact",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 46
+  },
+  {
+   "t0": 225.67,
+   "t1": 230.47,
+   "type": "label",
+   "text": "Promise: Day One order on\nbirthright citizenship (Agenda47\nvideo, May 30 2023)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 243.47,
+   "t1": 248.27,
+   "type": "label",
+   "text": "Executive Order 14160 signed Jan\n20 2025; Supreme Court, Trump v.\nBarbara, Jun 30 2026: held\nunconstitutional (judgment 6-3)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 264.2,
+   "t1": 269.0,
+   "type": "label",
+   "text": "Trump v. Barbara (No. 25-365): 5\non the Fourteenth Amendment,\nKavanaugh concurring in the\njudgment on statute, 3 dissents",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 286.5,
+   "t1": 291.3,
+   "type": "label",
+   "text": "Analyst's take (analysis, not\nfact): what the ruling rests on",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 46
+  },
+  {
+   "t0": 302.37,
+   "t1": 307.17,
+   "type": "label",
+   "text": "Analyst's take (analysis, not\nfact): scope and what could change",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 46
+  },
+  {
+   "t0": 320.17,
+   "t1": 324.97,
+   "type": "label",
+   "text": "Promise: gang members and\ncriminals first (Aurora, CO rally,\nOct 11 2024)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 337.33,
+   "t1": 342.13,
+   "type": "label",
+   "text": "TRAC, ICE detention, data as of\nJul 11 2026: no criminal\nconviction 46,436 of 65,765\n(70.6%)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 360.9,
+   "t1": 365.7,
+   "type": "label",
+   "text": "ICE definition: conviction or\npending charge, about 60% of\ndetainees (Jul 2026, as reported\nby Latin Times)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 391.76,
+   "t1": 396.56,
+   "type": "label",
+   "text": "Analyst's take (analysis, not\nfact): definitions of 'criminal'\ndiffer",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 46
+  },
+  {
+   "t0": 406.86,
+   "t1": 411.66,
+   "type": "label",
+   "text": "Analyst's take (analysis, not\nfact): newer data could change the\npicture",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 46
+  },
+  {
+   "t0": 424.9,
+   "t1": 429.7,
+   "type": "label",
+   "text": "Promise: 'close the border' (Fox\ntown hall, Davenport, Iowa, Dec 5\n2023)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 435.33,
+   "t1": 440.13,
+   "type": "label",
+   "text": "SW border BP apprehensions (CBP):\nOct 2025 7,988\nJan 2026 6,076\nMay 10,011",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 462.53,
+   "t1": 467.33,
+   "type": "label",
+   "text": "FY2026: 98,708 SW-border BP\napprehensions - preliminary, per\nDHS announcement",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 486.16,
+   "t1": 490.23,
+   "type": "label",
+   "text": "Crossings were already falling in\nmid-2024",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 500.09,
+   "t1": 504.89,
+   "type": "label",
+   "text": "Unfair comparison: the 2023 peak\nvs. a decline already under way in\n2024",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 514.23,
+   "t1": 519.03,
+   "type": "label",
+   "text": "Open question: Sept 2026 data not\nyet published (CBP)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 530.43,
+   "t1": 535.23,
+   "type": "label",
+   "text": "Promise: 'largest deportation\noperation in American history'\n(Iowa, Jan 14 2024)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 542.83,
+   "t1": 547.63,
+   "type": "label",
+   "text": "ICE removals, FY2026 through Jul\n11: 356,389",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 560.49,
+   "t1": 565.29,
+   "type": "label",
+   "text": "MPI: ~980,000 deportations, Jan 20\n2025 - Jul 31 2026 (removals +\nreturns)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 582.83,
+   "t1": 587.63,
+   "type": "label",
+   "text": "Administration claim: 1.2 million\nremoved (MPI: unverified)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 603.93,
+   "t1": 608.73,
+   "type": "label",
+   "text": "Different measures: removals vs\nremovals + returns",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 620.13,
+   "t1": 624.93,
+   "type": "label",
+   "text": "Open question: final FY2026 ICE\ntotal",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  }
+ ]
+}

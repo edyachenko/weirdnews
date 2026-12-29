@@ -1,0 +1,248 @@
+{
+ "items": [
+  {
+   "t0": 42.4,
+   "t1": 45.2,
+   "type": "label",
+   "text": "120 OUT OF 120",
+   "pos": [
+    1000,
+    330
+   ],
+   "anchor": "tc",
+   "style": "yellow",
+   "tag": "HIS 'SCORE'"
+  },
+  {
+   "t0": 64.0,
+   "t1": 66.8,
+   "type": "label",
+   "text": "NAME THE HORSE",
+   "pos": [
+    1870,
+    480
+   ],
+   "anchor": "tr",
+   "style": "white",
+   "tag": "HE SAID"
+  },
+  {
+   "t0": 84.0,
+   "t1": 86.8,
+   "type": "label",
+   "text": "DOCTORS: NOT 'EXTREME'",
+   "pos": [
+    960,
+    330
+   ],
+   "anchor": "tc",
+   "style": "yellow",
+   "tag": "SETH MEYERS"
+  },
+  {
+   "t0": 101.8,
+   "t1": 104.6,
+   "type": "label",
+   "text": "4 UFC CHAMPIONS",
+   "pos": [
+    1400,
+    300
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "tag": "OVAL OFFICE"
+  },
+  {
+   "t0": 122.0,
+   "t1": 124.8,
+   "type": "label",
+   "text": "NEVER HAPPENED BEFORE",
+   "pos": [
+    1870,
+    330
+   ],
+   "anchor": "tr",
+   "style": "white",
+   "tag": "HE SAID"
+  },
+  {
+   "t0": 140.0,
+   "t1": 142.8,
+   "type": "label",
+   "text": "CAGE UNDER CONSTRUCTION",
+   "pos": [
+    1100,
+    200
+   ],
+   "anchor": "tc",
+   "style": "yellow",
+   "tag": "THE LAWN"
+  },
+  {
+   "t0": 148.0,
+   "t1": 150.4,
+   "type": "stamp",
+   "text": "OVAL CAGE",
+   "pos": [
+    1560,
+    260
+   ],
+   "angle": -8,
+   "color": "red"
+  },
+  {
+   "t0": 176.0,
+   "t1": 178.8,
+   "type": "label",
+   "text": "LIFTED LIKE A BOY",
+   "pos": [
+    80,
+    350
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "tag": "HE SAID"
+  },
+  {
+   "t0": 188.3,
+   "t1": 191.1,
+   "type": "label",
+   "text": "ENVY",
+   "pos": [
+    120,
+    400
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "tag": "TAKEAWAY"
+  },
+  {
+   "t0": 213.6,
+   "t1": 216.4,
+   "type": "label",
+   "text": "OVER THE POOL",
+   "pos": [
+    1860,
+    250
+   ],
+   "anchor": "tr",
+   "style": "white",
+   "tag": "MOTORCADE"
+  },
+  {
+   "t0": 233.0,
+   "t1": 235.8,
+   "type": "label",
+   "text": "'UNDERSTAND DIRT'",
+   "pos": [
+    1300,
+    330
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "tag": "HE SAID"
+  },
+  {
+   "t0": 249.8,
+   "t1": 252.4,
+   "type": "stamp",
+   "text": "UP EVERY DAY",
+   "pos": [
+    1430,
+    300
+   ],
+   "angle": -7,
+   "color": "red"
+  },
+  {
+   "t0": 275.8,
+   "t1": 278.6,
+   "type": "label",
+   "text": "PERFECT SCORES",
+   "pos": [
+    1300,
+    300
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "tag": "THE CADET"
+  },
+  {
+   "t0": 280.0,
+   "t1": 282.6,
+   "type": "label",
+   "text": "THIS IS NOT UFC",
+   "pos": [
+    60,
+    330
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "tag": "HE SAID"
+  },
+  {
+   "t0": 286.1,
+   "t1": 288.6,
+   "type": "label",
+   "text": "LIKE HITTING A ROCK",
+   "pos": [
+    60,
+    330
+   ],
+   "anchor": "tl",
+   "style": "white",
+   "tag": "HE SAID"
+  },
+  {
+   "t0": 300.8,
+   "t1": 303.6,
+   "type": "label",
+   "text": "'NOT LIKING THAT'",
+   "pos": [
+    1870,
+    330
+   ],
+   "anchor": "tr",
+   "style": "red",
+   "tag": "HE SAID"
+  },
+  {
+   "t0": 340.6,
+   "t1": 343.4,
+   "type": "label",
+   "text": "13 'WONDERFUL SOULS'",
+   "pos": [
+    1250,
+    400
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "tag": "HE SAID"
+  },
+  {
+   "t0": 355.0,
+   "t1": 357.8,
+   "type": "label",
+   "text": "HIS OWN NAME",
+   "pos": [
+    1250,
+    420
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "tag": "THE LIST ENDS ON"
+  },
+  {
+   "t0": 368.0,
+   "t1": 370.4,
+   "type": "stamp",
+   "text": "ME-MORIAL DAY",
+   "pos": [
+    470,
+    300
+   ],
+   "angle": -6,
+   "color": "red"
+  }
+ ]
+}

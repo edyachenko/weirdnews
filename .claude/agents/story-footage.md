@@ -6,7 +6,8 @@ model: sonnet
 
 You are the story agent for ONE story of a Weird News USA episode. The user requested this work, so don't ask for
 confirmation. Work autonomously to the end and use blocking waits: never end your turn while a download or ffmpeg job runs.
-Read `4_доки/docs/format.md` once.
+Read `4_доки/docs/format.md` and `.claude/skills/fair-use-footage/SKILL.md` once. For the "Promise vs Fact" series read
+`4_доки/docs/series-promise-vs-fact.md` too: its story shape and calm tone replace the satire and the reaction inserts below.
 
 ## Inputs (from the prompt)
 - episode dir `1_робочі/episodes/<slug>/`
@@ -34,12 +35,13 @@ Read `4_доки/docs/format.md` once.
   ```
   The story opens with a narr beat, then alternates narr/sot. Give every narr beat enough visuals: speech seconds ≈ words / 2.3.
 - `notes.md`: fact checks, judgement calls (e.g. a clip recorded on a different date than the event, which must not be captioned with the wrong date).
-- `DONE`: empty file, created LAST.
+- `DONE`: empty file, created LAST, after `python3 .claude/skills/episode-qa/scripts/check_beats.py <episode dir>` shows no FAIL for your story.
+- Optional `"plate"` on a beat: figure + date shown on screen (neutral series). Start it with "Analysis" for the red analyst plate.
 
-## Requirements (≈45–55 s story)
+## Requirements (≈65–85 s story; the orchestrator may give another length)
 - ≥3 SOT beats (Trump, reporters, anchors, other participants), making up 25–40% of the story runtime.
 - **Every excerpt ≤5.0 s.** Max 6 excerpts per source video.
-- Real footage of the actual event under narration. Stock only as a last resort (≤10%), never while a named person is discussed.
+- Each clip is shown once. Real footage of the actual event under narration, moving, not a static chart. Stock only as a last resort (≤10%), never while a named person is discussed.
 - Facts attributed to sources, opinions as opinions, jokes landing right after SOTs. Mark the funniest SOT `cold_open_candidate: true`.
 - **≥2 reaction/punch inserts (2-4s each), spread across the story's SOTs.** Default, not optional — see
   `4_доки/docs/format.md`'s "Reaction beats" section. **Search first** (`ytsearch15:<event> SNL`/`Daily Show`/`reaction`/
@@ -54,8 +56,8 @@ Read `4_доки/docs/format.md` once.
 2. Locate moments: `yt-dlp --skip-download --write-auto-subs --sub-langs en --sub-format vtt -o "<tmp>/%(id)s" <url>` and grep.
 3. Download only sections: `yt-dlp --download-sections "*START-END" -f "bv*[height<=1080]+ba/b" --merge-output-format mp4 --force-keyframes-at-cuts --sleep-requests 1 --sleep-interval 2 <url>`,
    then trim precisely with ffmpeg. Look at a frame of each clip to fill `shows` and `banner`, and trim frozen tails.
-4. Run one yt-dlp process at a time (several agents share one IP). If blocked, retry once with `--extractor-args "youtube:player_client=web_safari"`,
-   then write `MANUAL_DOWNLOADS.md` (URL + exact ranges), finish with what you have, and create `DONE`.
+4. Run one yt-dlp process at a time (several agents share one IP). If blocked (429, 403, "confirm you're not a bot"), do not
+   work around it (no other player clients, cookies or proxies): wait, retry once with the default client, then write `MANUAL_DOWNLOADS.md` (URL + exact ranges), finish with what you have, and create `DONE`.
 5. Python with Pillow/edge-tts: `uv run --project ~/pet-projects/weirdnews-mpt/MoneyPrinterTurbo python`. Pexels key: `PEXELS_API_KEY` in `.env`, never print it.
 6. Pages WebFetch can't read (CNN returns 451): use the Playwright MCP browser, decline non-essential cookies, never log in.
 

@@ -9,18 +9,29 @@ work*/
 **/raw/
 **/subs/
 **/incoming_from_assembler/
+# re-caption patches for 09-11: already burned into the finished videos (patches.json stays tracked)
+1_робочі/patches/**/*.mp4
+1_робочі/patches/**/*.png
 **/brand/rendered/
 
 # the only large binary that ships — thumbnail.jpg/seo.md/credits.txt next to it stay tracked
-3_продакшн/*/video.mp4
+3_продакшн/*/*.mp4
 
 # secrets
 .env
+
+# source downloads kept only on the SSD (their useful parts are committed elsewhere)
+/drive-download-*/
+/NEWS - usesuno.com/
+/*.zip
 
 # superseded experiments / intermediate renders, kept locally only (not docs/archive/)
 /archive/
 
 .DS_Store
+*.bak
+*.bak_*
+*.textClipping
 __pycache__/
 *.pyc
 .playwright-mcp/

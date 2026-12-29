@@ -1,0 +1,44 @@
+{
+ "episodes": [
+  {
+   "id": "13",
+   "out_dir": "3_продакшн/13_Promise_vs_Fact_Prices",
+   "frame": "4_доки/channel/thumb_frames/13_whas_closeup.jpg",
+   "crop": [230, 0, 1280, 720],
+   "scale": 0.92, "dx": 24, "dy": 6,
+   "burst": [900, 330],
+   "badge": ["PROMISE", "VS FACT"],
+   "variants": [
+    {"file": "thumbnail.jpg",   "hook": ["$2 GAS?", "NOW $4.48"]},
+    {"file": "thumbnail_B.jpg", "hook": ["DAY ONE", "PRICES DOWN?"]},
+    {"file": "thumbnail_C.jpg", "hook": ["CHEAPER", "GROCERIES?"]}
+   ]
+  },
+  {
+   "id": "14",
+   "out_dir": "3_продакшн/14_Promise_vs_Fact_Economy",
+   "frame": "4_доки/channel/thumb_frames/14_york_plant.jpg",
+   "scale": 0.95, "dx": 0, "dy": 16,
+   "burst": [900, 330],
+   "badge": ["PROMISE", "VS FACT"],
+   "variants": [
+    {"file": "thumbnail.jpg",   "hook": ["PAY OFF", "THE DEBT?"]},
+    {"file": "thumbnail_B.jpg", "hook": ["DOGE: $2T?", "CLAIMS $215B"]},
+    {"file": "thumbnail_C.jpg", "hook": ["WHO PAYS", "THE TARIFFS?"]}
+   ]
+  },
+  {
+   "id": "15",
+   "out_dir": "3_продакшн/15_Promise_vs_Fact_Border",
+   "frame": "4_доки/channel/thumb_frames/15_flags_closeup.jpg",
+   "scale": 1.0, "dx": 0, "dy": 0, "bright": 1.3,
+   "burst": [900, 330],
+   "badge": ["PROMISE", "VS FACT"],
+   "variants": [
+    {"file": "thumbnail.jpg",   "hook": ["CLOSE THE", "BORDER?"]},
+    {"file": "thumbnail_B.jpg", "hook": ["LARGEST", "DEPORTATION?"]},
+    {"file": "thumbnail_C.jpg", "hook": ["BIRTHRIGHT", "CITIZENSHIP?"]}
+   ]
+  }
+ ]
+}

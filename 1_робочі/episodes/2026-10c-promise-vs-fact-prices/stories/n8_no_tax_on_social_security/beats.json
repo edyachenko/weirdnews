@@ -1,0 +1,137 @@
+{
+ "id": "n8_no_tax_on_social_security",
+ "number": 8,
+ "headline": "Social Security: tax cut, not repeal",
+ "sources": [
+  {
+   "outlet": "WFAA, Trump rally in Wilkes-Barre, Aug 17 2024",
+   "url": "https://www.youtube.com/watch?v=Z2ACEVWKaCs"
+  },
+  {
+   "outlet": "IRS fact sheet FS-2025-03: $6,000 senior deduction, 2025-2028, phase-out above $75,000 ($150,000 joint)",
+   "url": "https://www.irs.gov/newsroom/one-big-beautiful-bill-act-tax-deductions-for-working-americans-and-seniors"
+  },
+  {
+   "outlet": "IRS Tax Topic 423: Social Security benefits taxable depending on income",
+   "url": "https://www.irs.gov/taxtopics/tc423"
+  },
+  {
+   "outlet": "Right Side Broadcasting Network, Trump in The Villages, May 1 2026",
+   "url": "https://www.youtube.com/watch?v=api_Jm5HW-4"
+  },
+  {
+   "outlet": "13WHAM ABC News, White House Tax Day briefing, Apr 15 2026 (30 million seniors, $7,500 average)",
+   "url": "https://www.youtube.com/watch?v=3PD6sZ3Jsoc"
+  },
+  {
+   "outlet": "Michael Ruger, Greenbush Financial Group",
+   "url": "https://www.youtube.com/watch?v=bBjvYNJD_cU"
+  },
+  {
+   "outlet": "Forbes Breaking News, Ways and Means hearing, Jun 2026 (visuals)",
+   "url": "https://www.youtube.com/watch?v=xJq2q-U6YtA"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "In August twenty twenty-four, at a rally in Wilkes-Barre, Pennsylvania, Donald Trump made a promise to seniors.",
+   "visuals": [
+    "n8_vis_wb_a",
+    "n8_vis_wb_b",
+    "n8_vis_wb_c"
+   ],
+   "plate": "Promise: Aug 17, 2024, Wilkes-Barre PA"
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_promise_wb",
+   "caption": "there will be no tax on Social Security.",
+   "label": "via WFAA"
+  },
+  {
+   "type": "narr",
+   "text": "Congress's July twenty twenty-five law adds a six thousand dollar deduction for people sixty-five and older, for tax years twenty twenty-five through twenty twenty-eight, the I R S says.",
+   "visuals": [
+    "n8_vis_ru_b",
+    "n8_vis_ru_a",
+    "n8_vis_ru_c"
+   ],
+   "plate": "Extra deduction: $6,000, age 65+, 2025-2028 (IRS)"
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_villages_done",
+   "caption": "No tax on Social Security.",
+   "label": "via RSBN"
+  },
+  {
+   "type": "narr",
+   "text": "On May first in The Villages, Florida, he said more than fifty-one million seniors now pay a federal tax rate of zero.",
+   "visuals": [
+    "n8_vis_rs_a",
+    "n8_vis_rs_b",
+    "n8_vis_rs_c"
+   ],
+   "plate": "Trump's claim, May 1 2026: 51 million seniors at zero"
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_zero_rate",
+   "caption": "American seniors now pay a federal tax rate of zero.",
+   "label": "via RSBN"
+  },
+  {
+   "type": "narr",
+   "text": "At an April Tax Day briefing, Treasury Secretary Bessent gave the administration's own count.",
+   "visuals": [
+    "n8_vis_wh_a",
+    "n8_vis_wh_b"
+   ],
+   "plate": "Tax Day briefing, Apr 15 2026"
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_30m_seniors",
+   "caption": "Over 30 million seniors have claimed the enhanced deduction for seniors",
+   "label": "via 13WHAM ABC News"
+  },
+  {
+   "type": "narr",
+   "text": "The average deduction was seven thousand five hundred dollars, he said. A financial planner explains what did not change.",
+   "visuals": [
+    "n8_vis_wh_d",
+    "n8_vis_wh_c",
+    "n8_vis_ru_c"
+   ],
+   "plate": "30M+ seniors claimed; average $7,500 (Treasury)"
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_ruger_not_in_bill",
+   "caption": "Social Security, that did not make it into the big beautiful tax bill,",
+   "label": "via Greenbush Financial Group"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: a deduction is not a repeal. Many seniors owe less, but higher earners can still owe tax on benefits, and the break phases out with income.",
+   "visuals": [
+    "n8_vis_bes_a",
+    "n8_vis_mal_a",
+    "n8_vis_bes_b",
+    "n8_vis_ru_a"
+   ],
+   "plate": "Phase-out starts above $75,000 ($150,000 joint) (IRS)"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: the break expires after twenty twenty-eight unless extended, so the final scorecard could look different.",
+   "visuals": [
+    "n8_vis_rs_d",
+    "n8_vis_wb_b",
+    "n8_vis_ru_b"
+   ],
+   "plate": "Deduction years: 2025-2028"
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": "n1_minaj",
+ "number": 1,
+ "headline": "Trump reviews Nicki Minaj at rally",
+ "sources": [
+  {
+   "outlet": "Fox 10 (WALA)",
+   "url": "https://www.fox10tv.com/2026/10/26/trump-says-nicki-minaj-has-one-hell-beautiful-that-is-hard-miss-during-campaign-rally/"
+  },
+  {
+   "outlet": "Rolling Stone",
+   "url": "https://www.rollingstone.com/politics/politics-news/trump-nicki-minaj-body-michigan-rally-midterms-1235647878/"
+  },
+  {
+   "outlet": "Latin Times",
+   "url": "https://www.latintimes.com/trump-nicki-minaj-michigan-rally-endorsement-600604"
+  },
+  {
+   "outlet": "Inside Edition",
+   "url": "https://www.youtube.com/watch?v=CHk0euozBc8"
+  },
+  {
+   "outlet": "CTV News",
+   "url": "https://www.youtube.com/watch?v=kVbNztEMr4w"
+  },
+  {
+   "outlet": "Fox News",
+   "url": "https://www.youtube.com/watch?v=DXnTtwmA_2k"
+  },
+  {
+   "outlet": "The Daily Show",
+   "url": "https://www.youtube.com/watch?v=2nIS10ia0fs"
+  },
+  {
+   "outlet": "Jimmy Kimmel Live",
+   "url": "https://www.youtube.com/watch?v=5HNo4Cz5Yec"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Sunday, Port Huron, Michigan. Trump brings Nicki Minaj on stage, then drifts off script.",
+   "visuals": [
+    "n1_vis_fox_open",
+    "n1_vis_ctv_podium"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_line",
+   "caption": "By the way, I looked at one hell of a beautiful ass before, Nicki Minaj.",
+   "label": "via CTV News"
+  },
+  {
+   "type": "narr",
+   "text": "Per Fox ten and Rolling Stone, he then asked her to stand up for the crowd.",
+   "visuals": [
+    "n1_vis_ie_wave",
+    "n1_vis_ctv_laugh"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_ie_wentthere",
+   "caption": "Yep, he actually went there.",
+   "label": "via Inside Edition"
+  },
+  {
+   "type": "narr",
+   "text": "Then, belatedly, he checks on her feelings. Order of operations, sir.",
+   "visuals": [
+    "n1_vis_fox_hand",
+    "n1_vis_fox_walk"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_insulted",
+   "caption": "Okay, I'm going to get back to my story. I hope Nicki wasn't insulted, but we love Nicki.",
+   "label": "via CTV News"
+  },
+  {
+   "type": "narr",
+   "text": "Minaj is a huge Trump fan, per Inside Edition. Trump's own complaint that day was different.",
+   "visuals": [
+    "n1_vis_ie_together",
+    "n1_vis_fox_open"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_overshadow",
+   "caption": "And this woman overshadows me, and I'm angry about it.",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "The Daily Show clocked where his attention was.",
+   "visuals": [
+    "n1_vis_ie_together"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_reaction_yogi",
+   "caption": "He's like Yogi Bear floating towards a pie on a windowsill",
+   "label": "via The Daily Show"
+  },
+  {
+   "type": "narr",
+   "text": "Imagine a Democrat saying it. Jimmy Kimmel did, and had a question about Fox News.",
+   "visuals": [
+    "n1_vis_ctv_laugh",
+    "n1_vis_ie_wave"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_reaction_doocy",
+   "caption": "Steve Doocy would have to eat the Bible on camera.",
+   "label": "via Jimmy Kimmel Live"
+  },
+  {
+   "type": "narr",
+   "text": "Seven days until the midterms. Enjoy the show.",
+   "visuals": [
+    "n1_vis_ctv_podium",
+    "n1_vis_fox_walk"
+   ]
+  }
+ ]
+}

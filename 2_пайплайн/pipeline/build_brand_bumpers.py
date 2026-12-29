@@ -18,7 +18,7 @@ import plates  # noqa: E402
 
 BRAND = os.path.join(PIPELINE_GROUP, "brand")
 OUT = os.path.join(BRAND, "rendered")
-SLOTS = ["ymca_open", "ymca_gap1", "ymca_gap2", "ymca_gap3", "ymca_gap4", "ymca_gap5", "ymca_close"]
+SLOTS = ["ymca_open", "ymca_gap1", "ymca_gap2", "ymca_gap3", "ymca_gap4", "ymca_gap5", "ymca_gap6", "ymca_gap7", "ymca_gap8", "ymca_gap9", "ymca_close"]
 
 
 def pick(sources, rng):

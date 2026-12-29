@@ -1,0 +1,140 @@
+{
+ "id": "n6_eggs",
+ "number": 6,
+ "headline": "Eggs: from $6.23 to $2.27",
+ "sources": [
+  {
+   "outlet": "BLS via FRED (APU0000708111)",
+   "url": "https://fred.stlouisfed.org/series/APU0000708111"
+  },
+  {
+   "outlet": "LiveNOW from FOX (Detroit Economic Club, Oct 10 2024)",
+   "url": "https://www.youtube.com/watch?v=Oh2c5SETIIU"
+  },
+  {
+   "outlet": "NBC News (Mar 14 2025)",
+   "url": "https://www.youtube.com/watch?v=S68l8rRSjmo"
+  },
+  {
+   "outlet": "NewsNation (Mar 21 2025)",
+   "url": "https://www.youtube.com/watch?v=msbeoirOvXo"
+  },
+  {
+   "outlet": "The White House (cabinet meeting, Jan 29 2026)",
+   "url": "https://www.youtube.com/watch?v=lT62rXuOAh4"
+  },
+  {
+   "outlet": "CBS Chicago (Feb 20 2026)",
+   "url": "https://www.youtube.com/watch?v=GBHv8kRv3S8"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Eggs became the symbol of high grocery bills during the bird flu outbreak. In October 2024, Donald Trump promised cheaper groceries.",
+   "plate": "Promise: cheaper groceries, Oct 10 2024",
+   "source": "https://www.youtube.com/watch?v=Oh2c5SETIIU",
+   "visuals": [
+    "n6_vis_nbc_shelf1",
+    "n6_vis_nbc_shopper",
+    "n6_vis_nbc_shelf2"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_promise",
+   "caption": "pockets of American consumers. It'll also bring your grocery bill way down.",
+   "label": "via LiveNOW from FOX (Oct 10, 2024)"
+  },
+  {
+   "type": "narr",
+   "text": "According to Bureau of Labor Statistics data on FRED, a dozen eggs averaged four ninety-five in January 2025, peaked at six twenty-three in March 2025, and cost two twenty-seven in September 2026.",
+   "plate": "Eggs, Grade A large, per dozen: $4.95 Jan 2025 | $6.23 peak Mar 2025 | $2.27 Sep 2026 (BLS via FRED)",
+   "source": "https://fred.stlouisfed.org/series/APU0000708111",
+   "visuals": [
+    "n6_vis_cbs_shelves1",
+    "n6_vis_cbs_shelves2",
+    "n6_vis_cbs_pan",
+    "n6_vis_cbs_bucket",
+    "n6_vis_nbc_cartons"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_nbc_flock",
+   "caption": "the government says the only solution is to put down the whole flock once a farm is infected.",
+   "label": "via NBC News (Mar 14, 2025)"
+  },
+  {
+   "type": "narr",
+   "text": "In March 2025, Agriculture Secretary Brooke Rollins credited a USDA plan for falling prices, then hedged.",
+   "plate": "Mar 21, 2025: Rollins on NewsNation",
+   "source": "https://www.youtube.com/watch?v=msbeoirOvXo",
+   "visuals": [
+    "n6_vis_rol_a",
+    "n6_vis_rol_b",
+    "n6_vis_nbc_fridge"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_rollins",
+   "caption": "us being very bold and offensive on this, but, uh, but who knows.",
+   "label": "via NewsNation (Mar 21, 2025)"
+  },
+  {
+   "type": "narr",
+   "text": "By January 2026, Trump was claiming credit himself.",
+   "plate": "Jan 29, 2026: White House cabinet meeting",
+   "source": "https://www.youtube.com/watch?v=lT62rXuOAh4",
+   "visuals": [
+    "n6_vis_wh_a",
+    "n6_vis_wh_b"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_trump_credit",
+   "caption": "a few months later, we had the prices down pretty good. And now they're really low.",
+   "label": "via The White House (Jan 29, 2026)"
+  },
+  {
+   "type": "narr",
+   "text": "CBS Chicago, in February 2026, pointed to rebuilt flocks and a surplus.",
+   "plate": "Feb 20, 2026: CBS Chicago report on BLS egg prices",
+   "source": "https://www.youtube.com/watch?v=GBHv8kRv3S8",
+   "visuals": [
+    "n6_vis_nbc_stand",
+    "n6_vis_cbs_hens"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_cbs_surplus",
+   "caption": "because of the bird flu outbreak. Farmers worked to rebuild their flocks, which created a surplus of eggs.",
+   "label": "via CBS Chicago (Feb 20, 2026)"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: egg prices did fall sharply, a real win, but bird flu supply drove the swing, so credit is debatable.",
+   "plate": "Analysis, not fact",
+   "source": "https://fred.stlouisfed.org/series/APU0000708111",
+   "visuals": [
+    "n6_vis_nbc_yard",
+    "n6_vis_rol_c",
+    "n6_vis_nbc_hens"
+   ]
+  },
+  {
+   "type": "narr",
+   "text": "A fresh outbreak could push prices back up, and one month's figure is not a trend.",
+   "plate": "Analysis, not fact",
+   "source": "https://fred.stlouisfed.org/series/APU0000708111",
+   "visuals": [
+    "n6_vis_nbc_coop",
+    "n6_vis_nbc_hand",
+    "n6_vis_nbc_shelf2"
+   ]
+  }
+ ]
+}

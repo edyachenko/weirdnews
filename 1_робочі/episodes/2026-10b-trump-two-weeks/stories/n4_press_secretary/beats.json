@@ -1,0 +1,101 @@
+{
+  "id": "n4_press_secretary",
+  "number": 4,
+  "headline": "Trump's Press Secretary Lasts a Week",
+  "sources": [
+    {
+      "outlet": "KPTV",
+      "url": "https://www.kptv.com/2026/10/16/trump-casts-doubt-press-secretary-katie-zacharias-future/"
+    },
+    {
+      "outlet": "Cleveland 19 News",
+      "url": "https://www.cleveland19.com/2026/10/16/trump-casts-doubt-press-secretary-katie-zacharias-future/"
+    },
+    {
+      "outlet": "Bluewin",
+      "url": "https://www.bluewin.ch/en/news/u.s.-sources-trump-s-spokesperson-zacharia-steps-down-li.3638833"
+    },
+    {
+      "outlet": "Associated Press (video)",
+      "url": "https://www.youtube.com/watch?v=AJ6jRxHy9xc"
+    },
+    {
+      "outlet": "CNN-News18 (video)",
+      "url": "https://www.youtube.com/watch?v=GTOYeYAaoRA"
+    },
+    {
+      "outlet": "MassLive (video)",
+      "url": "https://www.youtube.com/watch?v=7bDsjufozzk"
+    },
+    {
+      "outlet": "Jimmy Kimmel Live (video)",
+      "url": "https://www.youtube.com/watch?v=25PihIm_Nd0"
+    },
+    {
+      "outlet": "Jimmy Kimmel Live (video)",
+      "url": "https://www.youtube.com/watch?v=4K1Cz42AYxY"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "Trump named Katie Zacharia his new press secretary on October ninth, replacing Karoline Leavitt. Her first briefing, October thirteenth, produced one highlight: she mixed up her husband and her boss.",
+      "visuals": [
+        "n4_vis_ap1",
+        "n4_vis_ap2",
+        "n4_vis_cnn1",
+        "n4_vis_cnn2"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_slip",
+      "caption": "So my president, excuse me, my husband, that's a good one.",
+      "label": "via CNN-News18"
+    },
+    {
+      "type": "sot",
+      "clip": "n4_react_kimmel_worst",
+      "caption": "You know how hard it is to become Trump's worst press secretary that quickly?",
+      "label": "via Jimmy Kimmel Live"
+    },
+    {
+      "type": "narr",
+      "text": "Then the boss weighed in. According to KPTV, Trump told reporters the press had treated her unfairly, and that he'd talk with her after his weekend travel. Here's his vote of confidence.",
+      "visuals": [
+        "n4_vis_gag1",
+        "n4_vis_cnn2",
+        "n4_vis_gag3",
+        "n4_vis_gag4"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_reconsider",
+      "caption": "Honestly, if I were you, I'd reconsider. You think about it, but I would reconsider.",
+      "label": "via MassLive"
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_happy",
+      "caption": "I think you're better off being happy, and I'm not sure you can ever be happy.",
+      "label": "via MassLive"
+    },
+    {
+      "type": "sot",
+      "clip": "n4_react_kimmel_halloween",
+      "caption": "Katie is a fabulous and wonderful addition to the team, which means she'll be fired by Halloween.",
+      "label": "via Jimmy Kimmel Live"
+    },
+    {
+      "type": "narr",
+      "text": "Her exit was announced October sixteenth, within a week of her hiring. Hired, put on camera, and publicly second-guessed in a single week. That's less a staff change than a speed run.",
+      "visuals": [
+        "n4_vis_ap3",
+        "n4_vis_ap4",
+        "n4_vis_cnn3",
+        "n4_vis_ap2"
+      ]
+    }
+  ]
+}

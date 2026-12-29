@@ -1,0 +1,225 @@
+{
+ "items": [
+  {
+   "t0": 69.0,
+   "t1": 71.3,
+   "type": "label",
+   "text": "NO OUTLET CONFIRMED",
+   "pos": [
+    960,
+    150
+   ],
+   "anchor": "tc",
+   "style": "yellow",
+   "tag": "ACCOUNT ONLY"
+  },
+  {
+   "t0": 75.6,
+   "t1": 78.4,
+   "type": "label",
+   "text": "JUST ARCHIVE",
+   "pos": [
+    1500,
+    300
+   ],
+   "anchor": "tc",
+   "style": "white",
+   "tag": "OBAMA LAUGHING"
+  },
+  {
+   "t0": 83.2,
+   "t1": 86.2,
+   "type": "label",
+   "text": "40 MINUTES LATE",
+   "pos": [
+    960,
+    170
+   ],
+   "anchor": "tc",
+   "style": "red",
+   "tag": "POOL REPORT"
+  },
+  {
+   "t0": 123.5,
+   "t1": 126.4,
+   "type": "label",
+   "text": "HADN'T ASKED YET",
+   "pos": [
+    960,
+    170
+   ],
+   "anchor": "tc",
+   "style": "yellow",
+   "tag": "PER MEDIAITE"
+  },
+  {
+   "t0": 144.5,
+   "t1": 147.5,
+   "type": "stamp",
+   "text": "SMILE!",
+   "pos": [
+    1500,
+    350
+   ],
+   "angle": -8,
+   "size": 120,
+   "color": "red"
+  },
+  {
+   "t0": 157.0,
+   "t1": 160.0,
+   "type": "label",
+   "text": "PHONED ITALIAN TV",
+   "pos": [
+    1400,
+    200
+   ],
+   "anchor": "tc",
+   "style": "white",
+   "tag": "LA7"
+  },
+  {
+   "t0": 187.2,
+   "t1": 190.0,
+   "type": "label",
+   "text": "TRIP CANCELLED",
+   "pos": [
+    1500,
+    130
+   ],
+   "anchor": "tc",
+   "style": "red",
+   "tag": "ITALY"
+  },
+  {
+   "t0": 199.2,
+   "t1": 202.2,
+   "type": "label",
+   "text": "ONE PHOTO = ONE EX",
+   "pos": [
+    700,
+    130
+   ],
+   "anchor": "tc",
+   "style": "yellow",
+   "tag": "CLOSEST ALLY"
+  },
+  {
+   "t0": 208.5,
+   "t1": 211.3,
+   "type": "label",
+   "text": "NEW INSULT: DUMOCRATS",
+   "pos": [
+    400,
+    200
+   ],
+   "anchor": "tc",
+   "style": "yellow",
+   "tag": "DEBUT"
+  },
+  {
+   "t0": 229.2,
+   "t1": 232.2,
+   "type": "label",
+   "text": "$30,000 VS ~$9,000",
+   "pos": [
+    1460,
+    250
+   ],
+   "anchor": "tc",
+   "style": "red",
+   "tag": "THE GAP"
+  },
+  {
+   "t0": 243.8,
+   "t1": 246.6,
+   "type": "stamp",
+   "text": "PAPERCLIPS",
+   "pos": [
+    1450,
+    450
+   ],
+   "angle": -8,
+   "size": 110,
+   "color": "red"
+  },
+  {
+   "t0": 253.4,
+   "t1": 256.4,
+   "type": "label",
+   "text": "IMAGINARY BARBELL",
+   "pos": [
+    500,
+    250
+   ],
+   "anchor": "tc",
+   "style": "yellow",
+   "tag": "HE LIFTS"
+  },
+  {
+   "t0": 281.6,
+   "t1": 284.6,
+   "type": "label",
+   "text": "WATCH PARTY SCRAPPED",
+   "pos": [
+    1300,
+    300
+   ],
+   "anchor": "tc",
+   "style": "red",
+   "tag": "SECURITY"
+  },
+  {
+   "t0": 308.0,
+   "t1": 310.8,
+   "type": "label",
+   "text": "MOSTLY CHEERS",
+   "pos": [
+    1450,
+    250
+   ],
+   "anchor": "tc",
+   "style": "white",
+   "tag": "HIS REVIEW"
+  },
+  {
+   "t0": 327.4,
+   "t1": 330.2,
+   "type": "label",
+   "text": "SLOW COUNT = CHEATING?",
+   "pos": [
+    1560,
+    200
+   ],
+   "anchor": "tc",
+   "style": "yellow",
+   "tag": "HIS LOGIC"
+  },
+  {
+   "t0": 360.4,
+   "t1": 363.3,
+   "type": "label",
+   "text": "SHE PUSHED BACK",
+   "pos": [
+    350,
+    330
+   ],
+   "anchor": "tc",
+   "style": "white",
+   "tag": "WELKER"
+  },
+  {
+   "t0": 371.3,
+   "t1": 374.3,
+   "type": "stamp",
+   "text": "WALKED OUT",
+   "pos": [
+    430,
+    450
+   ],
+   "angle": -8,
+   "size": 120,
+   "color": "red"
+  }
+ ]
+}

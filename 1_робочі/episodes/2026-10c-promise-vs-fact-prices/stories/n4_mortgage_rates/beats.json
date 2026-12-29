@@ -1,0 +1,124 @@
+{
+ "id": "n4_mortgage_rates",
+ "number": 4,
+ "headline": "Mortgage rates: '2% again'?",
+ "sources": [
+  {
+   "outlet": "Right Side Broadcasting Network (Tucson rally, 2024-09-12)",
+   "url": "https://www.youtube.com/watch?v=9nfm-6_8mWg"
+  },
+  {
+   "outlet": "Freddie Mac PMMS via FRED (MORTGAGE30US)",
+   "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+  },
+  {
+   "outlet": "ABC News (2026-09-17)",
+   "url": "https://www.youtube.com/watch?v=yrpRtkOYIoE"
+  },
+  {
+   "outlet": "CNBC Television (2026-01-12)",
+   "url": "https://www.youtube.com/watch?v=wdMSakpYUIg"
+  },
+  {
+   "outlet": "CNBC Television (Fed holds rates steady, 2026-10-28)",
+   "url": "https://www.youtube.com/watch?v=0JEkVViEo-E"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "The promise. September twelfth, 2024, Tucson, Arizona. Candidate Donald Trump, pitching homebuyers, recalls his first term.",
+   "visuals": [
+    "n4_vis_tucson1",
+    "n4_vis_tucson2"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_ctx",
+   "caption": "President, interest rates were hovering around 2%",
+   "label": "via RSBN"
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_fast",
+   "caption": "We're going to bring it down very fast. We're going to bring energy down.",
+   "label": "via RSBN"
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_2pct",
+   "caption": "We will drive down the rates, so you will be able to pay 2% again.",
+   "label": "via RSBN"
+  },
+  {
+   "type": "narr",
+   "text": "The fact. Freddie Mac's thirty-year average: six point nine five percent on January thirtieth, 2025. This week, seven point two four percent. A year ago, six point one nine.",
+   "plate": "30-yr fixed (Freddie Mac): 7.24% this week (Oct 29, 2026) | 6.95% Jan 30, 2025 | 6.19% Oct 2025",
+   "visuals": [
+    "n4_vis_ktvn1",
+    "n4_vis_ktvn2",
+    "n4_vis_cbs1",
+    "n4_vis_cbs2"
+   ]
+  },
+  {
+   "type": "narr",
+   "text": "Realtor dot com's senior economist told ABC News in September what today's rate costs a buyer, compared with a year earlier.",
+   "visuals": [
+    "n4_vis_abc1",
+    "n4_vis_abc2",
+    "n4_vis_wfaa1"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_155",
+   "caption": "What that comes down to is about $155 more a month right now",
+   "label": "via ABC News"
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_iran",
+   "caption": "Past year, with the war in Iran, geopolitics, global uncertainty, gas prices",
+   "label": "via ABC News"
+  },
+  {
+   "type": "narr",
+   "text": "Rates were lower earlier this year. In January, CNBC cited Mortgage News Daily at five point nine nine percent, after Trump told Fannie Mae and Freddie Mac to buy mortgage bonds.",
+   "plate": "30-yr fixed (Mortgage News Daily, per CNBC): 5.99% (Jan 2026)",
+   "visuals": [
+    "n4_vis_cnbc",
+    "n4_vis_ktvn3",
+    "n4_vis_cbs3",
+    "n4_vis_wfaa3"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_mbs",
+   "caption": "Purchasing more mortgage-backed bonds or securities does move mortgage rates lower.",
+   "label": "via CNBC"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact. Fairness check: the Iran war and gas prices pushed rates up, and the Fed sets its own policy rate. It held steady October twenty-eighth, CNBC reported.",
+   "visuals": [
+    "n4_vis_fed1",
+    "n4_vis_fed2",
+    "n4_vis_wfaa4",
+    "n4_vis_fed3"
+   ]
+  },
+  {
+   "type": "narr",
+   "text": "Still, seven point two four is far from two percent. What could change things: easing oil prices, or more federal bond buying. Either could move rates; neither is guaranteed.",
+   "visuals": [
+    "n4_vis_fed4",
+    "n4_vis_tucson2",
+    "n4_vis_abc2",
+    "n4_vis_ktvn2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "id": "n2_tariffs_who_pays",
+ "number": 2,
+ "headline": "Tariffs: who pays?",
+ "sources": [
+  {
+   "outlet": "Bloomberg Economic Club of Chicago interview, Oct 15 2024",
+   "url": "https://www.youtube.com/watch?v=CskSQrYJOs0"
+  },
+  {
+   "outlet": "CBS News fact-check, Feb 6 2025 (Trump rally clip, Wilkes-Barre PA, Aug 17 2024)",
+   "url": "https://www.youtube.com/watch?v=WhR3i2UAGSQ"
+  },
+  {
+   "outlet": "NY Fed Liberty Street Economics, Feb 12 2026",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/02/who-is-paying-for-the-2025-u-s-tariffs/"
+  },
+  {
+   "outlet": "CNBC, Feb 19 2026 (Hassett on NY Fed study)",
+   "url": "https://www.youtube.com/watch?v=JwlYWQ1PZoQ"
+  },
+  {
+   "outlet": "Scripps News / CNN, Feb 20 2026 (Supreme Court 6-3, Learning Resources v. Trump)",
+   "url": "https://www.youtube.com/watch?v=i7T-_Pe6W74"
+  },
+  {
+   "outlet": "Newsweek citing Treasury monthly statement (refunds over $77B through June 2026)",
+   "url": "https://www.newsweek.com/trump-admin-issues-77bn-in-tariff-refunds-so-far-this-year-12195141"
+  },
+  {
+   "outlet": "Polsinelli (Section 301 tariffs from Jul 24 2026)",
+   "url": "https://www.polsinelli.com/publications/administration-imposes-forced-labor-section-301-tariffs-section-122-surcharge-expires"
+  },
+  {
+   "outlet": "ABC News, Feb 20 2026 (Trump press briefing)",
+   "url": "https://www.youtube.com/watch?v=Gfd5bNGT318"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Trump said foreign countries, not Americans, would pay his tariffs. Here is how that held up.",
+   "visuals": [
+    "n2_vis_bloom_trump",
+    "n2_vis_bloom_wide1",
+    "n2_vis_bloom_host"
+   ],
+   "plate": "Promise: foreign countries pay the tariffs (Chicago, Oct 15 2024)"
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_chi",
+   "caption": "I hope you sell a lot of it into the United States, but you're going to pay 100% tariff.",
+   "label": "via Bloomberg"
+  },
+  {
+   "type": "narr",
+   "text": "At an August 2024 rally he said it plainly. CBS later fact-checked it.",
+   "visuals": [
+    "n2_vis_cbs_rally1",
+    "n2_vis_cbs_rally2"
+   ],
+   "plate": "Wilkes-Barre PA rally, Aug 17 2024 (CBS clip)"
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_wb",
+   "caption": "It's a tax on us. No, no, no. It's a tax on a foreign country.",
+   "label": "via CBS News"
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_tarrant",
+   "caption": "Tariffs are a fee on imported goods that are paid by the importer.",
+   "label": "via CBS News"
+  },
+  {
+   "type": "narr",
+   "text": "In February 2026, New York Fed economists estimated nearly 90 percent of the 2025 tariff burden fell on U.S. firms and consumers. Kevin Hassett disputed it.",
+   "visuals": [
+    "n2_vis_port1",
+    "n2_vis_port2",
+    "n2_vis_port3",
+    "n2_vis_cnbc_hassett"
+   ],
+   "plate": "NY Fed, Feb 12 2026: ~90% of 2025 tariff burden on US firms and consumers"
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_hassett",
+   "caption": "The paper is an embarrassment. It's, I think, the worst paper I've ever seen",
+   "label": "via CNBC"
+  },
+  {
+   "type": "narr",
+   "text": "On February 20, 2026, the Supreme Court ruled six to three that IEEPA tariffs are unlawful. Over 77 billion dollars was refunded by June. Section 301 tariffs began July 24.",
+   "visuals": [
+    "n2_vis_wh1",
+    "n2_vis_cnn1",
+    "n2_vis_wh2",
+    "n2_vis_cnn2"
+   ],
+   "plate": "SCOTUS 6-3 (Feb 20 2026) | $77B+ refunded by Jun | Sec. 301 from Jul 24"
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_charge",
+   "caption": "It doesn't. He's right. In fact, I can charge much more than I was charging.",
+   "label": "via ABC News"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: who legally pays and who bears the cost differ. Importers received the refunds, so consumers may not recover what they paid.",
+   "visuals": [
+    "n2_vis_bloom_wide2",
+    "n2_vis_abc1",
+    "n2_vis_scr_anchor"
+   ],
+   "plate": "Legal payer: importer | Cost bearer: contested"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: the evidence leans against the promise. But the NY Fed method is disputed, and replacement tariffs could change who ultimately pays.",
+   "visuals": [
+    "n2_vis_abc2",
+    "n2_vis_bloom_host2",
+    "n2_vis_wh3",
+    "n2_vis_cbs_studio"
+   ],
+   "plate": "Mixed: studies vs. disputed method, new tariffs in force"
+  }
+ ]
+}

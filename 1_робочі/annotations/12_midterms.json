@@ -1,0 +1,108 @@
+{
+ "items": [
+  {
+   "t0": 6.0,
+   "t1": 8.6,
+   "type": "label",
+   "text": "MIDTERMS: NOV 3",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 64
+  },
+  {
+   "t0": 46.8,
+   "t1": 49.4,
+   "type": "label",
+   "text": "TRUMP ON HGTV?",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 64
+  },
+  {
+   "t0": 97.0,
+   "t1": 99.6,
+   "type": "label",
+   "text": "2028 ENDORSEMENT?",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 64
+  },
+  {
+   "t0": 162.0,
+   "t1": 164.6,
+   "type": "label",
+   "text": "PRESS SEC: ~1 WEEK",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 64
+  },
+  {
+   "t0": 227.5,
+   "t1": 230.1,
+   "type": "label",
+   "text": "TWO SULLIVANS\nON THE BALLOT",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 64
+  },
+  {
+   "t0": 301.5,
+   "t1": 304.1,
+   "type": "label",
+   "text": "3 RALLIES\nIN 9 DAYS",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 64
+  },
+  {
+   "t0": 368.0,
+   "t1": 370.6,
+   "type": "label",
+   "text": "MICHIGAN RALLY",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 64
+  },
+  {
+   "t0": 437.0,
+   "t1": 439.6,
+   "type": "label",
+   "text": "VOTE: NOV 3",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 64
+  }
+ ]
+}

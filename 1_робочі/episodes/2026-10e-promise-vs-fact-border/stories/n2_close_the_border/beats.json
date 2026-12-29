@@ -1,0 +1,134 @@
+{
+ "id": "n2_close_the_border",
+ "number": 2,
+ "headline": "'Close the border' vs the counts",
+ "sources": [
+  {
+   "outlet": "CBP, Southwest Land Border Encounters (Border Patrol apprehensions, monthly Oct 2025 - Aug 2026)",
+   "url": "https://www.cbp.gov/newsroom/stats/southwest-land-border-encounters"
+  },
+  {
+   "outlet": "DHS/CBP announcement ~Oct 16-18 2026 (FY2026 preliminary 98,708; zero releases claim); reported secondhand by Center Square; original release not seen, CBP stats page",
+   "url": "https://www.cbp.gov/newsroom/stats/nationwide-encounters"
+  },
+  {
+   "outlet": "WSJ News video of the Fox News town hall, Davenport, Iowa (Dec 5 2023)",
+   "url": "https://www.youtube.com/watch?v=dQkrWL7YuGk"
+  },
+  {
+   "outlet": "Fox News, Border Patrol Chief Mike Banks (Nov 15 2025)",
+   "url": "https://www.youtube.com/watch?v=bm3o8c-LCWU"
+  },
+  {
+   "outlet": "CBS News, Camilo Montoya-Galvez (Apr 22 2026)",
+   "url": "https://www.youtube.com/watch?v=wIl_5E2OoT0"
+  },
+  {
+   "outlet": "NBC News, Julia Ainsley (Jul 2 2024)",
+   "url": "https://www.youtube.com/watch?v=RZFKL62xPi0"
+  },
+  {
+   "outlet": "CBS News, Camilo Montoya Galvez (Mar 4 2025)",
+   "url": "https://www.youtube.com/watch?v=hE_CabWvcAA"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Trump promised to close the border. Here is what official Border Patrol numbers show.",
+   "visuals": [
+    "n2_vis_wsj_trump",
+    "n2_vis_wsj_wide"
+   ],
+   "plate": "Promise: 'close the border' (Fox town hall, Davenport, Iowa, Dec 5 2023)"
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_promise",
+   "caption": "I want to close the border, and I want to drill, drill, drill.",
+   "label": "via WSJ News (Fox town hall, Davenport, Iowa, Dec 5 2023)"
+  },
+  {
+   "type": "narr",
+   "text": "Border Patrol apprehensions on the southwest border, between ports of entry, per CBP: 7,988 in October 2025, a low of 6,076 in January, 10,011 in May, and 8,870 in August 2026.",
+   "visuals": [
+    "n2_vis_nbc_aerial",
+    "n2_vis_cbs_river_b",
+    "n2_vis_fox_wall_a",
+    "n2_vis_nbc_airboat"
+   ],
+   "plate": "SW border BP apprehensions (CBP): Oct 2025 7,988 | Jan 2026 6,076 | May 10,011 | Aug 8,870"
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_banks_lows",
+   "caption": "We are seeing unprecedented lows, record lows.",
+   "label": "via Fox News (Border Patrol Chief Mike Banks, Nov 2025)"
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_banks_flag",
+   "caption": "But we're not waving a victory flag yet.",
+   "label": "via Fox News (Border Patrol Chief Mike Banks, Nov 2025)"
+  },
+  {
+   "type": "narr",
+   "text": "DHS announced a preliminary 98,708 southwest-border apprehensions for fiscal 2026, the lowest annual total in agency history. DHS also says Border Patrol had zero releases for 17 straight months.",
+   "visuals": [
+    "n2_vis_fox_wall_b",
+    "n2_vis_cbs_camilo",
+    "n2_vis_nbc_river",
+    "n2_vis_fox_wall_c"
+   ],
+   "plate": "FY2026: 98,708 SW-border BP apprehensions - preliminary, per DHS announcement"
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_dems",
+   "caption": "Democrats would say that his administration's policies have been too harsh and inhumane.",
+   "label": "via CBS News (Apr 2026, correspondent summarizing both sides)"
+  },
+  {
+   "type": "narr",
+   "text": "Reporters noted the decline began before 2025.",
+   "visuals": [
+    "n2_vis_nbc_buoys"
+   ],
+   "plate": "Crossings were already falling in mid-2024"
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_nbc_mexico",
+   "caption": "Mexico has upped its interdictions of U.S.-bound migrants by three times over the last year.",
+   "label": "via NBC News (Jul 2024)"
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_spring",
+   "caption": "For example, historically, migration increases in the spring.",
+   "label": "via CBS News (Mar 2025)"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: crossings are far below 2023, a real change. But they were already falling in 2024, so comparing with the peak is not fully fair.",
+   "visuals": [
+    "n2_vis_cbs24_camp",
+    "n2_vis_cbs24_sign",
+    "n2_vis_nbc_bridge",
+    "n2_vis_cbs_river_a"
+   ],
+   "plate": "Unfair comparison: the 2023 peak vs. a decline already under way in 2024"
+  },
+  {
+   "type": "narr",
+   "text": "Analyst's take, analysis not fact: monthly counts rose from January to May 2026 before easing. September data and seasonal patterns could show a different trend.",
+   "visuals": [
+    "n2_vis_cbs_river_c",
+    "n2_vis_nbc_buoys",
+    "n2_vis_fox_wall_c",
+    "n2_vis_nbc_river"
+   ],
+   "plate": "Open question: Sept 2026 data not yet published (CBP)"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+# n5_groceries notes
+Promise verified: WFAA stream mBy0AnRuzxQ (Pittsburgh, Nov 4 2024), stream time ~4:44.5-4:49.1, transcribed locally with faster-whisper (YouTube subs were 429; no player-client workarounds used, default client only): "A vote for Trump means your groceries will be cheaper." Verified on the cut. Trump muted visuals come from the same speech (4:56-5:16).
+Figures (not independently re-fetched, from research.json p02_groceries): BLS food at home SA index, +3.3% since Jan 2025, +1.8% y/y, -0.1% m/m Sep 2026 (released 2026-10-14); ground beef APU0000703112 avg price $6.79 Sep 2026 vs $5.55 Jan 2025 (a price series, separate from the index; narr says so).
+Date/baseline caveats: ABC15 Arizona (Oct 14 2026) says groceries up 4.5% and beef up 19% counting from Sep 2024, a different baseline from BLS Jan 2025 (+3.3%); narr beat flags this, do not merge the numbers. CNBC clips are July 2026 (Jul 2 beef record, Jul 19 grocery volume): caption words only, not dated to Sept. The "$300 in 2019 now $400" bite is Kurt Grichel (Sr. Partner, Bain & Company) on camera; it is a rough illustration, not an official statistic. The CNBC Sep 15 2026 Your Money Minute (ecitq_Y9L8U) is a static slate, so it was not used as SOT; it also says ground beef approaching $7 and beef up 9% over a year (not used).
+Analyst beats: tariffs and Iran-related energy costs are named as confounds without numbers; the cattle-cycle point is supported by the CNBC Jul 2 SOT ("cattle cycles move slowly").
+Whisper-heard transcripts of the SOT cuts match the captions; ABC15 says "four and a half" and "19", captioned as 4.5%/19%.
+Muted visuals: no stock. Visuals with on-screen article overlays were dropped. 64-cent Walmart sign and CNBC chart showing $6.75 were avoided to prevent figure conflicts.
+Reaction inserts: none (neutral episode).
+
+Runtime est: narr 145 words ~63 s + SOT 22.2 s = ~85 s; SOT ~26%; stock 0%. Per-source excerpt counts: 5FZhlylr_y0 = 6, n1bF_8yC8QM = 6, mBy0AnRuzxQ = 5, xyBplCogotc = 3.

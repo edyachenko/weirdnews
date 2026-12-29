@@ -1,0 +1,472 @@
+{
+ "items": [
+  {
+   "t0": 34.27,
+   "t1": 39.07,
+   "type": "label",
+   "text": "Promise: Chesapeake, VA rally,\nlate June 2024",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 51.53,
+   "t1": 56.33,
+   "type": "label",
+   "text": "Trustees reports, June 2026:\nSocial Security OASI late 2032\n(CRS); Medicare HI Q2 2033 (NTU\nFoundation)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 73.1,
+   "t1": 77.9,
+   "type": "label",
+   "text": "CBO: Medicaid outlays down\n$989.7B, FY2025-2034 (P.L. 119-21,\nvia CRS)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 93.77,
+   "t1": 98.47,
+   "type": "label",
+   "text": "Dr. Mehmet Oz, CNBC, May 15 2026",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 130.73,
+   "t1": 135.53,
+   "type": "label",
+   "text": "Promise: Detroit Economic Club,\nOct 10 2024",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 148.73,
+   "t1": 153.53,
+   "type": "label",
+   "text": "BLS manufacturing employment\n(CES3000000001, seasonally\nadjusted): Jan 2025 12,673k; Dec\n2025 12,580k; Sep 2026 12,652k",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 171.5,
+   "t1": 176.3,
+   "type": "label",
+   "text": "BLS: +72k Dec 2025 to Sep 2026\n(12,580k to 12,652k)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 186.43,
+   "t1": 191.23,
+   "type": "label",
+   "text": "Fox Business, Oct 2 2026",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 197.67,
+   "t1": 202.47,
+   "type": "label",
+   "text": "Analyst's take: analysis, not fact",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 46
+  },
+  {
+   "t0": 214.0,
+   "t1": 218.8,
+   "type": "label",
+   "text": "Analyst's take: analysis, not a\nforecast",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 46
+  },
+  {
+   "t0": 232.87,
+   "t1": 237.67,
+   "type": "label",
+   "text": "Promise: Agenda47 video, March 21\n2023",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 247.43,
+   "t1": 252.23,
+   "type": "label",
+   "text": "BLS federal employment (incl.\nUSPS): 3.010M Jan 2025 > 2.682M\nSep 2026 prelim. (-328K, our calc)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 262.77,
+   "t1": 265.63,
+   "type": "label",
+   "text": "Trump, NBC News report, Feb 28\n2025",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 270.0,
+   "t1": 274.8,
+   "type": "label",
+   "text": "OPM data via Pew: -10.3% in 2025\n(Dec 2024 to Dec 2025; excl. USPS)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 284.96,
+   "t1": 289.76,
+   "type": "label",
+   "text": "USAID HQ, Feb 2025 (NBC News)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 296.86,
+   "t1": 301.66,
+   "type": "label",
+   "text": "NBC News, Apr 22 2026",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 311.26,
+   "t1": 316.06,
+   "type": "label",
+   "text": "Analyst's take: analysis, not fact",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 46
+  },
+  {
+   "t0": 325.2,
+   "t1": 330.0,
+   "type": "label",
+   "text": "Analyst's take: analysis, not a\nforecast",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 46
+  },
+  {
+   "t0": 340.16,
+   "t1": 344.96,
+   "type": "label",
+   "text": "Promise: York, PA, Aug 19 2024",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 355.56,
+   "t1": 358.1,
+   "type": "label",
+   "text": "Same speech, Aug 19 2024",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 362.9,
+   "t1": 367.7,
+   "type": "label",
+   "text": "CBO FY2026 deficit ~$2.0T (Oct 8\n2026). Gross debt $40.55T on Oct\n28 2026 vs $35.18T on Aug 19 2024\n(Treasury)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 383.3,
+   "t1": 388.1,
+   "type": "label",
+   "text": "Fox Business, Oct 9 2026",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 398.1,
+   "t1": 400.5,
+   "type": "label",
+   "text": "Fox Business, Oct 9 2026",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 405.26,
+   "t1": 410.06,
+   "type": "label",
+   "text": "Analyst's take: analysis, not fact",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 46
+  },
+  {
+   "t0": 417.69,
+   "t1": 422.49,
+   "type": "label",
+   "text": "Analyst's take: analysis, not a\nforecast",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 46
+  },
+  {
+   "t0": 433.89,
+   "t1": 438.69,
+   "type": "label",
+   "text": "Promise: foreign countries pay the\ntariffs (Chicago, Oct 15 2024)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 444.99,
+   "t1": 449.79,
+   "type": "label",
+   "text": "Wilkes-Barre PA rally, Aug 17 2024\n(CBS clip)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 461.23,
+   "t1": 466.03,
+   "type": "label",
+   "text": "NY Fed, Feb 12 2026: ~90% of 2025\ntariff burden on US firms and\nconsumers",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 479.63,
+   "t1": 484.43,
+   "type": "label",
+   "text": "SCOTUS 6-3 (Feb 20 2026)\n$77B+ refunded by Jun (Newsweek,\nTreasury) | Sec. 301 from Jul 24",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 501.73,
+   "t1": 506.53,
+   "type": "label",
+   "text": "Legal payer: importer\nCost bearer: contested",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 514.09,
+   "t1": 518.89,
+   "type": "label",
+   "text": "Mixed: studies vs. disputed\nmethod, new tariffs in force",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 530.09,
+   "t1": 534.89,
+   "type": "label",
+   "text": "Promise: DOGE savings (2024)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 543.89,
+   "t1": 548.69,
+   "type": "label",
+   "text": "Rally, Oct 27 2024: Musk, not\nTrump, gave the number",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 554.59,
+   "t1": 559.39,
+   "type": "label",
+   "text": "Goal cut: $2T to $1T (Mar 2025,\nWSJ)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 568.96,
+   "t1": 573.76,
+   "type": "label",
+   "text": "DOGE's own claim: $215B. GAO (Aug\n6 2026) reviewed $110B of claims",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  },
+  {
+   "t0": 585.79,
+   "t1": 590.59,
+   "type": "label",
+   "text": "Federal spending FY2026: +$386B\n(+6%), per CRFB summary of\nCBO (Oct 8 2026)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46
+  }
+ ]
+}

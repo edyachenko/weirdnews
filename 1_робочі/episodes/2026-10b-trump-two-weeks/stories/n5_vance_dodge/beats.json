@@ -1,0 +1,102 @@
+{
+ "id": "n5_vance_dodge",
+ "number": 5,
+ "headline": "Trump dodges Vance endorsement",
+ "sources": [
+  {
+   "outlet": "PBS NewsHour",
+   "url": "https://www.youtube.com/watch?v=zu5SWifVuY8"
+  },
+  {
+   "outlet": "Mediaite",
+   "url": "https://www.mediaite.com/media/news/trump-denies-privately-telling-donors-hes-endorsing-jd-vance-way-too-early/"
+  },
+  {
+   "outlet": "ABC7",
+   "url": "https://abc7news.com/story/jd-vance-says-he-thinks-trump-would-endorse-ran-president/19959646/"
+  },
+  {
+   "outlet": "MEAWW",
+   "url": "https://news.meaww.com/trump-sidesteps-2028-endorsement-for-jd-vance-after-vice-president-predicts-his-backing"
+  },
+  {
+   "outlet": "Late Night with Seth Meyers",
+   "url": "https://www.youtube.com/watch?v=_mdzG_gJ2ZU"
+  },
+  {
+   "outlet": "The Daily Show",
+   "url": "https://www.youtube.com/watch?v=9cMMX1Cxk90"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "In the Oval Office on October twentieth, a reporter noted that Vice President Vance says he expects Trump's endorsement for 2028, and asked if that's right. Vance was standing right there.",
+   "visuals": [
+    "n5_vis_trump_listen",
+    "n5_vis_wide_vance_a",
+    "n5_vis_wide_vance_b"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_question",
+   "caption": "...interview yesterday that he thought you would endorse him if he does decide to run in 2028.",
+   "label": "via PBS NewsHour"
+  },
+  {
+   "type": "narr",
+   "text": "A yes is one syllable. Trump chose the scenic route, starting with the compliments.",
+   "visuals": [
+    "n5_vis_wide_vance_a"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_good_person",
+   "caption": "I'll tell you this, he's a very talented person, and he's a very good person.",
+   "label": "via PBS NewsHour"
+  },
+  {
+   "type": "narr",
+   "text": "You can hear the but coming from the next county.",
+   "visuals": [
+    "n5_vis_wide_vance_b"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_early",
+   "caption": "It's early. We are very early right now. We have to get through the midterms.",
+   "label": "via PBS NewsHour"
+  },
+  {
+   "type": "sot",
+   "clip": "n5_react_meyers",
+   "caption": "If you invited your best friend to dinner and he said, well, who else is gonna be there?",
+   "label": "via Late Night with Seth Meyers"
+  },
+  {
+   "type": "narr",
+   "text": "In a separate interview aired on The Daily Show, Vance got a related question, about reports Trump might hold his endorsement back, and just laughed it off.",
+   "visuals": [
+    "n5_vis_ds_interview",
+    "n5_vis_wide_vance_a"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_react_vance_laugh",
+   "caption": "Well, I mean, 99 and 100 are very, very different things, by the way.",
+   "label": "via The Daily Show"
+  },
+  {
+   "type": "narr",
+   "text": "So: not a yes, not a no, just a polite shrug until the midterms are over.",
+   "visuals": [
+    "n5_vis_wide_vance_b",
+    "n5_vis_trump_listen"
+   ]
+  }
+ ]
+}

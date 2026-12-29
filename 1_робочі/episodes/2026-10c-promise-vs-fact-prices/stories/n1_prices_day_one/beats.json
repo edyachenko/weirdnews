@@ -1,0 +1,127 @@
+{
+  "id": "n1_prices_day_one",
+  "number": 1,
+  "headline": "Prices: 'Day One' vs the data",
+  "sources": [
+    {
+      "outlet": "RSBN (Trump Bedminster press conference, Aug 15 2024)",
+      "url": "https://www.youtube.com/watch?v=3gYZUqBTe10"
+    },
+    {
+      "outlet": "BLS CPI news release, Sept 2026 (released Oct 14 2026)",
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+    },
+    {
+      "outlet": "FRED CPIAUCSL (5.4% vs Jan 2025, our calculation)",
+      "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
+    },
+    {
+      "outlet": "CBS News: Sept CPI report, White House statement",
+      "url": "https://www.youtube.com/watch?v=Q4IJbSZmUvg"
+    },
+    {
+      "outlet": "CBS News Daily Report: gas and core inflation",
+      "url": "https://www.youtube.com/watch?v=l8TEDt8T6IY"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "In August 2024, Donald Trump made a pledge about prices. Here is that promise against the latest official data.",
+      "visuals": [
+        "n1_v_trump_a",
+        "n1_v_trump_b",
+        "n1_v_cpi_chart",
+        "n1_v_cpi_graphic"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_promise",
+      "caption": "When I win, I will immediately bring prices down, starting on day one.",
+      "label": "via RSBN, Aug 15 2024"
+    },
+    {
+      "type": "narr",
+      "text": "On October 14, the Bureau of Labor Statistics put September prices up 3.7 percent over twelve months, from 3.4 in August.",
+      "visuals": [
+        "n1_v_fox_graphic",
+        "n1_v_fox_crude",
+        "n1_v_fox_hassett"
+      ],
+      "plate": "CPI Sep 2026: +3.7% y/y, Aug 3.4% (BLS, released Oct 14)"
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_cbs_gas",
+      "caption": "The soaring price of gas, which accounted for more than half of the monthly increase.",
+      "label": "via CBS News"
+    },
+    {
+      "type": "narr",
+      "text": "By our calculation from the same index, prices are 5.4 percent above January 2025. Core inflation was 2.6 percent; energy, 20.4.",
+      "visuals": [
+        "n1_v_fox_hassett2",
+        "n1_v_trump_a",
+        "n1_v_fox_crude",
+        "n1_v_fox_graphic"
+      ],
+      "plate": "Core +2.6% | Energy +20.4% y/y (BLS Sep 2026) | +5.4% since Jan 2025 (FRED CPIAUCSL, our calc)"
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_axios_energy",
+      "caption": "The takeaway is pretty simple. It was higher than expected, driven by energy costs.",
+      "label": "via CBS News (Axios's Matt Phillips)"
+    },
+    {
+      "type": "narr",
+      "text": "White House spokesman Matthew Middleton pointed to temporary disruptions from the Iran conflict.",
+      "visuals": [
+        "n1_v_fox_hassett",
+        "n1_v_trump_b"
+      ],
+      "plate": "White House statement on Sept CPI, via CBS News, Oct 14 2026"
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_cbs_bleed",
+      "caption": "Gas prices can bleed into the price of everything.",
+      "label": "via CBS News"
+    },
+    {
+      "type": "narr",
+      "text": "Not everything rose. CBS reported grocery prices were up less than 2 percent over twelve months.",
+      "visuals": [
+        "n1_v_fox_graphic",
+        "n1_v_trump_a"
+      ],
+      "plate": "Food at home: under +2% y/y (per CBS News, BLS data)"
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_cbs_cars",
+      "caption": "Used cars and car insurance both got a little bit more affordable.",
+      "label": "via CBS News"
+    },
+    {
+      "type": "narr",
+      "text": "Analyst's take, not fact: prices are higher than in January 2025, so they have not fallen. But much of the jump is energy.",
+      "visuals": [
+        "n1_v_fox_hassett2",
+        "n1_v_trump_b",
+        "n1_v_fox_crude"
+      ]
+    },
+    {
+      "type": "narr",
+      "text": "Analyst's take, part two: a fair comparison is hard, as an Iran-related oil shock sits outside ordinary price policy. If oil eases, inflation could cool; if not, costs may spread.",
+      "visuals": [
+        "n1_v_fox_hassett",
+        "n1_v_fox_graphic",
+        "n1_v_trump_a",
+        "n1_v_fox_hassett2"
+      ]
+    }
+  ]
+}

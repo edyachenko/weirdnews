@@ -1,0 +1,102 @@
+Sources / credits for 2026-10c-promise-vs-fact-prices
+
+[intro]  — 
+    https://www.youtube.com/watch?v=3gYZUqBTe10
+[intro]  — 
+    https://www.youtube.com/watch?v=7y8qV4OTZgs
+[intro]  — 
+    https://www.youtube.com/watch?v=Z2ACEVWKaCs
+[n8_no_tax_on_social_security] IRS fact sheet FS-2025-03: $6,000 senior deduction, 2025-2028, phase-out above $75,000 ($150,000 joint) — Social Security: tax cut, not repeal
+    https://www.irs.gov/newsroom/one-big-beautiful-bill-act-tax-deductions-for-working-americans-and-seniors
+[n8_no_tax_on_social_security] IRS Tax Topic 423: Social Security benefits taxable depending on income — Social Security: tax cut, not repeal
+    https://www.irs.gov/taxtopics/tc423
+[n8_no_tax_on_social_security] Right Side Broadcasting Network, Trump in The Villages, May 1 2026 — Social Security: tax cut, not repeal
+    https://www.youtube.com/watch?v=api_Jm5HW-4
+[n8_no_tax_on_social_security] 13WHAM ABC News, White House Tax Day briefing, Apr 15 2026 (30 million seniors, $7,500 average) — Social Security: tax cut, not repeal
+    https://www.youtube.com/watch?v=3PD6sZ3Jsoc
+[n8_no_tax_on_social_security] Michael Ruger, Greenbush Financial Group — Social Security: tax cut, not repeal
+    https://www.youtube.com/watch?v=bBjvYNJD_cU
+[n8_no_tax_on_social_security] Forbes Breaking News, Ways and Means hearing, Jun 2026 (visuals) — Social Security: tax cut, not repeal
+    https://www.youtube.com/watch?v=xJq2q-U6YtA
+[n8_no_tax_on_social_security] Forbes Breaking News — Malliotakis Asks Scott Bessent About Refunding Taxes Paid On Social Security To Seniors
+    https://www.youtube.com/watch?v=14C7YKPJvK8
+[n7_no_tax_on_tips_overtime] Forbes Breaking News (Las Vegas rally, June 9 2024) — No tax on tips and overtime
+    https://www.youtube.com/watch?v=T0yeeJdjkic
+[n7_no_tax_on_tips_overtime] CNBC, Dec 23 2025 — No tax on tips and overtime
+    https://www.youtube.com/watch?v=ccz2PZGgIJU
+[n7_no_tax_on_tips_overtime] 25 News KXXV, Jul 22 2025 — No tax on tips and overtime
+    https://www.youtube.com/watch?v=NYemsfsg8-Y
+[n7_no_tax_on_tips_overtime] Treasury/IRS via AP (WABE), Tax Day 2026 — No tax on tips and overtime
+    https://www.wabe.org/its-tax-day-treasury-says-53-million-filers-used-new-trump-tax-breaks-before-the-deadline/
+[n6_eggs] BLS via FRED (APU0000708111) — Eggs: from $6.23 to $2.27
+    https://fred.stlouisfed.org/series/APU0000708111
+[n6_eggs] LiveNOW from FOX (Detroit Economic Club, Oct 10 2024) — Eggs: from $6.23 to $2.27
+    https://www.youtube.com/watch?v=Oh2c5SETIIU
+[n6_eggs] NBC News (Mar 14 2025) — Eggs: from $6.23 to $2.27
+    https://www.youtube.com/watch?v=S68l8rRSjmo
+[n6_eggs] NewsNation (Mar 21 2025) — Eggs: from $6.23 to $2.27
+    https://www.youtube.com/watch?v=msbeoirOvXo
+[n6_eggs] The White House (cabinet meeting, Jan 29 2026) — Eggs: from $6.23 to $2.27
+    https://www.youtube.com/watch?v=lT62rXuOAh4
+[n6_eggs] CBS Chicago (Feb 20 2026) — Eggs: from $6.23 to $2.27
+    https://www.youtube.com/watch?v=GBHv8kRv3S8
+[n5_groceries] BLS CPI release, Sep 2026 (food at home), released 2026-10-14 — Groceries: promise vs fact
+    https://www.bls.gov/news.release/cpi.nr0.htm
+[n5_groceries] BLS average price, ground beef (APU0000703112) via FRED — Groceries: promise vs fact
+    https://fred.stlouisfed.org/series/APU0000703112
+[n5_groceries] WFAA, Trump Pittsburgh speech, Nov 4 2024 — Groceries: promise vs fact
+    https://www.youtube.com/watch?v=mBy0AnRuzxQ
+[n5_groceries] ABC15 Arizona, Oct 14 2026 — Groceries: promise vs fact
+    https://www.youtube.com/watch?v=xyBplCogotc
+[n5_groceries] CNBC, Jul 2 2026 — Groceries: promise vs fact
+    https://www.youtube.com/watch?v=n1bF_8yC8QM
+[n5_groceries] CNBC, Jul 19 2026 — Groceries: promise vs fact
+    https://www.youtube.com/watch?v=5FZhlylr_y0
+[n4_mortgage_rates] Right Side Broadcasting Network (Tucson rally, 2024-09-12) — Mortgage rates: '2% again'?
+    https://www.youtube.com/watch?v=9nfm-6_8mWg
+[n4_mortgage_rates] Freddie Mac PMMS via FRED (MORTGAGE30US) — Mortgage rates: '2% again'?
+    https://fred.stlouisfed.org/series/MORTGAGE30US
+[n4_mortgage_rates] ABC News (2026-09-17) — Mortgage rates: '2% again'?
+    https://www.youtube.com/watch?v=yrpRtkOYIoE
+[n4_mortgage_rates] CNBC Television (2026-01-12) — Mortgage rates: '2% again'?
+    https://www.youtube.com/watch?v=wdMSakpYUIg
+[n4_mortgage_rates] CNBC Television (Fed holds rates steady, 2026-10-28) — Mortgage rates: '2% again'?
+    https://www.youtube.com/watch?v=0JEkVViEo-E
+[n4_mortgage_rates] KTVN 2 News Nevada — Mortgage rates climbed again according to Freddie Mac
+    https://www.youtube.com/watch?v=kgW8n_jqYfY
+[n4_mortgage_rates] CBS19 — Mortgage rates climb toward 7% as borrowing costs rise
+    https://www.youtube.com/watch?v=hc8WRjvK20o
+[n4_mortgage_rates] WFAA — Freddie Mac: Mortgage rates reach new record high for the year
+    https://www.youtube.com/watch?v=MVIxw1q12Jw
+[n4_mortgage_rates] Federal Reserve — FOMC Press Conference, October 28, 2026
+    https://www.youtube.com/watch?v=hs8YWtNQQ40
+[n3_energy_in_half_electricity] BLS average electricity price series APU000072610 via FRED — Energy bills: 'in half' vs data
+    https://fred.stlouisfed.org/series/APU000072610
+[n3_energy_in_half_electricity] Forbes Breaking News (CPI Sep 2026, Iran war context) — Energy bills: 'in half' vs data
+    https://www.youtube.com/watch?v=7zlD8bAB14A
+[n3_energy_in_half_electricity] CBS Pittsburgh / KDKA (Energy Sec. Wright, ratepayer pledge, Oct 2026) — Energy bills: 'in half' vs data
+    https://www.youtube.com/watch?v=gk9eJjvGRY8
+[n3_energy_in_half_electricity] CBS Evening News — How high energy bills, driven by new data centers, are affecting average Americans
+    https://www.youtube.com/watch?v=4t6UiSdTq70
+[n2_gas_2_dollars] BLS via FRED (avg regular gasoline, Sep 2026 and Oct 2024) — Gas: "below $2" vs today
+    https://fred.stlouisfed.org/series/APU000074714
+[n2_gas_2_dollars] ABC News, Sep 9 2026 (AAA $4.22, oil above $100) — Gas: "below $2" vs today
+    https://www.youtube.com/watch?v=iO9hjnGsFBk
+[n2_gas_2_dollars] AAA Gas Prices (late Oct 2026) — Gas: "below $2" vs today
+    https://gasprices.aaa.com/
+[n2_gas_2_dollars] WHAS11, Sep 19 2026 (Trump on prices, Iran war) — Gas: "below $2" vs today
+    https://www.youtube.com/watch?v=y67YN25DdA0
+[n2_gas_2_dollars] Economic Club of New York speech, Sep 5 2024 (RSBN) — Gas: "below $2" vs today
+    https://www.youtube.com/watch?v=EXXZMFKsF8s
+[n2_gas_2_dollars] 13News Now — Gas prices reach highest point ever for October
+    https://www.youtube.com/watch?v=aaidzq1kGcM
+[n1_prices_day_one] FRED CPIAUCSL (5.4% vs Jan 2025, our calculation) — Prices: 'Day One' vs the data
+    https://fred.stlouisfed.org/series/CPIAUCSL
+[n1_prices_day_one] CBS News: Sept CPI report, White House statement — Prices: 'Day One' vs the data
+    https://www.youtube.com/watch?v=Q4IJbSZmUvg
+[n1_prices_day_one] CBS News Daily Report: gas and core inflation — Prices: 'Day One' vs the data
+    https://www.youtube.com/watch?v=l8TEDt8T6IY
+[n1_prices_day_one] Fox Business — 'ENERGY SHOCK': White House economist reveals 'headline story' from September CPI
+    https://www.youtube.com/watch?v=_aGqQXUkN64
+[bumper] AFGuidesHD — Joe Biden ending scene
+    https://youtu.be/Dn6wCLRVCNo

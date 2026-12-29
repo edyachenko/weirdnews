@@ -1,0 +1,101 @@
+{
+  "id": "n3_alaska_sullivans",
+  "number": 3,
+  "headline": "Two Dan Sullivans, One DOJ Lawsuit",
+  "sources": [
+    {
+      "outlet": "The Daily Record",
+      "url": "https://thedailyrecord.com/2026/10/23/trump-doj-lawsuit-block-alaska-senate-certification-name-confusion/"
+    },
+    {
+      "outlet": "Democracy Docket",
+      "url": "https://www.democracydocket.com/news-alerts/trump-on-doj-challenge-to-alaska-election-im-the-one-that-said-do-it/"
+    },
+    {
+      "outlet": "JoeMyGod",
+      "url": "https://www.joemygod.com/2026/10/trump-i-ordered-doj-to-sue-over-alaska-senate-race/"
+    },
+    {
+      "outlet": "CNN",
+      "url": "https://www.youtube.com/watch?v=ntE0hryN0OE"
+    },
+    {
+      "outlet": "CNN",
+      "url": "https://www.youtube.com/watch?v=wkdxzwA-Tb8"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "Alaska's Senate ballot has two men named Dan Sullivan, and one is the Republican incumbent. According to CNN, the Justice Department sued to block certification of the result, but only if the Democrat wins.",
+      "visuals": [
+        "n3_vis_ballot_names",
+        "n3_vis_candidates",
+        "n3_vis_erin_headline",
+        "n3_vis_trump_gaggle"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_trump_said_do_it",
+      "caption": "I'm the one that said do it. They have two guys run named Dan Sullivan.",
+      "label": "via CNN"
+    },
+    {
+      "type": "sot",
+      "clip": "n3_react_fallon_vs",
+      "caption": "You heard about this? Yeah, it's Dan Sullivan versus Dan Sullivan.",
+      "label": "via The Tonight Show"
+    },
+    {
+      "type": "narr",
+      "text": "Trump told reporters the other Dan is, quote, the fake. CNN reports state officials tried to remove him from the ballot, but the Alaska Supreme Court said he could stay.",
+      "visuals": [
+        "n3_vis_trump_gaggle",
+        "n3_vis_erin_headline",
+        "n3_vis_candidates"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_trump_decides_run",
+      "caption": "All of a sudden he decides to run for the Senate, and his name is Dan Sullivan.",
+      "label": "via CNN"
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_trump_liberal_donors",
+      "caption": "Just so happens to be funded by liberal donors. Imagine that.",
+      "label": "via CNN"
+    },
+    {
+      "type": "narr",
+      "text": "As for the Justice Department's independence, here is Attorney General Todd Blanche, speaking on a podcast.",
+      "visuals": [
+        "n3_vis_erin_headline",
+        "n3_vis_candidates",
+        "n3_vis_ballot_names"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_blanche_work_for_trump",
+      "caption": "Not suffering from independence. I don't. I work for President Trump.",
+      "label": "via CNN"
+    },
+    {
+      "type": "sot",
+      "clip": "n3_react_erin_thunk",
+      "caption": "Who would have thunk it, right, two Dan Sullivans could confuse voters.",
+      "label": "via CNN"
+    },
+    {
+      "type": "narr",
+      "text": "Two Dans on one ballot is a crisis, apparently, but only if the one with the R loses. Democracy, now with name tags.",
+      "visuals": [
+        "n3_vis_ballot_names",
+        "n3_vis_trump_gaggle"
+      ]
+    }
+  ]
+}

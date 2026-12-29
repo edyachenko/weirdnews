@@ -1,0 +1,550 @@
+{
+ "items": [
+  {
+   "t0": 39.57,
+   "t1": 44.37,
+   "type": "label",
+   "text": "Promise: Aug 17, 2024, Wilkes-\nBarre PA",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n8_no_tax_on_social_security"
+  },
+  {
+   "t0": 51.27,
+   "t1": 56.07,
+   "type": "label",
+   "text": "Extra deduction: $6,000, age 65+,\n2025-2028 (IRS)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n8_no_tax_on_social_security"
+  },
+  {
+   "t0": 70.17,
+   "t1": 74.97,
+   "type": "label",
+   "text": "Trump's claim, May 1 2026: 51\nmillion seniors at zero",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n8_no_tax_on_social_security"
+  },
+  {
+   "t0": 83.47,
+   "t1": 88.27,
+   "type": "label",
+   "text": "Tax Day briefing, Apr 15 2026",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n8_no_tax_on_social_security"
+  },
+  {
+   "t0": 94.83,
+   "t1": 99.63,
+   "type": "label",
+   "text": "30M+ seniors claimed; average\n$7,500 (Treasury)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n8_no_tax_on_social_security"
+  },
+  {
+   "t0": 108.13,
+   "t1": 112.93,
+   "type": "label",
+   "text": "Phase-out starts above $75,000\n($150,000 joint) (IRS)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n8_no_tax_on_social_security"
+  },
+  {
+   "t0": 121.43,
+   "t1": 126.23,
+   "type": "label",
+   "text": "Deduction years: 2025-2028",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n8_no_tax_on_social_security"
+  },
+  {
+   "t0": 133.4,
+   "t1": 138.2,
+   "type": "label",
+   "text": "Promise: Las Vegas rally, Jun 9\n2024",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n7_no_tax_on_tips_overtime"
+  },
+  {
+   "t0": 145.87,
+   "t1": 150.67,
+   "type": "label",
+   "text": "Applies to tax years 2025-2028",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n7_no_tax_on_tips_overtime"
+  },
+  {
+   "t0": 155.27,
+   "t1": 160.07,
+   "type": "label",
+   "text": "White House figures as of Apr 12,\n2026",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n7_no_tax_on_tips_overtime"
+  },
+  {
+   "t0": 165.6,
+   "t1": 170.4,
+   "type": "label",
+   "text": "Tips: 6M+ filers, avg $7,100\nOvertime: 25M+, avg $3,100\nCaps: $25,000 tips, $12,500\novertime",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n7_no_tax_on_tips_overtime"
+  },
+  {
+   "t0": 191.9,
+   "t1": 194.9,
+   "type": "label",
+   "text": "37% of tipped workers: zero\nfederal income tax",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n7_no_tax_on_tips_overtime"
+  },
+  {
+   "t0": 219.67,
+   "t1": 224.47,
+   "type": "label",
+   "text": "Promise: cheaper groceries, Oct 10\n2024",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n6_eggs"
+  },
+  {
+   "t0": 235.43,
+   "t1": 240.23,
+   "type": "label",
+   "text": "Eggs, Grade A large, per dozen:\n$4.95 Jan 2025\n$6.23 peak Mar 2025\n$2.27 Sep 2026 (BLS via FRED)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n6_eggs"
+  },
+  {
+   "t0": 258.33,
+   "t1": 263.13,
+   "type": "label",
+   "text": "Mar 21, 2025: Rollins on\nNewsNation",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n6_eggs"
+  },
+  {
+   "t0": 272.96,
+   "t1": 277.16,
+   "type": "label",
+   "text": "Jan 29, 2026: White House cabinet\nmeeting",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n6_eggs"
+  },
+  {
+   "t0": 282.63,
+   "t1": 287.43,
+   "type": "label",
+   "text": "Feb 20, 2026: CBS Chicago report\non BLS egg prices",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n6_eggs"
+  },
+  {
+   "t0": 294.56,
+   "t1": 299.36,
+   "type": "label",
+   "text": "Analysis, not fact",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 46,
+   "_story": "n6_eggs"
+  },
+  {
+   "t0": 305.56,
+   "t1": 310.36,
+   "type": "label",
+   "text": "Analysis, not fact",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 46,
+   "_story": "n6_eggs"
+  },
+  {
+   "t0": 327.73,
+   "t1": 332.53,
+   "type": "label",
+   "text": "Food at home CPI, Sep 2026: +3.3%\nsince Jan 2025, +1.8% y/y, -0.1%\nm/m (BLS)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n5_groceries"
+  },
+  {
+   "t0": 345.7,
+   "t1": 350.5,
+   "type": "label",
+   "text": "ABC15 measure: since Sep 2024 (not\nthe BLS Jan 2025 baseline)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n5_groceries"
+  },
+  {
+   "t0": 357.83,
+   "t1": 362.63,
+   "type": "label",
+   "text": "Ground beef avg price: $6.79/lb\nSep 2026 vs $5.55 Jan 2025 (BLS)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n5_groceries"
+  },
+  {
+   "t0": 432.73,
+   "t1": 437.53,
+   "type": "label",
+   "text": "30-yr fixed (Freddie Mac): 7.24%\nthis week (Oct 29, 2026)\n6.95% Jan 30, 2025\n6.19% Oct 2025",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n4_mortgage_rates"
+  },
+  {
+   "t0": 466.36,
+   "t1": 471.16,
+   "type": "label",
+   "text": "30-yr fixed (Mortgage News Daily,\nper CNBC): 5.99% (Jan 2026)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n4_mortgage_rates"
+  },
+  {
+   "t0": 515.63,
+   "t1": 520.43,
+   "type": "label",
+   "text": "Promise (Oct 2024): cut energy and\nelectricity prices 'in half'\nwithin 12 months of taking office",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n3_energy_in_half_electricity"
+  },
+  {
+   "t0": 534.46,
+   "t1": 539.26,
+   "type": "label",
+   "text": "BLS avg electricity: 17.9 c/kWh\nJan 2025 -> 19.6 c/kWh Sep 2026\n(+9.5%)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n3_energy_in_half_electricity"
+  },
+  {
+   "t0": 558.46,
+   "t1": 563.26,
+   "type": "label",
+   "text": "CPI Sep 2026 y/y: electricity\n+4.4%, energy +20.4% (BLS,\nreleased Oct 14)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n3_energy_in_half_electricity"
+  },
+  {
+   "t0": 581.06,
+   "t1": 585.86,
+   "type": "label",
+   "text": "Analyst's take (analysis, not\nfact)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 46,
+   "_story": "n3_energy_in_half_electricity"
+  },
+  {
+   "t0": 599.59,
+   "t1": 604.39,
+   "type": "label",
+   "text": "Analyst's take (analysis, not\nfact)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 46,
+   "_story": "n3_energy_in_half_electricity"
+  },
+  {
+   "t0": 616.33,
+   "t1": 621.13,
+   "type": "label",
+   "text": "Promise: gasoline below $2/gal\n(Economic Club of NY, Sep 5 2024)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n2_gas_2_dollars"
+  },
+  {
+   "t0": 632.06,
+   "t1": 635.76,
+   "type": "label",
+   "text": "His claim, not verified here",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n2_gas_2_dollars"
+  },
+  {
+   "t0": 641.36,
+   "t1": 646.16,
+   "type": "label",
+   "text": "BLS avg regular gasoline: Sep 2026\n$4.482 vs Oct 2024 $3.279\n(released 2026-10-14)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n2_gas_2_dollars"
+  },
+  {
+   "t0": 661.29,
+   "t1": 666.09,
+   "type": "label",
+   "text": "AAA national avg Oct 27 2026:\nabout $4.27",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n2_gas_2_dollars"
+  },
+  {
+   "t0": 678.66,
+   "t1": 683.46,
+   "type": "label",
+   "text": "Gasoline CPI Sep 2026: +34.2% y/y\n(BLS)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n2_gas_2_dollars"
+  },
+  {
+   "t0": 691.52,
+   "t1": 696.32,
+   "type": "label",
+   "text": "Analyst's take: analysis, not a\nforecast",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "red",
+   "size": 46,
+   "_story": "n2_gas_2_dollars"
+  },
+  {
+   "t0": 718.59,
+   "t1": 723.39,
+   "type": "label",
+   "text": "CPI Sep 2026: +3.7% y/y, Aug 3.4%\n(BLS, released Oct 14)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n1_prices_day_one"
+  },
+  {
+   "t0": 734.52,
+   "t1": 739.32,
+   "type": "label",
+   "text": "Core +2.6%\nEnergy +20.4% y/y (BLS Sep 2026)\n+5.4% since Jan 2025 (FRED\nCPIAUCSL, our calc)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n1_prices_day_one"
+  },
+  {
+   "t0": 752.72,
+   "t1": 757.52,
+   "type": "label",
+   "text": "White House statement on Sept CPI,\nvia CBS News, Oct 14 2026",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n1_prices_day_one"
+  },
+  {
+   "t0": 763.39,
+   "t1": 768.19,
+   "type": "label",
+   "text": "Food at home: under +2% y/y (per\nCBS News, BLS data)",
+   "pos": [
+    60,
+    170
+   ],
+   "anchor": "tl",
+   "style": "yellow",
+   "size": 46,
+   "_story": "n1_prices_day_one"
+  }
+ ]
+}
