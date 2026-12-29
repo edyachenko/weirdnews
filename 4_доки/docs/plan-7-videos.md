@@ -17,7 +17,14 @@
 | 19 | `19_Trump_November_2025` | `2025-11-trump-month` | `4_доки/research/pool/2025-11.json` | mri_no_idea, say_yes_fascist, punishable_by_death, things_happen, are_you_stupid, **oval_faint_and_doze**, **cologne_wives**, **quiet_piggy** | ugly_inside_and_out, no_talented_people, cz_who | «Quiet, piggy»: місяць образ на журналісток |
 | 20 | `20_Trump_October_2025` | `2025-10-trump-month` | `4_доки/research/pool/2025-10.json` | mri_low_iq, lincoln_bathroom, korea_crown, rudd_dont_like_you, halloween_candy, **meloni_beautiful**, **japan_wander**, **no_kings_poop_jet** | doj_230m, third_rate_reporter | Корона, золота ванна і цукерка на голові дитини |
 | 21 | `21_Trump_March_2026` | `2026-03-trump-month` | `4_доки/research/pool/2026-03.json` | florsheim_shoes, newsom_dyslexia, mueller_glad, war_meme_videos, strait_of_trump, **dignified_transfer_cap**, **sharpie_cabinet**, **pearl_harbor_joke** | ballroom_bunker, obnoxious_reporter, cuba_honor | Жарт про Перл-Гарбор в обличчя прем'єрці Японії |
-| 22 | `22_Trump_December_2026` | `2026-12-trump-month` | `1_робочі/episodes/2026-12-trump-month/research.json` + дослідити 29–31 грудня | ballroom_congress_ball, epstein_veto_exonerated, g20_nameplates, norad_santa, bum_pits (якщо підтвердиться), **g20_sheinbaum**, **cuba_blm_minnesota**, **midterms_forgot** | dozing_g20_accounts, fed_biggest_enemy, arch_deleted_post | Думає, що вибори ще попереду. Запускати після 1 січня |
+| 22 | `22_Trump_December_2026` | `2026-12-trump-month` | `1_робочі/episodes/2026-12-trump-month/research.json` + дослідити 29–31 грудня | ballroom_congress_ball, epstein_veto_exonerated, g20_nameplates, norad_santa, bum_pits (якщо підтвердиться), **g20_sheinbaum**, **cuba_blm_minnesota**, **midterms_forgot** | dozing_g20_accounts, fed_biggest_enemy, arch_deleted_post | Війна з Кубою і «вибори ще попереду». У роботі з 29.12: актуальне, охопити події до 31 грудня |
+
+## Куба (додано власником 2026-12-29)
+
+Власник: «він ще на Кубу почав іти з війною, це треба вставити в актуальних». Відео 22 спершу досліджує події навколо Куби
+наприкінці грудня 2026 (удари, заяви Трампа, `cuba_blm_minnesota`; у березні 2026 він уже казав про «честь узяти Кубу», `pool/2026-03.json: cuba_honor`)
+і робить із цього історію #1 або #2. Ціль жартів — його слова й обґрунтування, а не жертви.
+Працюють одразу два треди: 16 і 22. Решта (17–21) роблять лише підготовку (фаза A з `thread-brief.md`) і чекають.
 
 ## Правила розкладки
 
