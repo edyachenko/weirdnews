@@ -1,0 +1,126 @@
+{
+ "id": "n4_strait_of_trump",
+ "number": 4,
+ "headline": "He Offers Hormuz A New Name",
+ "sources": [
+  {
+   "outlet": "govinfo",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202600213/pdf/DCPD-202600213.pdf"
+  },
+  {
+   "outlet": "Tribune",
+   "url": "https://tribune.com.pk/story/2599742/trump-calls-strait-of-hormuz-the-strait-of-trump"
+  },
+  {
+   "outlet": "Lokmat/ANI",
+   "url": "https://www.lokmattimes.com/international/trump-refers-to-strait-of-hormuz-as-strait-of-trump-says-there-are-no-accidents-with-him/amp"
+  },
+  {
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/video/6391040257112"
+  },
+  {
+   "outlet": "Global News",
+   "url": "https://globalnews.ca/video/11731048/strait-of-hormuz-shutdown-threatens-global-shipping"
+  },
+  {
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/video/6368053134112"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "The war with Iran has jammed the world's most talked-about waterway.",
+   "visuals": [
+    "n4_v_tankers",
+    "n4_v_map",
+    "n4_v_container"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_closed",
+   "caption": "Drones, mines and missiles have virtually closed the Strait of Hormuz.",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "On March twenty-seventh, at a Saudi-backed summit in Miami Beach, the President had a message for Iran.",
+   "visuals": [
+    "n4_v_stage_a",
+    "n4_v_cnn_a",
+    "n4_v_stage_b"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_slip",
+   "caption": "The Strait of Trump, I mean, Hormuz.",
+   "label": "via The Daily Beast"
+  },
+  {
+   "type": "narr",
+   "text": "It was a joke, and the transcript notes laughter. Then came his deepest regret.",
+   "visuals": [
+    "n4_v_stage_d",
+    "n4_v_stage_f",
+    "n4_v_stage_c"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_sorry",
+   "caption": "I'm so sorry. Such a terrible mistake.",
+   "label": "via The Daily Beast"
+  },
+  {
+   "type": "narr",
+   "text": "Then he pre-wrote his own coverage.",
+   "visuals": [
+    "n4_v_stage_e"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_accidents",
+   "caption": "“He accidentally said”... no, there's no accidents with me. Not too many.",
+   "label": "via The Daily Beast"
+  },
+  {
+   "type": "narr",
+   "text": "He enjoys renaming water. Ask the old Gulf of Mexico. The Daily Show covered that last year.",
+   "visuals": [
+    "n4_v_gulfmap",
+    "n4_v_gulfpodium"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_dailyshow",
+   "caption": "We forgot he's also going to do some really stupid things.",
+   "label": "The Daily Show, January 2025, via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "Now the serious part.",
+   "visuals": [
+    "n4_v_port"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_expensive",
+   "caption": "...everything that moves on the world's ocean is about to get more expensive.",
+   "label": "via Global News, March 14"
+  },
+  {
+   "type": "narr",
+   "text": "So, tankers waiting, bills rising, and one strait briefly under new management.",
+   "visuals": [
+    "n4_v_strait_air",
+    "n4_v_tanker"
+   ]
+  }
+ ]
+}

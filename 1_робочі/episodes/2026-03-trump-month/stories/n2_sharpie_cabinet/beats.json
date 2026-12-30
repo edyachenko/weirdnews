@@ -1,0 +1,115 @@
+{
+ "id": "n2_sharpie_cabinet",
+ "number": 2,
+ "headline": "Cabinet Meets. Sharpie Wins.",
+ "sources": [
+  {
+   "outlet": "govinfo (official transcript)",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202600208/pdf/DCPD-202600208.pdf"
+  },
+  {
+   "outlet": "AP via WTOP",
+   "url": "https://wtop.com/government/2026/03/trump-interrupts-a-cabinet-meeting-dealing-with-the-iran-war-and-rising-prices-to-talk-sharpies/"
+  },
+  {
+   "outlet": "New Republic (Newell statement)",
+   "url": "https://newrepublic.com/post/208300/trump-rant-sharpies-imaginary-story"
+  },
+  {
+   "outlet": "CNN",
+   "url": "https://www.cnn.com/2026/03/27/politics/video/trump-sharpie-cabinet-meeting-ebof-vrtc-digvid"
+  },
+  {
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/watch-trump-goes-viral-illustrating-how-cut-government-waste-his-favorite-white-house-pen"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "A war with Iran. Oil prices. Airport lines. The whole Cabinet at one table. And the president would like to show you a marker.",
+   "visuals": [
+    "n2_v_room_rubio",
+    "n2_v_witkoff",
+    "n2_v_fox_hands"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_publicity",
+   "caption": "I don't want to give too much publicity, but they do treat me well, Sharpie.",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "Next, in his telling, the villain: the old government pen.",
+   "visuals": [
+    "n2_v_db_pen",
+    "n2_v_db_gesture"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_kids",
+   "caption": "...a pen for a thousand dollars. They have no idea what it is.",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "Somewhere, a child failed to grasp the federal budget. So, as he tells it, he phoned a guy and asked for a makeover.",
+   "visuals": [
+    "n2_v_room_wide",
+    "n2_v_db_nib",
+    "n2_v_db_hands"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_paint",
+   "caption": "He said, I'll paint it black. I said, that's nice.",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "Diplomacy at its finest. Then he reassured the room.",
+   "visuals": [
+    "n2_v_db_talk"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_staged",
+   "caption": "And by the way, this was not staged. I just saw the pen sitting there.",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "Nothing says spontaneous like announcing it. Sharpie's maker says it has no information about this. After a Federal Reserve detour, negotiations.",
+   "visuals": [
+    "n2_v_room_trio",
+    "n2_v_fox_raised",
+    "n2_v_cnn_chin"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_fivebucks",
+   "caption": "...five bucks a pen? He said, that's all right. Whatever the hell we agreed to.",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "AP says roughly five minutes. CNN noticed. Enter a former Army under secretary.",
+   "visuals": [
+    "n2_v_cnn_facepalm",
+    "n2_v_cnn_murphy"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_damnpen",
+   "caption": "Are you really going to spend five minutes talking about a damn pen?",
+   "label": "via CNN"
+  }
+ ]
+}

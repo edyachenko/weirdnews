@@ -1,0 +1,137 @@
+{
+ "id": "n1_pearl_harbor_joke",
+ "number": 1,
+ "headline": "Pearl Harbor, To Japan's Face",
+ "sources": [
+  {
+   "outlet": "Official transcript (govinfo)",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202600187/pdf/DCPD-202600187.pdf"
+  },
+  {
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/trump-pearl-harbor-meeting-japanese-prime-minister"
+  },
+  {
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/now/video/trump-makes-pearl-harbor-joke-while-meeting-with-japanese-prime-minister-259592773898"
+  },
+  {
+   "outlet": "PBS/AP",
+   "url": "https://www.pbs.org/newshour/amp/world/watch-why-didnt-you-tell-me-about-pearl-harbor-trump-says-when-japanese-reporter-asks-why-allies-didnt-know-about-iran-plan"
+  },
+  {
+   "outlet": "The Star/AP",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/03/21/surprise-embarrassment-and-unease-in-japan-after-trump-uses-pearl-harbor-to-defend-iran-war"
+  },
+  {
+   "outlet": "ABC7",
+   "url": "https://abc7.com/post/trump-compares-us-iran-strike-pearl-harbor-surprise-meeting-japans-pm/18737247/"
+  },
+  {
+   "outlet": "Euronews",
+   "url": "https://www.euronews.com/video/2026/03/20/watch-trumps-pearl-harbor-joke-tests-us-japan-alliance-amid-iran-tensions"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Taking questions beside Japan's prime minister, Trump goes shopping for a reporter. According to the official transcript, he wants a beautiful person from Japan.",
+   "visuals": [
+    "n1_vis_room",
+    "n1_vis_cbs_a",
+    "n1_vis_press"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_question",
+   "caption": "Why didn't you tell U.S. allies in Europe",
+   "label": "via NBC News"
+  },
+  {
+   "type": "narr",
+   "text": "Japan, the reporter says, is very confused. Trump explains the silence.",
+   "visuals": [
+    "n1_vis_two_a",
+    "n1_vis_abc_a"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_surprise",
+   "caption": "We wanted surprise. Who knows better about surprise than Japan?",
+   "label": "via NBC News"
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_pearl",
+   "caption": "Why didn't you tell me about Pearl Harbor? Okay? Right?",
+   "label": "via The Daily Beast"
+  },
+  {
+   "type": "narr",
+   "text": "His guest is sitting right beside him. Watch her. She gives no reply.",
+   "visuals": [
+    "n1_spare_3",
+    "n1_vis_face"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_kimmel_level",
+   "caption": "Today I think we hit a new level of discomfort",
+   "label": "via Jimmy Kimmel Live"
+  },
+  {
+   "type": "narr",
+   "text": "He isn't done. He turns it on the reporter.",
+   "visuals": [
+    "n1_vis_abc_b"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_believe",
+   "caption": "No, you believe in surprise, I think, much more so than us.",
+   "label": "via NBC News"
+  },
+  {
+   "type": "narr",
+   "text": "How did the room take it? Reports differ. Some heard laughs. CBS heard this.",
+   "visuals": [
+    "n1_vis_nbc_a",
+    "n1_vis_cbs_c"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_groan",
+   "caption": "Sounded like an audible groan there in the Oval Office",
+   "label": "via CBS News"
+  },
+  {
+   "type": "narr",
+   "text": "The reporter later said on a talk show that he found it extremely awkward for Trump to change the subject. Very polite.",
+   "visuals": [
+    "n1_vis_beast_a",
+    "n1_vis_abc_c",
+    "n1_vis_nbc_b"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_kimmel_affleck",
+   "caption": "...Pearl Harbor begins and ends with a movie starring Ben Affleck.",
+   "label": "via Jimmy Kimmel Live"
+  },
+  {
+   "type": "narr",
+   "text": "She came to discuss an alliance. He brought up December seventh, nineteen forty one.",
+   "visuals": [
+    "n1_vis_handshake",
+    "n1_vis_arrival",
+    "n1_vis_cbs_b"
+   ]
+  }
+ ]
+}

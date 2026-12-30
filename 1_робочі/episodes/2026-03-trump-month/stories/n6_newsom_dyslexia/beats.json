@@ -1,0 +1,126 @@
+{
+ "id": "n6_newsom_dyslexia",
+ "number": 6,
+ "headline": "All For It, Just Not For President",
+ "sources": [
+  {
+   "outlet": "govinfo 16 Mar",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202600180/pdf/DCPD-202600180.pdf"
+  },
+  {
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/trump-questions-newsoms-fitness-white-house-dyslexia.print"
+  },
+  {
+   "outlet": "WCAX/CNN",
+   "url": "https://www.wcax.com/2026/03/17/trump-says-gov-gavin-newsom-shouldnt-be-president-because-hes-dyslexic/"
+  },
+  {
+   "outlet": "Newsweek",
+   "url": "https://www.newsweek.com/murkowski-rebukes-donald-trump-learning-disabilities-remark-dyslexia-11703980"
+  },
+  {
+   "outlet": "Daily Beast on Kimmel",
+   "url": "https://thedailybeast.com/obsessed/jimmy-kimmel-exposes-fatal-flaw-in-trumps-latest-gavin-newsom-attack"
+  },
+  {
+   "outlet": "ABC7",
+   "url": "https://abc7news.com/post/trump-repeatedly-suggests-newsom-cant-president-because-he-has-dyslexia/18724830/"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "The President has a new hiring rule for his own job.",
+   "visuals": [
+    "n6_v_wide1",
+    "n6_v_desk1"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_notformy",
+   "caption": "Honestly, I'm all for people with learning disabilities, but not for my President.",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "He meant Gavin Newsom, who talks openly about his dyslexia. Take two.",
+   "visuals": [
+    "n6_v_newsom1",
+    "n6_v_newsom2"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_should",
+   "caption": "I think a President should not have learning disabilities. Okay?",
+   "label": "via C-SPAN / The Daily Beast"
+  },
+  {
+   "type": "narr",
+   "text": "Now listen to where this next sentence goes.",
+   "visuals": [
+    "n6_v_desk2"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_sentence",
+   "caption": "...the President of the United States, Gavin Newscum",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "The official transcript puts a period before Gavin, then gets to the dyslexia. You decide. Next, analysis.",
+   "visuals": [
+    "n6_v_desk3",
+    "n6_v_wide2",
+    "n6_v_desk4"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_dumb",
+   "caption": "Everything about him is dumb.",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "An ABC7 anchor had a footnote. Nearly twenty percent of people have dyslexia,",
+   "visuals": [
+    "n6_v_anchor1",
+    "n6_v_anchor2"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_mayo",
+   "caption": "which according to the Mayo Clinic does not impact someone's intelligence.",
+   "label": "via ABC7"
+  },
+  {
+   "type": "narr",
+   "text": "Republican Senator Lisa Murkowski asked, should my son not run for president? Newsom wrote to kids.",
+   "visuals": [
+    "n6_v_cbs1",
+    "n6_spare_3",
+    "n6_v_cbs2"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_bully",
+   "caption": "don't let anyone, not even the President of the United States, bully you.",
+   "label": "via ABC7"
+  },
+  {
+   "type": "narr",
+   "text": "So he's all for them. And now the kids get pep talks about him.",
+   "visuals": [
+    "n6_v_close",
+    "n6_v_hands"
+   ]
+  }
+ ]
+}

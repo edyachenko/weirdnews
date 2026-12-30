@@ -1,0 +1,144 @@
+{
+ "id": "n3_dignified_transfer_cap",
+ "number": 3,
+ "headline": "The Cap, Fox and the Email",
+ "sources": [
+  {
+   "outlet": "Military Times",
+   "url": "https://www.militarytimes.com/news/your-military/2026/03/14/trump-fundraising-email-uses-photo-of-march-7-dignified-transfer-of-deceased-soldier/"
+  },
+  {
+   "outlet": "CNN via KVIA",
+   "url": "https://kvia.com/politics/cnn-us-politics/2026/03/13/trump-fundraising-email-uses-photo-from-soldiers-dignified-transfer-and-promises-private-national-security-briefings/"
+  },
+  {
+   "outlet": "Daily Beast",
+   "url": "https://www.thedailybeast.com/fox-news-forced-to-apologize-for-censoring-trumps-insult-to-war-dead"
+  },
+  {
+   "outlet": "TheWrap",
+   "url": "https://www.thewrap.com/media-platforms/politics/fox-friends-apology-old-trump-footage-march-7-dignified-transfer-video/"
+  },
+  {
+   "outlet": "AP via Yahoo",
+   "url": "https://www.yahoo.com/news/articles/fox-news-apologizes-showing-old-231244167.html"
+  },
+  {
+   "outlet": "PennLive via Yahoo (store)",
+   "url": "https://www.yahoo.com/news/articles/donald-trump-appears-selling-dignified-100058134.html"
+  },
+  {
+   "outlet": "Official transcript (govinfo)",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202600177/pdf/DCPD-202600177.pdf"
+  },
+  {
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/dignified-transfer-soldiers-killed-iran-trump-dover"
+  },
+  {
+   "outlet": "IBTimes UK",
+   "url": "https://www.ibtimes.co.uk/trump-hat-controversy-ceremony-1783906"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Dover, March seventh. Six soldiers come home. The president leaves his plane holding a white cap. For the salute, it's on.",
+   "visuals": [
+    "n3_vis_stairs",
+    "n3_vis_greet",
+    "n3_vis_cap_hand",
+    "n3_vis_cap"
+   ]
+  },
+  {
+   "type": "narr",
+   "text": "His store lists a look-alike for fifty-five dollars. Next day, Fox viewers saw him bareheaded.",
+   "visuals": [
+    "n3_vis_cap_hand_b",
+    "n3_vis_fox_old_a",
+    "n3_vis_fox_old_b"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_jenkins_old",
+   "caption": "We inadvertently aired video from an older dignified transfer instead of the ceremony",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "That was December. And Fox said sorry.",
+   "visuals": [
+    "n3_vis_jenkins"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_jenkins_regret",
+   "caption": "We deeply regret the error and extend our respect and condolences",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "Five days later, a Trump PAC fundraised with that salute.",
+   "visuals": [
+    "n3_vis_email_a",
+    "n3_vis_email_b"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_cnn_spots",
+   "caption": "Just below the photo the message warns there are very few spots remaining",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "On Air Force One, a reporter brings it up.",
+   "visuals": [
+    "n3_vis_af1_ask"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_was_there",
+   "caption": "Well, I was at the dignified transfer, unlike a lot of other people.",
+   "label": "via C-SPAN / Daily Beast"
+  },
+  {
+   "type": "narr",
+   "text": "Appropriate email? The official transcript has him answering, yes, I do. Seconds later:",
+   "visuals": [
+    "n3_spare_2",
+    "n3_vis_af1_who"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_didnt_see",
+   "caption": "I didn't see it. I mean, somebody puts it out. We have a lot of people...",
+   "label": "via C-SPAN / Daily Beast"
+  },
+  {
+   "type": "narr",
+   "text": "He backs an email he says he didn't see.",
+   "visuals": [
+    "n3_vis_podium_a"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_military",
+   "caption": "but there's nobody that's better than the military than me.",
+   "label": "via C-SPAN / Daily Beast"
+  },
+  {
+   "type": "narr",
+   "text": "The salute went into the sales pitch.",
+   "visuals": [
+    "n3_vis_email_c"
+   ]
+  }
+ ]
+}

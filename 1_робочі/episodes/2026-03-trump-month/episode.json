@@ -3,7 +3,7 @@
  "title": "Trump's Month: March 2026",
  "period": "2026-03-01..2026-03-31",
  "folder": "21_Trump_March_2026",
- "status": "phase A done 2026-12-29; no footage watched or downloaded; waiting for the go-ahead for phase B",
+ "status": "rendered, waiting for owner approval",
  "voice": {
   "voice": "kokoro:am_michael",
   "rate": "-5%"
@@ -654,5 +654,24 @@
    }
   ],
   "note": "The dignified transfer never goes on a thumbnail or into a title."
+ },
+ "intro": {
+  "text": "There is a war on. The President would like to talk about his pen. Also his ballroom, his strait, and what Japan knows about surprise. This is Trump's March, twenty twenty-six. Eight moments, counting down.",
+  "visuals": [
+   "stories/n2_sharpie_cabinet/clips/n2_spare_1.mp4",
+   "stories/n1_pearl_harbor_joke/clips/n1_spare_1.mp4",
+   "stories/n4_strait_of_trump/clips/n4_spare_1.mp4",
+   "stories/n5_war_meme_videos/clips/n5_spare_1.mp4",
+   "stories/n7_mueller_glad/clips/n7_spare_1.mp4"
+  ]
+ },
+ "outro": {
+  "text": "So that was March. A war, a pen, a strait with a new name, and one history question for Japan. He is not done, and neither are we. Subscribe, so you do not miss the next month.",
+  "visuals": [
+   "stories/n5_war_meme_videos/clips/n5_spare_2.mp4",
+   "stories/n2_sharpie_cabinet/clips/n2_spare_2.mp4",
+   "stories/n4_strait_of_trump/clips/n4_spare_2.mp4",
+   "stories/n1_pearl_harbor_joke/clips/n1_spare_2.mp4"
+  ]
  }
 }

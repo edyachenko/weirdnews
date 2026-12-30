@@ -1,0 +1,114 @@
+{
+ "id": "n8_ballroom_bunker",
+ "number": 8,
+ "headline": "War Update, Now With Ballroom",
+ "sources": [
+  {
+   "outlet": "GovInfo (official transcript)",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202600217/pdf/DCPD-202600217.pdf"
+  },
+  {
+   "outlet": "The Philadelphia Inquirer",
+   "url": "https://www.inquirer.com/news/nation-world/trump-ballroom-plans-white-house-poll-20260330.html"
+  },
+  {
+   "outlet": "NBC New York",
+   "url": "https://www.nbcnewyork.com/video/news/national-international/trump-iran-war-white-house-ballroom/6483274/"
+  },
+  {
+   "outlet": "CNN",
+   "url": "https://edition.cnn.com/2026/03/30/us/video/trump-ballroom-render-ldn-digvid"
+  },
+  {
+   "outlet": "The Daily Beast",
+   "url": "https://thedailybeast.com/obsessed/jon-stewart-mocks-trump-ballrooms-most-embarrassing-design-flaw"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "America is at war with Iran. The president would like to show you some drawings.",
+   "visuals": [
+    "n8_v01",
+    "n8_v02"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_architects",
+   "caption": "We just got these in from the architects.",
+   "label": "via The Daily Beast"
+  },
+  {
+   "type": "narr",
+   "text": "His White House ballroom, in giant renderings, on Air Force One. Jon Stewart had a luggage question.",
+   "visuals": [
+    "n8_v03",
+    "n8_v04"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_emotional",
+   "caption": "But I guess he's allowed. It's his emotional support ballroom picture.",
+   "label": "via The Daily Show"
+  },
+  {
+   "type": "narr",
+   "text": "Then he took us downstairs.",
+   "visuals": [
+    "n8_v05"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_complex",
+   "caption": "But the military is building a massive complex under the ballroom.",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "The ballroom on top, he said, essentially becomes a shed for it. A four hundred million dollar shed. He is also very busy.",
+   "visuals": [
+    "n8_v06",
+    "n8_v07",
+    "n8_v08"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_wars",
+   "caption": "But I'm fighting wars and other things.",
+   "label": "via NBC New York"
+  },
+  {
+   "type": "narr",
+   "text": "Asked about ground troops in Iran, he said he has alternatives. The ballroom is ahead of schedule. And the war?",
+   "visuals": [
+    "n8_v09",
+    "n8_v10",
+    "n8_v11"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_iran",
+   "caption": "In a much bigger way, we're ahead of schedule with Iran.",
+   "label": "via NBC New York"
+  },
+  {
+   "type": "narr",
+   "text": "The New York Times had questioned the design. Stewart knew how seriously that would be taken.",
+   "visuals": [
+    "n8_v12",
+    "n8_v13"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_allnighter",
+   "caption": "Trump will pull an all-nighter for a point-by-point rebuttal.",
+   "label": "via The Daily Show"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "id": "n5_war_meme_videos",
+ "number": 5,
+ "headline": "War, Now With SpongeBob",
+ "sources": [
+  {
+   "outlet": "Military Times",
+   "url": "https://www.militarytimes.com/off-duty/military-culture/2026/03/09/master-chief-actor-condemns-use-of-character-in-white-houses-iran-war-hype-video/"
+  },
+  {
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/white-house/white-house-iran-war-social-media-videos-video-games-football-baseball-rcna263194"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/show/white-houses-use-of-internet-memes-to-promote-iran-war-sparks-criticism"
+  },
+  {
+   "outlet": "Spectrum News",
+   "url": "https://spectrumlocalnews.com/mo/st-louis/news/2026/03/13/white-house-posts-videos-mixing-clips-of-movies--sports--video-games-with-strike-footage-to-boost-iran-war"
+  },
+  {
+   "outlet": "The Independent via AOL",
+   "url": "https://www.aol.com/anger-over-white-house-iran-183955278.html"
+  },
+  {
+   "outlet": "TMZ",
+   "url": "https://www.tmz.com/2026/03/12/white-house-wii-sports-iran-bombing-video/"
+  },
+  {
+   "outlet": "CNN",
+   "url": "https://www.cnn.com/2026/03/06/world/video/tapper-video-game-wars-digvid-vrtc"
+  },
+  {
+   "outlet": "CNN",
+   "url": "https://www.cnn.com/2026/03/05/world/video/iran-strikes-call-of-duty-white-house-video-vrtc-digvid"
+  },
+  {
+   "outlet": "The White House",
+   "url": "https://x.com/WhiteHouse/status/2032115039985881556"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "The White House has a war to sell. Enter SpongeBob SquarePants.",
+   "visuals": [
+    "n5_wii_title",
+    "n5_sponge"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_tapper_videogame",
+   "caption": "The White House is now treating going to war as if it were a video game",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "One post opened with Call of Duty, then real strikes. Staff reviews followed.",
+   "visuals": [
+    "n5_cod_tablet",
+    "n5_cod_post",
+    "n5_spare_3"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_cheung",
+   "caption": "White House Communications Director Steven Cheung wrote on X, W's in the chat, boys.",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "That's your government, in gamer slang. A movie montage followed. Jake Tapper checked the casting.",
+   "visuals": [
+    "n5_montage_brave",
+    "n5_montage_iron"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_tapper_badguys",
+   "caption": "Quite a few of the people that you're including are actually the bad guys",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "Breaking Bad is in it. Ben Stiller wanted out: war is not a movie. A former Bush aide agrees.",
+   "visuals": [
+    "n5_montage_saul",
+    "n5_cod_game"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_purcell",
+   "caption": "Call of Duty is not real life. It's a game.",
+   "label": "via PBS NewsHour"
+  },
+  {
+   "type": "narr",
+   "text": "Next, Wii Sports, captioned Undefeated. The White House answered critics. PBS read it out.",
+   "visuals": [
+    "n5_wii_golf",
+    "n5_wii_bowling"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_kelly",
+   "caption": "...apologize for highlighting the United States military's incredible success",
+   "label": "via PBS NewsHour"
+  },
+  {
+   "type": "narr",
+   "text": "Somebody should take the controller away. Karoline Leavitt boasted of two billion impressions. The war now has a view count.",
+   "visuals": [
+    "n5_wii_mix",
+    "n5_trump_mar5",
+    "n5_montage_jet"
+   ]
+  }
+ ]
+}
