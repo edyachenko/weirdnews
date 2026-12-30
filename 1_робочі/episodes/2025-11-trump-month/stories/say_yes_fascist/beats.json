@@ -1,0 +1,143 @@
+{
+ "id": "say_yes_fascist",
+ "number": 7,
+ "headline": "Just say yes, Trump tells Mamdani",
+ "sources": [
+  {
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/politics/just-say-yes-trump-cuts-nyc-mayor-elect-mamdani-dodges-calling-him-fascist-oval-office"
+  },
+  {
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/watch-full-video-trump-mamdani-meeting"
+  },
+  {
+   "outlet": "CBS News 60 Minutes",
+   "url": "https://www.cbsnews.com/video/trump-calls-nyc-mayoral-front-runner-zohran-mamdani-a-communist"
+  },
+  {
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/seth-meyers-mocks-donald-trumps-unhinged-flirting-with-zohran-mamdani-in-the-oval-office"
+  },
+  {
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/now/video/full-mamdani-meets-with-trump-in-oval-office-252577861958"
+  },
+  {
+   "outlet": "Global News",
+   "url": "https://globalnews.ca/video/11538104/trump-says-meeting-with-nyc-mayor-elect-mamdani-surprised-him/"
+  },
+  {
+   "outlet": "ABC7 New York",
+   "url": "https://abc7ny.com/post/nyc-mayor-elect-zohran-mamdani-says-hes-ready-anything-meeting-president-donald-trump-white-house/18179501/"
+  },
+  {
+   "outlet": "ABC News",
+   "url": "https://abcnews.go.com/GMA/News/video/trump-ukraine-peace-deal-offer-final-127797436"
+  },
+  {
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/video/full-speech-mamdani-thanks-supporters-after-projected-new-york-city-mayoral-win-251362373841"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Zohran Mamdani had called Trump a fascist. Then he visited. Somebody in the room remembered.",
+   "visuals": [
+    "say_yes_fascist_v_march",
+    "say_yes_fascist_v_speech",
+    "say_yes_fascist_v_fox_a"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "say_yes_fascist_sot_justsay",
+   "caption": "...a fascist? I've spoken about— That's okay. You can just say yes. Okay.",
+   "label": "via Fox News"
+  },
+  {
+   "type": "sot",
+   "clip": "say_yes_fascist_sot_easier",
+   "caption": "It's easier than explaining it. I don't mind.",
+   "label": "via CBS News"
+  },
+  {
+   "type": "narr",
+   "text": "A man with no complaints. Nineteen days earlier, on Sixty Minutes, he had his own word for Mamdani.",
+   "visuals": [
+    "say_yes_fascist_v_lawn_a",
+    "say_yes_fascist_v_sixty",
+    "say_yes_fascist_v_lawn_b"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "say_yes_fascist_sot_communist",
+   "caption": "He's a communist... He's far worse than a socialist.",
+   "label": "via 60 Minutes, November 2"
+  },
+  {
+   "type": "narr",
+   "text": "Mamdani once called him a despot. The president's feelings, now that they've finally met?",
+   "visuals": [
+    "say_yes_fascist_v_wave",
+    "say_yes_fascist_v_nbc_b"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "say_yes_fascist_sot_despot",
+   "caption": "And I've been called much worse than a despot, so it's not that insulting.",
+   "label": "via CBS News"
+  },
+  {
+   "type": "narr",
+   "text": "Seth Meyers watched this first date very closely.",
+   "visuals": [
+    "say_yes_fascist_v_nbc_c"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "say_yes_fascist_sot_flirtiest",
+   "caption": "the flirtiest I've ever heard anyone say, \"You can call me a fascist.\"",
+   "label": "via Late Night with Seth Meyers"
+  },
+  {
+   "type": "narr",
+   "text": "His theory? You would swoon too,",
+   "visuals": [
+    "say_yes_fascist_v_cbs_smile"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "say_yes_fascist_sot_gargoyles",
+   "caption": "...with joyless gargoyles like Stephen Miller and J.D. Vance,",
+   "label": "via Late Night with Seth Meyers"
+  },
+  {
+   "type": "narr",
+   "text": "Two days later, Meet the Press offered Mamdani a chance to back down.",
+   "visuals": [
+    "say_yes_fascist_v_mtp",
+    "say_yes_fascist_v_walk"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "say_yes_fascist_sot_isaidyes",
+   "caption": "I said yes. So you do? ... I say it today.",
+   "label": "via Meet the Press"
+  },
+  {
+   "type": "narr",
+   "text": "No retraction, no breakup. Somehow the healthiest relationship in Washington.",
+   "visuals": [
+    "say_yes_fascist_v_walk2",
+    "say_yes_fascist_v_fox_b"
+   ]
+  }
+ ]
+}

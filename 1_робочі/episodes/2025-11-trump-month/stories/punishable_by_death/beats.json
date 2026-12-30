@@ -1,0 +1,119 @@
+{
+ "id": "punishable_by_death",
+ "number": 6,
+ "headline": "Punishable by DEATH, says Trump",
+ "sources": [
+  {
+   "outlet": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/politics/trump-says-democrats-video-message-to-military-is-seditious-behavior-punishable-by-death"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "url": "https://aljazeera.com/news/2025/11/20/punishable-by-death-trump-threatens-democrats-with-sedition-charges"
+  },
+  {
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/white-house/trump-democrats-sedition-death-threat-military-rcna245156"
+  },
+  {
+   "outlet": "NBC Washington",
+   "url": "https://www.nbcwashington.com/news/politics/president-trump/trump-democrats-seditious-behavior-punishable-by-death/"
+  },
+  {
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/video/white-house-responds-to-democrats-condemnation-over-trump-post/"
+  },
+  {
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/obsessed/kimmel-shares-a-theory-about-why-upset-trump-just-got-a-bit-murdery"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Six Democrats in Congress, all military or intelligence veterans, made a video for the troops.",
+   "visuals": [
+    "punishable_by_death_v_vid_intro",
+    "punishable_by_death_v_collage"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "punishable_by_death_sot_video",
+   "caption": "You can refuse illegal orders. You must refuse illegal orders.",
+   "label": "via CBS News"
+  },
+  {
+   "type": "narr",
+   "text": "Note the word illegal. Trump posted that this was seditious behavior and asked about locking them up. And then came round two.",
+   "visuals": [
+    "punishable_by_death_v_lawn",
+    "punishable_by_death_v_stairs",
+    "punishable_by_death_v_schumer"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "punishable_by_death_sot_post",
+   "caption": "Seditious behavior, punishable by death.",
+   "label": "via ABC"
+  },
+  {
+   "type": "narr",
+   "text": "Nancy Cordes of CBS brought the White House the obvious follow-up.",
+   "visuals": [
+    "punishable_by_death_v_briefing",
+    "punishable_by_death_v_reporters"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "punishable_by_death_sot_question",
+   "caption": "Does the president want to execute members of Congress? No.",
+   "label": "via CBS News"
+  },
+  {
+   "type": "narr",
+   "text": "Glad we checked. Leavitt said the video pushed troops to defy lawful orders. And its authors?",
+   "visuals": [
+    "punishable_by_death_v_leavitt",
+    "punishable_by_death_v_vid_giveup"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "punishable_by_death_sot_accountable",
+   "caption": "and they should be held accountable, and that's what the president wants to see.",
+   "label": "via CBS News"
+  },
+  {
+   "type": "narr",
+   "text": "The next day, on Brian Kilmeade's Fox News radio show, Trump cleared the air.",
+   "visuals": [
+    "punishable_by_death_v_crow",
+    "punishable_by_death_v_slotkin"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "punishable_by_death_sot_trump",
+   "caption": "I'm not threatening death... In the old days, it was death.",
+   "label": "via NBC News"
+  },
+  {
+   "type": "narr",
+   "text": "Not a threat. A history lesson. Kimmel had already blamed the company: the Saudi crown prince was just in town.",
+   "visuals": [
+    "punishable_by_death_v_walk",
+    "punishable_by_death_v_murphy",
+    "punishable_by_death_v_kimmel"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "punishable_by_death_sot_murdery",
+   "caption": "He just got a little murdery. It happens. You hang around with the wrong crowd.",
+   "label": "via ABC"
+  }
+ ]
+}

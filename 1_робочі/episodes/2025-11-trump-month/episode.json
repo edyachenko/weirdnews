@@ -1,229 +1,249 @@
 {
-  "slug": "2025-11-trump-month",
-  "title": "Trump's Month: November 2025",
-  "period": "2025-11-01..2025-11-30",
-  "ship_folder": "19_Trump_November_2025",
-  "phase": "A done 2026-12-29; footage not started",
-  "voice": {
-    "voice": "kokoro:am_michael",
-    "rate": "-5%"
-  },
-  "hook": "One month, a growing list of women reporters he insulted. Two of the questions came from the same reporter (stories 6 and 4).",
-  "stories": [
+ "slug": "2025-11-trump-month",
+ "title": "Trump's Month: November 2025",
+ "period": "2025-11-01..2025-11-30",
+ "ship_folder": "19_Trump_November_2025",
+ "phase": "A done 2026-12-29; footage not started",
+ "voice": {
+  "voice": "kokoro:am_michael",
+  "rate": "-5%"
+ },
+ "hook": "One month, a growing list of women reporters he insulted. Two of the questions came from the same reporter (stories 6 and 4).",
+ "stories": [
+  {
+   "id": "mri_no_idea",
+   "number": 8,
+   "brief": "Twice in one month Trump calls his MRI great and says he has no idea what it scanned.",
+   "date": "2025-11-14 and 2025-11-30 (both Air Force One)",
+   "facts": "Nov 14, on the flight to Florida: asked what the MRI was for, he said he had no idea what they analyzed, but they analyzed it well. Nov 30, on the flight back: asked which body part, again 'no idea', offered to release the results, said it was not the brain because he aced a cognitive test. On Dec 1 (outside the period, use only as the payoff) his physician's memo described cardiovascular and abdominal imaging with normal results; per Scientific American the memo says 'advanced imaging', not MRI.",
+   "cautions": "Resolved: both dates are real, two separate exchanges. No diagnosis, no guessing why the scan was done.",
+   "sources": [
     {
-      "id": "mri_no_idea",
-      "number": 8,
-      "brief": "Twice in one month Trump calls his MRI great and says he has no idea what it scanned.",
-      "date": "2025-11-14 and 2025-11-30 (both Air Force One)",
-      "facts": "Nov 14, on the flight to Florida: asked what the MRI was for, he said he had no idea what they analyzed, but they analyzed it well. Nov 30, on the flight back: asked which body part, again 'no idea', offered to release the results, said it was not the brain because he aced a cognitive test. On Dec 1 (outside the period, use only as the payoff) his physician's memo described cardiovascular and abdominal imaging with normal results; per Scientific American the memo says 'advanced imaging', not MRI.",
-      "cautions": "Resolved: both dates are real, two separate exchanges. No diagnosis, no guessing why the scan was done.",
-      "sources": [
-        {
-          "outlet": "aol.com",
-          "url": "https://www.aol.com/entertainment/donald-trump-doesnt-know-why-205439350.html"
-        },
-        {
-          "outlet": "pbs.org",
-          "url": "https://www.pbs.org/newshour/politics/trump-says-hell-release-mri-results-but-doesnt-know-what-part-of-his-body-was-scanned"
-        },
-        {
-          "outlet": "salon.com",
-          "url": "https://www.salon.com/2025/12/01/trump-says-he-will-release-mri-results-but-has-no-idea-what-part-of-his-body-was-scanned"
-        },
-        {
-          "outlet": "scientificamerican.com",
-          "url": "https://www.scientificamerican.com/article/trumps-mri-is-not-standard-preventive-care-say-experts/"
-        }
-      ],
-      "footage_ideas": "The White House: https://www.youtube.com/watch?v=9LcBiPnvqPc | Reuters: https://www.youtube.com/watch?v=QTzY5750RGQ | The Independent: https://www.youtube.com/watch?v=XFcPnaIENJM | REACTION: Late-night monologues of Nov 17 and Dec 1-2, 2025: search in phase B."
+     "outlet": "aol.com",
+     "url": "https://www.aol.com/entertainment/donald-trump-doesnt-know-why-205439350.html"
     },
     {
-      "id": "say_yes_fascist",
-      "number": 7,
-      "brief": "A reporter asks Mamdani whether Trump is a fascist, and Trump answers for him.",
-      "date": "2025-11-21 (Oval Office)",
-      "facts": "Fox News' Jacqui Heinrich asked mayor-elect Zohran Mamdani whether he still thinks Trump is a fascist. Mamdani began to answer, Trump cut in that he could just say yes, it is easier than explaining. Asked about 'despot', Trump said he had been called much worse.",
-      "cautions": "Low. The Daily Beast page was seen in search results only, not opened.",
-      "sources": [
-        {
-          "outlet": "foxnews.com",
-          "url": "https://www.foxnews.com/politics/just-say-yes-trump-cuts-nyc-mayor-elect-mamdani-dodges-calling-him-fascist-oval-office"
-        },
-        {
-          "outlet": "thedailybeast.com",
-          "url": "https://www.thedailybeast.com/seth-meyers-mocks-donald-trumps-unhinged-flirting-with-zohran-mamdani-in-the-oval-office"
-        }
-      ],
-      "footage_ideas": "Reuters: https://www.youtube.com/watch?v=BZxYOcZjOv4 | AFP News Agency: https://www.youtube.com/watch?v=mttpmss3IFA | REACTION: Seth Meyers covered this exact exchange (Daily Beast write-up of Nov 24-25): find Late Night's own upload."
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-hell-release-mri-results-but-doesnt-know-what-part-of-his-body-was-scanned"
     },
     {
-      "id": "punishable_by_death",
-      "number": 6,
-      "brief": "Trump posts that a Democrats' video is punishable by DEATH; his press secretary has to say he does not want to execute Congress.",
-      "date": "2025-11-20 and 2025-11-21",
-      "facts": "Six Democratic lawmakers (Slotkin, Kelly, Crow, Deluzio, Goodlander, Houlahan) told troops they can refuse illegal orders. Trump's Truth Social posts called it seditious behavior, 'LOCK THEM UP???' and 'punishable by DEATH!'. At the briefing CBS's Nancy Cordes asked whether he wants to execute members of Congress; Leavitt said no. Next day on Brian Kilmeade's radio show he said he was not threatening death, but in the old days it was.",
-      "cautions": "Weakest on video: his words are a post. SOTs must be Leavitt/Cordes, the lawmakers' own video and the Kilmeade audio. No clip of the Kilmeade interview found yet. If fewer than 3 SOTs: swap in no_talented_people. Pool video BzMbDk9YNLw is gone (404).",
-      "sources": [
-        {
-          "outlet": "pbs.org",
-          "url": "https://www.pbs.org/newshour/politics/trump-says-democrats-video-message-to-military-is-seditious-behavior-punishable-by-death"
-        },
-        {
-          "outlet": "aljazeera.com",
-          "url": "https://aljazeera.com/news/2025/11/20/punishable-by-death-trump-threatens-democrats-with-sedition-charges"
-        },
-        {
-          "outlet": "aol.com",
-          "url": "https://www.aol.com/news/white-house-defends-trump-remarks-190500320.html"
-        },
-        {
-          "outlet": "nbcwashington.com",
-          "url": "https://www.nbcwashington.com/news/politics/president-trump/trump-democrats-seditious-behavior-punishable-by-death/"
-        }
-      ],
-      "footage_ideas": "PBS NewsHour: https://www.youtube.com/watch?v=_8rdezSpwyg | not checked: https://www.youtube.com/watch?v=zXdFX80k0Pw | REACTION: Kimmel mocked this threat (AOL/HuffPost write-up): find the show's own upload."
+     "outlet": "salon.com",
+     "url": "https://www.salon.com/2025/12/01/trump-says-he-will-release-mri-results-but-has-no-idea-what-part-of-his-body-was-scanned"
     },
     {
-      "id": "things_happen",
-      "number": 5,
-      "brief": "Next to the Saudi crown prince, Trump says of Khashoggi's murder that things happen, then goes after the ABC reporter who asked.",
-      "date": "2025-11-18 (Oval Office)",
-      "facts": "ABC's Mary Bruce asked MBS about US intelligence findings on the killing. Trump said a lot of people did not like Khashoggi, things happen, and MBS knew nothing. He told her not to embarrass the guest, called her a terrible reporter and said ABC's license should be taken away. The declassified ODNI report of Feb 2021 assessed that MBS approved the operation to capture or kill Khashoggi.",
-      "cautions": "The joke is Trump's phrase and the scolding, never the murder.",
-      "sources": [
-        {
-          "outlet": "pbs.org",
-          "url": "https://www.pbs.org/newshour/world/watch-asked-about-khashoggi-murder-trump-says-things-happen-and-mbs-knew-nothing-about-it"
-        },
-        {
-          "outlet": "mprnews.org",
-          "url": "https://www.mprnews.org/story/2025/11/19/trump-attacks-abc-reporter-after-question-about-killing-of-saudi-journalist-khashoggi"
-        },
-        {
-          "outlet": "cbsnews.com",
-          "url": "https://www.cbsnews.com/news/trump-mbs-jamal-khashoggi-killing"
-        },
-        {
-          "outlet": "factcheck.org",
-          "url": "https://www.factcheck.org/2025/11/trump-at-odds-with-cia-assessment-on-khashoggi-killing/"
-        }
-      ],
-      "footage_ideas": "Forbes Breaking News: https://www.youtube.com/watch?v=0Fmej7ENIfg | PBS NewsHour: https://www.youtube.com/watch?v=JpuDXHm72rc | ABC7: https://www.youtube.com/watch?v=118dSVP8egA | REACTION: Kimmel answered the ABC attack that week with 'Quiet, piggy' (see quiet_piggy)."
-    },
-    {
-      "id": "are_you_stupid",
-      "number": 4,
-      "brief": "On Thanksgiving Trump answers a CBS reporter's question by asking if she is stupid.",
-      "date": "2025-11-27 (Thanksgiving, Florida)",
-      "facts": "Nancy Cordes noted that the Justice Department's inspector general had reported thorough vetting of Afghan arrivals, and asked why he blames the Biden administration for the DC shooting suspect. He asked twice whether she was stupid, then stated it. She is the same reporter who asked the 'execute' question a week earlier (story 6).",
-      "cautions": "A Guard member died in the shooting: one neutral line of context, no joke near it.",
-      "sources": [
-        {
-          "outlet": "pbs.org",
-          "url": "https://www.pbs.org/newshour/politics/watch-are-you-stupid-trump-rebuffs-reporters-question-on-afghan-resettlement-vetting"
-        },
-        {
-          "outlet": "aol.com",
-          "url": "https://www.aol.com/articles/stupid-person-trump-lashes-reporter-191406808.html"
-        }
-      ],
-      "footage_ideas": "NBC News: https://www.youtube.com/watch?v=Hw9JOwPzDnY | Forbes Breaking News: https://www.youtube.com/watch?v=JU5zNW3x1IY | REACTION: Search in phase B. The Nov 26 'ugly, both inside and out' post about NYT's Katie Rogers can be one narrated line here (NBC News confirms it)."
-    },
-    {
-      "id": "oval_faint_and_doze",
-      "number": 3,
-      "brief": "A guest collapses behind Trump's desk during a drug-price announcement; everyone moves, Trump stands and watches.",
-      "date": "2025-11-06 (Oval Office)",
-      "facts": "Eli Lilly CEO David Ricks was speaking when a guest went down; Ricks asked 'Gordon, are you OK?', Dr. Oz rushed over, press was ushered out. HuffPost describes Trump turning, watching, then turning away with his arms at his sides. About 30 minutes later he said the man got a little lightheaded and is fine. The White House also said the man is okay. One line at most on the eyes: a Washington Post video analysis said he fought to keep his eyes open for nearly 20 minutes at this event; the White House said he was not sleeping.",
-      "cautions": "REMOVED: the pool quote \"I didn't sleep. I just closed them...\" is from the Jan 29, 2026 Cabinet meeting about the Dec 2025 one, not this event. Do not name the man or his company: Novo Nordisk denied he was theirs, Gordon Findlay was misidentified, Ricks called him a guest. Do not mock him, do not show his face close up. No clip of closed eyes confirmed.",
-      "sources": [
-        {
-          "outlet": "fox5dc.com",
-          "url": "https://www.fox5dc.com/news/man-faints-oval-office-drug-press-conference"
-        },
-        {
-          "outlet": "yahoo.com",
-          "url": "https://www.yahoo.com/news/articles/see-donald-trump-reacted-oval-213757168.html"
-        },
-        {
-          "outlet": "wjla.com",
-          "url": "https://www.wjla.com/news/nation-world/healthcare-executive-passes-out-at-oval-office-during-announcement-on-weight-loss-drugs"
-        },
-        {
-          "outlet": "inquirer.com",
-          "url": "https://www.inquirer.com/news/nation-world/president-trump-sleepy-cabinet-meeting-oval-office-eyes-closed-20251202.html"
-        },
-        {
-          "outlet": "aol.com",
-          "url": "https://www.aol.com/articles/donald-trump-insists-hes-not-151110986.html"
-        }
-      ],
-      "footage_ideas": "FOX 5 Washington DC: https://www.youtube.com/watch?v=eOgQEecfwUg | The Sun: https://www.youtube.com/watch?v=UXrVGllwKqI | The National Desk: https://www.youtube.com/watch?v=ZcqRlVkBIsM | REACTION: SNL cold open of Nov 8, 2025 re-enacted exactly this scene (NBC: 'Oval Office Press Conference Cold Open'): the best reaction source of the episode, find SNL's own upload."
-    },
-    {
-      "id": "cologne_wives",
-      "number": 2,
-      "brief": "Trump sprays Syria's president with his own-brand cologne and asks how many wives he has.",
-      "date": "2025-11-10 (video surfaced 2025-11-12)",
-      "facts": "At the White House Trump sprayed himself and Ahmed al-Sharaa with his Victory 47 fragrance, said the other bottle was for his wife, then asked how many wives he has. Al-Sharaa laughed and said one. TMZ puts the price at 249 dollars on Trump's fragrance site.",
-      "cautions": "Only one short source clip exists, so excerpts will repeat: fill narration with al-Sharaa's arrival and handshake footage. Outlets differ on who else was sprayed (translator or foreign minister): do not say.",
-      "sources": [
-        {
-          "outlet": "yahoo.com",
-          "url": "https://www.yahoo.com/news/articles/trump-sprayed-syrian-president-cologne-182543837.html"
-        },
-        {
-          "outlet": "tmz.com",
-          "url": "https://www.tmz.com/2025/11/12/donald-trump-syrian-president-visit"
-        }
-      ],
-      "footage_ideas": "The Independent: https://www.youtube.com/watch?v=1CdQ-2SVJMY | Firstpost: https://www.youtube.com/watch?v=0C1TPU-c5b4 | REACTION: No late-night segment found in two searches. Contrast cutaway: Trump's own fragrance advert or product page video, if a real upload exists."
-    },
-    {
-      "id": "quiet_piggy",
-      "number": 1,
-      "brief": "A woman reporter asks about the Epstein files; Trump points at her and says 'Quiet, piggy.'",
-      "date": "2025-11-14 (Air Force One)",
-      "facts": "On the flight to Florida a Bloomberg reporter followed up on the Epstein files and Trump cut her off, pointing. Clip went viral on Nov 18. A White House official said she had behaved 'in an inappropriate and unprofessional way'; on Nov 20 Leavitt praised his frankness and honesty.",
-      "cautions": "Resolved: NBC, People and Lead Stories all name Catherine Lucey of Bloomberg; nothing opened names anyone else. Script says 'a Bloomberg reporter'; she is off camera and has not commented, so no name on screen needed. The start of her question differs between transcripts: take from audio.",
-      "sources": [
-        {
-          "outlet": "pbs.org",
-          "url": "https://www.pbs.org/newshour/politics/watch-white-house-says-trump-calling-a-reporter-piggy-shows-hes-frank-and-open"
-        },
-        {
-          "outlet": "globalnews.ca",
-          "url": "https://globalnews.ca/news/11530820/donald-trump-quiet-piggy-air-force-one-reporter-epstein"
-        },
-        {
-          "outlet": "leadstories.com",
-          "url": "https://leadstories.com/hoax-alert/2025/11/fact-check-trump-did-tell-female-reporter-quiet-piggy.html"
-        },
-        {
-          "outlet": "aol.com",
-          "url": "https://www.aol.com/lifestyle/catherine-lucey-bloomberg-reporter-whom-200040209.html"
-        },
-        {
-          "outlet": "nbcnews.com",
-          "url": "https://www.nbcnews.com/politics/donald-trump/trump-insults-another-female-reporter-time-looks-rcna246058"
-        }
-      ],
-      "footage_ideas": "The White House: https://www.youtube.com/watch?v=9LcBiPnvqPc | Global News: https://www.youtube.com/watch?v=ikkcFm4BEPA | CTV News: https://www.youtube.com/watch?v=0pYjO0lkmrg | The Independent: https://www.youtube.com/watch?v=K3pO-6egY2U | REACTION: Kimmel closed his Nov 20 monologue with 'Quiet, piggy' aimed back at Trump (Variety/TV Insider write-ups in search results): find Jimmy Kimmel Live's own upload."
+     "outlet": "scientificamerican.com",
+     "url": "https://www.scientificamerican.com/article/trumps-mri-is-not-standard-preventive-care-say-experts/"
     }
-  ],
-  "story_order": [
-    "mri_no_idea",
-    "say_yes_fascist",
-    "punishable_by_death",
-    "things_happen",
-    "are_you_stupid",
-    "oval_faint_and_doze",
-    "cologne_wives",
-    "quiet_piggy"
-  ],
-  "cold_open_order": [
-    "quiet_piggy",
-    "cologne_wives",
-    "oval_faint_and_doze"
+   ],
+   "footage_ideas": "The White House: https://www.youtube.com/watch?v=9LcBiPnvqPc | Reuters: https://www.youtube.com/watch?v=QTzY5750RGQ | The Independent: https://www.youtube.com/watch?v=XFcPnaIENJM | REACTION: Late-night monologues of Nov 17 and Dec 1-2, 2025: search in phase B."
+  },
+  {
+   "id": "say_yes_fascist",
+   "number": 7,
+   "brief": "A reporter asks Mamdani whether Trump is a fascist, and Trump answers for him.",
+   "date": "2025-11-21 (Oval Office)",
+   "facts": "Fox News' Jacqui Heinrich asked mayor-elect Zohran Mamdani whether he still thinks Trump is a fascist. Mamdani began to answer, Trump cut in that he could just say yes, it is easier than explaining. Asked about 'despot', Trump said he had been called much worse.",
+   "cautions": "Low. The Daily Beast page was seen in search results only, not opened.",
+   "sources": [
+    {
+     "outlet": "foxnews.com",
+     "url": "https://www.foxnews.com/politics/just-say-yes-trump-cuts-nyc-mayor-elect-mamdani-dodges-calling-him-fascist-oval-office"
+    },
+    {
+     "outlet": "thedailybeast.com",
+     "url": "https://www.thedailybeast.com/seth-meyers-mocks-donald-trumps-unhinged-flirting-with-zohran-mamdani-in-the-oval-office"
+    }
+   ],
+   "footage_ideas": "Reuters: https://www.youtube.com/watch?v=BZxYOcZjOv4 | AFP News Agency: https://www.youtube.com/watch?v=mttpmss3IFA | REACTION: Seth Meyers covered this exact exchange (Daily Beast write-up of Nov 24-25): find Late Night's own upload."
+  },
+  {
+   "id": "punishable_by_death",
+   "number": 6,
+   "brief": "Trump posts that a Democrats' video is punishable by DEATH; his press secretary has to say he does not want to execute Congress.",
+   "date": "2025-11-20 and 2025-11-21",
+   "facts": "Six Democratic lawmakers (Slotkin, Kelly, Crow, Deluzio, Goodlander, Houlahan) told troops they can refuse illegal orders. Trump's Truth Social posts called it seditious behavior, 'LOCK THEM UP???' and 'punishable by DEATH!'. At the briefing CBS's Nancy Cordes asked whether he wants to execute members of Congress; Leavitt said no. Next day on Brian Kilmeade's radio show he said he was not threatening death, but in the old days it was.",
+   "cautions": "Weakest on video: his words are a post. SOTs must be Leavitt/Cordes, the lawmakers' own video and the Kilmeade audio. No clip of the Kilmeade interview found yet. If fewer than 3 SOTs: swap in no_talented_people. Pool video BzMbDk9YNLw is gone (404).",
+   "sources": [
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-democrats-video-message-to-military-is-seditious-behavior-punishable-by-death"
+    },
+    {
+     "outlet": "aljazeera.com",
+     "url": "https://aljazeera.com/news/2025/11/20/punishable-by-death-trump-threatens-democrats-with-sedition-charges"
+    },
+    {
+     "outlet": "aol.com",
+     "url": "https://www.aol.com/news/white-house-defends-trump-remarks-190500320.html"
+    },
+    {
+     "outlet": "nbcwashington.com",
+     "url": "https://www.nbcwashington.com/news/politics/president-trump/trump-democrats-seditious-behavior-punishable-by-death/"
+    }
+   ],
+   "footage_ideas": "PBS NewsHour: https://www.youtube.com/watch?v=_8rdezSpwyg | not checked: https://www.youtube.com/watch?v=zXdFX80k0Pw | REACTION: Kimmel mocked this threat (AOL/HuffPost write-up): find the show's own upload."
+  },
+  {
+   "id": "things_happen",
+   "number": 5,
+   "brief": "Next to the Saudi crown prince, Trump says of Khashoggi's murder that things happen, then goes after the ABC reporter who asked.",
+   "date": "2025-11-18 (Oval Office)",
+   "facts": "ABC's Mary Bruce asked MBS about US intelligence findings on the killing. Trump said a lot of people did not like Khashoggi, things happen, and MBS knew nothing. He told her not to embarrass the guest, called her a terrible reporter and said ABC's license should be taken away. The declassified ODNI report of Feb 2021 assessed that MBS approved the operation to capture or kill Khashoggi.",
+   "cautions": "The joke is Trump's phrase and the scolding, never the murder.",
+   "sources": [
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/world/watch-asked-about-khashoggi-murder-trump-says-things-happen-and-mbs-knew-nothing-about-it"
+    },
+    {
+     "outlet": "mprnews.org",
+     "url": "https://www.mprnews.org/story/2025/11/19/trump-attacks-abc-reporter-after-question-about-killing-of-saudi-journalist-khashoggi"
+    },
+    {
+     "outlet": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/trump-mbs-jamal-khashoggi-killing"
+    },
+    {
+     "outlet": "factcheck.org",
+     "url": "https://www.factcheck.org/2025/11/trump-at-odds-with-cia-assessment-on-khashoggi-killing/"
+    }
+   ],
+   "footage_ideas": "Forbes Breaking News: https://www.youtube.com/watch?v=0Fmej7ENIfg | PBS NewsHour: https://www.youtube.com/watch?v=JpuDXHm72rc | ABC7: https://www.youtube.com/watch?v=118dSVP8egA | REACTION: Kimmel answered the ABC attack that week with 'Quiet, piggy' (see quiet_piggy)."
+  },
+  {
+   "id": "are_you_stupid",
+   "number": 4,
+   "brief": "On Thanksgiving Trump answers a CBS reporter's question by asking if she is stupid.",
+   "date": "2025-11-27 (Thanksgiving, Florida)",
+   "facts": "Nancy Cordes noted that the Justice Department's inspector general had reported thorough vetting of Afghan arrivals, and asked why he blames the Biden administration for the DC shooting suspect. He asked twice whether she was stupid, then stated it. She is the same reporter who asked the 'execute' question a week earlier (story 6).",
+   "cautions": "A Guard member died in the shooting: one neutral line of context, no joke near it.",
+   "sources": [
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/politics/watch-are-you-stupid-trump-rebuffs-reporters-question-on-afghan-resettlement-vetting"
+    },
+    {
+     "outlet": "aol.com",
+     "url": "https://www.aol.com/articles/stupid-person-trump-lashes-reporter-191406808.html"
+    }
+   ],
+   "footage_ideas": "NBC News: https://www.youtube.com/watch?v=Hw9JOwPzDnY | Forbes Breaking News: https://www.youtube.com/watch?v=JU5zNW3x1IY | REACTION: Search in phase B. The Nov 26 'ugly, both inside and out' post about NYT's Katie Rogers can be one narrated line here (NBC News confirms it)."
+  },
+  {
+   "id": "oval_faint_and_doze",
+   "number": 3,
+   "brief": "A guest collapses behind Trump's desk during a drug-price announcement; everyone moves, Trump stands and watches.",
+   "date": "2025-11-06 (Oval Office)",
+   "facts": "Eli Lilly CEO David Ricks was speaking when a guest went down; Ricks asked 'Gordon, are you OK?', Dr. Oz rushed over, press was ushered out. HuffPost describes Trump turning, watching, then turning away with his arms at his sides. About 30 minutes later he said the man got a little lightheaded and is fine. The White House also said the man is okay. One line at most on the eyes: a Washington Post video analysis said he fought to keep his eyes open for nearly 20 minutes at this event; the White House said he was not sleeping.",
+   "cautions": "REMOVED: the pool quote \"I didn't sleep. I just closed them...\" is from the Jan 29, 2026 Cabinet meeting about the Dec 2025 one, not this event. Do not name the man or his company: Novo Nordisk denied he was theirs, Gordon Findlay was misidentified, Ricks called him a guest. Do not mock him, do not show his face close up. No clip of closed eyes confirmed.",
+   "sources": [
+    {
+     "outlet": "fox5dc.com",
+     "url": "https://www.fox5dc.com/news/man-faints-oval-office-drug-press-conference"
+    },
+    {
+     "outlet": "yahoo.com",
+     "url": "https://www.yahoo.com/news/articles/see-donald-trump-reacted-oval-213757168.html"
+    },
+    {
+     "outlet": "wjla.com",
+     "url": "https://www.wjla.com/news/nation-world/healthcare-executive-passes-out-at-oval-office-during-announcement-on-weight-loss-drugs"
+    },
+    {
+     "outlet": "inquirer.com",
+     "url": "https://www.inquirer.com/news/nation-world/president-trump-sleepy-cabinet-meeting-oval-office-eyes-closed-20251202.html"
+    },
+    {
+     "outlet": "aol.com",
+     "url": "https://www.aol.com/articles/donald-trump-insists-hes-not-151110986.html"
+    }
+   ],
+   "footage_ideas": "FOX 5 Washington DC: https://www.youtube.com/watch?v=eOgQEecfwUg | The Sun: https://www.youtube.com/watch?v=UXrVGllwKqI | The National Desk: https://www.youtube.com/watch?v=ZcqRlVkBIsM | REACTION: SNL cold open of Nov 8, 2025 re-enacted exactly this scene (NBC: 'Oval Office Press Conference Cold Open'): the best reaction source of the episode, find SNL's own upload."
+  },
+  {
+   "id": "cologne_wives",
+   "number": 2,
+   "brief": "Trump sprays Syria's president with his own-brand cologne and asks how many wives he has.",
+   "date": "2025-11-10 (video surfaced 2025-11-12)",
+   "facts": "At the White House Trump sprayed himself and Ahmed al-Sharaa with his Victory 47 fragrance, said the other bottle was for his wife, then asked how many wives he has. Al-Sharaa laughed and said one. TMZ puts the price at 249 dollars on Trump's fragrance site.",
+   "cautions": "Only one short source clip exists, so excerpts will repeat: fill narration with al-Sharaa's arrival and handshake footage. Outlets differ on who else was sprayed (translator or foreign minister): do not say.",
+   "sources": [
+    {
+     "outlet": "yahoo.com",
+     "url": "https://www.yahoo.com/news/articles/trump-sprayed-syrian-president-cologne-182543837.html"
+    },
+    {
+     "outlet": "tmz.com",
+     "url": "https://www.tmz.com/2025/11/12/donald-trump-syrian-president-visit"
+    }
+   ],
+   "footage_ideas": "The Independent: https://www.youtube.com/watch?v=1CdQ-2SVJMY | Firstpost: https://www.youtube.com/watch?v=0C1TPU-c5b4 | REACTION: No late-night segment found in two searches. Contrast cutaway: Trump's own fragrance advert or product page video, if a real upload exists."
+  },
+  {
+   "id": "quiet_piggy",
+   "number": 1,
+   "brief": "A woman reporter asks about the Epstein files; Trump points at her and says 'Quiet, piggy.'",
+   "date": "2025-11-14 (Air Force One)",
+   "facts": "On the flight to Florida a Bloomberg reporter followed up on the Epstein files and Trump cut her off, pointing. Clip went viral on Nov 18. A White House official said she had behaved 'in an inappropriate and unprofessional way'; on Nov 20 Leavitt praised his frankness and honesty.",
+   "cautions": "Resolved: NBC, People and Lead Stories all name Catherine Lucey of Bloomberg; nothing opened names anyone else. Script says 'a Bloomberg reporter'; she is off camera and has not commented, so no name on screen needed. The start of her question differs between transcripts: take from audio.",
+   "sources": [
+    {
+     "outlet": "pbs.org",
+     "url": "https://www.pbs.org/newshour/politics/watch-white-house-says-trump-calling-a-reporter-piggy-shows-hes-frank-and-open"
+    },
+    {
+     "outlet": "globalnews.ca",
+     "url": "https://globalnews.ca/news/11530820/donald-trump-quiet-piggy-air-force-one-reporter-epstein"
+    },
+    {
+     "outlet": "leadstories.com",
+     "url": "https://leadstories.com/hoax-alert/2025/11/fact-check-trump-did-tell-female-reporter-quiet-piggy.html"
+    },
+    {
+     "outlet": "aol.com",
+     "url": "https://www.aol.com/lifestyle/catherine-lucey-bloomberg-reporter-whom-200040209.html"
+    },
+    {
+     "outlet": "nbcnews.com",
+     "url": "https://www.nbcnews.com/politics/donald-trump/trump-insults-another-female-reporter-time-looks-rcna246058"
+    }
+   ],
+   "footage_ideas": "The White House: https://www.youtube.com/watch?v=9LcBiPnvqPc | Global News: https://www.youtube.com/watch?v=ikkcFm4BEPA | CTV News: https://www.youtube.com/watch?v=0pYjO0lkmrg | The Independent: https://www.youtube.com/watch?v=K3pO-6egY2U | REACTION: Kimmel closed his Nov 20 monologue with 'Quiet, piggy' aimed back at Trump (Variety/TV Insider write-ups in search results): find Jimmy Kimmel Live's own upload."
+  }
+ ],
+ "story_order": [
+  "mri_no_idea",
+  "say_yes_fascist",
+  "punishable_by_death",
+  "things_happen",
+  "are_you_stupid",
+  "oval_faint_and_doze",
+  "cologne_wives",
+  "quiet_piggy"
+ ],
+ "cold_open_order": [
+  "quiet_piggy",
+  "cologne_wives",
+  "are_you_stupid"
+ ],
+ "intro": {
+  "text": "November 2025. The president has opinions about women who ask questions, and cologne for presidents who don't. These are the eight dumbest moments of the month, counted down. Bring a follow-up question. He loves those.",
+  "visuals": [
+   "stories/things_happen/clips/things_happen_spare_2.mp4",
+   "stories/punishable_by_death/clips/punishable_by_death_spare_1.mp4",
+   "stories/cologne_wives/clips/cologne_wives_spare_1.mp4",
+   "stories/say_yes_fascist/clips/say_yes_fascist_spare_1.mp4",
+   "stories/oval_faint_and_doze/clips/ofd_spare_3.mp4"
   ]
+ },
+ "outro": {
+  "text": "That was November. One reporter was called stupid, one was called terrible, one was called piggy, and a foreign president went home smelling expensive. Which one was the worst? Tell us in the comments. And subscribe, because December did not get any calmer.",
+  "visuals": [
+   "stories/things_happen/clips/things_happen_spare_1.mp4",
+   "stories/are_you_stupid/clips/are_you_stupid_spare_2.mp4",
+   "stories/punishable_by_death/clips/punishable_by_death_spare_3.mp4",
+   "stories/say_yes_fascist/clips/say_yes_fascist_spare_3.mp4",
+   "stories/quiet_piggy/clips/quiet_piggy_spare_1.mp4"
+  ]
+ }
 }

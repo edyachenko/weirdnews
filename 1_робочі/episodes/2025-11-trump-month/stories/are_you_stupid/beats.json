@@ -1,0 +1,137 @@
+{
+ "id": "are_you_stupid",
+ "number": 4,
+ "headline": "Thanksgiving: Are you stupid?",
+ "sources": [
+  {
+   "outlet": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/politics/watch-are-you-stupid-trump-rebuffs-reporters-question-on-afghan-resettlement-vetting"
+  },
+  {
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/media/trump-calls-reporter-stupid-person-during-tense-exchange-national-guardsmen-murder-suspect"
+  },
+  {
+   "outlet": "Global News",
+   "url": "https://globalnews.ca/news/11548794/donald-trump-female-reporter-stupid-person/"
+  },
+  {
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/donald-trump/trump-insults-another-female-reporter-time-looks-rcna246058"
+  },
+  {
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/rosie-odonnell-rages-at-reporters-enabling-madman-trump/"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Thanksgiving, and the president takes questions. The serious part first. Two National Guard members were shot in Washington the day before. One died. The suspect is Afghan.",
+   "visuals": [
+    "are_you_stupid_v_room",
+    "are_you_stupid_spare_3",
+    "are_you_stupid_v_dc_guard",
+    "are_you_stupid_v_dc_tape",
+    "are_you_stupid_v_desk_a"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "are_you_stupid_sot_novetting",
+   "caption": "There was no vetting or anything. They came in unvetted.",
+   "label": "via C-SPAN"
+  },
+  {
+   "type": "narr",
+   "text": "His version. CBS's Nancy Cordes, from number six, had his own Justice Department's.",
+   "visuals": [
+    "are_you_stupid_v_press",
+    "are_you_stupid_v_desk_side"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "are_you_stupid_sot_question",
+   "caption": "Your DOJ IG just reported this year that there was thorough vetting by DHS...",
+   "label": "via C-SPAN"
+  },
+  {
+   "type": "narr",
+   "text": "Then the actual question came.",
+   "visuals": [
+    "are_you_stupid_v_dbpress"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "are_you_stupid_sot_blame",
+   "caption": "So why do you blame the Biden administration?",
+   "label": "via NBC News"
+  },
+  {
+   "type": "narr",
+   "text": "Facts were cited. Watch what happens to them.",
+   "visuals": [
+    "are_you_stupid_v_photo",
+    "are_you_stupid_v_dbclose"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "are_you_stupid_sot_stupid",
+   "caption": "Because they let him in. Are you stupid? Are you a stupid person?",
+   "label": "via Global News"
+  },
+  {
+   "type": "narr",
+   "text": "Strong rebuttal. Then he explained why she was asking.",
+   "visuals": [
+    "are_you_stupid_v_point",
+    "are_you_stupid_v_gltrump"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "are_you_stupid_sot_person",
+   "caption": "And you're just asking questions because you're a stupid person.",
+   "label": "via C-SPAN"
+  },
+  {
+   "type": "narr",
+   "text": "Happy Thanksgiving. A day earlier, he had posted that a New York Times reporter was ugly, both inside and out. Rosie O'Donnell noticed.",
+   "visuals": [
+    "are_you_stupid_v_desk_c",
+    "are_you_stupid_v_room2",
+    "are_you_stupid_spare_1",
+    "are_you_stupid_v_dbcam"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "are_you_stupid_sot_herstupid",
+   "caption": "Did you just call her stupid, President of the United States?",
+   "label": "via The Jim Acosta Show"
+  },
+  {
+   "type": "narr",
+   "text": "She had one more question.",
+   "visuals": [
+    "are_you_stupid_v_listen_b"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "are_you_stupid_sot_decency",
+   "caption": "What happened to decency?",
+   "label": "via The Jim Acosta Show"
+  },
+  {
+   "type": "narr",
+   "text": "Careful. Ask him that, and you're the stupid one.",
+   "visuals": [
+    "are_you_stupid_v_end"
+   ]
+  }
+ ]
+}

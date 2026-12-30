@@ -1,0 +1,108 @@
+{
+ "id": "things_happen",
+ "number": 5,
+ "headline": "Things happen, Trump says",
+ "sources": [
+  {
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/trump-mbs-jamal-khashoggi-killing/"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/world/watch-asked-about-khashoggi-murder-trump-says-things-happen-and-mbs-knew-nothing-about-it"
+  },
+  {
+   "outlet": "MPR News (AP)",
+   "url": "https://www.mprnews.org/story/2025/11/19/trump-attacks-abc-reporter-after-question-about-killing-of-saudi-journalist-khashoggi"
+  },
+  {
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/world/saudi-arabia/trump-mohammed-bin-salman-white-house-visit-rcna244327"
+  },
+  {
+   "outlet": "FactCheck.org",
+   "url": "https://www.factcheck.org/2025/11/trump-at-odds-with-cia-assessment-on-khashoggi-killing/"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Saudi Arabia's crown prince got horses, trumpets and a fighter jet flyover. Then ABC News asked him about a murdered journalist.",
+   "visuals": [
+    "things_happen_v_horses",
+    "things_happen_v_trumpets",
+    "things_happen_v_split_a"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "things_happen_sot_things",
+   "caption": "...things happen. But he knew nothing about it,",
+   "label": "via NBC News"
+  },
+  {
+   "type": "sot",
+   "clip": "things_happen_sot_sopranos",
+   "caption": "Things happen. Things happen. This is not an episode of The Sopranos.",
+   "label": "via ABC"
+  },
+  {
+   "type": "narr",
+   "text": "For the record, a U.S. intelligence report declassified in 2021 assessed that Mohammed bin Salman approved the operation to capture or kill Jamal Khashoggi. The president had another concern.",
+   "visuals": [
+    "things_happen_v_report_a",
+    "things_happen_v_report_b",
+    "things_happen_v_mbs",
+    "things_happen_spare_3"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "things_happen_sot_guest",
+   "caption": "You don't have to embarrass our guest by asking a question like that.",
+   "label": "via ABC7"
+  },
+  {
+   "type": "narr",
+   "text": "So the embarrassing part is the question. Later she asked about the Epstein files. He reviewed her work.",
+   "visuals": [
+    "things_happen_v_twoshot",
+    "things_happen_v_trump_oval"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "things_happen_sot_reporter",
+   "caption": "It's your attitude. I think you are a terrible reporter.",
+   "label": "via NBC News"
+  },
+  {
+   "type": "narr",
+   "text": "One bad review. But why stop at the reporter when there is a whole network?",
+   "visuals": [
+    "things_happen_v_trump_close",
+    "things_happen_v_press"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "things_happen_sot_license",
+   "caption": "I think the license should be taken away from ABC.",
+   "label": "via NBC News"
+  },
+  {
+   "type": "narr",
+   "text": "A broadcast license, over a few questions. Jimmy Kimmel graded the same reporter differently.",
+   "visuals": [
+    "things_happen_v_trump_wide",
+    "things_happen_v_split_b"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "things_happen_sot_kimmel_bruce",
+   "caption": "Mary Bruce of ABC News doing what reporters are supposed to do.",
+   "label": "via ABC"
+  }
+ ]
+}

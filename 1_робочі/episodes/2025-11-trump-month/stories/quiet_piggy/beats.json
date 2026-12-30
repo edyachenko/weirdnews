@@ -1,0 +1,118 @@
+{
+ "id": "quiet_piggy",
+ "number": 1,
+ "headline": "Trump: Quiet, piggy",
+ "sources": [
+  {
+   "outlet": "Global News",
+   "url": "https://globalnews.ca/news/11530820/donald-trump-quiet-piggy-air-force-one-reporter-epstein"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/politics/watch-white-house-says-trump-calling-a-reporter-piggy-shows-hes-frank-and-open"
+  },
+  {
+   "outlet": "Lead Stories",
+   "url": "https://leadstories.com/hoax-alert/2025/11/fact-check-trump-did-tell-female-reporter-quiet-piggy.html"
+  },
+  {
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/donald-trump/trump-insults-another-female-reporter-time-looks-rcna246058"
+  },
+  {
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/obsessed/jimmy-kimmel-trolls-piggy-donald-trumps-enraged-demand-to-cancel-him/"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "A president, a plane, and one follow-up about Jeffrey Epstein. November fourteenth, on Air Force One. A Bloomberg reporter tries again.",
+   "visuals": [
+    "quiet_piggy_v_stairs",
+    "quiet_piggy_v_capitol",
+    "quiet_piggy_spare_3"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "quiet_piggy_sot_question",
+   "caption": "Sir, if there's nothing incriminating in the files, sir, why not...",
+   "label": "via Global News"
+  },
+  {
+   "type": "narr",
+   "text": "A fair question. The president weighed it carefully.",
+   "visuals": [
+    "quiet_piggy_v_af1_look"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "quiet_piggy_sot_piggy",
+   "caption": "Quiet. Quiet, piggy.",
+   "label": "via NBC News"
+  },
+  {
+   "type": "narr",
+   "text": "That is the leader of the free world, to a woman doing her job. Late night noticed.",
+   "visuals": [
+    "quiet_piggy_v_night_b",
+    "quiet_piggy_v_whdusk"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "quiet_piggy_sot_kimmel_mind",
+   "caption": "Every time he gets asked about Jeffrey Epstein, he loses his mind.",
+   "label": "via ABC"
+  },
+  {
+   "type": "narr",
+   "text": "The White House found a culprit. The reporter. An official said she behaved in an inappropriate and unprofessional way. On the twentieth, the press secretary got asked about it.",
+   "visuals": [
+    "quiet_piggy_v_whext",
+    "quiet_piggy_v_night_a",
+    "quiet_piggy_v_leavitt_a",
+    "quiet_piggy_v_protest",
+    "quiet_piggy_v_vote"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "quiet_piggy_sot_leavitt_frank",
+   "caption": "Look, the president is very frank and honest with everyone in this room.",
+   "label": "via Newsmax"
+  },
+  {
+   "type": "narr",
+   "text": "Frank. So that is the official word for it. And she was just getting started.",
+   "visuals": [
+    "quiet_piggy_v_leavitt_vert",
+    "quiet_piggy_v_night_c"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "quiet_piggy_sot_leavitt_face",
+   "caption": "...rather than hiding behind your backs, is frankly a lot more respectful",
+   "label": "via Newsmax"
+  },
+  {
+   "type": "narr",
+   "text": "To her face, yes. Next, ABC's reporter was terrible. A Times reporter's looks got a post. CBS's was asked if she's stupid. Last word: Kimmel, whom Trump wanted fired.",
+   "visuals": [
+    "quiet_piggy_v_night_d",
+    "quiet_piggy_v_leavitt_b",
+    "quiet_piggy_spare_2",
+    "quiet_piggy_v_kimmel_b"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "quiet_piggy_sot_kimmel_quiet",
+   "caption": "And until then, if I may, I may borrow a phrase from you. Quiet, piggy.",
+   "label": "via ABC"
+  }
+ ]
+}

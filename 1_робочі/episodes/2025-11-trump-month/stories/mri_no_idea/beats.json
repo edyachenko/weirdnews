@@ -1,0 +1,132 @@
+{
+ "id": "mri_no_idea",
+ "number": 8,
+ "headline": "Great MRI. Of what? No idea.",
+ "sources": [
+  {
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/confused-trump-79-admits-he-has-no-idea-why-he-needed-an-mri/"
+  },
+  {
+   "outlet": "Fox News",
+   "url": "https://www.foxnews.com/media/president-trump-jabs-cbs-reporter-air-force-one-he-defends-mri-results"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/politics/trump-says-hell-release-mri-results-but-doesnt-know-what-part-of-his-body-was-scanned"
+  },
+  {
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/minnesota-gov-tim-walz-demands-trumps-mri-results-after-unhinged-slur-attack/"
+  },
+  {
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/donald-trump/white-house-trump-underwent-mri-heart-abdomen-october-normal-rcna246837"
+  },
+  {
+   "outlet": "Global News",
+   "url": "https://globalnews.ca/news/11551594/donald-trump-release-mri-results/"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "He praised a test he couldn't describe. November fourteenth, Air Force One: \"I have no idea what they analyzed, but whatever they analyzed, they analyzed it well.\"",
+   "visuals": [
+    "mri_no_idea_v_nov14_a",
+    "mri_no_idea_v_nov14_b",
+    "mri_no_idea_v_nov14_c"
+   ]
+  },
+  {
+   "type": "narr",
+   "text": "Five stars, product unknown. Sixteen days later, take two.",
+   "visuals": [
+    "mri_no_idea_v_fox_a",
+    "mri_no_idea_v_tl_a"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "mri_no_idea_sot_body",
+   "caption": "What part of your body was the MRI looking at? I have no idea. It was just an MRI.",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "Minnesota's governor wanted the results. Trump offered to release them, and ruled one thing out.",
+   "visuals": [
+    "mri_no_idea_v_fox_c",
+    "mri_no_idea_v_walz_a"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "mri_no_idea_sot_brain",
+   "caption": "It wasn't the brain, because I took a cognitive test, and I aced it.",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "Then, a bonus for the CBS News reporter.",
+   "visuals": [
+    "mri_no_idea_v_tl_bonus"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "mri_no_idea_sot_mark",
+   "caption": "I got a perfect mark, which you would be incapable of doing.",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "One question, one report card. Stewart had a follow-up.",
+   "visuals": [
+    "mri_no_idea_v_tl_b",
+    "mri_no_idea_v_fox_b"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "mri_no_idea_sot_curious",
+   "caption": "For God's sakes, man, were you not curious at all?",
+   "label": "via The Daily Show"
+  },
+  {
+   "type": "narr",
+   "text": "Not even a peek.",
+   "visuals": [
+    "mri_no_idea_v_walz_b"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "mri_no_idea_sot_score",
+   "caption": "So you didn't even know what they scanned, but you got a perfect score.",
+   "label": "via The Daily Show"
+  },
+  {
+   "type": "narr",
+   "text": "December first, the next day, the White House released his doctor's memo.",
+   "visuals": [
+    "mri_no_idea_v_nbc_a",
+    "mri_no_idea_v_nbc_b"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "mri_no_idea_sot_memo",
+   "caption": "His abdominal imaging is also perfectly normal.",
+   "label": "via Global News"
+  },
+  {
+   "type": "narr",
+   "text": "Heart too, also normal. He had already given it five stars.",
+   "visuals": [
+    "mri_no_idea_v_nbc_c",
+    "mri_no_idea_spare_1"
+   ]
+  }
+ ]
+}

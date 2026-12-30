@@ -1,0 +1,12 @@
+# cologne_wives notes
+- "I never know" vs "you never know": Trump says "You guys ... never know". large-v3 on the full clip also hears a second line "I never know" (28.2-29.1 s of the TMZ video, not used). Never "you never know". The word between "guys" and "never" is unclear by machine (I / said); caption uses "I", matching TMZ/Telegraph/Breitbart. Owner may want to listen to cw_sot_wives once before putting it on a thumbnail.
+- "With you guys": no "with" heard; caption starts at "You guys".
+- Gift line: research wording was "for your wife"; transcriptions heard "is your wife" / "is for your wife". Caption uses "is for your wife".
+- Clip says "best fragrance" with no product name. Do not say who else was sprayed.
+- Spray/wives video: no outlet mark; TMZ embeds an X repost. Recorded Nov 10, surfaced Nov 12. TMZ audio is loudness-normalised (no pitch or speed change).
+- OTHER DATES: ABC/World News Now and product art are from the July 2025 launch (narrated as July). The May 2026 refill is narration only (CP24); no May footage used.
+- Bounty: PBS (Nov 10) says "just one year ago ... $10 million bounty"; lifted Dec 20, 2024 (Al Jazeera).
+- al-Sharaa basketball and supporters footage: same visit weekend / Nov 10.
+- No satire/late-night segment found; reaction inserts are ABC anchors ("Wait, what?") and the PBS reporter line.
+- No YouTube requests were made.
+- "Vertical videos: at most two per story" read as source videos: only one vertical source (the TMZ video), used in 6 clips.

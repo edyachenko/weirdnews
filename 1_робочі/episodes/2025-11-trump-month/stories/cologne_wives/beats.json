@@ -1,0 +1,125 @@
+{
+ "id": "cologne_wives",
+ "number": 2,
+ "headline": "Trump Spritzes Syria's President",
+ "sources": [
+  {
+   "outlet": "TMZ",
+   "url": "https://www.tmz.com/2025/11/12/donald-trump-syrian-president-visit"
+  },
+  {
+   "outlet": "Breitbart",
+   "url": "https://www.breitbart.com/politics/2025/11/12/watch-trump-asks-syrian-president-ahmed-al-sharaa-how-many-wives-he-has-with-you-guys-i-never-know/"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/show/al-sharaa-meets-with-trump-at-white-house-as-syria-seeks-closer-ties-with-the-west"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2024/12/20/us-officials-on-first-diplomatic-trip-to-syria-since-al-assads-removal"
+  },
+  {
+   "outlet": "ABC News",
+   "url": "https://www.goodmorningamerica.com/news/story/trumps-latest-business-venture-fragrance-winning-123376093"
+  },
+  {
+   "outlet": "CP24",
+   "url": "https://www.cp24.com/news/world/2026/05/20/syria-president-thanks-trump-for-precious-new-cologne-gift/"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Syria's Ahmed al-Sharaa made White House history. Trump turned it into a perfume counter.",
+   "visuals": [
+    "cw_hand",
+    "cw_wave"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "cw_sot_best",
+   "caption": "It's the best fragrance.",
+   "label": "via TMZ"
+  },
+  {
+   "type": "narr",
+   "text": "Humble. Every summit needs a gift with purchase.",
+   "visuals": [
+    "cw_v_spray"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "cw_sot_wife",
+   "caption": "And then the other one is for your wife.",
+   "label": "via TMZ"
+  },
+  {
+   "type": "narr",
+   "text": "A wife. Singular. That got the president thinking.",
+   "visuals": [
+    "cw_v_laugh"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "cw_sot_wives",
+   "caption": "How many wives? One? One. You guys, I never know, right?",
+   "label": "via TMZ"
+  },
+  {
+   "type": "narr",
+   "text": "Not his first sales pitch. In July, ABC's overnight anchors got some unexpected news.",
+   "visuals": [
+    "cw_ad1",
+    "cw_v_bottle"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "cw_sot_wait",
+   "caption": "starting with a brand new line of Trump's fragrances. Wait, what?",
+   "label": "via ABC News"
+  },
+  {
+   "type": "narr",
+   "text": "TMZ's price: two hundred forty-nine dollars. This customer had a résumé. PBS summed it up.",
+   "visuals": [
+    "cw_basket",
+    "cw_walk",
+    "cw_stand"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "cw_sot_bounty",
+   "caption": "a U.S.-designated terrorist group with a $10 million bounty on his head.",
+   "label": "via PBS NewsHour"
+  },
+  {
+   "type": "narr",
+   "text": "The bounty was dropped in 2024. Trump supplied the reference.",
+   "visuals": [
+    "cw_sit",
+    "cologne_wives_spare_2"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "cw_sot_rough",
+   "caption": "And people said he's had a rough past, and we've all had rough pasts.",
+   "label": "via PBS NewsHour"
+  },
+  {
+   "type": "narr",
+   "text": "Six months later, Sharaa showed off two more boxes, with a note from Trump: in case you ran out. Diplomacy, one spritz at a time.",
+   "visuals": [
+    "cw_ad2",
+    "cw_crowd",
+    "cw_ad3"
+   ]
+  }
+ ]
+}
