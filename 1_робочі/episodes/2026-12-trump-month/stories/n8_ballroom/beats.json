@@ -1,0 +1,96 @@
+{
+  "id": "n8_ballroom",
+  "number": 8,
+  "headline": "A Ball With A Military Wing",
+  "sources": [
+    {
+      "outlet": "Tommy Christopher, Substack (White House feed video and transcript)",
+      "url": "https://tommyxtopher.substack.com/p/trump-congressional-christmas-ball"
+    },
+    {
+      "outlet": "NBC News live blog",
+      "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-fbi-jensen-huang-congress-government-shutdown-live-updates-rcna613843"
+    },
+    {
+      "outlet": "Latin Times",
+      "url": "https://www.latintimes.com/trump-congressional-ball-white-house-ballroom-tour-602581"
+    },
+    {
+      "outlet": "AP via PBS News (cost, Supreme Court, Aug 31)",
+      "url": "https://www.pbs.org/newshour/politics/supreme-court-allows-white-house-to-continue-construction-on-trumps-400-million-ballroom"
+    },
+    {
+      "outlet": "IBTimes UK (Dec 29, cites the Washington Post estimate)",
+      "url": "https://www.ibtimes.co.uk/trump-white-house-ballroom-taxpayer-funding-claims-1841643"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "December tenth, the Congressional Ball. Trees, tuxedos. Then the host starts selling a construction site.",
+      "visuals": [
+        "n8_v_eastroom",
+        "n8_v_site_1"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n8_sot_complex",
+      "caption": "greatest ballroom slash military complex ever built in this country.",
+      "label": "via White House feed"
+    },
+    {
+      "type": "narr",
+      "text": "Yes, he says the slash out loud. A dance floor with a military wing, for your waltz and your missile drill.",
+      "visuals": [
+        "n8_v_aerial_1",
+        "n8_v_aerial_2",
+        "n8_v_site_2"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n8_sot_strongest",
+      "caption": "It's considered the strongest, physically the strongest building ever built.",
+      "label": "via White House feed"
+    },
+    {
+      "type": "narr",
+      "text": "Strongest ever, says the guy building it. The pyramids would like a word. So what can a ballroom take?",
+      "visuals": [
+        "n8_v_site_3",
+        "n8_v_hats_1",
+        "n8_v_trees"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n8_sot_missiles",
+      "caption": "...it can take small missiles, mid- well, we don't get into the big missiles,",
+      "label": "via White House feed"
+    },
+    {
+      "type": "narr",
+      "text": "White House price: four hundred million dollars. The Washington Post says at least six hundred sixty million for the wider project. Then, the pitch.",
+      "visuals": [
+        "n8_v_aerial_3",
+        "n8_v_hats_2",
+        "n8_v_mantel"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n8_sot_heaters",
+      "caption": "We have heaters. It's not very cold. So anybody wants to see the ballroom,",
+      "label": "via White House feed"
+    },
+    {
+      "type": "narr",
+      "text": "Heaters. Other hosts send you home with a candy cane. This one walks you to the job site.",
+      "visuals": [
+        "n8_v_exit",
+        "n8_v_hats_3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "n2_midterms",
+  "number": 2,
+  "headline": "The Election That Already Happened",
+  "sources": [
+    {
+      "outlet": "Fox News (video, Dec 4 speech)",
+      "url": "https://www.foxnews.com/video/6409296182112"
+    },
+    {
+      "outlet": "Fox News (video, Dec 4 speech)",
+      "url": "https://www.foxnews.com/video/6409294417112"
+    },
+    {
+      "outlet": "Snopes via Yahoo News",
+      "url": "https://www.yahoo.com/news/politics/articles/fact-check-trump-seemed-forget-222800610.html"
+    },
+    {
+      "outlet": "CNN (video, via Mediaite)",
+      "url": "https://www.mediaite.com/media/news/maggie-haberman-bluntly-confronts-trump-at-high-stakes-cuba-presser-why-do-you-think-the-voting-public-would-support-this/"
+    },
+    {
+      "outlet": "Associated Press via Alaska's News Source (midterm result)",
+      "url": "https://www.alaskasnewssource.com/2026/11/03/midterm-elections-coming-close-voters-pass-judgment-trumps-second-term/"
+    },
+    {
+      "outlet": "NBC News (election-night video)",
+      "url": "https://www.nbcnews.com/politics/2026-election/live-blog/midterm-election-results-2026-news-trump-live-updates-rcna605763"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "December fourth, the Reagan Library. Trump explains why the economy is so great. Listen for the date.",
+      "visuals": [
+        "n2_v_fox_1",
+        "n2_v_fox_2"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n2_sot_great",
+      "caption": "because of what I've done, because of our great election on November 3rd",
+      "label": "via Fox News"
+    },
+    {
+      "type": "narr",
+      "text": "That was midterm day, a month earlier. The night his party got flattened. Great is one word for it. Then he warns what happens without the right leader.",
+      "visuals": [
+        "n2_v_studio",
+        "n2_v_haake",
+        "n2_spare_2"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n2_sot_nov3",
+      "caption": "we don't win that election November 3rd. We don't have a country any longer",
+      "label": "via Fox News"
+    },
+    {
+      "type": "narr",
+      "text": "That sounded like an election still to come. It had already been held.",
+      "visuals": [
+        "n2_v_fox_3",
+        "n2_v_fox_4"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n2_sot_jeffries",
+      "caption": "The American people have chosen House Democrats",
+      "label": "Nov 4, via NBC News"
+    },
+    {
+      "type": "narr",
+      "text": "In fairness, he may have meant twenty twenty-four. That was November fifth, though. December twenty-eighth, after strikes on Cuba, a reporter asks:",
+      "visuals": [
+        "n2_v_fox_5",
+        "n2_v_cnn_1",
+        "n2_spare_1"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n2_sot_question",
+      "caption": "or military incursions, why do you expect that the voting public would support this?",
+      "label": "via CNN"
+    },
+    {
+      "type": "narr",
+      "text": "Good question. Surely he will talk about the voters.",
+      "visuals": [
+        "n2_v_cnn_2"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n2_sot_ballot",
+      "caption": "I wasn't on the ballot, because I have, I think I'm more popular now.",
+      "label": "via CNN"
+    },
+    {
+      "type": "narr",
+      "text": "True, he wasn't on the ballot. His party was, and it lost the House and the Senate. More popular now? We asked the calendar when now is. No comment.",
+      "visuals": [
+        "n2_v_schumer",
+        "n2_v_jeffries",
+        "n2_v_cnn_3",
+        "n2_v_haake2"
+      ]
+    }
+  ]
+}

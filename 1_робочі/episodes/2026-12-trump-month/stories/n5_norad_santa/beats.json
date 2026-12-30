@@ -1,0 +1,118 @@
+{
+  "id": "n5_norad_santa",
+  "number": 5,
+  "headline": "Naughty List With An Air Force",
+  "sources": [
+    {
+      "outlet": "Tommy Christopher (video and transcript)",
+      "url": "https://tommyxtopher.substack.com/p/trump-goes-from-tracking-santa-to"
+    },
+    {
+      "outlet": "Jerusalem Post",
+      "url": "https://www.jpost.com/international/article-919335"
+    },
+    {
+      "outlet": "IBTimes UK",
+      "url": "https://www.ibtimes.co.uk/trump-warns-iran-after-norad-santa-calls-1840893"
+    },
+    {
+      "outlet": "Fox News",
+      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes"
+    },
+    {
+      "outlet": "ABC News (strait footage)",
+      "url": "https://abcnews.com/International/strait-hormuz-attacks-increased-highest-level-iran-war/story?id=138304456"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "Christmas Eve. The Trumps take NORAD Santa calls. One caller gets asked about loving their parents.",
+      "visuals": [
+        "n5_v_wh_tree",
+        "n5_v_wh_parents"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_trouble",
+      "caption": "You better say yes or you'd be in big trouble.",
+      "label": "via The White House"
+    },
+    {
+      "type": "narr",
+      "text": "Merry Christmas! Another call, and Santa is over Switzerland.",
+      "visuals": [
+        "n5_v_wh_calif"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_watches",
+      "caption": "They make good watches in Switzerland.",
+      "label": "via The White House"
+    },
+    {
+      "type": "narr",
+      "text": "Vital intelligence. Then reporters get a turn, and chimneys become Iran.",
+      "visuals": [
+        "n5_v_wh_qa",
+        "n5_v_abc2_cargo"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_hormuz",
+      "caption": "But we control the oil in Iran. We control the Hormuz Strait.",
+      "label": "via Fox News"
+    },
+    {
+      "type": "narr",
+      "text": "He might want to tell the ships waiting there. Next, his holiday message for Tehran.",
+      "visuals": [
+        "n5_v_abc_ships",
+        "n5_spare_1"
+      ],
+      "plate": "Strait of Hormuz, October 2026 footage"
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_behave",
+      "caption": "If they don't behave, they're not going to be around too long.",
+      "label": "via Fox News"
+    },
+    {
+      "type": "narr",
+      "text": "A naughty list with an air force. Then he heard himself.",
+      "visuals": [
+        "n5_v_fox_close"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_xmas",
+      "caption": "A terrible thing to say at Christmas time.",
+      "label": "via Fox News"
+    },
+    {
+      "type": "narr",
+      "text": "And having noticed that,",
+      "visuals": [
+        "n5_v_abc2_boats"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_again",
+      "caption": "But if they don't behave, they won't be around very long.",
+      "label": "via Fox News"
+    },
+    {
+      "type": "narr",
+      "text": "Conditional Christmas. Santa, please avoid Hormuz.",
+      "visuals": [
+        "n5_v_fox_bye"
+      ]
+    }
+  ]
+}

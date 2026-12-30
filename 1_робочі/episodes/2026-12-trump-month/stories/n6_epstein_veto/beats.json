@@ -1,0 +1,122 @@
+{
+  "id": "n6_epstein_veto",
+  "number": 6,
+  "headline": "Exonerated, So He Vetoed It",
+  "sources": [
+    {
+      "outlet": "White House veto message",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+    },
+    {
+      "outlet": "NBC News live blog",
+      "url": "https://www.nbcnews.com/politics/donald-trump/live-blog/live-updates-trump-vetoes-epstein-files-bill-setting-showdown-congress-rcna615138"
+    },
+    {
+      "outlet": "ABC News",
+      "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "December sixteenth. Minutes before midnight, Trump vetoes a bill forcing out more Epstein files, and explains himself in a long letter.",
+      "visuals": [
+        "n6_v_capitol_trees",
+        "n6_v_whnight",
+        "n6_v_trumpwalk",
+        "n6_v_capdusk"
+      ],
+      "plate": "Veto: December 16, 2026"
+    },
+    {
+      "type": "sot",
+      "clip": "n6_sot_exonerated",
+      "caption": "...fully exonerated, and was never even a subject of the Epstein investigation",
+      "label": "House clerk reading the written veto · via NBC News"
+    },
+    {
+      "type": "narr",
+      "text": "Trump was never charged. His logic: I'm cleared, we're done. Then the letter turned on Congress.",
+      "visuals": [
+        "n6_v_sign",
+        "n6_v_clerk",
+        "n6_v_bothfloors"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n6_sot_yips",
+      "caption": "They have the Epstein yips. I have never had the yips. I'm not scared",
+      "label": "House clerk reading the written veto · via NBC News"
+    },
+    {
+      "type": "narr",
+      "text": "The yips. Golf, now on the House floor. Republican Thomas Massie replied.",
+      "visuals": [
+        "n6_v_mace",
+        "n6_v_massie_presser"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n6_sot_mice",
+      "caption": "We're not mice. We're men and women, and let's show him that",
+      "label": "Rep. Thomas Massie · via NBC News"
+    },
+    {
+      "type": "narr",
+      "text": "Next morning, the House voted.",
+      "visuals": [
+        "n6_v_chamber"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n6_sot_scoreboard",
+      "caption": "415 to 5, to override the President's 11th hour veto",
+      "label": "via ABC News"
+    },
+    {
+      "type": "narr",
+      "text": "Senate: ninety-eight to one. Then Trump phoned a business forum to reassure everyone.",
+      "visuals": [
+        "n6_v_tally",
+        "n6_v_senate"
+      ],
+      "plate": "Override: 415-5 and 98-1, December 17"
+    },
+    {
+      "type": "sot",
+      "clip": "n6_sot_hide",
+      "caption": "I have nothing to hide, and what I do have to do is protect the Constitution",
+      "label": "Trump, calling in · via NBC News"
+    },
+    {
+      "type": "narr",
+      "text": "Nothing to hide, he says. Democrat Hakeem Jeffries, your move.",
+      "visuals": [
+        "n6_v_raskin",
+        "n6_v_gavel"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n6_sot_checkmate",
+      "caption": "We get the last word. Checkmate",
+      "label": "Rep. Hakeem Jeffries · via CBS News"
+    },
+    {
+      "type": "narr",
+      "text": "Both chambers together: five hundred thirteen to six. Finally, a landslide he won't claim.",
+      "visuals": [
+        "n6_v_chairread",
+        "n6_v_house_members",
+        "n6_v_chairpassed"
+      ]
+    }
+  ]
+}

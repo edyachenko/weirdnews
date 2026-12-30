@@ -1,0 +1,107 @@
+{
+  "id": "n4_bum_pits",
+  "number": 4,
+  "headline": "Bum Pits and Burn Pits",
+  "sources": [
+    {
+      "outlet": "LiveNOW from FOX (full ceremony video)",
+      "url": "https://www.livenowfox.com/video/fmc-y2dw049nzcnkit80"
+    },
+    {
+      "outlet": "Military Times (video)",
+      "url": "https://www.militarytimes.com/video/2026/12/29/trump-signs-sweeping-veterans-legislation-into-law-2/"
+    },
+    {
+      "outlet": "Military Times",
+      "url": "https://www.militarytimes.com/veterans/2026/12/28/trump-signs-sweeping-veterans-legislation-into-law/"
+    },
+    {
+      "outlet": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/watch-trump-signs-law-boosting-compensation-for-medically-retired-veterans-with-combat-related-injuries"
+    },
+    {
+      "outlet": "New Republic",
+      "url": "https://newrepublic.com/post/219392/donald-trump-tries-invent-new-term-read-teleprompter"
+    },
+    {
+      "outlet": "Scripps News via 10News",
+      "url": "https://www.10news.com/us-news/trump-signs-major-richard-star-act-into-law-ending-fight-over-military-benefits"
+    },
+    {
+      "outlet": "Fox News (2018 burn pit report)",
+      "url": "https://www.foxnews.com/video/5759321709001"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "December twenty-eighth, Mar-a-Lago. Trump signed a law named for the late Major Richard Star. Many combat-injured retirees will stop losing part of their pension. Genuinely good.",
+      "visuals": [
+        "n4_v_mt1",
+        "n4_spare_1",
+        "n4_spare_2",
+        "n4_v_mt2"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_earned",
+      "caption": "have earned every cent of their benefits with their own flesh and blood,",
+      "label": "via Military Times"
+    },
+    {
+      "type": "narr",
+      "text": "No argument there. Next, the speech reached burn pits, the open fires the military used to destroy trash overseas.",
+      "visuals": [
+        "n4_v_pit1",
+        "n4_v_pit4",
+        "n4_v_pit2",
+        "n4_v_pit3"
+      ],
+      "plate": "Burn pit footage: archive, 2018 report"
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_bumpits",
+      "caption": "toxic bum pits and burn pits. You know what that is, right?",
+      "label": "via LiveNOW from FOX"
+    },
+    {
+      "type": "narr",
+      "text": "We really don't. Nobody briefed us on that first one. Please, sir, walk us through it.",
+      "visuals": [
+        "n4_v_mt4",
+        "n4_v_mt5"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_twowords",
+      "caption": "The bum and burn, there's two words, but it's both are not good,",
+      "label": "via LiveNOW from FOX"
+    },
+    {
+      "type": "narr",
+      "text": "Confirmed, two words. One belonged there. The other wandered in, and instead of showing it out, he gave it a chair. Later, he called up Congressman Mario Díaz-Balart.",
+      "visuals": [
+        "n4_v_podium1",
+        "n4_v_podium2",
+        "n4_v_diaz"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_carlos",
+      "caption": "Well, I want to thank you very much, Carlos. Carlos has been through a lot,",
+      "label": "via LiveNOW from FOX"
+    },
+    {
+      "type": "narr",
+      "text": "His name is Mario. Great law for veterans. Terrible day for the letter R.",
+      "visuals": [
+        "n4_v_mt3",
+        "n4_v_scripps"
+      ]
+    }
+  ]
+}

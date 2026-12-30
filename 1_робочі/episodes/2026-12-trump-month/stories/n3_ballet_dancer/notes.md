@@ -1,0 +1,10 @@
+# n3_ballet_dancer notes
+- Ballet remark IS on video: White House, Dec 14 Mar-a-Lago banquet (Uehem6DhXds), about 00:07:03-00:07:11. Heard: "Mexico. A great ballet dancer. She became the president of Mexico. How do you figure that? And she's a very good president too." Cut into two SOTs, same continuous passage; "Mexico." left out of the SOT, the host names her.
+- October rally SOT is Oct 21 (C-SPAN material inside the Guardian upload, date burned on screen). Never caption it as December. "Rally in October" only; the state was not checked against footage.
+- Lunch remark is a separate moment (Dec 15 plenary, RlL2907AGDU audio at 00:09:10.7-00:09:15.2). No video downloaded (429), so the host reports it and says "about lunch". Heard: "She will be extremely upset about that. But you'll get over it, right, Claudia?" (the small.en model heard the name as "Lydia", base.en as "Claudia"; the name is not quoted by the host). Never move "you'll get over it" next to the ballet remark as an answer.
+- Sheinbaum heard (Whisper medium, es): "que estudié ballet durante muchos años y es verdad, fui bailarina." / "Pero en mis momentos libres estudié un doctorado en ingeniería y energía" / "y di clases por veinte años." Likely "ingeniería en energía". English captions are our translation, consistent with Guardian's burned-in subtitles.
+- Guardian clips carry burned-in English subtitles at the bottom (banner "bottom"): our caption must not cover them. The subtitle on the doctorate clip already shows the "taught for 20 years" half.
+- The host says she answered "Later". HuffPost/Mexico News Daily place reply and lunch on Dec 15; the order (lunch announced at the start of the plenary, her turn later) is inferred from her speaking in the plenary, not checked on video.
+- n3_v_nyp_* and spares are Dec 14 summit footage used as muted visuals; do not label them Dec 15.
+- Reaction inserts: none. One flat search for SNL / Daily Show / monologue found nothing from a named show; further searches were stopped by the 429. The golf line is the punch.
+- "Voters, mostly." is the host's joke.

@@ -1,0 +1,148 @@
+{
+  "id": "n1_cuba",
+  "number": 1,
+  "headline": "Cuba Bombed. Minnesota Blamed.",
+  "sources": [
+    {
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+    },
+    {
+      "outlet": "Rev transcript",
+      "url": "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+    },
+    {
+      "outlet": "ABC News",
+      "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter"
+    },
+    {
+      "outlet": "govinfo, March 16 remarks",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202600180/pdf/DCPD-202600180.pdf"
+    },
+    {
+      "outlet": "ABC 6 News KAAL",
+      "url": "https://www.youtube.com/watch?v=9gtTEqGlea0"
+    },
+    {
+      "outlet": "The Hill (war powers vote)",
+      "url": "https://thehill.com/homenews/house/6306450-house-democrats-plan-cuba-war-powers-resolution/"
+    },
+    {
+      "outlet": "The White House video",
+      "url": "https://www.youtube.com/watch?v=hi01ITCt71A"
+    },
+    {
+      "outlet": "ABC News (Dec 29: \"Could have been Iran\")",
+      "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "In March, Trump told everyone how he felt about Cuba.",
+      "visuals": [
+        "n1_vis_ap_oval",
+        "n1_vis_pbs_street"
+      ],
+      "plate": "Oval Office, March 16, 2026"
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_honor",
+      "caption": "honor of having the honor of taking Cuba.",
+      "label": "via Associated Press (March 16, 2026)"
+    },
+    {
+      "type": "sot",
+      "clip": "n1_react_daily",
+      "caption": "No! No new wars until you finish the war we just got you!",
+      "label": "via The Daily Show (March 2026)"
+    },
+    {
+      "type": "narr",
+      "text": "That was March. Monday, before dawn, U.S. jets struck a naval shipyard and military site in Havana's port. Trump says Cuba stocked attack drones there.",
+      "visuals": [
+        "n1_vis_hill_site",
+        "n1_vis_kaal_drones",
+        "n1_vis_un_council"
+      ],
+      "plate": "Havana port strike, December 28, 2026"
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_threat",
+      "caption": "It was a direct threat to our homeland",
+      "label": "via The White House"
+    },
+    {
+      "type": "narr",
+      "text": "Direct. Homeland. So a reporter asked if Cuba was preparing to use them.",
+      "visuals": [
+        "n1_vis_kaal_wide",
+        "n1_vis_un_cuba_a"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_statement",
+      "caption": "Did we find a statement somewhere along the line, they will be attacking? No.",
+      "label": "via The White House"
+    },
+    {
+      "type": "narr",
+      "text": "No. But with weapons like that, something would have happened, he argues. Who supplied them?",
+      "visuals": [
+        "n1_vis_wh_answer",
+        "n1_vis_hill_rubble"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_business",
+      "caption": "...information out. Why not? Because it's none of your business.",
+      "label": "via The White House"
+    },
+    {
+      "type": "narr",
+      "text": "The secret lasted a day. ABC News quotes him: could have been Iran. Monday's topic: Cuba's money.",
+      "visuals": [
+        "n1_vis_cnbc_a",
+        "n1_vis_cnbc_b"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_minnesota",
+      "caption": "...spent a lot of money in a place called Minnesota trying to stir up trouble.",
+      "label": "via The White House"
+    },
+    {
+      "type": "narr",
+      "text": "A place called Minnesota. He added Black Lives Matter, and offered no figures. A July State Department report alleges Cuban ties and influence, not proven payments.",
+      "visuals": [
+        "n1_vis_wh_blm",
+        "n1_vis_kaal_mnmarch",
+        "n1_vis_kaal_blmsign",
+        "n1_vis_kaal_flags"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_crews",
+      "caption": "We haven't received and will not receive any money from a foreign government.",
+      "label": "via ABC 6 News KAAL"
+    },
+    {
+      "type": "narr",
+      "text": "House Democrats want a war powers vote in January. And the next place? Probably none of your business.",
+      "visuals": [
+        "n1_vis_un_cuba_b",
+        "n1_spare_3"
+      ]
+    }
+  ]
+}

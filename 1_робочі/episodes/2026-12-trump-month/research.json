@@ -5,22 +5,22 @@
   "method": "WebSearch/WebFetch; YouTube search via yt-dlp metadata. YouTube returned a bot check on per-video lookups, so most upload_date values are null. No video was opened or watched.",
   "countdown_8_to_1": [
     "ballroom_congress_ball",
-    "epstein_veto_exonerated",
     "g20_nameplates",
-    "dozing_g20_accounts",
+    "epstein_veto_exonerated",
     "norad_santa",
+    "bum_pits",
     "g20_sheinbaum",
-    "cuba_blm_minnesota",
-    "midterms_forgot"
+    "midterms_forgot",
+    "cuba_blm_minnesota"
   ],
   "stories": [
     {
       "id": "midterms_forgot",
-      "rank": 1,
+      "rank": 2,
       "recommended": true,
-      "date": "2026-12-04",
-      "headline": "At the Reagan National Defense Forum Trump spoke of the Nov. 3 election as if it were still ahead, a month after the midterms.",
-      "what_happened": "At the Reagan National Defense Forum Trump spoke of the Nov. 3 election as if it were still ahead, a month after the midterms.",
+      "date": "2026-12-04; 2026-12-28",
+      "headline": "A month after the midterms, Trump talks about the Nov 3 election as if it still had to be won; on Dec 28 he says he 'wasn't on the ballot' because he is more popular now.",
+      "what_happened": "A month after the midterms, Trump talks about the Nov 3 election as if it still had to be won; on Dec 28 he says he 'wasn't on the ballot' because he is more popular now.",
       "headline_uk": "На форумі в бібліотеці Рейгана Трамп говорив про вибори 3 листопада так, ніби вони ще попереду, хоча минув місяць.",
       "quotes": [
         {
@@ -29,6 +29,8 @@
         }
       ],
       "sources": [
+        "https://www.yahoo.com/news/politics/articles/fact-check-trump-seemed-forget-222800610.html",
+        "https://www.thedailybeast.com/trump-80-melts-down-over-cuba-after-biographers-question",
         "https://www.thewrap.com/media-platforms/politics/rump-midterms-election-remarks-regan-defense-forum/",
         "https://www.snopes.com/fact-check/trump-forgot-midterms/",
         "https://www.france24.com/en/tv-shows/truth-or-fake/20261208-trump-appears-to-forget-midterm-elections-have-already-happened"
@@ -49,15 +51,59 @@
         }
       ],
       "confirmation": "confirmed",
-      "notes": "Why he said it is unknown (slip vs. confusion). No diagnosis. Snopes page returned HTTP 402 on fetch; seen only in search results."
+      "notes": "Why he said it is unknown (slip vs. confusion). No diagnosis. Snopes page returned HTTP 402 on fetch; seen only in search results.",
+      "chosen": true,
+      "episode_story_id": "n2_midterms",
+      "checked": {
+        "verdict": "holds (play the full sentence)",
+        "facts": [
+          {
+            "text": "Snopes: 'If you don't have the right leader, tell you what, we don't win that election, Nov. 3, we don't have a country any longer.' (55:40). Before: economy numbers 'the best ever', someone has to sell it. After: audience knows it; 'would not have a country left by this time' (paraphrase/fragment).",
+            "date": "2026-12-04",
+            "urls_opened": [
+              "https://www.yahoo.com/news/politics/articles/fact-check-trump-seemed-forget-222800610.html"
+            ],
+            "confidence": "high"
+          },
+          {
+            "text": "Truthout prints: 'I'll tell you what. We don't win that election [on] November 3, we don't have a country any longer'",
+            "date": "2026-12-04",
+            "urls_opened": [
+              "https://truthout.org/articles/trump-seemingly-forgets-the-midterm-elections-already-happened/"
+            ],
+            "confidence": "high"
+          },
+          {
+            "text": "No White House explanation found; Snopes had contacted the White House.",
+            "date": "2026-12",
+            "urls_opened": [
+              "https://www.yahoo.com/news/politics/articles/fact-check-trump-seemed-forget-222800610.html"
+            ],
+            "confidence": "medium"
+          }
+        ],
+        "videos": [
+          {
+            "url": "https://www.youtube.com/watch?v=kHulCIchhr8",
+            "opened": false,
+            "what": "White House upload (linked by Snopes)"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-jn6VTOXm2Q",
+            "opened": false,
+            "what": "Reagan Foundation"
+          }
+        ]
+      },
+      "quotes_status": "see checked; final wording comes from the footage"
     },
     {
       "id": "cuba_blm_minnesota",
-      "rank": 2,
+      "rank": 1,
       "recommended": true,
       "date": "2026-12-28",
-      "headline": "Defending the strikes on Cuba, Trump claimed without evidence that Cuba spent money on Black Lives Matter and unrest in Minnesota.",
-      "what_happened": "Defending the strikes on Cuba, Trump claimed without evidence that Cuba spent money on Black Lives Matter and unrest in Minnesota.",
+      "headline": "Hours after bombing a site in Havana, Trump admits no statement of an attack was found, says who armed Cuba is 'none of your business', and blames Cuba for Black Lives Matter and Minnesota.",
+      "what_happened": "Hours after bombing a site in Havana, Trump admits no statement of an attack was found, says who armed Cuba is 'none of your business', and blames Cuba for Black Lives Matter and Minnesota.",
       "headline_uk": "Виправдовуючи удари по Кубі, Трамп без доказів заявив, що Куба давала гроші Black Lives Matter і на заворушення в Міннесоті.",
       "quotes": [
         {
@@ -66,8 +112,11 @@
         }
       ],
       "sources": [
-        "https://theintercept.com/2026/12/28/trump-cuba-black-lives-matter-minnesota/",
+        "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+        "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes",
+        "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
         "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter",
+        "https://theintercept.com/2026/12/28/trump-cuba-black-lives-matter-minnesota/",
         "https://www.kttc.com/2026/12/28/trump-links-cuba-black-lives-matter-protests-minnesota/"
       ],
       "video_exists": true,
@@ -86,15 +135,446 @@
         }
       ],
       "confirmation": "confirmed",
-      "notes": "Background is a military strike: keep the joke on the unsupported claim, not on the strike."
+      "notes": "Background is a military strike: keep the joke on the unsupported claim, not on the strike.",
+      "chosen": true,
+      "episode_story_id": "n1_cuba",
+      "checked": {
+        "military_action": [
+          {
+            "text": "One strike so far, early Mon Dec 28: order 1:25 a.m. ET, strike 1:57 a.m. ET (Caine). Four F-35A jets, small-diameter bombs; Trump told Fox 32 bombs. Targets: Cuban drone/missile program, a military facility and naval shipyard in Havana port; a US official: four warehouse units with underwater and aerial drones. No shots at US aircraft/ships.",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+              "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709",
+              "https://www.presidency.ucsb.edu/documents/pool-reports-december-28-2026",
+              "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+            ],
+            "confidence": "high"
+          },
+          {
+            "text": "Official labels: 'precision strike'; Trump called it 'Phase 1' and said 'Phase 1 is not the end'. Not declared a war; no congressional authorization. Trump told NBC 'there could be more'; a US official said no further strikes currently planned unless Cuba retaliates; per CNBC Trump told WSJ he is not looking for additional strikes.",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709",
+              "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+              "https://www.yahoo.com/news/politics/articles/trump-threatens-way-cuba-warns-114356294.html"
+            ],
+            "confidence": "high"
+          },
+          {
+            "text": "Casualties: Diaz-Canel says one person injured, infrastructure damaged. No deaths reported; no US casualties reported. No US casualty estimate for Cubans seen.",
+            "date": "2026-12-28/29",
+            "urls_opened": [
+              "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709",
+              "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
+              "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+            ],
+            "confidence": "high"
+          },
+          {
+            "text": "'Blockade' = oil/fuel pressure since January (tariff threat on oil suppliers, halted Venezuelan oil). Called 'de facto oil blockade' (Al Jazeera), 'fuel blockade' (Intercept). No official US use of 'blockade' seen. Dec 26: ~70,000 gal of diesel bound for Cuba seized in Dominican Republic (Wikipedia).",
+            "date": "2026",
+            "urls_opened": [
+              "https://www.aljazeera.com/news/2026/11/13/trump-moots-toppling-cuba-authorities-before-leaving-office",
+              "https://theintercept.com/2026/12/28/trump-cuba-black-lives-matter-minnesota/",
+              "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+            ],
+            "confidence": "medium"
+          },
+          {
+            "text": "'War': in the Rev transcript Trump never calls this a war ('it's not the appetite for war, we have to protect our country'). Critics use it (Casar 'end this war'; Van Hollen 'illegal regime change war'; Albanese 'do not want to see another war'). A search snippet attributing 'This is not a war, let alone an endless one' to Trump could NOT be confirmed: do not use.",
+            "date": "2026-12-28/29",
+            "urls_opened": [
+              "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes",
+              "https://theintercept.com/2026/12/28/trump-cuba-airstrikes-democrats-congress/",
+              "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
+            ],
+            "confidence": "medium"
+          }
+        ],
+        "timeline": [
+          {
+            "text": "US raid in Venezuela captures Maduro; 32 Cuban soldiers killed",
+            "date": "2026-01-03",
+            "urls_opened": [
+              "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+            ],
+            "confidence": "high"
+          },
+          {
+            "text": "Executive order declares Cuba a threat; tariff threat on oil suppliers",
+            "date": "2026-01-29",
+            "urls_opened": [
+              "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
+              "https://www.aljazeera.com/news/2026/11/13/trump-moots-toppling-cuba-authorities-before-leaving-office"
+            ],
+            "confidence": "high"
+          },
+          {
+            "text": "Trump, Oval Office: 'I do believe I'll be the honor of, having the honor of taking Cuba... That's a big honor.' (Fox wording)",
+            "date": "2026-03-16",
+            "urls_opened": [
+              "https://www.foxnews.com/politics/trump-says-he-believes-he-has-honor-taking-cuba-calls-caribbean-island-very-weakened-nation.print"
+            ],
+            "confidence": "high",
+            "alt_wording": "ABC/GMA: \"I do believe I'll [have the] honor of taking Cuba. That'd be good. That's a big honor.\"",
+            "alt_url": "https://www.goodmorningamerica.com/news/story/trump-sayshellhave-honor-taking-cuba-country-struggles-withenergycrisis-131141447"
+          },
+          {
+            "text": "Raul Castro and five others indicted in Miami (1996 shootdown)",
+            "date": "2026-05-20",
+            "urls_opened": [
+              "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+            ],
+            "confidence": "high"
+          },
+          {
+            "text": "State Department report alleging Cuban ties to US left groups / 'Shakur strategy'",
+            "date": "2026-07",
+            "urls_opened": [
+              "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter",
+              "https://www.ibtimes.co.uk/trump-cuba-black-lives-matter-minnesota-claims-1841423"
+            ],
+            "confidence": "medium"
+          },
+          {
+            "text": "Trump: 'I want to get Cuba done before I leave'; would 'certainly consider' military force",
+            "date": "2026-11-13",
+            "urls_opened": [
+              "https://www.aljazeera.com/news/2026/11/13/trump-moots-toppling-cuba-authorities-before-leaving-office"
+            ],
+            "confidence": "high"
+          },
+          {
+            "text": "NBC call: 'over the next couple of weeks we'll figure it out'; 'Cuba is a little bit early on the schedule'",
+            "date": "2026-12-24",
+            "urls_opened": [
+              "https://www.wlrn.org/light/americas/2026-12-24/president-trump-tells-nbc-news-he-will-review-cuba-military-action-within-weeks"
+            ],
+            "confidence": "high"
+          },
+          {
+            "text": "Strike; Cuba severs diplomatic relations, orders US diplomats out, suspends some return flights",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709",
+              "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
+            ],
+            "confidence": "high"
+          },
+          {
+            "text": "UN Security Council emergency meeting; Guterres calls strikes a violation of international law; 18 Senate Democrats demand halt",
+            "date": "2026-12-29",
+            "urls_opened": [
+              "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+              "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
+            ],
+            "confidence": "high"
+          }
+        ],
+        "justification_quotes": [
+          {
+            "text": "This was not some remote or theoretical danger thousands of miles away. It was a direct threat to our homeland.",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+              "https://transcripts.cnn.com/show/ip/date/2026-12-28/segment/01"
+            ],
+            "confidence": "high",
+            "place": "Mar-a-Lago press conference, Palm Beach",
+            "note": ""
+          },
+          {
+            "text": "Did we find a statement somewhere along the line [saying] 'they will be attacking'? No.",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+              "https://aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba",
+              "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+              "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+            ],
+            "confidence": "high",
+            "place": "Mar-a-Lago press conference, Palm Beach",
+            "note": "Punctuation differs between outlets"
+          },
+          {
+            "text": "We had a very strong indication that, based upon fact, that something would have happened at some point.",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+              "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+            ],
+            "confidence": "high",
+            "place": "Mar-a-Lago press conference, Palm Beach",
+            "note": ""
+          },
+          {
+            "text": "Weaponized drones in Cuba could reach our shores in a matter of minutes.",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes",
+              "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
+            ],
+            "confidence": "high",
+            "place": "Mar-a-Lago press conference, Palm Beach",
+            "note": ""
+          },
+          {
+            "text": "Cuba cannot be building and storing up powerful weapons without retribution or consequences. (Truth Social, per Wikipedia)",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+            ],
+            "confidence": "medium",
+            "place": "Mar-a-Lago press conference, Palm Beach",
+            "note": ""
+          },
+          {
+            "text": "We may go all the way. We may go all the way.",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes",
+              "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+              "https://www.yahoo.com/news/politics/articles/trump-threatens-way-cuba-warns-114356294.html"
+            ],
+            "confidence": "high",
+            "place": "Mar-a-Lago press conference, Palm Beach",
+            "note": "ABC prints 'we may go all the way, you know'"
+          },
+          {
+            "text": "We're not finished. / if it doesn't happen to our satisfaction, we're not finished",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions",
+              "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes",
+              "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+              "https://aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba"
+            ],
+            "confidence": "high",
+            "place": "Mar-a-Lago press conference, Palm Beach",
+            "note": ""
+          },
+          {
+            "text": "We want to see, ideally, a free Cuba.",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+              "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+            ],
+            "confidence": "high",
+            "place": "Mar-a-Lago press conference, Palm Beach",
+            "note": ""
+          },
+          {
+            "text": "If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them. (Truth Social)",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+            ],
+            "confidence": "high",
+            "place": "Mar-a-Lago press conference, Palm Beach",
+            "note": ""
+          }
+        ],
+        "blm_claim": [
+          {
+            "text": "They spent a lot of money in a place called Minnesota trying to stir up trouble.",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes",
+              "https://www.ibtimes.co.uk/trump-cuba-black-lives-matter-minnesota-claims-1841423",
+              "https://www.kttc.com/2026/12/28/trump-links-cuba-black-lives-matter-protests-minnesota/",
+              "https://theintercept.com/2026/12/28/trump-cuba-black-lives-matter-minnesota/"
+            ],
+            "confidence": "high",
+            "place": "Mar-a-Lago press conference, Palm Beach",
+            "note": ""
+          },
+          {
+            "text": "A lot of money on Black Lives Matter trying to stir up trouble.",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes",
+              "https://www.ibtimes.co.uk/trump-cuba-black-lives-matter-minnesota-claims-1841423",
+              "https://www.mediaite.com/media/news/trump-claims-cuba-funded-black-lives-matter-and-other-radical-left-wing-groups-to-stir-up-trouble/"
+            ],
+            "confidence": "high",
+            "place": "Mar-a-Lago press conference, Palm Beach",
+            "note": ""
+          },
+          {
+            "text": "Preceding: Cuba's 'corrupt communist leaders have also spent decades sheltering our enemies, as well as funding and fueling anti-American movements and activities in our own country and around the world.'",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes",
+              "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter"
+            ],
+            "confidence": "high",
+            "place": "Mar-a-Lago press conference, Palm Beach",
+            "note": ""
+          },
+          {
+            "text": "Evidence: Trump gave no figures, records or intelligence. The State Department July report alleges ties/influence but (per IBTimes) is the government's own assessment, not proof of money to BLM. BLM Global Network Foundation chair Cicley Gay: no evidence. BLM Minnesota demands apology. Marc Morial: 'an old trope with no evidence'. Sen. Kaine: claims 'sound pretty flimsy'. No White House follow-up on Minnesota as of KTTC publication.",
+            "date": "2026-12-28/29",
+            "urls_opened": [
+              "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter",
+              "https://www.ibtimes.co.uk/trump-cuba-black-lives-matter-minnesota-claims-1841423",
+              "https://theintercept.com/2026/12/28/trump-cuba-black-lives-matter-minnesota/",
+              "https://www.kttc.com/2026/12/28/trump-links-cuba-black-lives-matter-protests-minnesota/"
+            ],
+            "confidence": "high"
+          }
+        ],
+        "odd_or_contradictory_remarks": [
+          {
+            "text": "'Because it's none of your business.' (asked which countries supplied the weapons)",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes",
+              "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+            ],
+            "confidence": "high",
+            "place": "Mar-a-Lago press conference, Palm Beach",
+            "note": ""
+          },
+          {
+            "text": "'Cuba made some weapons.' vs later 'They weren't made by Cuba.'",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+            ],
+            "confidence": "medium",
+            "place": "Mar-a-Lago press conference, Palm Beach",
+            "note": "Context: some weapons were imported; a weak 'contradiction', use with care"
+          },
+          {
+            "text": "'Never confident about that.' (more drones left?) vs 'Everything was destroyed.' / 'we got the mother load. Absolutely.'",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+            ],
+            "confidence": "medium",
+            "place": "Mar-a-Lago press conference, Palm Beach",
+            "note": ""
+          },
+          {
+            "text": "'Strategically we didn't have to.' (go all the way) then 'But we are prepared to go.' / 'Maybe it collapses, we don't have to.'",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+            ],
+            "confidence": "medium",
+            "place": "Mar-a-Lago press conference, Palm Beach",
+            "note": ""
+          },
+          {
+            "text": "'We'll do this very methodically, as we did with Venezuela'; phone calls 'today and tomorrow with the top people in Cuba' (Cuba's FM denied talks, per Al Jazeera)",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes",
+              "https://aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba"
+            ],
+            "confidence": "high",
+            "place": "Mar-a-Lago press conference, Palm Beach",
+            "note": ""
+          },
+          {
+            "text": "Cuba was 'a really beautiful place a long time ago'",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+            ],
+            "confidence": "medium",
+            "place": "Mar-a-Lago press conference, Palm Beach",
+            "note": ""
+          }
+        ],
+        "responses": [
+          {
+            "text": "Democrats say no advance notice (Trump: 'Marco called everybody last night'); Speaker Johnson says Rubio told him beforehand. Schumer: no 'shred of any direct or imminent threat'; war powers resolutions planned; incoming intel chairs Warner/Himes: no imminent threat. Republicans Lee and Curtis want briefings/authorization; Massie: 'Congress did not authorize this'.",
+            "date": "2026-12-28/29",
+            "urls_opened": [
+              "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709",
+              "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
+              "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+              "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+            ],
+            "confidence": "high"
+          },
+          {
+            "text": "Cuba: Diaz-Canel says no offensive weapons, forces on combat alert, will respond in self-defence, no dialogue under coercion.",
+            "date": "2026-12-28/29",
+            "urls_opened": [
+              "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709",
+              "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
+            ],
+            "confidence": "high"
+          },
+          {
+            "text": "China, Russia, Iran condemn; France (Macron) says it violated international law; Germany, UK, Canada concern; Mexico, Brazil oppose/urge restraint; Argentina and Colombia back it.",
+            "date": "2026-12-28/29",
+            "urls_opened": [
+              "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709",
+              "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+            ],
+            "confidence": "high"
+          },
+          {
+            "text": "Polls: YouGov 52% disapprove / 26% approve; Washington Post 58% / 27% (via Wikipedia)",
+            "date": "2026-12-28/29",
+            "urls_opened": [
+              "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+            ],
+            "confidence": "medium"
+          },
+          {
+            "text": "Threat doubted: experts say the drones pose little threat; lawmakers reportedly told no evidence of imminent attack; Trump conceded no statement of planned attack.",
+            "date": "2026-12-28/29",
+            "urls_opened": [
+              "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709",
+              "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+              "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
+            ],
+            "confidence": "high"
+          }
+        ],
+        "videos": [
+          {
+            "url": "https://www.youtube.com/watch?v=PZflsFgS9ck",
+            "what": "Full speech at Cuba press conference (title confirmed; USA TODAY per task)",
+            "opened": true
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Rea_bddyy0A",
+            "what": "Minnesota/BLM clip (title confirmed; FOX 9 per task)",
+            "opened": true
+          },
+          {
+            "url": "https://www.pbs.org/newshour/nation/watch-live-trump-holds-news-conference-after-u-s-military-strike-on-cuba",
+            "what": "PBS full press conference, embedded player",
+            "opened": true
+          },
+          {
+            "url": "https://archive.org/details/CSPAN_20261228_144900_President_Trump_Holds_Press_Conference_on_Cuba_Strikes",
+            "what": "C-SPAN recording",
+            "opened": false
+          },
+          {
+            "url": "https://vimeo.com/1258351580",
+            "what": "press conference copy, uploader unknown",
+            "opened": false
+          }
+        ]
+      },
+      "quotes_status": "see checked; final wording comes from the footage"
     },
     {
       "id": "g20_sheinbaum",
       "rank": 3,
       "recommended": true,
       "date": "2026-12-14..15",
-      "headline": "At the G20 Trump called Mexico's president 'a great ballet dancer' (she answered that in her spare time she earned a PhD), then told her and Japan's PM they would get over working through lunch.",
-      "what_happened": "At the G20 Trump called Mexico's president 'a great ballet dancer' (she answered that in her spare time she earned a PhD), then told her and Japan's PM they would get over working through lunch.",
+      "headline": "Trump introduces Mexico's president as 'a great ballet dancer'; she answers that in her spare time she earned a PhD.",
+      "what_happened": "Trump introduces Mexico's president as 'a great ballet dancer'; she answers that in her spare time she earned a PhD.",
       "headline_uk": "На G20 Трамп назвав президентку Мексики «чудовою балериною» (вона відповіла, що у вільний час здобула докторський ступінь), а потім сказав їй і прем'єрці Японії, що обід без перерви вони переживуть.",
       "quotes": [
         {
@@ -107,6 +587,8 @@
         }
       ],
       "sources": [
+        "https://www.yahoo.com/news/politics/articles/mexico-president-responds-trump-over-120536830.html",
+        "https://www.huffpost.com/entry/mexican-president-trump-sexist-remarks_l_6b22a332e4b0798b712aa77e",
         "https://newsweek.com/mexicos-president-responds-to-trump-over-her-ballerina-training-12829592",
         "https://mexiconewsdaily.com/politics/sheinbaum-not-just-a-ballerina/",
         "https://www.outlookindia.com/international/donald-trump-g20-lunch-joke-women-claudia-sheinbaum-sanae-takaichi"
@@ -133,15 +615,60 @@
         }
       ],
       "confirmation": "confirmed",
-      "notes": "Exact wording differs between outlets; take quotes from the footage subtitles. Two moments merged into one story."
+      "notes": "Exact wording differs between outlets; take quotes from the footage subtitles. Two moments merged into one story.",
+      "chosen": true,
+      "episode_story_id": "n3_ballet_dancer",
+      "checked": {
+        "verdict": "reword: 'You'll get over it' was about lunch served at desks, not ballet (two separate moments)",
+        "facts": [
+          {
+            "text": "Dinner: 'Mexico, a great ballet dancer. She became the president of Mexico. How do you figure that?' ... 'And she's a very good president, too.'",
+            "date": "2026-12-14",
+            "urls_opened": [
+              "https://heyday.news/articles/trump-sheinbaum-ballet-remark-exact-words-g20-dinner-a09cccf0",
+              "https://www.yahoo.com/news/politics/articles/mexico-president-responds-trump-over-120536830.html"
+            ],
+            "confidence": "medium-high",
+            "note": "Venue: heyday says Mar-a-Lago banquet; some reports Doral; some call it off camera"
+          },
+          {
+            "text": "Lunch session: 'She will be extremely upset about that. But you'll get over it, right Claudia?'",
+            "date": "2026-12-15",
+            "urls_opened": [
+              "https://www.yahoo.com/news/politics/articles/mexico-president-responds-trump-over-120536830.html",
+              "https://www.huffpost.com/entry/mexican-president-trump-sexist-remarks_l_6b22a332e4b0798b712aa77e"
+            ],
+            "confidence": "high"
+          },
+          {
+            "text": "Sheinbaum: 'Yesterday, President Trump mentioned that I studied ballet for many years, and that's true—I was a ballerina' ... 'But in my spare time I earned a PhD in energy engineering and taught for twenty years.' (translations vary)",
+            "date": "2026-12-15",
+            "urls_opened": [
+              "https://www.yahoo.com/news/politics/articles/mexico-president-responds-trump-over-120536830.html"
+            ],
+            "confidence": "high"
+          }
+        ],
+        "videos": [
+          {
+            "url": "https://x.com/FoxNews/status/2132875522438799583",
+            "opened": false
+          },
+          {
+            "url": "https://x.com/jnascim/status/2132951996365688986",
+            "opened": false
+          }
+        ]
+      },
+      "quotes_status": "see checked; final wording comes from the footage"
     },
     {
       "id": "norad_santa",
-      "rank": 4,
+      "rank": 5,
       "recommended": true,
       "date": "2026-12-24",
-      "headline": "On NORAD Santa calls Trump talked up Swiss watches to a child, then turned to reporters and warned Iran it would not be around very long.",
-      "what_happened": "On NORAD Santa calls Trump talked up Swiss watches to a child, then turned to reporters and warned Iran it would not be around very long.",
+      "headline": "On the NORAD Santa calls Trump reviews Swiss watches, then turns to reporters and tells Iran to behave or it will not be around long.",
+      "what_happened": "On the NORAD Santa calls Trump reviews Swiss watches, then turns to reporters and tells Iran to behave or it will not be around long.",
       "headline_uk": "Під час дзвінків дітей про Санту Трамп заговорив про швейцарські годинники, а потім пригрозив репортерам, що Іран, якщо не буде чемним, довго не протягне.",
       "quotes": [
         {
@@ -154,8 +681,9 @@
         }
       ],
       "sources": [
-        "https://www.nacionale.com/en/articles/what-did-trump-say-norad-santa-tracker-calls-2026-melania-mar-a-lago",
+        "https://tommyxtopher.substack.com/p/trump-goes-from-tracking-santa-to",
         "https://www.jpost.com/international/article-919335",
+        "https://www.nacionale.com/en/articles/what-did-trump-say-norad-santa-tracker-calls-2026-melania-mar-a-lago",
         "https://www.ibtimes.co.uk/trump-warns-iran-after-norad-santa-calls-1840893",
         "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes"
       ],
@@ -181,7 +709,49 @@
         }
       ],
       "confirmation": "confirmed (event, Iran remark); Swiss-watches wording unconfirmed",
-      "notes": "Child said they had never heard of Melania - reported by one aggregator, unconfirmed. Children's faces/voices: prefer showing Trump."
+      "notes": "Child said they had never heard of Melania - reported by one aggregator, unconfirmed. Children's faces/voices: prefer showing Trump.",
+      "chosen": true,
+      "episode_story_id": "n5_norad_santa",
+      "checked": {
+        "verdict": "holds",
+        "facts": [
+          {
+            "text": "'Over Switzerland. That's a long way away.' 'They make good watches in Switzerland.'",
+            "date": "2026-12-24",
+            "urls_opened": [
+              "https://tommyxtopher.substack.com/p/trump-goes-from-tracking-santa-to"
+            ],
+            "confidence": "high (unofficial transcript)"
+          },
+          {
+            "text": "Iran, to reporters: 'And they better behave. If they don't behave, they're not going to be around too long.' 'Terrible thing to say at Christmas time, but if they don't behave, they won't be around very long.'",
+            "date": "2026-12-24",
+            "urls_opened": [
+              "https://tommyxtopher.substack.com/p/trump-goes-from-tracking-santa-to"
+            ],
+            "confidence": "high (unofficial transcript)"
+          },
+          {
+            "text": "He also plugged his own Trump Watch as his favorite (search results: Roya News; not opened).",
+            "date": "2026-12-24",
+            "urls_opened": [],
+            "confidence": "medium-low"
+          }
+        ],
+        "videos": [
+          {
+            "url": "https://tommyxtopher.substack.com/p/trump-goes-from-tracking-santa-to",
+            "opened": true,
+            "what": "embedded full video"
+          },
+          {
+            "url": "https://www.nbcnews.com/video/trump-participates-in-norad-santa-calls-from-kids-on-christmas-eve-254996549564",
+            "opened": false,
+            "what": "WRONG YEAR: Christmas Eve 2025 calls (published 2025-12-25). Do not use."
+          }
+        ]
+      },
+      "quotes_status": "see checked; final wording comes from the footage"
     },
     {
       "id": "dozing_g20_accounts",
@@ -224,19 +794,21 @@
         }
       ],
       "confirmation": "confirmed that the clips exist; whether he slept is unconfirmed",
-      "notes": "Say 'appeared to'. No health or medical framing."
+      "notes": "Say 'appeared to'. No health or medical framing.",
+      "chosen": false
     },
     {
       "id": "g20_nameplates",
-      "rank": 6,
+      "rank": 7,
       "recommended": true,
       "date": "2026-12-15",
-      "headline": "Closing the G20, Trump told world leaders to take their expensive glass nameplates home; Erdogan did, and Carney jokingly reached for the US one.",
-      "what_happened": "Closing the G20, Trump told world leaders to take their expensive glass nameplates home; Erdogan did, and Carney jokingly reached for the US one.",
+      "headline": "Closing the G20 in Miami, Trump tells world leaders to take their glass nameplates home; Erdogan does, Carney mimes taking the American one.",
+      "what_happened": "Closing the G20 in Miami, Trump tells world leaders to take their glass nameplates home; Erdogan does, Carney mimes taking the American one.",
       "headline_uk": "Наприкінці G20 Трамп запропонував лідерам забрати додому дорогі скляні таблички; Ердоган забрав, а Карні жартома потягнувся по американську.",
       "quotes": [],
       "sources": [
         "https://en.royanews.tv/news/77278/Trump-invites-G20-leaders-to-take-glass-nameplates-home-as-souvenirs",
+        "https://pollar.news/en/event/erdogan-takes-g20-plaque",
         "https://zamin.uz/en/world/230048-at-g20-summit-erdogan-believed-trumps-joke-and-took-the-plaque-bearing-his-countrys-name.html"
       ],
       "video_exists": true,
@@ -255,15 +827,50 @@
         }
       ],
       "confirmation": "confirmed by video titles and two smaller outlets; no AP/Reuters text found",
-      "notes": ""
+      "notes": "",
+      "chosen": true,
+      "episode_story_id": "n7_nameplates",
+      "checked": {
+        "verdict": "holds with reword (no verified Carney words; don't claim Erdogan missed a joke)",
+        "facts": [
+          {
+            "text": "'I would suggest everybody take your beautiful piece of glass home as a gift from all of us'",
+            "date": "2026-12-15",
+            "urls_opened": [
+              "https://en.royanews.tv/news/77278/Trump-invites-G20-leaders-to-take-glass-nameplates-home-as-souvenirs"
+            ],
+            "confidence": "medium-high (one printing outlet + video title)"
+          },
+          {
+            "text": "Erdogan removed the 'Turkiye' plate (reported as the only one); Carney pretended to take the US plate, Trump laughed.",
+            "date": "2026-12-15",
+            "urls_opened": [
+              "https://pollar.news/en/event/erdogan-takes-g20-plaque"
+            ],
+            "confidence": "medium"
+          }
+        ],
+        "videos": [
+          {
+            "url": "https://www.youtube.com/watch?v=0mxIXhfo7Mo",
+            "opened": true,
+            "what": "title only"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=nzA78-bV5mw",
+            "opened": false
+          }
+        ]
+      },
+      "quotes_status": "see checked; final wording comes from the footage"
     },
     {
       "id": "epstein_veto_exonerated",
-      "rank": 7,
+      "rank": 6,
       "recommended": true,
-      "date": "2026-12-16",
-      "headline": "Trump vetoed a bill to force release of more Epstein records and wrote in the veto message that he had been 'fully exonerated' and never a subject of the FBI probe.",
-      "what_happened": "Trump vetoed a bill to force release of more Epstein records and wrote in the veto message that he had been 'fully exonerated' and never a subject of the FBI probe.",
+      "date": "2026-12-16..17",
+      "headline": "Trump vetoes the Epstein records bill while writing that he is 'fully exonerated'; Congress overrides him a day later, 415-5 and 98-1.",
+      "what_happened": "Trump vetoes the Epstein records bill while writing that he is 'fully exonerated'; Congress overrides him a day later, 415-5 and 98-1.",
       "headline_uk": "Трамп заветував закон про оприлюднення файлів Епштейна і написав у посланні, що його «повністю виправдано».",
       "quotes": [
         {
@@ -272,6 +879,8 @@
         }
       ],
       "sources": [
+        "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
+        "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
         "https://www.itv.com/news/2026-12-17/trump-vetoes-epstein-bill-but-congress-is-expected-to-override-it",
         "https://politifact.com/article/2026/dec/17/trump-veto-letter-jeffrey-epstein-congress/",
         "https://www.bostonglobe.com/2026/12/16/nation/trump-administration-jeffrey-epstein-files-bill/"
@@ -286,15 +895,45 @@
         }
       ],
       "confirmation": "confirmed",
-      "notes": "He was never charged and is not accused here; keep strictly to the text. Override vote outcome not checked. Footage is mostly document and commentary."
+      "notes": "He was never charged and is not accused here; keep strictly to the text. Override vote outcome not checked. Footage is mostly document and commentary.",
+      "chosen": true,
+      "episode_story_id": "n6_epstein_veto",
+      "checked": {
+        "verdict": "holds; override already happened (must say so)",
+        "facts": [
+          {
+            "text": "Veto message: '...while I've been fully exonerated, and was never even a subject of the Epstein investigation'; 'this bill is an unconstitutional, anti-victim, and anti-witness disaster'; 'This is all a diversion by the Democrats'; 'when he was alive, no one even cared about'",
+            "date": "2026-12-16",
+            "urls_opened": [
+              "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/"
+            ],
+            "confidence": "high"
+          },
+          {
+            "text": "Override Dec 17: House 415-5, Senate 98-1; became law. DOJ signalled a legal challenge (search results).",
+            "date": "2026-12-17",
+            "urls_opened": [
+              "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+            ],
+            "confidence": "high"
+          }
+        ],
+        "videos": [
+          {
+            "url": "https://www.c-span.org/clip/us-house-of-representatives/house-overwhelmly-votes-to-override-president-trumps-epstein-bill-veto-415-5/5212824",
+            "opened": false
+          }
+        ]
+      },
+      "quotes_status": "see checked; final wording comes from the footage"
     },
     {
       "id": "ballroom_congress_ball",
       "rank": 8,
       "recommended": true,
       "date": "2026-12-10",
-      "headline": "At the White House Congressional Ball Trump ended by inviting lawmakers to tour his unfinished ballroom.",
-      "what_happened": "At the White House Congressional Ball Trump ended by inviting lawmakers to tour his unfinished ballroom.",
+      "headline": "At the White House Congressional Ball, Trump sells lawmakers on the 'greatest ballroom/military complex ever built' and offers a tour of the unfinished ballroom.",
+      "what_happened": "At the White House Congressional Ball, Trump sells lawmakers on the 'greatest ballroom/military complex ever built' and offers a tour of the unfinished ballroom.",
       "headline_uk": "На балу для Конгресу Трамп запросив законодавців на екскурсію по недобудованій бальній залі.",
       "quotes": [
         {
@@ -303,8 +942,8 @@
         }
       ],
       "sources": [
-        "https://www.huffpost.com/entry/trump-fixation-construction-white-house_n_6b2065e9e4b0a3b641e96722",
-        "https://www.latintimes.com/trump-congressional-ball-white-house-ballroom-tour-602581"
+        "https://www.latintimes.com/trump-congressional-ball-white-house-ballroom-tour-602581",
+        "https://www.huffpost.com/entry/trump-fixation-construction-white-house_n_6b2065e9e4b0a3b641e96722"
       ],
       "video_exists": true,
       "videos": [
@@ -322,7 +961,35 @@
         }
       ],
       "confirmation": "invitation confirmed; quoted phrase from one source only (HuffPost)",
-      "notes": "Ballroom theme may have appeared in earlier episodes."
+      "notes": "Ballroom theme may have appeared in earlier episodes.",
+      "chosen": true,
+      "episode_story_id": "n8_ballroom",
+      "checked": {
+        "verdict": "holds",
+        "facts": [
+          {
+            "text": "'the greatest ballroom/military complex ever built in this country' (LatinTimes: 'ballroom-slash-military complex'). Also: 'It's considered the strongest -- physically the strongest building ever built.'",
+            "date": "2026-12-10",
+            "urls_opened": [
+              "https://tommyxtopher.substack.com/p/trump-congressional-christmas-ball",
+              "https://www.latintimes.com/trump-congressional-ball-white-house-ballroom-tour-602581"
+            ],
+            "confidence": "high"
+          }
+        ],
+        "videos": [
+          {
+            "url": "https://c-span.org/program/public-affairs-event/pres-trump-hosts-congressional-ball/688863",
+            "opened": false
+          },
+          {
+            "url": "https://tommyxtopher.substack.com/p/trump-congressional-christmas-ball",
+            "opened": true,
+            "what": "embedded"
+          }
+        ]
+      },
+      "quotes_status": "see checked; final wording comes from the footage"
     },
     {
       "id": "ai_video_mistake",
@@ -353,30 +1020,80 @@
         }
       ],
       "confirmation": "confirmed",
-      "notes": "Only commentary-channel video found; the original upload not found. AI footage, not a real moment."
+      "notes": "Only commentary-channel video found; the original upload not found. AI footage, not a real moment.",
+      "chosen": false
     },
     {
       "id": "bum_pits",
-      "rank": 10,
+      "rank": 4,
       "recommended": false,
       "date": "2026-12-28",
-      "headline": "Signing a veterans law, Trump said the officer it is named for got cancer from 'bum pits and burn pits', then explained they are two different words.",
-      "what_happened": "Signing a veterans law, Trump said the officer it is named for got cancer from 'bum pits and burn pits', then explained they are two different words.",
+      "headline": "Signing a veterans law, Trump read 'burn pits' as 'bum pits', then explained that 'there's two words'.",
+      "what_happened": "Signing a veterans law, Trump read 'burn pits' as 'bum pits', then explained that 'there's two words'.",
       "headline_uk": "Підписуючи закон для ветеранів, Трамп обмовився «bum pits and burn pits» і пояснив, що це два різні слова.",
       "quotes": [
         {
-          "text": "The bum and burn, it's two different words. Both are not good.",
-          "speaker": "Donald Trump"
+          "text": "toxic bum pits and burn pits. You know what that is, right?",
+          "speaker": "Donald Trump",
+          "checked": "heard on video"
+        },
+        {
+          "text": "The bum and burn, there's two words, but it's both are not good",
+          "speaker": "Donald Trump",
+          "checked": "heard on video; print outlets differ"
         }
       ],
       "sources": [
         "https://newrepublic.com/post/219392/donald-trump-tries-invent-new-term-read-teleprompter",
+        "https://newswav.com/video/trump-says-bum-pits-in-viral-teleprompter-mistake-V2612_roHIB7",
+        "https://www.militarytimes.com/veterans/2026/12/28/trump-signs-sweeping-veterans-legislation-into-law/",
         "https://www.militarytimes.com/veterans/2026/12/28/trump-signs-sweeping-veterans-legislation-into-law/ (confirms the signing only)"
       ],
       "video_exists": false,
       "videos": [],
       "confirmation": "unconfirmed (quote: single source)",
-      "notes": "Video of the moment not found. If found, it could move into the top 8. Subject involves a dead veteran: joke only about the wording."
+      "notes": "Video of the moment not found. If found, it could move into the top 8. Subject involves a dead veteran: joke only about the wording.",
+      "chosen": true,
+      "episode_story_id": "n4_bum_pits",
+      "checked": {
+        "verdict": "holds (keep respectful to Maj. Star and veterans: joke only on the slip and the cover-up)",
+        "facts": [
+          {
+            "text": "'He developed cancer from his exposure to toxic bum pits and burn pits.' 'You know what that is, right? The bum and burn, it's two different words. Both are not good,' (wording varies slightly)",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://newrepublic.com/post/219392/donald-trump-tries-invent-new-term-read-teleprompter",
+              "https://www.yahoo.com/news/politics/articles/trump-tries-invent-term-being-175544909.html"
+            ],
+            "confidence": "high",
+            "note": "Yahoo appears to carry the same New Republic-type story"
+          },
+          {
+            "text": "Second outlet: Newsweek video headline 'Trump Says ‘Bum Pits’ In Viral Teleprompter Mistake' (via Newswav). Stuff.co.nz also reports it (search only; fetch refused).",
+            "date": "2026-12-28",
+            "urls_opened": [
+              "https://newswav.com/video/trump-says-bum-pits-in-viral-teleprompter-mistake-V2612_roHIB7"
+            ],
+            "confidence": "medium-high"
+          }
+        ],
+        "videos": [
+          {
+            "url": "https://www.whitehouse.gov/videos/president-trump-participates-in-a-bill-signing-ceremony/",
+            "opened": true,
+            "what": "signing ceremony dated Dec 28"
+          },
+          {
+            "url": "https://c-span.org/program/white-house-event/president-trump-signs-bill-for-combat-veterans/689426",
+            "opened": false
+          },
+          {
+            "url": "https://x.com/atrupar/status/2137585884283224335",
+            "opened": false
+          }
+        ]
+      },
+      "quotes_status": "see checked; final wording comes from the footage"
     },
     {
       "id": "fed_biggest_enemy",
@@ -406,7 +1123,8 @@
         }
       ],
       "confirmation": "confirmed statement; exact post date unconfirmed",
-      "notes": "Written post; video is news coverage only."
+      "notes": "Written post; video is news coverage only.",
+      "chosen": false
     },
     {
       "id": "arch_deleted_post",
@@ -432,7 +1150,8 @@
         }
       ],
       "confirmation": "confirmed",
-      "notes": "No footage of Trump; weak for this format."
+      "notes": "No footage of Trump; weak for this format.",
+      "chosen": false
     },
     {
       "id": "christmas_message",
@@ -462,7 +1181,140 @@
         }
       ],
       "confirmation": "unconfirmed: NBC search results may mix 2025 and 2026 Christmas posts; open the pages before use",
-      "notes": "Video year not verified."
+      "notes": "Video year not verified.",
+      "chosen": false
     }
-  ]
+  ],
+  "checked_on": "2026-12-29",
+  "new_moments_dec_28_31": [
+    {
+      "text": "Asked by NYT's Maggie Haberman about public support: 'I wasn't on the ballot because I think I'm more popular now.' / 'They're not opposed to me.' (question is about war support, incl. Cuba/Iran)",
+      "date": "2026-12-28",
+      "urls_opened": [
+        "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes",
+        "https://www.thedailybeast.com/trump-80-melts-down-over-cuba-after-biographers-question"
+      ],
+      "confidence": "high",
+      "video": "https://www.youtube.com/watch?v=PZflsFgS9ck (check the exchange is included)"
+    },
+    {
+      "text": "On Mexico: 'totally controlled by the cartels'; 'And now we're going to start working on land'; Sheinbaum should 'take care of her own business'. No target or timeline.",
+      "date": "2026-12-28",
+      "urls_opened": [
+        "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes",
+        "https://www.ibtimes.co.uk/trump-us-drug-campaign-land-operations-mexico-1841490",
+        "https://www.latintimes.com/trump-sheinbaum-cartel-land-operation-threat-603566"
+      ],
+      "confidence": "high",
+      "video": "same press conference"
+    },
+    {
+      "text": "On surveillance of Iran: 'From a thousand miles away, I could read the badge on your uniform.'",
+      "date": "2026-12-28",
+      "urls_opened": [
+        "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+      ],
+      "confidence": "medium (single transcript)",
+      "video": "same press conference"
+    },
+    {
+      "text": "Bill signing: called Rep. Diaz-Balart 'Carlos' while crowd chanted 'Mario'. Also joke to Rep. Bost: 'Recent is probably a step worse than that. I'll never forgive you'.",
+      "date": "2026-12-28",
+      "urls_opened": [
+        "https://www.presidency.ucsb.edu/documents/pool-reports-december-28-2026"
+      ],
+      "confidence": "medium (pool report only, video not checked)",
+      "video": "https://www.whitehouse.gov/videos/president-trump-participates-in-a-bill-signing-ceremony/"
+    },
+    {
+      "text": "Truth Social Dec 27: 'Remember, almost all Chips are made in China (Taiwan!), but I'm the one solving that problem.' On Dec 28 a reporter shouted 'Why did you say Taiwan is part of China?' and he walked out. Taiwan: 'Taiwan is Taiwan'. Note: the post says 'made in China (Taiwan!)', not literally 'Taiwan is part of China'; post predates Dec 28.",
+      "date": "2026-12-27/28",
+      "urls_opened": [
+        "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707",
+        "https://www.mediaite.com/media/news/watch-reporter-shouts-question-about-trumps-china-taiwan-gaffe-as-president-flees-presser/",
+        "https://www.presidency.ucsb.edu/documents/pool-reports-december-28-2026"
+      ],
+      "confidence": "high",
+      "video": "end of the press conference"
+    }
+  ],
+  "reserves_checked": {
+    "g20_dozing": {
+      "verdict": "reword: no White House answer specific to it found; G20 (Dec 14) and Trump Accounts roundtable (Mar-a-Lago, Dec 21) are separate events",
+      "facts": [
+        {
+          "text": "Appeared to close eyes at G20 plenary; Daily Beast cites only an earlier paraphrased explanation (looking down / blinking).",
+          "date": "2026-12-14",
+          "urls_opened": [
+            "https://www.thedailybeast.com/trump-80-struggles-to-keep-his-eyes-open-at-g20-summit-at-trump-national-doral-miami-florida"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Appeared to doze at Trump Accounts event; no White House response in article.",
+          "date": "2026-12-21",
+          "urls_opened": [
+            "https://www.thedailybeast.com/donald-trump-sparks-fresh-alarm-with-televised-snooze",
+            "https://ca.style.yahoo.com/donald-trump-appears-doze-off-185810748.html"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Cheung's 'looking at papers' reply was about APEC footage, not these.",
+          "date": "2026-11",
+          "urls_opened": [
+            "https://www.ibtimes.co.uk/ted-lieu-trump-dozing-g20-summit-videos-1839175",
+            "https://www.ibtimes.co.uk/trump-mar-lago-event-eye-closing-online-reaction-1840663"
+          ],
+          "confidence": "high"
+        }
+      ]
+    },
+    "fed_enemy_post": {
+      "verdict": "holds",
+      "facts": [
+        {
+          "text": "'The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy' (Truth Social, Sunday, i.e. Dec 27). Separate Dec 23 post 'The Biggest Problem we have isn't China, it's the Fed...' seen in search only.",
+          "date": "2026-12-27",
+          "urls_opened": [
+            "https://abcnews.com/Business/trump-federal-reserve-biggest-dangerous-enemy-us/story?id=139219725"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "videos": []
+    },
+    "deleted_arch_post": {
+      "verdict": "holds",
+      "facts": [
+        {
+          "text": "Sat Dec 19 post: AI image of 250-ft arch with 'TRUMP' on top, shown over the Lincoln Memorial Reflecting Pool (not the planned Memorial Circle site); deleted; no White House explanation.",
+          "date": "2026-12-19",
+          "urls_opened": [
+            "https://www.thedailybeast.com/trump-deletes-post-after-giving-away-his-grand-plans"
+          ],
+          "confidence": "medium-high"
+        }
+      ],
+      "videos": []
+    }
+  },
+  "could_not_confirm": [
+    "NPR Cuba story and singjupost Reagan transcript: no response",
+    "intelligencer (NORAD), newsnationnow, washingtontimes, qz, newsminimalist: refused (403/429)",
+    "Stuff.co.nz: 406",
+    "C-SPAN bill-signing page redirects to a bot paywall; not followed",
+    "ms.now liveblog region-blocked; Roll Call/Factbase transcript empty",
+    "No videos watched; no full official transcript or full Truth Social text of the Cuba announcement opened",
+    "'This is not a war...' attribution unconfirmed"
+  ],
+  "recheck_2026_12_30": {
+    "cuba": "no second strike found; Cuba cut ties; Trump Dec 29: 'extremely good talks' (about Rubio), Cuba's UN ambassador denies talks; on the drones 'Could have been Iran' (ABC, NBC; not heard on video)",
+    "war_powers": "House Democrats plan a vote Jan 5, not held",
+    "blm": "no published evidence of payments",
+    "ballroom": "White House figure $400M; Washington Post at least $660M for the wider East Wing project (via IBTimes Dec 29); Supreme Court Aug 31 let construction continue without deciding legality",
+    "star_act": "signed Dec 28",
+    "midterms": "Republicans lost House and Senate",
+    "todo": "recheck Cuba right before upload"
+  }
 }

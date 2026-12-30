@@ -1,0 +1,108 @@
+{
+  "id": "n7_nameplates",
+  "number": 7,
+  "headline": "G20 Party Favors",
+  "sources": [
+    {
+      "outlet": "Roya News",
+      "url": "https://en.royanews.tv/news/77278/Trump-invites-G20-leaders-to-take-glass-nameplates-home-as-souvenirs"
+    },
+    {
+      "outlet": "Pollar",
+      "url": "https://pollar.news/en/event/erdogan-takes-g20-plaque"
+    },
+    {
+      "outlet": "Global News",
+      "url": "https://globalnews.ca/video/12195179/carney-jokingly-takes-us-name-plaque-at-g20-summit-shares-laugh-with-trump"
+    },
+    {
+      "outlet": "CBC News",
+      "url": "https://www.cbc.ca/news/politics/g20-trump-miami-resort-carney-9.7465652"
+    },
+    {
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "December fifteenth, the G20 at Trump's Florida golf resort. The host has news for Britain's prime minister.",
+      "visuals": [
+        "n7_v_room",
+        "n7_v_table",
+        "n7_v_standing"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n7_sot_primeminister",
+      "caption": "while you were speaking I noticed it says United Kingdom",
+      "label": "Trump at the G20 · via Global News"
+    },
+    {
+      "type": "narr",
+      "text": "He was listening closely. To the furniture.",
+      "visuals": [
+        "n7_v_trump_signs"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n7_sot_expensive",
+      "caption": "they're very expensive. I don't know what we're going to do with them after this.",
+      "label": "Trump at the G20 · via Global News"
+    },
+    {
+      "type": "narr",
+      "text": "Every summit has unfinished business. This one has a storage problem.",
+      "visuals": [
+        "n7_v_seated",
+        "n7_v_delegates"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n7_sot_takehome",
+      "caption": "I would suggest everybody take your beautiful piece of glass home",
+      "label": "Trump at the G20 · via Global News"
+    },
+    {
+      "type": "narr",
+      "text": "Party favors. For people who run actual countries.",
+      "visuals": [
+        "n7_v_greetings"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n7_sot_notnotice",
+      "caption": "I noticed the United Kingdom so much. I didn't notice the United States.",
+      "label": "Trump at the G20 · via Global News"
+    },
+    {
+      "type": "narr",
+      "text": "Turkey's Erdogan hands his plate to an aide. Canada's Carney reaches for the American one. Trump cracks up. Carney, later, on the hotel:",
+      "visuals": [
+        "n7_v_erdogan_lift",
+        "n7_v_erdogan_aide",
+        "n7_v_carney_reach",
+        "n7_v_carney_laugh"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n7_sot_hotel",
+      "caption": "I can't remember whose hotel it was.",
+      "label": "Mark Carney in Ottawa · via CBC"
+    },
+    {
+      "type": "narr",
+      "text": "No branding anywhere, he added. So that's the G20. The world's problems stay. The glass goes home.",
+      "visuals": [
+        "n7_v_presser",
+        "n7_v_presser2"
+      ]
+    }
+  ]
+}

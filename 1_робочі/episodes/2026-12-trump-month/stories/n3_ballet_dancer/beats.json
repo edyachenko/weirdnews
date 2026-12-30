@@ -1,0 +1,122 @@
+{
+  "id": "n3_ballet_dancer",
+  "number": 3,
+  "headline": "A 'Great Ballet Dancer' With A PhD",
+  "sources": [
+    {
+      "outlet": "The White House (video, Dec 14 banquet)",
+      "url": "https://www.youtube.com/watch?v=Uehem6DhXds"
+    },
+    {
+      "outlet": "Guardian News (video, Dec 15 reply)",
+      "url": "https://www.youtube.com/watch?v=TawvK3K5WpA"
+    },
+    {
+      "outlet": "The White House (video, Dec 15 plenary, lunch remark)",
+      "url": "https://www.youtube.com/watch?v=RlL2907AGDU"
+    },
+    {
+      "outlet": "Yahoo News",
+      "url": "https://www.yahoo.com/news/politics/articles/mexico-president-responds-trump-over-120536830.html"
+    },
+    {
+      "outlet": "Mexico News Daily",
+      "url": "https://mexiconewsdaily.com/politics/sheinbaum-not-just-a-ballerina/"
+    },
+    {
+      "outlet": "HuffPost",
+      "url": "https://www.huffpost.com/entry/mexican-president-trump-sexist-remarks_l_6b22a332e4b0798b712aa77e"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "At the G twenty dinner, Trump introduced his guests. Then he got to Mexico's president, Claudia Sheinbaum.",
+      "visuals": [
+        "n3_v_din_look",
+        "n3_v_din_gesture"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_ballet",
+      "caption": "...ballet dancer. She became the president of Mexico. How do you figure that?",
+      "label": "via The White House"
+    },
+    {
+      "type": "narr",
+      "text": "Voters, mostly. But to be fair, he did finish the thought.",
+      "visuals": [
+        "n3_v_din_after"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_verygood",
+      "caption": "And she's a very good president too.",
+      "label": "via The White House"
+    },
+    {
+      "type": "narr",
+      "text": "This isn't new material. He workshopped it at a rally in October. The G twenty got the touring version.",
+      "visuals": [
+        "n3_v_din_late",
+        "n3_v_nyp_talk"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_rally",
+      "caption": "...from ballerina to the President of Mexico. How the hell did that happen?",
+      "label": "October rally, via The Guardian"
+    },
+    {
+      "type": "narr",
+      "text": "Next day, at the summit table, she answered him, in Spanish.",
+      "visuals": [
+        "n3_v_room",
+        "n3_v_desk"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_sh_ballet",
+      "caption": "[translated] ...and it's true, I was a ballet dancer.",
+      "label": "via The Guardian"
+    },
+    {
+      "type": "narr",
+      "text": "So far, he's completely right. Keep listening, Mister President.",
+      "visuals": [
+        "n3_v_nyp_lean"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_sh_phd",
+      "caption": "[translated] But in my spare time, I did a doctorate in energy engineering,",
+      "label": "via The Guardian"
+    },
+    {
+      "type": "narr",
+      "text": "A doctorate, in her spare time. Some presidents golf.",
+      "visuals": [
+        "n3_v_nyp_show"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_sh_taught",
+      "caption": "[translated] and I taught for twenty years.",
+      "label": "via The Guardian"
+    },
+    {
+      "type": "narr",
+      "text": "How do you figure that, he asked. Like that, sir. That's how you figure that.",
+      "visuals": [
+        "n3_spare_1",
+        "n3_spare_2"
+      ]
+    }
+  ]
+}
