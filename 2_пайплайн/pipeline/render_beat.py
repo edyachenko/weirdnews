@@ -9,7 +9,7 @@ narr beat:
     [--tts-cache-dir DIR]
 
   Each --visuals entry is "path[:in_sec[:dur_sec]]". If in/dur omitted, the whole clip is used
-  (clipped to <=4s). Shots are shown 2-4s each, muted, cut to exactly fill the narration duration.
+  (clipped to <=5s). Shots are shown 2-5s each, muted, cut to exactly fill the narration duration.
   --extra-pool is a fallback list (other visuals from the same story, then its SOT clips) used
   to keep cycling real footage if the primary --visuals run out before the narration does.
   Frames are NEVER frozen/held to pad: the visual track always either shows more real footage
@@ -40,6 +40,9 @@ import plates  # noqa: E402
 PIPELINE_DIR = os.path.dirname(__file__)
 from common import MPT_DIR as MPT_PROJECT  # noqa: E402
 DEFAULT_VOICE = "en-US-AndrewNeural"
+
+MAX_SHOT = 5.0   # longest excerpt of one clip on screen (fair-use rule of the channel)
+MIN_SHOT = 2.0   # a shot shorter than this reads as a flash
 
 # Per-process cache: source path -> usable duration before any trailing freeze.
 _FREEZE_CACHE = {}
@@ -187,7 +190,7 @@ def concat_shots(shot_paths, out_path):
     run(cmd)
 
 
-def build_visuals_track(visuals, total_dur, tmpdir, extra_pool=None):
+def build_visuals_track(visuals, total_dur, tmpdir, extra_pool=None, warnings=None):
     """visuals: list of (path, in_sec_or_None, dur_or_None) -- the beat's own explicit shots.
     extra_pool: fallback list of source paths (other visuals from the story first, then its
     SOT clips muted) cycled in when `visuals` runs out before total_dur is covered. Only once
@@ -195,6 +198,7 @@ def build_visuals_track(visuals, total_dur, tmpdir, extra_pool=None):
     footage (make_shot_with_zoom) -- the track never holds/freezes a static frame to pad.
     Returns path to a silent 1920x1080@30fps video track exactly total_dur seconds long."""
     extra_pool = extra_pool or []
+    warnings = [] if warnings is None else warnings
     shots = []
     shot_meta = []  # (src, in_sec, dur) per shot, for the zoom fallback
     remaining = total_dur
@@ -208,20 +212,44 @@ def build_visuals_track(visuals, total_dur, tmpdir, extra_pool=None):
         shot_meta.append((src, in_sec, dur))
         remaining -= dur
 
-    # Phase A: the beat's own explicit visuals, each capped to a natural 2-4s shot
-    # (or the whole remaining time if there's only one).
-    n = max(1, len(visuals))
-    target = total_dur if n == 1 else min(max(total_dur / n, 2.0), 4.0)
+    # Phase A: the beat's own explicit visuals. Each shot may run up to MAX_SHOT (the
+    # 5.0 s excerpt limit) or to the end of its source, whichever is shorter. Shots
+    # without an explicit duration share the narration evenly (water-filling: a short
+    # clip gives its unused share to the longer ones). The old fixed 4 s ceiling left a
+    # gap whenever narration/n was above 4 s, and Phase B then filled that gap with a
+    # clip the viewer had already seen elsewhere in the story.
+    specs = []
     for path, in_sec, dur in visuals:
+        req_in = in_sec if in_sec is not None else 0.0
+        cap = min(max(ffprobe_duration(path) - req_in, 0.3), MAX_SHOT)
+        specs.append([path, req_in, cap, dur])
+    alloc = [min(d, cap) if d is not None else 0.0 for _, _, cap, d in specs]
+    rest = total_dur - sum(alloc)
+    free = sorted((i for i, sp in enumerate(specs) if sp[3] is None), key=lambda i: specs[i][2])
+    while free:
+        i = free.pop(0)
+        alloc[i] = min(specs[i][2], max(rest / (len(free) + 1), MIN_SHOT))
+        rest -= alloc[i]
+    if rest > 0.05:
+        # still short: let shots with an explicit duration run on to their cap before
+        # any footage gets repeated
+        for i, sp in enumerate(specs):
+            grow = min(sp[2] - alloc[i], rest)
+            if sp[3] is not None and grow > 0:
+                alloc[i] += grow
+                rest -= grow
+                warnings.append(f"shot {i} extended past its explicit duration by {grow:.2f}s")
+    for (path, req_in, _, _), want in zip(specs, alloc):
         if remaining <= 0.05:
             break
-        src_dur = ffprobe_duration(path)
-        req_in = in_sec if in_sec is not None else 0.0
-        avail = max(src_dur - req_in, 0.3)
-        this_target = dur if dur is not None else target
-        use_dur = min(this_target, avail, 5.0, remaining)
-        use_dur = max(use_dur, 0.5)
+        use_dur = max(min(want, remaining), 0.5)
         add_shot(path, req_in, use_dur)
+
+    # A gap of a few frames up to ~half a second is not worth a new shot (it would be a
+    # 0.5 s flash of unrelated footage): leave it to the gentle slow-down after concat.
+    stretch_limit = max(0.6, 0.06 * total_dur)
+    if shots and 0.05 < remaining <= stretch_limit:
+        remaining = 0.0
 
     # Phase B: primary visuals ran dry but narration hasn't -- cycle the extra pool
     # (other real footage from the same story), 2-4s shots, varying the in-point each
@@ -230,6 +258,9 @@ def build_visuals_track(visuals, total_dur, tmpdir, extra_pool=None):
     pool_idx = 0
     while remaining > 0.05 and extra_pool and guard < 100:
         guard += 1
+        if guard == 1:
+            warnings.append(f"own footage is {remaining:.2f}s short of the narration: "
+                            "filling with other clips of the story (viewer may see them twice)")
         path = extra_pool[pool_idx % len(extra_pool)]
         lap = pool_idx // len(extra_pool)
         pool_idx += 1
@@ -244,6 +275,7 @@ def build_visuals_track(visuals, total_dur, tmpdir, extra_pool=None):
     # narration still isn't covered -- extend the last real shot with a slow zoom over
     # looped footage instead of freezing a frame.
     if remaining > 0.05:
+        warnings.append(f"no footage left for the last {remaining:.2f}s: looping the last clip with a zoom")
         if shot_meta:
             src, in_sec, dur = shot_meta[-1]
             extra = remaining
@@ -265,16 +297,29 @@ def build_visuals_track(visuals, total_dur, tmpdir, extra_pool=None):
     concat_shots(shots, concat_path)
     actual = ffprobe_duration(concat_path)
     fixed_path = os.path.join(tmpdir, "visuals_fixed.mp4")
-    if actual < total_dur - 0.05:
-        # Should be rare now (Phase C covers the general case), but guard against small
-        # rounding gaps the same way -- with a zoom on the tail, not a freeze clone.
-        if shot_meta:
-            src, in_sec, _ = shot_meta[-1]
-            make_shot_with_zoom(src, in_sec, total_dur, fixed_path)
-        else:
-            run(["ffmpeg", "-y", "-i", concat_path,
-                 "-vf", f"tpad=stop_mode=clone:stop_duration={total_dur - actual}",
-                 "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", fixed_path])
+    gap = total_dur - actual
+    if gap > 0.05 and gap <= stretch_limit + 0.1:
+        # Rounding gap (each shot loses a few frames when it is cut): slow the whole
+        # track by a few percent to fit. This used to throw away every shot and replace
+        # the beat with ONE looped clip, which verify.py cannot see.
+        run(["ffmpeg", "-y", "-i", concat_path,
+             "-vf", f"setpts=PTS*{total_dur / actual:.6f},fps={FPS}", "-t", str(total_dur),
+             "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", fixed_path])
+    elif gap > 0.05 and shot_meta:
+        # Larger gap: keep every shot and append a zoomed loop of the last one for the
+        # missing tail only.
+        warnings.append(f"visual track came out {gap:.2f}s short: tail padded with a zoomed loop")
+        src, in_sec, _ = shot_meta[-1]
+        tail = os.path.join(tmpdir, "tail_zoom.mp4")
+        make_shot_with_zoom(src, in_sec, gap + 0.2, tail)
+        padded = os.path.join(tmpdir, "visuals_padded.mp4")
+        concat_shots([concat_path, tail], padded)
+        run(["ffmpeg", "-y", "-i", padded, "-t", str(total_dur),
+             "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", fixed_path])
+    elif gap > 0.05:
+        run(["ffmpeg", "-y", "-i", concat_path,
+             "-vf", f"tpad=stop_mode=clone:stop_duration={gap}",
+             "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", fixed_path])
     else:
         run(["ffmpeg", "-y", "-i", concat_path, "-t", str(total_dur),
              "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", fixed_path])
@@ -314,6 +359,14 @@ def overlay_chain(base_video, overlays, out_path, audio_path=None, audio_trim=No
 
 def render_narr(args):
     tmpdir = tempfile.mkdtemp(prefix="narr_")
+    try:
+        _render_narr(args, tmpdir)
+    finally:
+        # these folders hold every intermediate shot; left behind they filled the disk
+        shutil.rmtree(tmpdir, ignore_errors=True)
+
+
+def _render_narr(args, tmpdir):
     mp3 = os.path.join(tmpdir, "narr.mp3")
     caps_json = os.path.join(tmpdir, "narr.captions.json")
     info = gen_tts(args.text, mp3, caps_json, voice=args.voice, rate=args.rate,
@@ -331,7 +384,9 @@ def render_narr(args):
     used_paths = {p for p, _, _ in visuals}
     extra_pool = [p for p in (args.extra_pool or []) if p not in used_paths]
 
-    visuals_track = build_visuals_track(visuals, dur, tmpdir, extra_pool=extra_pool)
+    warnings = []
+    visuals_track = build_visuals_track(visuals, dur, tmpdir, extra_pool=extra_pool,
+                                        warnings=warnings)
 
     caps = json.load(open(caps_json))["captions"]
     overlays = []
@@ -347,11 +402,20 @@ def render_narr(args):
         overlays.append((args.bug, None, None))
 
     overlay_chain(visuals_track, overlays, args.out, audio_path=mp3)
-    print(json.dumps({"ok": True, "duration": dur, "out": args.out}))
+    for w in warnings:
+        print(f"WARN {os.path.basename(args.out)}: {w}")
+    print(json.dumps({"ok": True, "duration": dur, "out": args.out, "warnings": warnings}))
 
 
 def render_sot(args):
     tmpdir = tempfile.mkdtemp(prefix="sot_")
+    try:
+        _render_sot(args, tmpdir)
+    finally:
+        shutil.rmtree(tmpdir, ignore_errors=True)
+
+
+def _render_sot(args, tmpdir):
     src_dur = usable_duration(args.clip)
     dur = min(src_dur, 5.0)
 
@@ -361,11 +425,16 @@ def render_sot(args):
          "-af", loudnorm_filter(), "-c:v", "libx264", "-crf", "18", "-preset", "veryfast",
          "-c:a", "aac", "-ar", "48000", "-ac", "2", normed])
 
-    from common import wrap_caption
-    lines = wrap_caption(args.caption)
+    from common import fit_caption
+    lines, font_px = fit_caption(args.caption)   # never drops words
     cap_png = os.path.join(tmpdir, "cap.png")
-    cap_position = "top" if args.banner == "bottom" else "bottom"
-    plates.caption_box(lines, cap_png, position=cap_position)
+    # Caption sits at the bottom unless the beat asks otherwise. It used to jump to the
+    # top whenever the source had a bottom banner, and there it covered faces in every
+    # close-up. "auto" keeps that old rule for a beat that really needs it.
+    cap_position = args.caption_pos
+    if cap_position == "auto":
+        cap_position = "top" if args.banner == "bottom" else "bottom"
+    plates.caption_box(lines, cap_png, position=cap_position, font_px=font_px)
 
     overlays = [(cap_png, None, None)]
     if args.label:
@@ -401,6 +470,7 @@ def main():
     ps.add_argument("--caption", required=True)
     ps.add_argument("--label", default=None)
     ps.add_argument("--banner", default="none", choices=["none", "top", "bottom"])
+    ps.add_argument("--caption-pos", default="bottom", choices=["bottom", "top", "auto"])
     ps.add_argument("--out", required=True)
     ps.add_argument("--bug", default=None)
 

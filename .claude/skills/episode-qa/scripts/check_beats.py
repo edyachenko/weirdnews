@@ -4,7 +4,8 @@
   python3 check_beats.py 1_робочі/episodes/<slug> [--no-files]     # --no-files: clips are not downloaded here
 
 FAIL (exit 1): excerpt over 5.0 s, unknown clip id, missing file, story without 3 SOTs.
-WARN: clip shown twice, narration longer than its footage, >35 words, >6 excerpts from one source.
+WARN: clip shown twice, narration longer than its footage, >35 words, >6 excerpts from one source,
+      caption over 126 chars, caption placed at the top.
 """
 import collections
 import json
@@ -13,6 +14,7 @@ import sys
 
 WPS = 2.3          # speech rate used by the story agents: seconds = words / 2.3
 MAX_S, MAX_WORDS, MAX_SRC = 5.0, 35, 6
+MAX_CAP = 126     # 3 lines x 42 chars at full size; longer captions shrink, never get cut
 
 
 def load(p):
@@ -51,6 +53,12 @@ def main():
             if b["type"] == "sot":
                 sots += 1
                 secs += have
+                cap = b.get("caption") or ""
+                if len(cap) > MAX_CAP:
+                    warns.append(f"{sid} beat {n}: caption is {len(cap)} chars, it will be set "
+                                 f"in smaller type (over {MAX_CAP}); consider trimming")
+                if b.get("caption_pos") in ("top", "auto"):
+                    warns.append(f"{sid} beat {n}: caption at the top can cover a face, look at the frame")
             else:
                 words = len(b["text"].split())
                 need = words / WPS

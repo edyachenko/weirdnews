@@ -107,7 +107,12 @@ def render_one_beat(job, tts_opts=None):
         )
         if job.get("label"):
             cmd += ["--label", job["label"]]
-    run(cmd)
+        if job.get("caption_pos"):
+            cmd += ["--caption-pos", job["caption_pos"]]
+    p = run(cmd)
+    for line in (getattr(p, "stdout", "") or "").splitlines():
+        if line.startswith("WARN "):
+            print(line, file=sys.stderr, flush=True)
     return job["out"]
 
 
@@ -191,7 +196,7 @@ def build_jobs(root, order, intro_outro_path, workdir, bug_png, bumpers=None, bu
         elif b["type"] == "sot":
             jobs.append({
                 "kind": "sot", "clip": os.path.expanduser(b["clip"]), "caption": b["caption"],
-                "label": b.get("label"), "banner": b.get("banner", "none"),
+                "label": b.get("label"), "banner": b.get("banner", "none"), "caption_pos": b.get("caption_pos"),
                 "out": next_out("intro_sot"), "bug": bug_png,
             })
             if b.get("source_url"):
@@ -256,7 +261,7 @@ def build_jobs(root, order, intro_outro_path, workdir, bug_png, bumpers=None, bu
                 path, c = clip_path_from_id(sdir, clip_by_id, b["clip"])
                 job = {
                     "kind": "sot", "clip": path, "caption": b["caption"],
-                    "label": b.get("label"), "banner": c.get("banner", "none"),
+                    "label": b.get("label"), "banner": c.get("banner", "none"), "caption_pos": b.get("caption_pos"),
                     "out": next_out(f"{sid}_{b['type']}"), "bug": bug_png,
                 }
                 if c.get("source_url"):
@@ -291,7 +296,7 @@ def build_jobs(root, order, intro_outro_path, workdir, bug_png, bumpers=None, bu
         if b["type"] == "sot":
             jobs.append({
                 "kind": "sot", "clip": os.path.expanduser(b["clip"]), "caption": b["caption"],
-                "label": b.get("label"), "banner": b.get("banner", "none"),
+                "label": b.get("label"), "banner": b.get("banner", "none"), "caption_pos": b.get("caption_pos"),
                 "out": next_out("outro_sot"), "bug": bug_png,
             })
         else:

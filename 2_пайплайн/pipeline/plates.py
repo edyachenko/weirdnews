@@ -63,12 +63,12 @@ def bug(out, text="WEIRD NEWS USA"):
     return out
 
 
-def caption_box(text_lines, out, position="bottom", label=None):
+def caption_box(text_lines, out, position="bottom", label=None, font_px=48):
     """SOT caption card: text lines + optional 'via <Outlet>' label. position: 'bottom'|'top'."""
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    f = font(48)
-    line_h = 62
+    f = font(font_px)
+    line_h = round(font_px * 62 / 48)
     n = len(text_lines)
     block_h = n * line_h + 40
     # bottom captions sit clear above the story-open lower third's zone (bottom 140px)

@@ -121,8 +121,13 @@ def ffprobe_dims(path):
         "-show_entries", "stream=width,height",
         "-of", "csv=p=0:s=x", path,
     ])
-    w, h = p.stdout.strip().split("x")
-    return int(w), int(h)
+    # Take the first WxH pair only: a clip that carries an extra data/attached stream or
+    # side data makes ffprobe print more fields or lines ("1280x720x", a second row), and
+    # a plain split("x") then crashed the whole render.
+    m = re.search(r"(\d+)x(\d+)", p.stdout)
+    if not m:
+        raise RuntimeError(f"no video stream dimensions in {path}: {p.stdout!r}")
+    return int(m.group(1)), int(m.group(2))
 
 
 def has_audio_stream(path):
@@ -167,6 +172,18 @@ def wrap_caption(text, max_chars=42, max_lines=2):
         rest = " ".join(lines[max_lines - 1:])
         lines = head + textwrap.wrap(rest, width=max_chars, break_long_words=True)[:1]
     return lines[:max_lines]
+
+
+def fit_caption(text):
+    """Wrap a SOT caption WITHOUT ever dropping words. Returns (lines, font_px).
+    wrap_caption() silently cuts whatever does not fit two lines, which lost the end of
+    long quotes on screen. Here the text first gets a third line, then a smaller font,
+    and as a last resort as many lines as it needs."""
+    for max_chars, max_lines, px in ((42, 2, 48), (42, 3, 48), (52, 3, 40), (62, 4, 34)):
+        lines = textwrap.wrap(text, width=max_chars, break_long_words=False)
+        if len(lines) <= max_lines:
+            return lines, px
+    return lines, px
 
 
 def drawtext_escape(s):
