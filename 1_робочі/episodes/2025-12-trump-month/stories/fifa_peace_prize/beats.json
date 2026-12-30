@@ -1,0 +1,161 @@
+{
+ "id": "fifa_peace_prize",
+ "number": 5,
+ "headline": "FIFA hands Trump a peace medal",
+ "sources": [
+  {
+   "outlet": "Rev transcript",
+   "url": "https://www.rev.com/transcripts/fifa-world-cup-drawing"
+  },
+  {
+   "outlet": "France 24",
+   "url": "https://www.france24.com/en/live-news/20251205-peace-medal-and-ymca-trump-steals-the-show-at-world-cup-draw"
+  },
+  {
+   "outlet": "Gizmodo",
+   "url": "https://gizmodo.com/trumps-fifa-peace-prize-ceremony-is-the-new-touching-the-orb-meme-2000696409"
+  },
+  {
+   "outlet": "Fortune",
+   "url": "https://fortune.com/2025/12/05/trump-fifa-peace-prize-world-cup-gianni-infantino/"
+  },
+  {
+   "outlet": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/47213127/new-fifa-peace-prize-us-president-donald-trump"
+  },
+  {
+   "outlet": "PBS News",
+   "url": "https://www.pbs.org/newshour/politics/trump-awarded-new-fifa-peace-prize"
+  },
+  {
+   "outlet": "Human Rights Watch",
+   "url": "https://www.hrw.org/news/2025/12/10/fifas-sportswashing-peace-prize"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2025/12/10/fifas-gianni-infantino-faces-ethics-complaint-over-trump-peace-prize"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/10/fifa-peace-prize-wont-be-awarded-this-year-amid-uncertain-future-reports"
+  },
+  {
+   "outlet": "CP24",
+   "url": "https://www.cp24.com/news/sports/2026/12/16/fifa-to-continue-with-peace-prize-first-awarded-to-trump-but-with-clearer-rules-and-focus-on-soccer/"
+  },
+  {
+   "outlet": "PBS News",
+   "url": "https://www.pbs.org/newshour/world/us-strikes-venezuela-and-says-its-leader-maduro-has-been-captured-and-flown-out-of-the-country"
+  },
+  {
+   "outlet": "Fox News (The View segment)",
+   "url": "https://www.foxnews.com/video/6386204725112"
+  },
+  {
+   "outlet": "CBS News video",
+   "url": "https://www.cbsnews.com/video/trump-awarded-inaugural-fifa-peace-prize-as-2026-mens-world-cup-draw-occurs/"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "December fifth, the Kennedy Center. FIFA, the people who run soccer, had invented a peace prize. Trump, by total coincidence, was in the house. FIFA's boss, Gianni Infantino, came bearing gifts.",
+   "visuals": [
+    "n5_v_stage",
+    "n5_v_carpet1",
+    "n5_v_reporter",
+    "n5_v_carpet2",
+    "n5_v_inf",
+    "n5_v_reporter2"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_medal",
+   "caption": "medal for you that you can wear everywhere you want to go.",
+   "label": "via FOX 29"
+  },
+  {
+   "type": "narr",
+   "text": "Even in the shower.",
+   "visuals": [
+    "n5_v_box"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_wear",
+   "caption": "I'm going to wear it right now. Okay, let me hold. Fantastic.",
+   "label": "via FOX 29"
+  },
+  {
+   "type": "narr",
+   "text": "Nobody pins it on him. He does it himself. Self-service peace.",
+   "visuals": [
+    "n5_v_medalclose",
+    "n5_v_cert"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_honors",
+   "caption": "This is truly one of the great honors of my life.",
+   "label": "via The Independent"
+  },
+  {
+   "type": "narr",
+   "text": "Of his life. Human Rights Watch says FIFA published no criteria. The group FairSquare filed an ethics complaint. Then Ana Navarro of The View cracked the code.",
+   "visuals": [
+    "n5_v_handshake",
+    "n5_sot_reporter",
+    "n5_v_studio",
+    "n5_v_carpet3"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_threeyearold",
+   "caption": "give it to the three-year-old in the Oval Office, he will be entertained",
+   "label": "via The View / Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "And she brought supplies.",
+   "visuals": [
+    "n5_v_viewtable"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_getmedal",
+   "caption": "You'll get a medal, and you'll get a medal.",
+   "label": "via The View / Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "A year on, FIFA decided to revamp it, with new criteria. But that night, Trump had already written the ending.",
+   "visuals": [
+    "n5_v_kabc",
+    "n5_v_carpet4",
+    "n5_v_cbswide",
+    "n5_v_walkoff"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_safer",
+   "caption": "The world is a safer place now.",
+   "label": "via The Independent"
+  },
+  {
+   "type": "narr",
+   "text": "Twenty nine days later, on January third, American strikes hit Caracas. Safer. That medal should come with a return policy.",
+   "visuals": [
+    "n5_v_caracas1",
+    "n5_v_caracas2",
+    "n5_v_caracas3",
+    "n5_v_caracas4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "somali_garbage",
+ "number": 1,
+ "headline": "Trump calls immigrants 'garbage'",
+ "sources": [
+  {
+   "outlet": "GovInfo (official transcript)",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202501155/html/DCPD-202501155.htm"
+  },
+  {
+   "outlet": "Rev transcript",
+   "url": "https://www.rev.com/transcripts/presidential-cabinet-meeting-12-02-25"
+  },
+  {
+   "outlet": "News4Jax / AP",
+   "url": "https://www.news4jax.com/news/politics/2025/12/05/trump-ventures-deeper-into-anti-immigrant-language-by-calling-people-from-somalia-garbage/"
+  },
+  {
+   "outlet": "The Star / Reuters",
+   "url": "https://www.thestar.com.my/news/world/2025/12/04/trump-039garbage039-rhetoric-about-somalis-draws-cheers-from-administration-silence-from-republicans-and-alarm-from-critics"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2025/12/3/ilhan-omar-denounces-donald-trump-for-calling-somali-immigrants-garbage"
+  },
+  {
+   "outlet": "PBS News",
+   "url": "https://www.pbs.org/newshour/nation/5-things-to-know-about-the-somali-community-in-minnesota-after-trumps-attacks"
+  },
+  {
+   "outlet": "inquirer.com",
+   "url": "https://www.inquirer.com/news/nation-world/president-trump-sleepy-cabinet-meeting-oval-office-eyes-closed-20251202.html"
+  },
+  {
+   "outlet": "newrepublic.com",
+   "url": "https://newrepublic.com/article/204077/trump-press-sec-goes-full-cult-spin-mental-state-flies-off-rails"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "December second. The year's last Cabinet meeting is wrapping up, and for a big finish, Trump picks immigrants from Somalia.",
+   "visuals": [
+    "n1_re1",
+    "n1_re2",
+    "n1_mj1"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_wrongway",
+   "caption": "And we're going to go the wrong way if we keep taking in garbage into our country.",
+   "label": "via Reuters"
+  },
+  {
+   "type": "narr",
+   "text": "Garbage. About people. And he had a name ready.",
+   "visuals": [
+    "n1_gn_presser"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_omargarbage",
+   "caption": "Ilhan Omar is garbage. She's garbage. Her friends are garbage.",
+   "label": "via NBC News"
+  },
+  {
+   "type": "narr",
+   "text": "AP counted that word four times in seven seconds. Somewhere, a thesaurus just gave up. He also had a review of the whole country.",
+   "visuals": [
+    "n1_cbc_trump",
+    "n1_eu_table1",
+    "n1_eu_table2",
+    "n1_eu_aides",
+    "n1_eu_press"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_stinks",
+   "caption": "Their country stinks, and we don't want them in our country.",
+   "label": "via Milwaukee Journal Sentinel"
+  },
+  {
+   "type": "narr",
+   "text": "His then press secretary called it an epic moment. PBS ran the numbers: almost fifty eight percent of Minnesota's Somalis were born here. Of the rest, eighty seven percent are citizens.",
+   "visuals": [
+    "n1_sot_dontcare",
+    "n1_gn_community",
+    "n1_cbc_reporter",
+    "n1_gn_walz",
+    "n1_cbc_anchor"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_frey",
+   "caption": "For decades, the Somali community has added greatly to our city.",
+   "label": "via CBC News"
+  },
+  {
+   "type": "narr",
+   "text": "One man sees garbage. The mayor sees neighbors. Omar came here as a refugee child and is a citizen. The next day, a reporter asked her about it.",
+   "visuals": [
+    "n1_mjq",
+    "n1_cbc_frey1",
+    "n1_gn_event",
+    "n1_mj_omar"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_sot_omar_creepy",
+   "caption": "Weird to me is just how creepy he's been obsessed with me.",
+   "label": "via Milwaukee Journal Sentinel"
+  },
+  {
+   "type": "narr",
+   "text": "He brought a whole Cabinet. She needed one word: creepy.",
+   "visuals": [
+    "n1_gn_scrum"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "episodes": [
+  {
+   "id": "18A",
+   "out_dir": "3_продакшн/18_Trump_December_2025",
+   "frame": "1_робочі/episodes/2025-12-trump-month/stories/fifa_peace_prize/stills/y86.png",
+   "crop": [
+    300,
+    0,
+    1262,
+    1080
+   ],
+   "scale": 0.7,
+   "dx": -6,
+   "dy": 34,
+   "bright": 1.12,
+   "burst": [
+    900,
+    330
+   ],
+   "badge": [
+    "TRUMP'S MONTH",
+    "DEC 2025"
+   ],
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "hook": [
+      "WHO NEEDS",
+      "A NOBEL?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "18B",
+   "out_dir": "3_продакшн/18_Trump_December_2025",
+   "frame": "1_робочі/episodes/2025-12-trump-month/thumbs/dolls.jpg",
+   "crop": [
+    440,
+    0,
+    900,
+    415
+   ],
+   "scale": 1.62,
+   "dx": 10,
+   "dy": 0,
+   "bright": 1.2,
+   "burst": [
+    860,
+    330
+   ],
+   "badge": [
+    "TRUMP'S MONTH",
+    "DEC 2025"
+   ],
+   "variants": [
+    {
+     "file": "thumbnail_B.jpg",
+     "hook": [
+      "37 DOLLS?",
+      "TOO MANY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "18C",
+   "out_dir": "3_продакшн/18_Trump_December_2025",
+   "frame": "1_робочі/episodes/2025-12-trump-month/stories/fifa_peace_prize/stills/n45.png",
+   "crop": [
+    0,
+    130,
+    1080,
+    1330
+   ],
+   "scale": 0.68,
+   "dx": 20,
+   "dy": 30,
+   "bright": 1.1,
+   "burst": [
+    900,
+    330
+   ],
+   "badge": [
+    "TRUMP'S MONTH",
+    "DEC 2025"
+   ],
+   "variants": [
+    {
+     "file": "thumbnail_C.jpg",
+     "hook": [
+      "HIS NAME.",
+      "\"SURPRISED\""
+     ]
+    }
+   ]
+  }
+ ]
+}

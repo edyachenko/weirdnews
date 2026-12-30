@@ -1,0 +1,145 @@
+{
+ "id": "dolls_and_pencils",
+ "number": 4,
+ "headline": "Billionaire rations your kids' pencils",
+ "sources": [
+  {
+   "outlet": "GovInfo (official transcript)",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202501179/html/DCPD-202501179.htm"
+  },
+  {
+   "outlet": "Rev transcript",
+   "url": "https://www.rev.com/transcripts/trump-rally-in-pennsylvania-on-12-09-25"
+  },
+  {
+   "outlet": "GovInfo (April 30 Cabinet meeting)",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202500541/html/DCPD-202500541.htm"
+  },
+  {
+   "outlet": "Yahoo News / The Independent",
+   "url": "https://www.yahoo.com/news/articles/white-house-caught-flat-footed-194809137.html"
+  },
+  {
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/video/pennsylvania-voters-grade-economy-as-trump-calls-affordability-concerns-a-democratic-hoax/"
+  },
+  {
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2025/12/10/g-s1-101506/trumps-speech-grievances-about-immigrants"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "December ninth, a casino resort in the Poconos. A billionaire has budgeting tips for your children.",
+   "visuals": [
+    "n4_v_hall",
+    "n4_v_entrance",
+    "n4_v_wide"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_pencils",
+   "caption": "You know, you can give up certain products. You can give up pencils.",
+   "label": "via Mediaite"
+  },
+  {
+   "type": "narr",
+   "text": "Finally, a president with the courage to take on Big Pencil.",
+   "visuals": [
+    "n4_v_trucks",
+    "n4_v_aisle"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_onetwo",
+   "caption": "you know, every child can get 37 pencils. They only need one or two.",
+   "label": "via Mediaite"
+  },
+  {
+   "type": "narr",
+   "text": "And if your second grader has a third pencil, that kid is showing off.",
+   "visuals": [
+    "n4_v_front",
+    "n4_v_shopper"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_dolls",
+   "caption": "You don't need 37 dolls for your daughter. Two or three is nice,",
+   "label": "via FOX 9"
+  },
+  {
+   "type": "narr",
+   "text": "In April the ration was two. That is inflation. Before he spoke, shoppers nearby were asked about him.",
+   "visuals": [
+    "n4_v_dolltag",
+    "n4_v_couple",
+    "n4_v_wrap",
+    "n4_v_lot2"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_touch",
+   "caption": "I think he's very out of touch.",
+   "label": "via CBS News"
+  },
+  {
+   "type": "narr",
+   "text": "And she hadn't heard the pencil plan. Then he explained the price complaints.",
+   "visuals": [
+    "n4_v_lot",
+    "n4_v_signs"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_hoax",
+   "caption": "You know, they always have a hoax. The new word is affordability.",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "Case closed. Then, later in the same speech, a small problem.",
+   "visuals": [
+    "n4_v_podium",
+    "n4_v_cnn"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_cantsay",
+   "caption": "and I can't say affordability hoax, because I agree, the prices were too high,",
+   "label": "via FOX 9"
+  },
+  {
+   "type": "narr",
+   "text": "A hoax he can't call a hoax. Two days later, The Independent asked about the billionaire and the dolls. His then press secretary was ready.",
+   "visuals": [
+    "n4_v_haake",
+    "n4_v_applause",
+    "n4_v_reporter",
+    "n4_v_leavitt",
+    "n4_v_mall"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_leavitt",
+   "caption": "because he's a businessman who understands the economy and knows how to fix it,",
+   "label": "via The Independent"
+  },
+  {
+   "type": "narr",
+   "text": "And the fix is in: fewer pencils. Merry Christmas.",
+   "visuals": [
+    "n4_v_prices",
+    "n4_v_crowd"
+   ]
+  }
+ ]
+}

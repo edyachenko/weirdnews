@@ -1,0 +1,139 @@
+{
+ "id": "bad_santa_coal",
+ "number": 8,
+ "headline": "Santa gets a border check",
+ "sources": [
+  {
+   "outlet": "Roll Call Factba.se",
+   "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-santa-norad-tracking-calls-mar-a-lago-december-24-2025/"
+  },
+  {
+   "outlet": "CNN",
+   "url": "https://www.cnn.com/2025/12/24/politics/trump-santa-norad-calls"
+  },
+  {
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/donald-trump/trump-clean-coal-norad-santa-tracker-calls-children-christmas-eve-rcna250897"
+  },
+  {
+   "outlet": "Fox News (Christmas post)",
+   "url": "https://www.foxnews.com/politics/trump-lists-accomplishments-says-radical-left-scum-failing-badly-christmas-message"
+  },
+  {
+   "outlet": "UCSB Presidency Project (post time)",
+   "url": "https://www.presidency.ucsb.edu/node/393892"
+  },
+  {
+   "outlet": "CBS News (April 2025 coal order)",
+   "url": "https://www.cbsnews.com/video/trump-aims-increase-coal-production-what-concerns/"
+  },
+  {
+   "outlet": "Mediaite (Pennsylvania call)",
+   "url": "https://www.mediaite.com/politics/trump/trump-tells-child-on-santa-hotline-we-won-pennsylvania-three-times/"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Christmas Eve. The Santa hotline puts children through to the president. Why does Santa have a tracker? Border security.",
+   "visuals": [
+    "n8_v_ops",
+    "n8_v_phone",
+    "n8_v_mal",
+    "n8_v_sleigh"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_santa",
+   "caption": "that we're not infiltrating into our country a bad Santa.",
+   "label": "via NBC News"
+  },
+  {
+   "type": "narr",
+   "text": "Santa has been vetted. Next, an eight-year-old would rather not get coal. The president signed a coal order in April.",
+   "visuals": [
+    "n8_v_melsmile",
+    "n8_v_sign",
+    "n8_v_belt",
+    "n8_v_stacks"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_coal",
+   "caption": "Well, coal is, you mean clean, beautiful coal.",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "He says he's sorry. It doesn't last.",
+   "visuals": [
+    "n8_v_pile",
+    "n8_v_foxend"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_remember",
+   "caption": "No, coal is clean and beautiful, please remember that at all costs.",
+   "label": "via C-SPAN"
+  },
+  {
+   "type": "narr",
+   "text": "At all costs. For a stocking. Meanwhile the first lady is on her own call, right beside him. He has noticed.",
+   "visuals": [
+    "n8_v_headset",
+    "n8_v_map",
+    "n8_v_trumpfox",
+    "n8_v_melclose",
+    "n8_v_cnnwide"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_melania",
+   "caption": "And she's able to focus totally without listening to this.",
+   "label": "via LiveNOW from FOX"
+  },
+  {
+   "type": "narr",
+   "text": "Then Pennsylvania calls, age five, and the election is back. He lost that state in twenty twenty.",
+   "visuals": [
+    "n8_v_nbcmid",
+    "n8_v_foxmid",
+    "n8_v_mapend"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_penn",
+   "caption": "We won Pennsylvania, actually three times,",
+   "label": "via C-SPAN"
+  },
+  {
+   "type": "narr",
+   "text": "The record says two. Joe Biden won the other one. Next, the mom.",
+   "visuals": [
+    "n8_v_pennend",
+    "n8_v_nbcend"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_voted",
+   "caption": "I'll bet your mom voted properly.",
+   "label": "via C-SPAN"
+  },
+  {
+   "type": "narr",
+   "text": "That evening, his written Christmas wish to all, quote, including the Radical Left Scum. Peace on Earth.",
+   "visuals": [
+    "n8_v_wh",
+    "n8_v_cnnend",
+    "n8_v_foxlast",
+    "n8_v_maplast"
+   ]
+  }
+ ]
+}

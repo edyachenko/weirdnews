@@ -1,0 +1,163 @@
+{
+ "id": "rob_reiner_post",
+ "number": 2,
+ "headline": "Trump doubles down on Reiner post",
+ "sources": [
+  {
+   "outlet": "GovInfo (official transcript)",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202501195/html/DCPD-202501195.htm"
+  },
+  {
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2025/12/15/nx-s1-5644927/trump-rob-reiner-death-truth-social"
+  },
+  {
+   "outlet": "NOTUS",
+   "url": "https://www.notus.org/donald-trump/trump-rob-reiner-republicans-capitol-hill-ted-cruz-mike-johnson"
+  },
+  {
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/trumps-harsh-comments-rob-reiners-murder-spark-rare/story?id=128421268"
+  },
+  {
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/nick-reiner-appears-court-judge-172110513.html"
+  },
+  {
+   "outlet": "nbcnewyork.com",
+   "url": "https://www.nbcnewyork.com/news/national-international/nick-rob-reiner-murder-hearing-indictment/6547546/"
+  },
+  {
+   "outlet": "kpbs.org",
+   "url": "https://www.kpbs.org/news/politics/2025/12/15/trump-says-rob-reiner-had-trump-derangement-syndrome-in-post-on-his-death"
+  },
+  {
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/articles/trump-bashes-director-rob-reiner-195838998.html"
+  },
+  {
+   "outlet": "CBC News",
+   "url": "https://www.cbc.ca/player/play/video/9.7016860"
+  },
+  {
+   "outlet": "TODAY (NBC)",
+   "url": "https://www.today.com/video/republican-lawmakers-slam-trump-s-posts-on-rob-reiner-254496837838"
+  },
+  {
+   "outlet": "LiveNOW from FOX",
+   "url": "https://www.livenowfox.com/video/1756746"
+  },
+  {
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/meet-the-press/video/trump-doubles-down-on-disparaging-comments-about-rob-reiner-s-death-254469701994"
+  },
+  {
+   "outlet": "CNN",
+   "url": "https://www.cnn.com/2025/12/16/politics/video/cnn-sitroom-blitzer-brown-don-bacon-rob-michele-reiner-trump-response"
+  },
+  {
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/video/trump-mocks-rob-reiner-hours-after-director-death/"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "December fifteenth. Director Rob Reiner and his wife Michele had been found dead. The president posted condolences, mostly about the president.",
+   "visuals": [
+    "n2_v_mtp_star",
+    "n2_v_mtp_2016a",
+    "n2_v_fox_turn",
+    "n2_v_today_post",
+    "n2_v_cbs_post"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_post",
+   "caption": "affliction with a mind-crippling disease known as Trump derangement syndrome.",
+   "label": "via TODAY (NBC)"
+  },
+  {
+   "type": "narr",
+   "text": "Republicans objected within hours. That afternoon in the Oval Office, a reporter offered him the easiest exit there is.",
+   "visuals": [
+    "n2_v_sr_johnson",
+    "n2_v_gma_wide",
+    "n2_sot_career",
+    "n2_v_gma_podium"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_question",
+   "caption": "after the murder of Rob Reiner. Do you stand by that post?",
+   "label": "via CBC News"
+  },
+  {
+   "type": "narr",
+   "text": "One word would have done it.",
+   "visuals": [
+    "n2_v_gma_close"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_fan",
+   "caption": "...He was a deranged person as far as Trump is concerned.",
+   "label": "via CBC News"
+  },
+  {
+   "type": "narr",
+   "text": "Two people were dead, and the topic was still who liked Donald Trump. He had a closing statement, too.",
+   "visuals": [
+    "n2_v_mtp_2016b",
+    "n2_v_sr_reiner",
+    "n2_v_today_portrait",
+    "n2_v_mtp_trump"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_country",
+   "caption": "in any way, shape, or form. I thought he was very bad for our country.",
+   "label": "via NBC News"
+  },
+  {
+   "type": "narr",
+   "text": "Some in his party had had enough. Congressman Thomas Massie called it inappropriate and disrespectful. Marjorie Taylor Greene called this a family tragedy, not about politics.",
+   "visuals": [
+    "n2_v_today_wh",
+    "n2_v_cbs_massie_z",
+    "n2_v_gma_massie_z",
+    "n2_v_gma_mtg_z"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_bacon",
+   "caption": "...you've got to have a little bit of decency.",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "In the Senate, John Kennedy had advice.",
+   "visuals": [
+    "n2_v_today_capitol"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_kennedy",
+   "caption": "I think President Trump should have said nothing.",
+   "label": "via TODAY (NBC) / CNN"
+  },
+  {
+   "type": "narr",
+   "text": "Free advice. He had already turned it down.",
+   "visuals": [
+    "n2_v_gma_gesture"
+   ]
+  }
+ ]
+}

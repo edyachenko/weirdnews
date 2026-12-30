@@ -1,0 +1,111 @@
+{
+ "id": "leavitt_lips",
+ "number": 3,
+ "headline": "Trump rates his press secretary's lips",
+ "sources": [
+  {
+   "outlet": "GovInfo",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202501179/html/DCPD-202501179.htm"
+  },
+  {
+   "outlet": "Rev",
+   "url": "https://www.rev.com/transcripts/trump-rally-in-pennsylvania-on-12-09-25"
+  },
+  {
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/articles/trump-gushes-over-karoline-leavitt-150645903.html"
+  },
+  {
+   "outlet": "The Independent",
+   "url": "https://www.yahoo.com/news/articles/trump-again-makes-weird-statement-135039456.html"
+  },
+  {
+   "outlet": "AOL",
+   "url": "https://www.aol.com/news/trump-again-makes-weird-statement-135039070.html"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "December ninth. The president is giving a speech about what things cost, and naturally stops it to introduce his then press secretary.",
+   "visuals": [
+    "n3_v_plane",
+    "n3_v_arms",
+    "n3_v_aisle"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_superstar",
+   "caption": "our superstar today, Karoline. Stand up, Karoline.",
+   "label": "via FOX 9"
+  },
+  {
+   "type": "narr",
+   "text": "Stand up. Not to explain anyone's grocery bill. Just stand, so the review can begin.",
+   "visuals": [
+    "n3_v_signs1",
+    "n3_v_room6",
+    "n3_v_cart"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_face",
+   "caption": "...that beautiful face and those lips that don't stop. Pop, pop, pop,",
+   "label": "via FOX 9"
+  },
+  {
+   "type": "narr",
+   "text": "Sound effects. From the president. In the economy speech. The prices will have to wait.",
+   "visuals": [
+    "n3_v_fullcart",
+    "n3_v_brief6",
+    "n3_v_signs2"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_gun",
+   "caption": "like a little machine gun. She's got no fear.",
+   "label": "via FOX 9"
+  },
+  {
+   "type": "narr",
+   "text": "And it's a rerun. Here he is on Newsmax in August. Same material, comfier chair.",
+   "visuals": [
+    "n3_v_load",
+    "n3_v_point",
+    "n3_sot_easier"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_aug",
+   "caption": "...the way they move, they move like she's a machine gun.",
+   "label": "via Newsmax"
+  },
+  {
+   "type": "narr",
+   "text": "The host smiles. October, Air Force One.",
+   "visuals": [
+    "n3_v_grin",
+    "n3_v_press"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_oct",
+   "caption": "And those lips, they move like a machine gun, right?",
+   "label": "via The Independent"
+  },
+  {
+   "type": "narr",
+   "text": "Most comics retire a joke. This one just gets a bigger venue, and a bigger plane.",
+   "visuals": [
+    "n3_v_signs3",
+    "n3_v_room4"
+   ]
+  }
+ ]
+}

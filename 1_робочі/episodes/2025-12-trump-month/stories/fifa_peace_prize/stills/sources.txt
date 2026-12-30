@@ -1,0 +1,14 @@
+Thumbnail still candidates. Host-feed frames are FIFA's picture carried by the outlet named.
+y86.png   BEST: medal close-up, face large, no chyron. The Independent via Yahoo News, t=86s. UPSCALED from 960x540.
+y279.png  close-up, medal, speaking into mic. Independent/Yahoo, t=279s. upscaled from 960x540.
+y342.png  close-up, medal, speaking into mic. Independent/Yahoo, t=342s. upscaled from 960x540.
+y84.png   Trump with medal, Infantino and trophy. Independent/Yahoo, t=84s. upscaled from 960x540.
+c20.png   medal on, wide shot, native 1920x1080. CBS News, t=20s. chyron bottom: crop.
+c60.png   medal on, speaking, native 1920x1080. CBS News, t=60s. chyron bottom: crop.
+n2.png    red carpet, very big face, NO medal (before ceremony). NBC News short, native 1080x1920, t=2s. NBC bug top right.
+n45.png   red carpet, big face, open mouth, NO medal. NBC News short, native 1080x1920, t=45s.
+
+URLs
+Independent/Yahoo: https://www.yahoo.com/news/videos/trump-given-newly-created-peace-181254725.html
+CBS: https://www.cbsnews.com/video/trump-awarded-inaugural-fifa-peace-prize-as-2026-mens-world-cup-draw-occurs/
+NBC: https://www.nbcnews.com/video/shorts/trump-speaks-to-reporters-at-world-cup-draw-253820997669

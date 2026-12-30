@@ -1,0 +1,13 @@
+# rob_reiner_post notes
+- Sources are all off YouTube (no YouTube requests made): CBC, LiveNOW from FOX, NBC News, TODAY, ABC News, CBS News, CNN pages; yt-dlp/ffmpeg on the public page or stream URLs.
+- Trump's lines: Dec 15 Oval Office (Mexican Border Defense Medal event). SOTs from CBC, LiveNOW and NBC uploads of one pool camera, so those shots look alike.
+- "I thought he was very bad for our country": official transcript and the CBC, Fox and NBC full-file transcriptions hear "he"; the short-excerpt transcription heard "it". Caption uses "he".
+- The reporter's question is cut to its second half ("after the murder of Rob Reiner. Do you stand by that post?"); narration says Republicans objected.
+- Post SOT is an NBC correspondent (Garrett Hake voiceover) reading over the TODAY post graphic (Dec 16).
+- Bacon: CNN Situation Room, Dec 16. Kennedy: CNN hallway tape inside TODAY (Dec 16). Narration gives no day for either. Massie/Greene: quote cards, their written posts.
+- Bacon's next sentence mentions the case and the son: excerpt ends before it. Lawler and Greene posts that mention the son were not used.
+- v_mtp_2016a/b are the July 28, 2016 interview (labelled on screen): never present as December 2025.
+- v_sr_reiner is undated CNN file footage.
+- No comic inserts by brief; the reactions are Bacon and Kennedy.
+- The GMA clips come from the ABC News story page video (251216); source_url is that page.
+- Bacon caption follows the short-excerpt transcription ("you've got"); the full-file pass heard "you got".

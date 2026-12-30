@@ -2,7 +2,7 @@
  "slug": "2025-12-trump-month",
  "title": "Trump's Month: December 2025",
  "period": "2025-12-01..2025-12-31",
- "status": "phase A done 2026-12-29; intro, outro and visuals are written in phase B",
+ "status": "phase B, render 2026-12-30",
  "voice": {
   "voice": "kokoro:am_michael",
   "rate": "-5%"
@@ -405,5 +405,28 @@
    }
   ],
   "note": "Quoted words match transcripts; confirm by ear in phase B. 'Surprised' is one word of 'And I was surprised by it.'"
+ },
+ "intro": {
+  "text": "December, twenty twenty-five. The president vetted Santa, rationed dolls, and hung a peace prize around his own neck. That is the respectable part. Eight stories. The worst comes last.",
+  "visuals": [
+   "stories/bad_santa_coal/clips/n8_x3.mp4",
+   "stories/bad_santa_coal/clips/n8_x5.mp4",
+   "stories/trump_kennedy_center/clips/n6_v_lift.mp4",
+   "stories/bad_santa_coal/clips/n8_v_nbcwide.mp4",
+   "stories/bad_santa_coal/clips/n8_x1.mp4"
+  ]
+ },
+ "outro": {
+  "text": "So that was December. A bad Santa, a surprise with his own name on it, a medal, thirty-seven dolls, and a word he used for human beings. Which one was the worst? Give us a number in the comments, and subscribe.",
+  "visuals": [
+   "stories/bad_santa_coal/clips/n8_v_foxwide.mp4",
+   "stories/bad_santa_coal/clips/n8_x4.mp4",
+   "stories/trump_kennedy_center/clips/n6_v_tarpwide.mp4",
+   "stories/trump_kennedy_center/clips/n6_v_night.mp4",
+   "stories/leavitt_lips/clips/n3_x1.mp4",
+   "stories/bad_santa_coal/clips/n8_x2.mp4",
+   "stories/leavitt_lips/clips/n3_v_line.mp4",
+   "stories/bad_santa_coal/clips/n8_x6.mp4"
+  ]
  }
 }

@@ -1,0 +1,117 @@
+{
+ "id": "rachel_scott_obnoxious",
+ "number": 7,
+ "headline": "Release the video? Trump forgets fast",
+ "sources": [
+  {
+   "outlet": "GovInfo (official transcript, Dec 3)",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202501158/html/DCPD-202501158.htm"
+  },
+  {
+   "outlet": "GovInfo (official transcript, Dec 8)",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202501176/html/DCPD-202501176.htm"
+  },
+  {
+   "outlet": "AOL",
+   "url": "https://www.aol.com/news/trump-rips-female-reporter-most-215127969.html"
+  },
+  {
+   "outlet": "Yahoo News",
+   "url": "https://ca.news.yahoo.com/rachel-scott-parries-posting-video-035055753.html"
+  },
+  {
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/video/trump-walks-back-comments-about-releasing-remaining-sept-2-boat-strikes-video-i-didnt-say-that/"
+  },
+  {
+   "outlet": "The Daily Beast / MS NOW",
+   "url": "https://www.thedailybeast.com/ms-now-host-nicolle-wallace-blasts-donald-trump-after-new-jab-at-female-reporter-this-is-sick-st"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "December third. Will he release video of the second strike on a boat on September second? He sounds very relaxed.",
+   "visuals": [
+    "n7_cbs_dec3",
+    "n7_cbs_hegseth",
+    "n7_nbc_dec3b",
+    "n7_nbc_dec3c"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_noproblem",
+   "caption": "...whatever they have, we'd certainly release. No problem.",
+   "label": "via NBC News"
+  },
+  {
+   "type": "narr",
+   "text": "Five days later, at a farm aid roundtable, ABC's Rachel Scott reminds him.",
+   "visuals": [
+    "n7_wide_farm1",
+    "n7_split_reporter",
+    "n7_wide_bessent"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_didntsay",
+   "caption": "I didn't say that. That's, you said that. I didn't say that. This is ABC fake news.",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "Sure. She said it. Using his voice, at his desk. Then he handed it to Pete Hegseth, and polled the farm table.",
+   "visuals": [
+    "n7_nbc_dec3d",
+    "n7_cbs_monday",
+    "n7_wide_rollins",
+    "n7_wide_farm2"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_cory",
+   "caption": "Do you feel okay about that, Cory? Keep us safe.",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "Back to Cory. Nope.",
+   "visuals": [
+    "n7_close_a"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_obnoxious",
+   "caption": "...You're the most obnoxious reporter in the whole place.",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "He told her. Twice. Opposite answers, but twice.",
+   "visuals": [
+    "n7_close_b",
+    "n7_cbs_studio"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_terrible",
+   "caption": "You are an obnoxious, a terrible, actually a terrible reporter.",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "Terrible: someone who remembers Wednesday. Scott posted the old clip. The White House said gender was not a factor. Shelf life of no problem: five days.",
+   "visuals": [
+    "n7_cbs_table",
+    "n7_nbc_hegseth",
+    "n7_wide_rollins2",
+    "n7_db_farm"
+   ]
+  }
+ ]
+}

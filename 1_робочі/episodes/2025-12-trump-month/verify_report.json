@@ -1,0 +1,143 @@
+{
+  "final_duration_s": 625.1,
+  "final_dims": "1920x1080",
+  "has_audio": true,
+  "total_runtime_s": 619.436295304348,
+  "sot_pct": 34.5344477909379,
+  "real_pct": 100.0,
+  "stock_pct": 0.0,
+  "longest_excerpt_s": 5.1051,
+  "max_excerpts_per_source": 7,
+  "source_excerpt_counts": {
+    "https://www.fox29.com/video/1752094": 3,
+    "https://www.fox9.com/video/1754021": 7,
+    "https://www.nbcnews.com/politics/donald-trump/trump-clean-coal-norad-santa-tracker-calls-children-christmas-eve-rcna250897": 1,
+    "https://www.cnn.com/2025/12/24/politics/trump-santa-norad-calls": 1,
+    "https://www.mediaite.com/politics/trump/trump-rebuts-child-who-said-she-doesnt-want-coal-for-christmas-coal-is-clean-and-beautiful-please-remember-that/": 1,
+    "https://www.livenowfox.com/video/1758607": 1,
+    "https://www.mediaite.com/politics/trump/trump-tells-child-on-santa-hotline-we-won-pennsylvania-three-times/": 2,
+    "https://www.nbcnews.com/nightly-news/video/trump-to-release-video-of-second-strike-on-alleged-drug-boat-253616709977": 1,
+    "https://www.mediaite.com/politics/trump-rages-at-obnoxious-reporter-after-follow-up-on-releasing-boat-strike-clip": 4,
+    "https://www.foxnews.com/video/6386715787112": 1,
+    "https://www.goodmorningamerica.com/video/128528280": 1,
+    "https://www.cnn.com/2025/12/18/politics/video/donald-trump-kennedy-center-republicans-gop-congress-jake-tapper-lead": 2,
+    "https://www.cbsnews.com/video/kennedy-family-reacts-to-trump-being-added-to-kennedy-centers-name": 1,
+    "https://www.cbsnews.com/video/judge-orders-trumps-name-be-removed-from-kennedy-center/": 1,
+    "https://www.yahoo.com/news/videos/trump-given-newly-created-peace-181254725.html": 2,
+    "https://www.foxnews.com/video/6386204725112": 2,
+    "https://www.yahoo.com/news/videos/trump-wanders-bizarre-riff-not-141946647.html": 2,
+    "https://www.cbsnews.com/video/pennsylvania-voters-grade-economy-as-trump-calls-affordability-concerns-a-democratic-hoax/": 1,
+    "https://www.cnn.com/2025/12/09/politics/video/trump-affordability-hoax-pennsylvania-speech-digvid": 1,
+    "https://www.yahoo.com/news/articles/white-house-caught-flat-footed-194809137.html": 1,
+    "https://ca.news.yahoo.com/president-expressed-fondness-young-press-024609610.html": 1,
+    "https://www.yahoo.com/news/articles/trump-again-makes-weird-statement-135039456.html": 1,
+    "https://www.today.com/video/republican-lawmakers-slam-trump-s-posts-on-rob-reiner-254496837838": 2,
+    "https://www.cbc.ca/player/play/video/9.7016860": 2,
+    "https://www.nbcnews.com/meet-the-press/video/trump-doubles-down-on-disparaging-comments-about-rob-reiner-s-death-254469701994": 1,
+    "https://www.cnn.com/2025/12/16/politics/video/cnn-sitroom-blitzer-brown-don-bacon-rob-michele-reiner-trump-response": 1,
+    "https://www.youtube.com/watch?v=lfT4EUEDx9o": 1,
+    "https://www.nbcnews.com/now/video/trump-calls-rep-ilhan-omar-garbage-during-cabinet-meeting-253457477960": 1,
+    "https://www.youtube.com/watch?v=DnkecT7mSmM": 2,
+    "https://www.youtube.com/watch?v=e0t7AhssnTQ": 1
+  },
+  "longest_uninterrupted_narr_s": 17.826086956521742,
+  "n_random_frames": 12,
+  "sot_beats_total": 58,
+  "freezes_found": [
+    {
+      "start": 13.633333,
+      "duration": 2.3
+    }
+  ],
+  "freezes_outside_sot": [],
+  "freeze_check_pass": true,
+  "timeline_beats": 116,
+  "drift": {
+    "total_duration_s": 625.033,
+    "n_checkpoints": 10,
+    "checkpoints": [
+      {
+        "beat": "001_intro_sot.mp4",
+        "kind": "sot",
+        "expected_s": 0.0,
+        "actual_s": 0.0,
+        "drift_ms": 0.0,
+        "match_score": 0.935
+      },
+      {
+        "beat": "013_bad_santa_coal_sot.mp4",
+        "kind": "sot",
+        "expected_s": 70.7,
+        "actual_s": 70.7,
+        "drift_ms": 0.0,
+        "match_score": 0.675
+      },
+      {
+        "beat": "024_rachel_scott_obnoxious_sot.mp4",
+        "kind": "sot",
+        "expected_s": 134.833,
+        "actual_s": 134.833,
+        "drift_ms": 0.0,
+        "match_score": 0.925
+      },
+      {
+        "beat": "037_trump_kennedy_center_sot.mp4",
+        "kind": "sot",
+        "expected_s": 196.633,
+        "actual_s": 196.633,
+        "drift_ms": 0.0,
+        "match_score": 1.032
+      },
+      {
+        "beat": "049_fifa_peace_prize_narr.mp4",
+        "kind": "narr",
+        "expected_s": 270.3,
+        "actual_s": 270.3,
+        "drift_ms": 0.0,
+        "match_score": 1.225
+      },
+      {
+        "beat": "061_dolls_and_pencils_sot.mp4",
+        "kind": "sot",
+        "expected_s": 339.133,
+        "actual_s": 339.133,
+        "drift_ms": 0.0,
+        "match_score": 0.99
+      },
+      {
+        "beat": "073_leavitt_lips_narr.mp4",
+        "kind": "narr",
+        "expected_s": 405.6,
+        "actual_s": 405.6,
+        "drift_ms": 0.0,
+        "match_score": 1.311
+      },
+      {
+        "beat": "084_rob_reiner_post_narr.mp4",
+        "kind": "narr",
+        "expected_s": 469.867,
+        "actual_s": 469.867,
+        "drift_ms": 0.0,
+        "match_score": 1.11
+      },
+      {
+        "beat": "095_somali_garbage_narr.mp4",
+        "kind": "narr",
+        "expected_s": 528.067,
+        "actual_s": 528.067,
+        "drift_ms": 0.0,
+        "match_score": 1.201
+      },
+      {
+        "beat": "106_outro_narr.mp4",
+        "kind": "narr",
+        "expected_s": 609.6,
+        "actual_s": 609.6,
+        "drift_ms": 0.0,
+        "match_score": 1.138
+      }
+    ],
+    "max_drift_ms": 0.0,
+    "pass_under_50ms": true
+  }
+}

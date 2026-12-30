@@ -1,0 +1,14 @@
+# somali_garbage notes
+- Event: Dec 2, 2025 Cabinet meeting, closing remarks. Trump lines checked by local transcription of Reuters, Global News and Milwaukee Journal Sentinel uploads.
+- Wording: audio has "Somebody would say" (Rev), not the official "Some of you'll say". Omar: "what is weird to me is just how creepy he's been obsessed with me"; the SOT starts at "weird".
+- "Creepy" in narration: her written statement "His obsession with me is creepy" (Al Jazeera).
+- Dates: Omar interview (MJS) and clip n1_mjq (Trump in the Oval Office) are Dec 3; used only in the "next day" narr beat. Frey presser is Dec 2 ("Yesterday" on CBC's Dec 3 chyron).
+- Global News b-roll of Walz, Omar (presser, scrum, event) and the sign-holding presser is undated file footage: never present as Dec 2.
+- Vance/others: no usable shot of the table reaction, so nothing is said about him. "Cheers" is attributed to Reuters, "epic" to Leavitt (quoted statement, no clip).
+- PBS figures used as published: almost 58% US-born (Somalis in Minnesota), 87% of foreign-born naturalized. No 95% figure.
+- Reaction inserts: two searches found no late-night/satire segment. The two reactions are real ones: Mayor Frey and Rep. Omar.
+- Only one Trump camera angle (pool) exists in these uploads; cut with b-roll from Global News and CBC.
+- CBC's "most of whom are US citizens" line was not used: audio of the downloaded file ends at 206.4 s, mid-sentence.
+- YouTube: one 403 on PBS rjHqtqD0pKg (optional b-roll); all requests stopped, nothing essential missing.
+- Follow-up: the Omar line now comes from NBC News' own site (Trump on screen). Wide room and aide/press shots come from Euronews' own site (Dec 3 package on the Dec 2 meeting); they carry Euronews on-screen text. Not placed at the exact moment of the line: state only what is visible, no reaction claims.
+- n1_gn_event had been a Trump frame by mistake; it is now Global's file shot of Omar (muted, cut from the old SOT).

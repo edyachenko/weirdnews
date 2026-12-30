@@ -1,0 +1,144 @@
+{
+ "id": "trump_kennedy_center",
+ "number": 6,
+ "headline": "Trump is 'surprised' by his own name",
+ "sources": [
+  {
+   "outlet": "GovInfo",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202501205/html/DCPD-202501205.htm"
+  },
+  {
+   "outlet": "GovInfo, Aug. 2025 remarks",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202500846/html/DCPD-202500846.htm"
+  },
+  {
+   "outlet": "Yahoo News",
+   "url": "https://www.yahoo.com/news/articles/trump-could-rename-kennedy-center-210257604.html"
+  },
+  {
+   "outlet": "PBS News",
+   "url": "https://www.pbs.org/newshour/nation/trumps-handpicked-board-votes-to-rename-performing-arts-center-the-trump-kennedy-center"
+  },
+  {
+   "outlet": "CNN",
+   "url": "https://www.cnn.com/2025/12/18/politics/video/donald-trump-kennedy-center-republicans-gop-congress-jake-tapper-lead"
+  },
+  {
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/video/kennedy-family-reacts-to-trump-being-added-to-kennedy-centers-name"
+  },
+  {
+   "outlet": "PBS News, ruling",
+   "url": "https://www.pbs.org/newshour/politics/judge-says-kennedy-center-board-violated-law-putting-trumps-name-on-building-blocks-closure"
+  },
+  {
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/06/12/trump-loses-kennedy-center-name.html"
+  },
+  {
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/07/08/nx-s1-5886099/appeals-court-denies-president-trumps-request-to-halt-removing-his-name-from-the-kennedy-center"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "December eighteenth. A board PBS calls Trump's handpicked board votes to put his name on the Kennedy Center. Reaction?",
+   "visuals": [
+    "n6_v_aerial",
+    "n6_v_question",
+    "n6_v_jfkphoto"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_surprised",
+   "caption": "And I was surprised by it, and I was honored by it.",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "Surprised! By his own board. Here he is back in August.",
+   "visuals": [
+    "n6_v_carpet",
+    "n6_v_desk"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_week",
+   "caption": "But we're not prepared to do that quite yet, maybe in a week or so.",
+   "label": "via ABC News"
+  },
+  {
+   "type": "narr",
+   "text": "Psychic. The White House said unanimous. Congresswoman Beatty was on that call.",
+   "visuals": [
+    "n6_v_web",
+    "n6_v_hall",
+    "n6_v_website"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_muted",
+   "caption": "ask why, and immediately I was muted.",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "And it got better.",
+   "visuals": [
+    "n6_v_podium"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_unmuted",
+   "caption": "We then got a message and said, participants will not be unmuted.",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "Unanimous is easy with a mute button. Next day, up went his name. Kennedy's great-nephew Joe says federal law protects the old one.",
+   "visuals": [
+    "n6_v_cranes",
+    "n6_v_workers",
+    "n6_v_tarp",
+    "n6_v_close",
+    "n6_v_jfkname",
+    "n6_v_install"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_apple",
+   "caption": "He can call an apple a banana. He can say down is up...",
+   "label": "via CBS News"
+  },
+  {
+   "type": "narr",
+   "text": "May twenty-ninth, twenty twenty-six. Judge Cooper reads that law.",
+   "visuals": [
+    "n6_v_letters",
+    "n6_v_facade"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_judge",
+   "caption": "quote, Congress gave the Kennedy Center its name and only Congress can change it.",
+   "label": "via CBS News"
+  },
+  {
+   "type": "narr",
+   "text": "In June, his name came off. The appeal was still pending in July. He must be so surprised.",
+   "visuals": [
+    "n6_v_scaffold",
+    "n6_v_tarps",
+    "n6_v_takedown",
+    "n6_v_covered"
+   ]
+  }
+ ]
+}

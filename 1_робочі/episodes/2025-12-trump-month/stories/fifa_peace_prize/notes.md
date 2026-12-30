@@ -1,0 +1,11 @@
+# fifa_peace_prize notes
+- Ceremony picture is FIFA's host feed whoever uploads it: Content ID risk on n5_sot_medal/wear/honors/safer and muted n5_v_stage, inf, box, medalclose, cert, handshake, walkoff, cbswide (8 short muted host shots; drop these first if a claim arrives; stage shows a FIFA bug).
+- Sources are outlets' own sites (FOX 29, The Independent on Yahoo, CBS, NBC, Fox News, ABC7). Incident: one yt-dlp metadata probe of the whitehouse.gov video page followed its YouTube embed (video xruia1Co3VM, metadata only, nothing downloaded) before this was noticed; no further YouTube requests.
+- Wording checked by local transcription of each SOT: all match. Audio "medal" transcribes as "metal" in one pass; the published transcript says medal. n5_sot_medal starts mid-sentence at "medal" (full line: "There is also a beautiful medal for you...", over 5 s).
+- n5_sot_threeyearold is cut before "and he will be happy". It is Ana Navarro on The View (Dec 8), carried by Fox News; ABC bug stays visible.
+- n5_sot_reporter: CBS's Willie James Inman relaying Trump's red-carpet remark (Dec 5).
+- Caracas shots are January 3, 2026; the date is spoken in narration. Do not caption them as December.
+- "FIFA published no criteria" is attributed to HRW (Dec 10, 2025). No outcome of the FairSquare complaint found; none claimed. Revamp: FIFA Council, December 2026.
+- YMCA performance: not used, not mentioned.
+- Newsom spoof not used: a posted image, no video found. No late-night clip found outside YouTube; reactions are the two The View inserts.
+- FOX 29 is 720p (the highres file returns 403, left alone). The Independent is 960x540. NBC shorts are vertical (renderer blur-fills).
