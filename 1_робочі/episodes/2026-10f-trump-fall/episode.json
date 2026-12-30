@@ -1,9 +1,9 @@
 {
   "slug": "2026-10f-trump-fall",
-  "title": "Trump's Fall: September 15 - October 31, 2026",
+  "title": "Trump's Fall: Sept 15 - Oct 31",
   "period": "2026-09-15..2026-10-31",
   "folder": "17_Trump_Fall_2026",
-  "status": "phase A done 2026-12-29, waiting for phase B",
+  "status": "phase B done 2026-12-30: rendered 9:47, waiting for the owner",
   "voice": {
     "voice": "kokoro:am_michael",
     "rate": "-5%"
@@ -207,5 +207,33 @@
     "n3_autopen_for_xi",
     "n2_tiger_ai",
     "n1_sick_person"
+  ],
+  "intro": {
+    "text": "Fall, twenty twenty-six. The President flinched at his own flyover, hugged a tiger that does not exist, and asked a reporter if he was a sick person. Eight stories. The Oval Office comes last.",
+    "visuals": [
+      "stories/n5_xi_jinping_bomber_flinch/clips/n5_spare_1.mp4",
+      "stories/n4_leakers_shot/clips/n4_spare_1.mp4",
+      "stories/n5_xi_jinping_bomber_flinch/clips/n5_spare_3.mp4",
+      "stories/n1_sick_person/clips/n1_spare_1.mp4"
+    ]
+  },
+  "outro": {
+    "text": "So that was the fall. A flinch, a tiger, an autopen on the wall, and one reporter told to be careful. Which was the weirdest? Leave a number in the comments, and subscribe. November was next.",
+    "visuals": [
+      "stories/n5_xi_jinping_bomber_flinch/clips/n5_spare_2.mp4",
+      "stories/n8_drug_factories/clips/n8_spare_3.mp4",
+      "stories/n4_leakers_shot/clips/n4_spare_2.mp4",
+      "stories/n8_drug_factories/clips/n8_spare_1.mp4"
+    ]
+  },
+  "cold_open_order": [
+    "n1_sick_person",
+    "n4_leakers_shot",
+    "n5_xi_jinping_bomber_flinch",
+    "n8_drug_factories",
+    "n7_melania_impossible",
+    "n6_steel_doze",
+    "n3_autopen_for_xi",
+    "n2_tiger_ai"
   ]
 }

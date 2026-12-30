@@ -1,0 +1,124 @@
+{
+  "id": "n4_leakers_shot",
+  "number": 4,
+  "headline": "\"Leakers Should Be Shot\"",
+  "sources": [
+    {
+      "outlet": "The American Presidency Project",
+      "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-arizona-republican-candidates-bullhead-city-arizona"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://www.nbcnews.com/politics/donald-trump/president-says-government-officials-who-leak-to-media-should-be-shot-rcna603613"
+    },
+    {
+      "outlet": "TIME",
+      "url": "https://time.com/article/2026/10/15/trump-leakers-shot-journalists-arizona-rally/"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "Somebody leaked a war secret. The President has sentencing ideas.",
+      "visuals": [
+        "n4_v01",
+        "n4_v02"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_anchor",
+      "caption": "President Trump hitting the campaign trail today. He stopped in Bullhead City.",
+      "label": "via FOX 10 Phoenix"
+    },
+    {
+      "type": "narr",
+      "text": "The sentencing hearing was a midterm rally.",
+      "visuals": [
+        "n4_v03"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_jail",
+      "caption": "... some sleazebag. They ought to go to jail and be shot.",
+      "label": "via KTNV"
+    },
+    {
+      "type": "narr",
+      "text": "The secret: when the bombers left for Iran.",
+      "visuals": [
+        "n4_v04"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_time",
+      "caption": "But they leaked that we were leaving at 12:07 from Missouri,",
+      "label": "via KTNV"
+    },
+    {
+      "type": "narr",
+      "text": "Thank you, Commander in Chief, for telling the whole rally. He says the leak forced a delay, unconfirmed.",
+      "visuals": [
+        "n4_v05",
+        "n4_v06"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_pilots",
+      "caption": "So I called off the raid. And you know the unhappiest people were the pilots.",
+      "label": "via KTNV"
+    },
+    {
+      "type": "narr",
+      "text": "Sad pilots. Two days later, he says, they flew. Then came the verdict.",
+      "visuals": [
+        "n4_v07",
+        "n4_v08"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_shot",
+      "caption": "Leakers should be, in my opinion, leakers should be shot.",
+      "label": "via NBC"
+    },
+    {
+      "type": "narr",
+      "text": "Just his opinion, as a man who commands the military. Then he found the press.",
+      "visuals": [
+        "n4_v09",
+        "n4_v10"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_press",
+      "caption": "They're very, they're almost as bad as a leaker, because they leak.",
+      "label": "via KTNV"
+    },
+    {
+      "type": "narr",
+      "text": "Silver for reporters. He did not say shoot them. NBC reads the raid as June twenty twenty five.",
+      "visuals": [
+        "n4_v11",
+        "n4_v12"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_polls",
+      "caption": "So he used today's rally to get Republicans to the polls.",
+      "label": "via News 3 Las Vegas"
+    },
+    {
+      "type": "narr",
+      "text": "Midterm message delivered, flight schedule included.",
+      "visuals": [
+        "n4_v13"
+      ]
+    }
+  ]
+}

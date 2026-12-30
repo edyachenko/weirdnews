@@ -1,0 +1,127 @@
+{
+  "id": "n5_xi_jinping_bomber_flinch",
+  "number": 5,
+  "headline": "Trump Flinches at His Own Flyover",
+  "sources": [
+    {
+      "outlet": "The Independent via Yahoo",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-flinched-next-china-xi-122644574.html"
+    },
+    {
+      "outlet": "Newsweek",
+      "url": "https://www.newsweek.com/china-xi-trump-j36-flyover-12482911"
+    },
+    {
+      "outlet": "ABC News",
+      "url": "https://www.goodmorningamerica.com/video/136699288"
+    },
+    {
+      "outlet": "TMZ",
+      "url": "https://www.tmz.com/2026/09/24/president-trump-startled-during-military-flyover/"
+    },
+    {
+      "outlet": "Euronews",
+      "url": "https://www.euronews.com/video/2026/09/24/trump-welcomes-xi-jinping-with-red-carpet-military-honours-and-flyover"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "Rule one of showing off your bombers: remember you ordered them.",
+      "visuals": [
+        "n5_v01",
+        "n5_v02"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_reporter",
+      "caption": "President Trump and the First Lady traveling to Joint Base Andrews",
+      "label": "via ABC News"
+    },
+    {
+      "type": "narr",
+      "text": "On September twenty-third, Xi Jinping got the red carpet.",
+      "visuals": [
+        "n5_v03",
+        "n5_v04"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_salute",
+      "caption": "cannons assembled to fire off a salute, the President with a warm greeting,",
+      "label": "via ABC News"
+    },
+    {
+      "type": "narr",
+      "text": "Then the anthem. Then two B-one bombers, right overhead.",
+      "visuals": [
+        "n5_v05",
+        "n5_v06"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n5_v07",
+      "caption": "[B-1 bombers pass overhead]",
+      "label": "via Euronews"
+    },
+    {
+      "type": "narr",
+      "text": "Trump winced. Xi looked up, like he was checking for rain. Newsweek says Trump told him that was really loud. He ordered it.",
+      "visuals": [
+        "n5_v08",
+        "n5_v09",
+        "n5_v10"
+      ]
+    },
+    {
+      "type": "narr",
+      "text": "In May, he was warmer.",
+      "visuals": [
+        "n5_v12"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_great",
+      "caption": "You're a great leader, I say it to everybody. You're a great leader.",
+      "label": "Beijing, May · via ABC News"
+    },
+    {
+      "type": "narr",
+      "text": "He knows people object. He came prepared.",
+      "visuals": [
+        "n5_v13"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_truth",
+      "caption": "but I say it anyway because it's true. I only say the truth.",
+      "label": "Beijing, May · via ABC News"
+    },
+    {
+      "type": "narr",
+      "text": "A Republican senator disagreed.",
+      "visuals": [
+        "n5_v16"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_wicker",
+      "caption": "a brutal, unelected, and oppressive dictator",
+      "label": "Sen. Wicker · via ABC News"
+    },
+    {
+      "type": "narr",
+      "text": "Great leader or brutal dictator, one thing is settled. In a staring contest with a bomber, Xi wins.",
+      "visuals": [
+        "n5_v18",
+        "n5_v14"
+      ]
+    }
+  ]
+}

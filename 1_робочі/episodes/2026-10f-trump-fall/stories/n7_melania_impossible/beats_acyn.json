@@ -1,0 +1,110 @@
+{
+ "id": "n7_melania_impossible",
+ "number": 7,
+ "headline": "Melania's Note: Please, Never",
+ "sources": [
+  {
+   "outlet": "American Presidency Project (transcript)",
+   "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina"
+  },
+  {
+   "outlet": "Yahoo",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-reveals-melania-hates-1-145514172.html"
+  },
+  {
+   "outlet": "FOX Carolina",
+   "url": "https://www.foxcarolina.com/video/2026/10/22/sen-darline-graham-appears-stage-with-pres-trump-upstate-midterm-rally/"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Trump went to South Carolina to campaign, and ended up reviewing life at home.",
+   "visuals": [
+    "n7_v01",
+    "n7_v02"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_amazing",
+   "caption": "Isn't he amazing? Absolutely amazing.",
+   "label": "Sen. Darline Graham \u00b7 via FOX Carolina"
+  },
+  {
+   "type": "narr",
+   "text": "A glowing notice. Naturally, he wanted one more.",
+   "visuals": [
+    "n7_v03"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_baby",
+   "caption": "And I said, baby, how good was that tonight? Was that the best?",
+   "label": "via Acyn on X"
+  },
+  {
+   "type": "narr",
+   "text": "Fishing. Here is what he says came back.",
+   "visuals": [
+    "n7_v04"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_okdarling",
+   "caption": "They had you walking around the stage hitting the wall. Are you OK, darling?",
+   "label": "via Acyn on X"
+  },
+  {
+   "type": "narr",
+   "text": "He blamed fake news. Then came her verdict.",
+   "visuals": [
+    "n7_v05"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_never",
+   "caption": "She said, she actually said, please, please, never do that again.",
+   "label": "via Acyn on X"
+  },
+  {
+   "type": "narr",
+   "text": "Firm. And the list goes on.",
+   "visuals": [
+    "n7_v08"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_dancing",
+   "caption": "She also hates me dancing, you know?",
+   "label": "via Acyn on X"
+  },
+  {
+   "type": "narr",
+   "text": "Which brings us to her documentary.",
+   "visuals": [
+    "n7_v09"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_melania",
+   "caption": "No, I said, look, Melania, you know,",
+   "label": "via Acyn on X"
+  },
+  {
+   "type": "narr",
+   "text": "He says it's like the number one movie of the year. Then, quote, since then, she's been impossible to live with. He predicted he'd be quoted. Done. He says he was kidding. Noted.",
+   "visuals": [
+    "n7_v10",
+    "n7_v07",
+    "n7_v11",
+    "n7_v06"
+   ]
+  }
+ ]
+}

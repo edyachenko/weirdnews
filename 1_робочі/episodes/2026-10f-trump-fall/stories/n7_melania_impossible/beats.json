@@ -1,0 +1,122 @@
+{
+  "id": "n7_melania_impossible",
+  "number": 7,
+  "headline": "Melania's Note: Please, Never",
+  "sources": [
+    {
+      "outlet": "American Presidency Project (transcript)",
+      "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-south-carolina-republican-candidates-pendleton-south-carolina"
+    },
+    {
+      "outlet": "FOX Carolina",
+      "url": "https://www.foxcarolina.com/video/2026/10/22/sen-darline-graham-appears-stage-with-pres-trump-upstate-midterm-rally/"
+    },
+    {
+      "outlet": "LiveNOW from FOX",
+      "url": "https://www.livenowfox.com/video/fmc-ux3yma7s8qj5a4rv"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "Trump went to South Carolina to campaign, and ended up reviewing life at home.",
+      "visuals": [
+        "n7_v01",
+        "n7_v02"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n7_sot_amazing",
+      "caption": "Isn't he amazing? Absolutely amazing.",
+      "label": "via FOX Carolina"
+    },
+    {
+      "type": "narr",
+      "text": "A glowing notice. He wanted one from home, too.",
+      "visuals": [
+        "n7_v03"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n7_sot_baby_ln",
+      "caption": "Baby, how good was that tonight? Was that the best?",
+      "label": "via LiveNOW from FOX"
+    },
+    {
+      "type": "narr",
+      "text": "Fishing. Here is what he says came back.",
+      "visuals": [
+        "n7_v04"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n7_sot_okdarling_ln",
+      "caption": "They had you walking around the stage hitting the wall. Are you okay, darling?",
+      "label": "via LiveNOW from FOX"
+    },
+    {
+      "type": "narr",
+      "text": "He blamed fake news. Then came her verdict.",
+      "visuals": [
+        "n7_v12"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n7_sot_never_ln",
+      "caption": "She said, she actually said, please, please never do that again.",
+      "label": "via LiveNOW from FOX"
+    },
+    {
+      "type": "narr",
+      "text": "Firm. And the list goes on.",
+      "visuals": [
+        "n7_v08"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n7_sot_dancing_ln",
+      "caption": "She also hates me dancing, you know?",
+      "label": "via LiveNOW from FOX"
+    },
+    {
+      "type": "narr",
+      "text": "Which brings us to her documentary. He says he thinks it is the number one movie.",
+      "visuals": [
+        "n7_v09",
+        "n7_v10"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n7_sot_impossible",
+      "caption": "Because they'll quote me. Since then, she's been impossible to live with.",
+      "label": "via LiveNOW from FOX"
+    },
+    {
+      "type": "narr",
+      "text": "A rare case of a man predicting his own headline.",
+      "visuals": [
+        "n7_v07"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n7_sot_kidding",
+      "caption": "... They're going to, and they get me in trouble. I'm kidding.",
+      "label": "via LiveNOW from FOX"
+    },
+    {
+      "type": "narr",
+      "text": "Noted. He was kidding. We are merely doing our part, and quoting him, exactly as predicted.",
+      "visuals": [
+        "n7_v11",
+        "n7_v06"
+      ]
+    }
+  ]
+}

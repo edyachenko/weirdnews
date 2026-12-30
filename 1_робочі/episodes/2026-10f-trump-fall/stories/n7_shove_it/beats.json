@@ -1,0 +1,117 @@
+{
+ "id": "n7_shove_it",
+ "number": 7,
+ "headline": "A Crude Forecast at Butler High",
+ "sources": [
+  {
+   "outlet": "Newsweek",
+   "url": "https://www.newsweek.com/trump-uses-crude-remark-while-predicting-ohio-gop-ticket-wins-12521576"
+  },
+  {
+   "outlet": "LiveNOW from FOX",
+   "url": "https://www.livenowfox.com/video/fmc-9u6f0uxovwhxhjdq"
+  },
+  {
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/2026-election/trump-campaigning-ohio-says-midterms-will-bring-big-surprise-rcna601150"
+  },
+  {
+   "outlet": "WCPO 9",
+   "url": "https://www.wcpo.com/news/local-news/trump-rallies-ohio-republicans-in-vandalia-ahead-of-midterm-election"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Trump took the midterms to an Ohio high school gym. Nobody checked hall passes.",
+   "visuals": [
+    "n7_v01",
+    "n7_v02"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_reporter",
+   "caption": "President Trump was welcomed with mixed greetings as he stopped here at Butler High School",
+   "label": "via WCPO"
+  },
+  {
+   "type": "narr",
+   "text": "Protesters outside, fans inside, and some homework for the voters.",
+   "visuals": [
+    "n7_v03",
+    "n7_v04"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_pretend",
+   "caption": "So if you don't mind, please pretend that I'm on the ballot.",
+   "label": "via LiveNOW from FOX"
+  },
+  {
+   "type": "narr",
+   "text": "He is not on the ballot. Imagine he is. Then, a forecast.",
+   "visuals": [
+    "n7_v05",
+    "n7_v06"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_surprise",
+   "caption": "They're in for a big surprise. They're in for a big surprise.",
+   "label": "via LiveNOW from FOX"
+  },
+  {
+   "type": "narr",
+   "text": "Twice, so nobody missed it. Here comes the surprise.",
+   "visuals": [
+    "n7_v07",
+    "n7_v08"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_line",
+   "caption": "If you do that, we're going to win, and we're going to win big. And we're going to shove it up their a**.",
+   "label": "via LiveNOW from FOX"
+  },
+  {
+   "type": "narr",
+   "text": "He never said what it is. Their, we read as opponents. Detention.",
+   "visuals": [
+    "n7_v09",
+    "n7_v10"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_hate",
+   "caption": "Even if you hate Jon Husted, even if you hate Vivek Ramaswamy,",
+   "label": "via LiveNOW from FOX"
+  },
+  {
+   "type": "narr",
+   "text": "Go vote anyway, he said, for voter ID. Nobody hates them, he added. Then, Husted.",
+   "visuals": [
+    "n7_v11",
+    "n7_v12"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_pain",
+   "caption": "He's a pain in the a**. He's called me all the time. He always wants money.",
+   "label": "via LiveNOW from FOX"
+  },
+  {
+   "type": "narr",
+   "text": "That was praise for his own candidate. The principal would like a word.",
+   "visuals": [
+    "n7_v13",
+    "n7_v14"
+   ]
+  }
+ ]
+}

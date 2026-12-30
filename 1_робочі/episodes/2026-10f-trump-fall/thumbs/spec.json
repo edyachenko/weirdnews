@@ -1,0 +1,103 @@
+{
+ "episodes": [
+  {
+   "id": "17A",
+   "out_dir": "3_продакшн/17_Trump_Fall_2026",
+   "frame": "1_робочі/episodes/2026-10f-trump-fall/thumbs/17_flinch_rav.jpg",
+   "crop": [
+    100,
+    0,
+    1130,
+    588
+   ],
+   "scale": 1.18,
+   "dx": 20,
+   "dy": 30,
+   "bright": 1.1,
+   "burst": [
+    880,
+    330
+   ],
+   "badge": [
+    "TRUMP",
+    "AND XI"
+   ],
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "hook": [
+      "HIS OWN",
+      "FLYOVER?!"
+     ],
+     "max_w": 620
+    }
+   ]
+  },
+  {
+   "id": "17B",
+   "out_dir": "3_продакшн/17_Trump_Fall_2026",
+   "frame": "1_робочі/episodes/2026-10f-trump-fall/thumbs/17_careful.jpg",
+   "crop": [
+    100,
+    10,
+    920,
+    590
+   ],
+   "scale": 1.2,
+   "dx": 30,
+   "dy": 30,
+   "bright": 1.08,
+   "burst": [
+    900,
+    330
+   ],
+   "badge": [
+    "TO A",
+    "REPORTER"
+   ],
+   "variants": [
+    {
+     "file": "thumbnail_B.jpg",
+     "hook": [
+      "\"YOU BETTER",
+      "BE CAREFUL\""
+     ],
+     "max_w": 600
+    }
+   ]
+  },
+  {
+   "id": "17C",
+   "out_dir": "3_продакшн/17_Trump_Fall_2026",
+   "frame": "1_робочі/episodes/2026-10f-trump-fall/thumbs/17_melania_arm.jpg",
+   "crop": [
+    150,
+    30,
+    900,
+    412
+   ],
+   "scale": 1.45,
+   "dx": 30,
+   "dy": 0,
+   "bright": 1.15,
+   "burst": [
+    950,
+    300
+   ],
+   "badge": [
+    "TRUMP ON",
+    "MELANIA"
+   ],
+   "variants": [
+    {
+     "file": "thumbnail_C.jpg",
+     "hook": [
+      "\"IMPOSSIBLE",
+      "TO LIVE WITH\""
+     ],
+     "max_w": 640
+    }
+   ]
+  }
+ ]
+}

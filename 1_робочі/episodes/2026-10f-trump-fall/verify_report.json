@@ -1,0 +1,137 @@
+{
+  "final_duration_s": 587.3,
+  "final_dims": "1920x1080",
+  "has_audio": true,
+  "total_runtime_s": 583.3806105217392,
+  "sot_pct": 39.938532374537616,
+  "real_pct": 100.0,
+  "stock_pct": 0.0,
+  "longest_excerpt_s": 5.005,
+  "max_excerpts_per_source": 6,
+  "source_excerpt_counts": {
+    "https://x.com/RapidResponse47/status/2112623477341733264": 3,
+    "https://www.nbcmiami.com/video/news/national-international/donald-trump-leakers-should-be-shot/3873285/": 2,
+    "https://www.euronews.com/video/2026/09/24/trump-welcomes-xi-jinping-with-red-carpet-military-honours-and-flyover": 2,
+    "https://x.com/factpostnews/status/2105841492564623696": 3,
+    "https://www.dvidshub.net/video/967677/hegseth-caine-brief-media": 1,
+    "https://www.kxii.com/2026/10/02/attendees-react-president-donald-trumps-historic-midterm-rally-durant/": 2,
+    "https://www.foxcarolina.com/video/2026/10/22/sen-darline-graham-appears-stage-with-pres-trump-upstate-midterm-rally/": 1,
+    "https://www.livenowfox.com/video/fmc-ux3yma7s8qj5a4rv": 6,
+    "https://www.kwqc.com/2026/09/28/trump-announce-location-largest-steel-plant-us/?v=news4": 1,
+    "https://www.kwqc.com/2026/09/29/trump-calls-iowas-15b-steel-plant-done-deal-records-show-major-hurdles-remain/": 1,
+    "https://www.kwqc.com/2026/09/28/trump-announce-location-largest-steel-plant-us/": 4,
+    "https://www.goodmorningamerica.com/video/136699288": 5,
+    "https://www.fox10phoenix.com/election/president-trump-headlines-bullhead-city-rally-campaign-arizona-republicans": 1,
+    "https://www.ktnv.com/news/president-donald-trump-to-campaign-in-bullhead-city-ahead-of-midterm-election": 4,
+    "https://news3lv.com/news/local/trump-rallies-at-arizona-nevada-line-touts-economy-and-immigration-ahead-of-midterms": 1,
+    "https://www.goodmorningamerica.com/news/story/trump-greets-xi-white-house-high-stakes-state-136717468": 3,
+    "https://thenationaldesk.com/top-videos/trump-xi-meet-at-white-house-with-trade-ai-and-global-tensions-in-focus-china-america": 1,
+    "https://x.com/MargoMartin47/status/2103182829383458873": 2,
+    "https://www.cbc.ca/player/play/video/9.7380740": 1,
+    "https://www.1news.co.nz/2026/10/15/tasteless-trump-shares-video-of-tiger-mauling-creates-ai-version/": 1,
+    "https://www.lbc.co.uk/article/donald-trump-showed-complete-disregard-tiger-victim-5HjdjyR_2/": 4,
+    "https://thenationaldesk.com/top-videos/trump-announces-25-million-whistleblower-program-to-reward-americans-who-expose-fraud-schemes-oval-office-president": 2,
+    "https://x.com/VP/status/2112620311564673289": 2,
+    "https://x.com/AndrewFeinberg/status/2112619950166704601": 1
+  },
+  "longest_uninterrupted_narr_s": 15.65217391304348,
+  "n_random_frames": 12,
+  "sot_beats_total": 63,
+  "freezes_found": [
+    {
+      "start": 10.133333,
+      "duration": 2.3
+    }
+  ],
+  "freezes_outside_sot": [],
+  "freeze_check_pass": true,
+  "timeline_beats": 126,
+  "drift": {
+    "total_duration_s": 587.233,
+    "n_checkpoints": 10,
+    "checkpoints": [
+      {
+        "beat": "001_intro_sot.mp4",
+        "kind": "sot",
+        "expected_s": 0.0,
+        "actual_s": 0.0,
+        "drift_ms": 0.0,
+        "match_score": 1.127
+      },
+      {
+        "beat": "014_n8_drug_factories_narr.mp4",
+        "kind": "narr",
+        "expected_s": 68.867,
+        "actual_s": 68.867,
+        "drift_ms": 0.0,
+        "match_score": 1.323
+      },
+      {
+        "beat": "029_n7_melania_impossible_narr.mp4",
+        "kind": "narr",
+        "expected_s": 131.633,
+        "actual_s": 131.633,
+        "drift_ms": 0.0,
+        "match_score": 1.128
+      },
+      {
+        "beat": "041_n6_steel_doze_sot.mp4",
+        "kind": "sot",
+        "expected_s": 184.933,
+        "actual_s": 184.933,
+        "drift_ms": 0.0,
+        "match_score": 0.944
+      },
+      {
+        "beat": "053_n5_xi_jinping_bomber_flinch_narr.mp4",
+        "kind": "narr",
+        "expected_s": 247.767,
+        "actual_s": 247.767,
+        "drift_ms": 0.0,
+        "match_score": 1.274
+      },
+      {
+        "beat": "067_n4_leakers_shot_narr.mp4",
+        "kind": "narr",
+        "expected_s": 310.067,
+        "actual_s": 310.067,
+        "drift_ms": 0.0,
+        "match_score": 0.91
+      },
+      {
+        "beat": "079_n3_autopen_for_xi_sot.mp4",
+        "kind": "sot",
+        "expected_s": 370.033,
+        "actual_s": 370.033,
+        "drift_ms": 0.0,
+        "match_score": 0.823
+      },
+      {
+        "beat": "091_n2_tiger_ai_narr.mp4",
+        "kind": "narr",
+        "expected_s": 436.0,
+        "actual_s": 436.0,
+        "drift_ms": 0.0,
+        "match_score": 1.067
+      },
+      {
+        "beat": "104_n1_sick_person_sot.mp4",
+        "kind": "sot",
+        "expected_s": 506.233,
+        "actual_s": 506.233,
+        "drift_ms": 0.0,
+        "match_score": 0.815
+      },
+      {
+        "beat": "116_outro_narr.mp4",
+        "kind": "narr",
+        "expected_s": 573.5,
+        "actual_s": 573.5,
+        "drift_ms": 0.0,
+        "match_score": 1.226
+      }
+    ],
+    "max_drift_ms": 0.0,
+    "pass_under_50ms": true
+  }
+}

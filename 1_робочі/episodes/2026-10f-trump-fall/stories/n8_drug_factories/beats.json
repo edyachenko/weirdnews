@@ -1,0 +1,119 @@
+{
+  "id": "n8_drug_factories",
+  "number": 8,
+  "headline": "\"Drug Factories\" in Iran?",
+  "sources": [
+    {
+      "outlet": "CNN",
+      "url": "https://www.cnn.com/2026/10/03/politics/trump-drug-factories-claim-iran"
+    },
+    {
+      "outlet": "HuffPost",
+      "url": "https://www.huffpost.com/entry/trump-cites-iran-drug-factories-as-another-target-for-bombings_n_6abf788be4b02a789b3527a9"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://www.cbsnews.com/news/pentagon-briefing-us-strikes-iran-nuclear-sites"
+    },
+    {
+      "outlet": "DVIDS",
+      "url": "https://www.dvidshub.net/video/967677/hegseth-caine-brief-media"
+    },
+    {
+      "outlet": "KXII",
+      "url": "https://www.kxii.com/2026/10/02/attendees-react-president-donald-trumps-historic-midterm-rally-durant/"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "The US bombed nuclear sites in Iran last year. In Oklahoma this fall, they got a side job.",
+      "visuals": [
+        "n8_spare_2",
+        "n8_v03"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n8_sot_factories",
+      "caption": "went right down air chutes into this, uh, drug factories, really.",
+      "label": "via FactPost / C-SPAN"
+    },
+    {
+      "type": "narr",
+      "text": "A correction was available here, free of charge.",
+      "visuals": [
+        "n8_v05"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n8_sot_doing",
+      "caption": "... they were doing drugs, but they were doing the nuclear.",
+      "label": "via FactPost / C-SPAN"
+    },
+    {
+      "type": "narr",
+      "text": "For the record, here is the Pentagon in June twenty twenty-five, listing what it hit.",
+      "visuals": [
+        "n8_v07",
+        "n8_v08"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n8_sot_three",
+      "caption": "three nuclear facilities in Iran, Fordow, Natanz, and Isfahan.",
+      "label": "via DVIDS, June 2025"
+    },
+    {
+      "type": "narr",
+      "text": "Three sites, not one of them a pharmacy. Back in Durant.",
+      "visuals": [
+        "n8_v13",
+        "n8_v11"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n8_sot_slash",
+      "caption": "But these drug factories slash nuclear factories were hit so hard.",
+      "label": "via FactPost / C-SPAN"
+    },
+    {
+      "type": "narr",
+      "text": "Local television had its own verdict.",
+      "visuals": [
+        "n8_v12"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n8_sot_anchor",
+      "caption": "It was a historic night in Durant.",
+      "label": "via KXII"
+    },
+    {
+      "type": "narr",
+      "text": "One attendee had her own category.",
+      "visuals": [
+        "n8_v14"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n8_sot_comedian",
+      "caption": "We got a comedian for president and I love him.",
+      "label": "via KXII"
+    },
+    {
+      "type": "narr",
+      "text": "CNN's Daniel Dale judged it likely a simple mistake that Trump then doubled down on. Asked to explain, the White House only pointed back to his words.",
+      "visuals": [
+        "n8_v06",
+        "n8_v10",
+        "n8_v04"
+      ]
+    }
+  ]
+}

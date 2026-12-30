@@ -1,0 +1,134 @@
+{
+  "id": "n1_sick_person",
+  "number": 1,
+  "headline": "\"Are You a Sick Person?\"",
+  "sources": [
+    {
+      "outlet": "Yahoo",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-warns-reporter-better-careful-151104633.html"
+    },
+    {
+      "outlet": "TheWrap",
+      "url": "https://www.thewrap.com/media-platforms/politics/donald-trump-snaps-white-house-reporter-andrew-feinberg-responds/"
+    },
+    {
+      "outlet": "Newsweek",
+      "url": "https://www.newsweek.com/white-house-correspondent-hits-back-after-trump-brands-him-a-sick-person-12596353"
+    },
+    {
+      "outlet": "IBTimes",
+      "url": "https://www.ibtimes.co.uk/trump-calls-reporter-sick-person-oval-office-clash-white-house-faces-press-freedom-backlash-1827641"
+    },
+    {
+      "outlet": "TheWrap via Yahoo",
+      "url": "https://www.yahoo.com/news/politics/articles/white-house-pulls-reporter-trump-153144856.html"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "A reporter walked into the Oval Office to ask about reward money. He left as the story.",
+      "visuals": [
+        "n1_v01",
+        "n1_spare_3"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_reporter",
+      "caption": "... putting millions of dollars on the table, offering cash rewards",
+      "label": "via The National Desk"
+    },
+    {
+      "type": "narr",
+      "text": "Report fraud, get paid. The President was proud of the rate.",
+      "visuals": [
+        "n1_v03",
+        "n1_v04"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_boast",
+      "caption": "It's the largest commission ever paid, probably for anything anywhere.",
+      "label": "via The National Desk"
+    },
+    {
+      "type": "narr",
+      "text": "Then Andrew Feinberg of The Independent heard the number.",
+      "visuals": [
+        "n1_v05"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_worse",
+      "caption": "One percent. One percent? Okay, that's actually worse.",
+      "label": "via JD Vance on X"
+    },
+    {
+      "type": "narr",
+      "text": "An older law pays more, he noted. The Vice President objected.",
+      "visuals": [
+        "n1_v06",
+        "n1_v07"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_vance",
+      "caption": "Okay, first of all, I think that's a fundamentally dishonest question.",
+      "label": "via JD Vance on X"
+    },
+    {
+      "type": "narr",
+      "text": "Russia and Ukraine came and went. Feinberg spoke again, and got some advice.",
+      "visuals": [
+        "n1_v08",
+        "n1_v09"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_careful",
+      "caption": "... I don't know who the hell you are, but you better be careful.",
+      "label": "via Andrew Feinberg on X"
+    },
+    {
+      "type": "narr",
+      "text": "Careful of what? Unclear. Over ten minutes later, Yahoo reports, Feinberg tried golf courses.",
+      "visuals": [
+        "n1_v10",
+        "n1_v11"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_sick",
+      "caption": "What's wrong with you? Are you a sick person? Not that I know of, sir.",
+      "label": "via White House on X"
+    },
+    {
+      "type": "narr",
+      "text": "Best manners in the room. No luck.",
+      "visuals": [
+        "n1_v12"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_wrong",
+      "caption": "I actually think there's something wrong with you.",
+      "label": "via White House on X"
+    },
+    {
+      "type": "narr",
+      "text": "Next day, TheWrap reports, Feinberg lost his press pool spot for Iowa. The correspondents' association called it retaliation. Careful, indeed.",
+      "visuals": [
+        "n1_v13",
+        "n1_v02",
+        "n1_v14"
+      ]
+    }
+  ]
+}

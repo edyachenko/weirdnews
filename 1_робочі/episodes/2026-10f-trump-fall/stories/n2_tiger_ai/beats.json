@@ -1,0 +1,117 @@
+{
+  "id": "n2_tiger_ai",
+  "number": 2,
+  "headline": "Trump Wrestles An AI Tiger",
+  "sources": [
+    {
+      "outlet": "Euronews",
+      "url": "https://euronews.com/2026/10/14/trump-faces-backlash-after-posting-sick-video-of-uk-man-killed-by-tiger"
+    },
+    {
+      "outlet": "The Journal",
+      "url": "https://www.thejournal.ie/trump-ai-tiger-video-yorkshire-wildlife-park-7193464-Oct2026/"
+    },
+    {
+      "outlet": "Newsweek",
+      "url": "https://newsweek.com/donald-trump-big-cats-mauling-videos-truth-social-12564169"
+    },
+    {
+      "outlet": "1News",
+      "url": "https://www.1news.co.nz/2026/10/15/tasteless-trump-shares-video-of-tiger-mauling-creates-ai-version/"
+    },
+    {
+      "outlet": "CBC News",
+      "url": "https://www.cbc.ca/player/play/video/9.7380740"
+    },
+    {
+      "outlet": "LBC",
+      "url": "https://www.lbc.co.uk/article/donald-trump-showed-complete-disregard-tiger-victim-5HjdjyR_2/"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "A man climbed into a tiger enclosure in England and was killed. Days later, Trump was posting.",
+      "visuals": [
+        "n2_v_enclosure",
+        "n2_v_ph1"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n2_sot_park",
+      "caption": "The incident took place here at Yorkshire Wildlife Park.",
+      "label": "via CBC News"
+    },
+    {
+      "type": "narr",
+      "text": "First, he posted the real attack footage, captioned: Don't ever mess with nature! The man's family had a request.",
+      "visuals": [
+        "n2_v_gate",
+        "n2_v_gag"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n2_sot_family",
+      "caption": "They also asked people to stop sharing footage of the attack online.",
+      "label": "via 1News"
+    },
+    {
+      "type": "narr",
+      "text": "The president wrestles a tiger, then hugs it. Entirely AI-made, and posted by Trump. So you can mess with nature.",
+      "visuals": [
+        "n2_v_ai",
+        "n2_v_mo1",
+        "n2_v_ty"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n2_sot_flabbergasted",
+      "caption": "But even I was just completely flabbergasted.",
+      "label": "via LBC"
+    },
+    {
+      "type": "narr",
+      "text": "The next critic shares his last name: meet his niece, Mary Trump.",
+      "visuals": [
+        "n2_v_sy1",
+        "n2_v_gag2"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n2_sot_shocked",
+      "caption": "...we should reserve the right to be shocked.",
+      "label": "via LBC"
+    },
+    {
+      "type": "narr",
+      "text": "Even Piers Morgan, a man not known for going quiet, wrote: This is appallingly tasteless. Delete it.",
+      "visuals": [
+        "n2_v_mo2",
+        "n2_v_ph2"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n2_sot_unspeakable",
+      "caption": "Now, what he did by releasing the video of that tragedy was just unspeakable anyway.",
+      "label": "via LBC"
+    },
+    {
+      "type": "narr",
+      "text": "She was not finished with her uncle.",
+      "visuals": [
+        "n2_v_ph3"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n2_sot_disregard",
+      "caption": "...disregard for the family or the impact it could have on people watching it.",
+      "label": "via LBC"
+    }
+  ]
+}

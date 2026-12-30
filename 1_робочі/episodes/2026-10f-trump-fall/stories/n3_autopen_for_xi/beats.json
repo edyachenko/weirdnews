@@ -1,0 +1,128 @@
+{
+  "id": "n3_autopen_for_xi",
+  "number": 3,
+  "headline": "Trump Shows Xi Biden's Autopen",
+  "sources": [
+    {
+      "outlet": "HuffPost",
+      "url": "https://www.huffpost.com/entry/donald-trump-joe-biden-autopen-portrait-xi-jinping_n_6ab68a32e4b075a3d285ab8d"
+    },
+    {
+      "outlet": "Mediaite via Yahoo",
+      "url": "https://www.yahoo.com/news/politics/articles/utterly-disgusting-trump-mocks-biden-103746230.html"
+    },
+    {
+      "outlet": "The White House on X",
+      "url": "https://x.com/WhiteHouse/status/2103185540262826055"
+    },
+    {
+      "outlet": "ABC News",
+      "url": "https://www.goodmorningamerica.com/news/story/trump-greets-xi-white-house-high-stakes-state-136717468"
+    },
+    {
+      "outlet": "The National Desk",
+      "url": "https://thenationaldesk.com/top-videos/trump-xi-meet-at-white-house-with-trade-ai-and-global-tensions-in-focus-china-america"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://www.nbcnews.com/politics/donald-trump/trump-rolls-red-carpets-xi-jinping-though-portrayed-china-global-menac-rcna599250"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/trump-china-xi-jinping-state-visit-dinner-tariffs-ai/"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "Hosts show guests the family photos. Trump's wall comes with a grudge.",
+      "visuals": [
+        "n3_v02",
+        "n3_v01"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_allstops",
+      "caption": "Trump pulling out all the stops to welcome the Chinese leader to the White House.",
+      "label": "via ABC News"
+    },
+    {
+      "type": "narr",
+      "text": "He meant it. Just listen.",
+      "visuals": [
+        "n3_v10"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_friendship",
+      "caption": "A truly great friendship, actually, built on mutual respect",
+      "label": "via The National Desk"
+    },
+    {
+      "type": "narr",
+      "text": "Friends get a house tour. Trump walked Xi to his Walk of Fame.",
+      "visuals": [
+        "n3_v04",
+        "n3_v06"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_autopen",
+      "caption": "[Trump shows Xi the autopen picture]",
+      "label": "via Margo Martin on X"
+    },
+    {
+      "type": "narr",
+      "text": "Why is a machine hanging among the presidents? HuffPost quotes Trump: it's Biden.",
+      "visuals": [
+        "n3_v07",
+        "n3_v03"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_biden",
+      "caption": "[The autopen hangs in Biden's place]",
+      "label": "via Margo Martin on X"
+    },
+    {
+      "type": "narr",
+      "text": "Xi laughed, politely, says HuffPost. The joke has hung on that wall for a year. The audience was new.",
+      "visuals": [
+        "n3_v08",
+        "n3_v09"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_granite",
+      "caption": "showing off his new helipad, telling reporters Xi, quote, loves good granite,",
+      "label": "via ABC News"
+    },
+    {
+      "type": "narr",
+      "text": "Nothing says superpower summit like a nice slab. By dinner, the praise was still pouring.",
+      "visuals": [
+        "n3_v11",
+        "n3_v05"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_amazing",
+      "caption": "calling Xi and his wife truly outstanding, amazing people,",
+      "label": "via ABC News"
+    },
+    {
+      "type": "narr",
+      "text": "Outstanding and amazing. Joe Biden, for the record, is still a pen.",
+      "visuals": [
+        "n3_v12",
+        "n3_v13"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+ "id": "n6_steel_doze",
+ "number": 6,
+ "headline": "'Sleepy Joe', Then Eyes Closed",
+ "sources": [
+  {
+   "outlet": "KWQC",
+   "url": "https://www.kwqc.com/2026/09/28/trump-announce-location-largest-steel-plant-us/"
+  },
+  {
+   "outlet": "New Republic",
+   "url": "https://newrepublic.com/post/215938/donald-trump-80-falls-asleep-announcing-steel-plant"
+  },
+  {
+   "outlet": "The Independent via Yahoo",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-roasted-calling-sleepy-joe-163731041.html"
+  },
+  {
+   "outlet": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-80-struggles-to-stay-awake-during-event-he-calls-historic"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Trump threw Iowa a fifteen billion dollar party. Keep an eye on his eyes.",
+   "visuals": [
+    "n6_v01",
+    "n6_v02"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_anchor",
+   "caption": "Now the White House is calling it the largest steel plant in American history.",
+   "label": "via KWQC"
+  },
+  {
+   "type": "narr",
+   "text": "Mesabi Metallics would build it. A sure thing? Listen.",
+   "visuals": [
+    "n6_v03",
+    "n6_v04"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_done",
+   "caption": "I think this deal is done. This deal is done.",
+   "label": "via KWQC"
+  },
+  {
+   "type": "narr",
+   "text": "First, tradition. A few words about the last guy.",
+   "visuals": [
+    "n6_v05"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_sleepy",
+   "caption": "Under Sleepy Joe Biden. Have you heard of him?",
+   "label": "via KWQC"
+  },
+  {
+   "type": "narr",
+   "text": "We have. Then Chris Wright took over.",
+   "visuals": [
+    "n6_v14"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_wright",
+   "caption": "The best entrepreneurs in the world, on planet Earth, just to my right here",
+   "label": "via KWQC"
+  },
+  {
+   "type": "narr",
+   "text": "Those were the President's eyes. Closed. Then the company had its moment.",
+   "visuals": [
+    "n6_v08",
+    "n6_v10"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_ruia",
+   "caption": "to an American steel plant powered by American energy,",
+   "label": "via KWQC"
+  },
+  {
+   "type": "narr",
+   "text": "Same eyes. Then Howard Lutnick.",
+   "visuals": [
+    "n6_v11"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_lutnick",
+   "caption": "so now we are unleashing the iron range in Minnesota,",
+   "label": "via KWQC"
+  },
+  {
+   "type": "narr",
+   "text": "The White House answer, from a spokesman: anyone claiming the President was asleep is lying. Nobody here is claiming that. His eyes were just closed. At his own announcement, after Sleepy Joe.",
+   "visuals": [
+    "n6_v06",
+    "n6_v09",
+    "n6_v12",
+    "n6_v07"
+   ]
+  }
+ ]
+}
