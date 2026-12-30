@@ -1,0 +1,123 @@
+{
+  "id": "n6_ballroom_after_midterms",
+  "number": 6,
+  "headline": "Lost Congress, Signed a Beam",
+  "sources": [
+    {
+      "outlet": "NBC News",
+      "url": "https://www.nbcnews.com/politics/donald-trump/trump-election-white-house-ballroom-iran-rcna607487"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://www.cbsnews.com/news/trump-2026-midterms-republicans-white-house-ballroom/"
+    },
+    {
+      "outlet": "Nexstar / WATE",
+      "url": "https://www.wate.com/news/nexstar-media-wire/trump-says-its-largely-true-iran-war-led-to-election-losses/"
+    },
+    {
+      "outlet": "Transcript, Tommy Christopher",
+      "url": "https://tommyxtopher.substack.com/p/trump-post-midterm-42-minute-ballroom"
+    },
+    {
+      "outlet": "Global News",
+      "url": "https://globalnews.ca/video/12164699/trump-says-white-house-ballroom-would-be-missile-proof-drone-proof/"
+    },
+    {
+      "outlet": "Rev transcript, turkey pardon",
+      "url": "https://www.rev.com/transcripts/2026-white-house-turkey-pardon"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "Voters took Congress from his party. Next day, he autographed a beam.",
+      "visuals": [
+        "n6_v_workers",
+        "n6_v_sign"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n6_sot_ballot",
+      "caption": "No, look, I mean, if I were on the ballot, we would have won.",
+      "label": "via CBS News"
+    },
+    {
+      "type": "narr",
+      "text": "Then came J D Vance, who blamed the Iran war. Surely the boss disagreed.",
+      "visuals": [
+        "n6_v_talk",
+        "n6_v_gesture"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n6_sot_true",
+      "caption": "I think it's largely true because it drove the gasoline up a little bit short term.",
+      "label": "via NBC News"
+    },
+    {
+      "type": "narr",
+      "text": "A confession! Don't get attached.",
+      "visuals": [
+        "n6_v_watch"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n6_sot_again",
+      "caption": "But at the same time, if I had it to do again, I'd have to do it again.",
+      "label": "via Fox News"
+    },
+    {
+      "type": "narr",
+      "text": "He warned a nuclear Iran could erase everything here. Well, almost everything.",
+      "visuals": [
+        "n6_v_hats",
+        "n6_v_walk"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n6_sot_only",
+      "caption": "And maybe this building might be the only one that does.",
+      "label": "via Fox News"
+    },
+    {
+      "type": "narr",
+      "text": "He also had big plans for that roof. Seth Meyers had questions.",
+      "visuals": [
+        "n6_v_mic",
+        "n6_v_fox1"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n6_sot_meyers_heli",
+      "caption": "Why is he suddenly obsessed with putting helicopters on the roof?",
+      "label": "via Late Night with Seth Meyers"
+    },
+    {
+      "type": "narr",
+      "text": "Trump's answer is armor. Three weeks later, at the turkey pardon, still selling it.",
+      "visuals": [
+        "n6_v_mey",
+        "n6_v_fox2"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n6_sot_drone",
+      "caption": "They say missile-proof, drone-proof, bulletproof, and everything else.",
+      "label": "via Global News"
+    },
+    {
+      "type": "narr",
+      "text": "Everything-proof, except voter-proof.",
+      "visuals": [
+        "n6_v_site"
+      ]
+    }
+  ]
+}

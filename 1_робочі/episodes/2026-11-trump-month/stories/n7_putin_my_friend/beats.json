@@ -1,0 +1,109 @@
+{
+  "id": "n7_putin_my_friend",
+  "number": 7,
+  "headline": "Trump to Putin: He's My Friend",
+  "sources": [
+    {
+      "outlet": "CNN",
+      "url": "https://www.cnn.com/2026/11/19/world/video/video-trump-putin-meet-shenzhen-hnk-digivid"
+    },
+    {
+      "outlet": "AOL",
+      "url": "https://www.aol.com/articles/trump-whispers-friend-putin-china-091600000.html"
+    },
+    {
+      "outlet": "UN News (ICC warrant)",
+      "url": "https://news.un.org/en/story/2023/03/1134732"
+    },
+    {
+      "outlet": "The Daily Beast (CNN question)",
+      "url": "https://www.thedailybeast.com/cnn-star-kaitlan-collins-corners-trump-on-embarrassing-putin-friend-claim"
+    },
+    {
+      "outlet": "The Daily Beast (Putin on the whisper)",
+      "url": "https://www.thedailybeast.com/putin-sends-cryptic-message-to-trump-about-whispered-secret"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "At the APEC summit in China, Vladimir Putin stood waiting. Then Trump walked in, ready to make introductions.",
+      "visuals": [
+        "n7_v_wait1",
+        "n7_v_wait2",
+        "n7_spare_3"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n7_sot_friend",
+      "caption": "Who is he? He's my friend.",
+      "label": "via LiveNOW from Fox"
+    },
+    {
+      "type": "narr",
+      "text": "A man wanted by the International Criminal Court, presented like a wedding date. Jimmy Kimmel, doing satire, had a question.",
+      "visuals": [
+        "n7_v_shake",
+        "n7_v_chairs",
+        "n7_v_stand"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n7_sot_alaska",
+      "caption": "At this point, what more could Trump possibly give him? Alaska?",
+      "label": "via Jimmy Kimmel Live"
+    },
+    {
+      "type": "narr",
+      "text": "Alaska stays, for now. Trump got nostalgic.",
+      "visuals": [
+        "n7_v_smile"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n7_sot_years",
+      "caption": "We've had a great relationship for many years. We know each other for a long time.",
+      "label": "via Fox News"
+    },
+    {
+      "type": "narr",
+      "text": "Back home, a CNN reporter followed up.",
+      "visuals": [
+        "n7_v_podium"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n7_sot_collins",
+      "caption": "Do you believe Putin is a friend to America? I can't speak to America.",
+      "label": "via Fox News"
+    },
+    {
+      "type": "narr",
+      "text": "Strange, for its president. Trump says he wants the war over. He also has good news for you.",
+      "visuals": [
+        "n7_v_deleg1",
+        "n7_v_deleg2"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n7_sot_lucky",
+      "caption": "...somebody that has a relationship with the heads of the most powerful countries.",
+      "label": "via Fox News"
+    },
+    {
+      "type": "narr",
+      "text": "Lucky us. And the whisper? On December twenty-seventh, Russian state TV asked. Putin said it stays between him and Trump. Friends keep secrets.",
+      "visuals": [
+        "n7_v_handshake2",
+        "n7_v_question",
+        "n7_v_putin",
+        "n7_v_whisper"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "n4_genetically_blessed",
+  "number": 4,
+  "headline": "He Does Not Ramble. At All.",
+  "sources": [
+    {
+      "outlet": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/trump-press-conference-live-stream-2026-11-20/"
+    },
+    {
+      "outlet": "CNN",
+      "url": "https://www.cnn.com/2026/11/20/politics/video/trump-stephen-miller-white-house"
+    },
+    {
+      "outlet": "The Daily Beast / Yahoo",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-80-rants-incoherently-38-181053957.html"
+    },
+    {
+      "outlet": "AP via KRMG",
+      "url": "https://krmg.com/2026/11/20/fact-focus-a-look-at-false-and-misleading-claims-trump-made-at-news-conference-after-his-asia-trip/"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "First news conference since his party lost Congress. The Daily Beast timed the opening at thirty eight minutes. Then came potholes.",
+      "visuals": [
+        "n4_v01",
+        "n4_v02",
+        "n4_v03"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_ramble",
+      "caption": "“He rambled terribly.” I don't ramble. I don't ramble at all.",
+      "label": "via CBS News"
+    },
+    {
+      "type": "narr",
+      "text": "Noted. CBS News had a second opinion.",
+      "visuals": [
+        "n4_v04"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_anchor",
+      "caption": "...rather wide-ranging, sometimes meandering conversation with reporters",
+      "label": "via CBS News"
+    },
+    {
+      "type": "narr",
+      "text": "Meandering. Anyway, back to the road.",
+      "visuals": [
+        "n4_v05"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_asphalt",
+      "caption": "You have brand new asphalt against old white asphalt.",
+      "label": "via CBS News"
+    },
+    {
+      "type": "narr",
+      "text": "Groundbreaking. Next, nuclear weapons, by way of an uncle who was an MIT professor.",
+      "visuals": [
+        "n4_v06",
+        "n4_v07"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_gene",
+      "caption": "I have great understanding of, I guess, maybe genetically, I'm, I'm blessed",
+      "label": "via CBS News"
+    },
+    {
+      "type": "narr",
+      "text": "Science, by inheritance. Jimmy Kimmel has a name for it.",
+      "visuals": [
+        "n4_v08"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_kimmel",
+      "caption": "He's an authority on all of it by virtue of nephewship.",
+      "label": "via Jimmy Kimmel Live"
+    },
+    {
+      "type": "narr",
+      "text": "Vance and Rubio stood behind him all along. Then Stephen Miller delivered a long tribute, and the boss had news.",
+      "visuals": [
+        "n4_v09",
+        "n4_v10",
+        "n4_v11"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n4_sot_better",
+      "caption": "We have breaking news. He was better than these two guys.",
+      "label": "via CNN"
+    },
+    {
+      "type": "narr",
+      "text": "Two possible successors. Both present.",
+      "visuals": [
+        "n4_v12"
+      ]
+    }
+  ]
+}

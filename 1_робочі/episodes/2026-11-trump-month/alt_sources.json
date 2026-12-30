@@ -1,0 +1,612 @@
+{
+ "n2_thanksgiving_replace_you": [
+  {
+   "url": "jwplatform:3Sxl4AFU",
+   "publisher": "The Daily Beast",
+   "title": "Trump Gives Wild Thanksgiving Answer to a Deployed Marine",
+   "duration": 69,
+   "upload_date": "20261127",
+   "height": 1080,
+   "usable": true,
+   "reason": "Publisher JW player on https://www.thedailybeast.com/donald-trump-gives-wild-thanksgiving-answer-to-a-deployed-us-marine (simulate OK; content not viewed)",
+   "covers": "main event: probably stock markets + replace-you exchange; verify after download"
+  },
+  {
+   "url": "jwplatform:l8eTSCvJ",
+   "publisher": "The Daily Beast",
+   "title": "Trump’s Melania Offer to Troops Gets Awkward Response",
+   "duration": 77,
+   "upload_date": "20261127",
+   "height": 1080,
+   "usable": true,
+   "reason": "JW player on https://www.thedailybeast.com/trumps-melania-offer-to-troops-during-thanksgiving-call-gets-awkward-response",
+   "covers": "same call session, a different exchange; context only, not the Marine quotes"
+  },
+  {
+   "url": "https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-participate-in-holiday-calls-to-service-members/",
+   "publisher": "White House",
+   "title": "President Trump and the First Lady Participate in Holiday Calls to Service Members",
+   "duration": null,
+   "upload_date": "20261126",
+   "height": null,
+   "usable": false,
+   "reason": "embeds YouTube (guard blocked it)",
+   "covers": "full call"
+  },
+  {
+   "url": "https://www.newsweek.com/trump-standout-exchanges-troops-thanksgiving-calls-12772889",
+   "publisher": "Newsweek",
+   "title": "Trump’s 5 Standout Exchanges With Troops",
+   "duration": null,
+   "upload_date": null,
+   "height": null,
+   "usable": false,
+   "reason": "embeds YouTube",
+   "covers": ""
+  },
+  {
+   "url": "https://www.c-span.org/program/white-house-event/pres-trump-calls-service-members-on-thanksgiving/669689",
+   "publisher": "C-SPAN",
+   "title": "Pres. Trump Calls Service Members on Thanksgiving",
+   "duration": null,
+   "upload_date": null,
+   "height": null,
+   "usable": false,
+   "reason": "HTTP 403 to automated access",
+   "covers": "full call"
+  },
+  {
+   "url": "https://vimeo.com/1250473918",
+   "publisher": "Factba.se (Vimeo)",
+   "title": "Remarks: Donald Trump Calls Servicemembers on Thanksgiving",
+   "duration": null,
+   "upload_date": null,
+   "height": null,
+   "usable": false,
+   "reason": "requires login",
+   "covers": "full call"
+  },
+  {
+   "url": "https://www.foxnews.com/video/6408933600112",
+   "publisher": "Fox News",
+   "title": "WATCH LIVE: President Trump, first lady call US service members on Thanksgiving",
+   "duration": null,
+   "upload_date": null,
+   "height": null,
+   "usable": false,
+   "reason": "feed returns HTTP 400 in yt-dlp",
+   "covers": "full call"
+  },
+  {
+   "url": "https://www.mediaite.com/politics/trump/trump-tells-deployed-marine-hes-thankful-for-the-highest-stock-markets/",
+   "publisher": "Mediaite",
+   "title": "Trump Tells Deployed Marine He’s Thankful for The Highest Stock Markets",
+   "duration": null,
+   "upload_date": null,
+   "height": null,
+   "usable": false,
+   "reason": "HTTP 403",
+   "covers": "stock markets"
+  }
+ ],
+ "n1_heaven_no_forgiveness": [
+  {
+   "url": "https://www.cbsnews.com/video/trump-shares-thoughts-on-religion-death-forgiveness-in-60-minutes-interview/",
+   "publisher": "CBS News / 60 Minutes",
+   "title": "Trump shares thoughts on religion, death, forgiveness in \"60 Minutes\" interview",
+   "duration": 265,
+   "upload_date": "20261110",
+   "height": 1080,
+   "usable": true,
+   "reason": "simulate OK",
+   "covers": "main event, original audio: heaven/forgiveness exchange"
+  },
+  {
+   "url": "https://www.cnn.com/2026/11/08/politics/video/trump-60-minutes-forgive-enemies-comey-pelosi-vrtc",
+   "publisher": "CNN",
+   "title": "Trump suggests he would rather go to hell than forgive enemies",
+   "duration": 68,
+   "upload_date": "20261109",
+   "height": 1920,
+   "usable": true,
+   "reason": "simulate OK; take only the first playlist item (others unrelated)",
+   "covers": "broadcast excerpt of forgiveness answer"
+  },
+  {
+   "url": "jwplatform:lolE1NJ9",
+   "publisher": "The Daily Beast",
+   "title": "'60 Minutes' Reporter Asks Trump About Purgatory",
+   "duration": 31,
+   "upload_date": "20261109",
+   "height": 1080,
+   "usable": true,
+   "reason": "JW player on https://www.thedailybeast.com/trump-60-minutes-interview-goes-off-rails-with-wild-death-questions",
+   "covers": "extended-interview excerpt (purgatory/afterlife)"
+  },
+  {
+   "url": "jwplatform:IhPLSCje",
+   "publisher": "The Daily Beast",
+   "title": "Trump '60 Minutes' Interview Goes Off Rails",
+   "duration": 148,
+   "upload_date": "20261109",
+   "height": 406,
+   "usable": true,
+   "reason": "same article; low resolution",
+   "covers": "60 Minutes death questions"
+  },
+  {
+   "url": "jwplatform:4vz4Qept",
+   "publisher": "The Daily Beast",
+   "title": "Kimmel Delivers Damning Verdict On Trump's Afterlife Fate",
+   "duration": 67,
+   "upload_date": "20261110",
+   "height": 270,
+   "usable": true,
+   "reason": "JW player on https://www.thedailybeast.com/obsessed/jimmy-kimmel-delivers-damning-verdict-on-trumps-afterlife-fate ; only 270p",
+   "covers": "satire: Kimmel monologue"
+  },
+  {
+   "url": "https://www.cbsnews.com/video/president-donald-trumps-extended-november-2026-60-minutes-interview/",
+   "publisher": "CBS News",
+   "title": "Extended Interview: President Trump on 60 Minutes",
+   "duration": null,
+   "upload_date": null,
+   "height": null,
+   "usable": false,
+   "reason": "yt-dlp: no video content found",
+   "covers": "full interview"
+  },
+  {
+   "url": "https://www.cbsnews.com/news/could-trump-forgive-his-opponents-60-minutes/",
+   "publisher": "CBS News",
+   "title": "Could Trump forgive his opponents...",
+   "duration": null,
+   "upload_date": null,
+   "height": null,
+   "usable": false,
+   "reason": "embedded video no longer available",
+   "covers": ""
+  },
+  {
+   "url": "https://www.realclearpolitics.com/video/2026/11/09/trump_asked_if_he_could_forgive_his_enemies_before_god_i_do_hate_some_of_my_enemies_and_i_always_will.html",
+   "publisher": "RealClearPolitics",
+   "title": "Trump Asked If He Could Forgive His Enemies",
+   "duration": null,
+   "upload_date": null,
+   "height": null,
+   "usable": false,
+   "reason": "HTTP 403",
+   "covers": ""
+  },
+  {
+   "url": "https://www.nbc.com/late-night-with-seth-meyers/video/a-full-hour-of-a-closer-look/9000190434",
+   "publisher": "NBC",
+   "title": "Late Night clips (representative test)",
+   "duration": null,
+   "upload_date": null,
+   "height": null,
+   "usable": false,
+   "reason": "nbc.com metadata host does not resolve here; Meyers segments unavailable",
+   "covers": "satire"
+  }
+ ],
+ "n3_dana_white_press_secretary": [
+  {
+   "url": "https://www.cbsnews.com/video/trump-gives-white-house-press-briefing-midterms-dana-white-speaks-reporters/",
+   "publisher": "CBS News",
+   "title": "Watch: Trump gives post-midterm press briefing, alongside Dana White",
+   "duration": 2171,
+   "upload_date": "20261109",
+   "height": 1080,
+   "usable": true,
+   "reason": "simulate OK",
+   "covers": "main event full, original audio: all Monday quotes"
+  },
+  {
+   "url": "https://abcnews.com/video/137992033",
+   "publisher": "ABC News",
+   "title": "Trump invites UFC CEO Dana White to speak in White House press briefing room",
+   "duration": 82,
+   "upload_date": "20261109",
+   "height": 1280,
+   "usable": true,
+   "reason": "simulate OK (generic extractor)",
+   "covers": "Monday briefing excerpt"
+  },
+  {
+   "url": "https://www.nbcnews.com/video/shorts/dana-white-joins-white-house-press-briefing-273158213800",
+   "publisher": "NBC News",
+   "title": "Dana White joins White House press briefing",
+   "duration": 62,
+   "upload_date": "20261109",
+   "height": 1920,
+   "usable": true,
+   "reason": "simulate OK",
+   "covers": "Monday briefing excerpt"
+  },
+  {
+   "url": "https://www.nbcnews.com/video/shorts/dana-white-turns-down-white-house-press-secretary-job-273160261777",
+   "publisher": "NBC News",
+   "title": "Dana White turns down White House press secretary job",
+   "duration": 31,
+   "upload_date": "20261109",
+   "height": 1920,
+   "usable": true,
+   "reason": "simulate OK",
+   "covers": "White says no"
+  },
+  {
+   "url": "https://www.cnn.com/2026/11/09/politics/video/ufcs-dana-white-joins-president-trump-press-briefing-collins-digvid-vrtc",
+   "publisher": "CNN",
+   "title": "UFC's Dana White joins President Trump in press briefing",
+   "duration": 76,
+   "upload_date": "20261109",
+   "height": 1920,
+   "usable": true,
+   "reason": "simulate OK; first playlist item only",
+   "covers": "Monday briefing excerpt, possible anchor lines"
+  },
+  {
+   "url": "jwplatform:UFKMfY3M",
+   "publisher": "The Daily Beast",
+   "title": "Trump, 80, Cornered on Wild Press Sec Plea",
+   "duration": 89,
+   "upload_date": "20261109",
+   "height": 1080,
+   "usable": true,
+   "reason": "JW player on https://www.thedailybeast.com/trump-makes-bonkers-admission-about-press-secretary-fiasco",
+   "covers": "likely Sunday \"only kidding\" gaggle; verify"
+  },
+  {
+   "url": "jwplatform:51sdRRe0",
+   "publisher": "The Daily Beast",
+   "title": "Trump's Wild Press Sec Claim Sparks Fresh 25th Amendment Talk",
+   "duration": 28,
+   "upload_date": "20261108",
+   "height": 1080,
+   "usable": true,
+   "reason": "JW player on https://www.thedailybeast.com/... ; SKIP if it shows the AI cartoon (episode rule)",
+   "covers": "Saturday post reaction"
+  },
+  {
+   "url": "https://thehill.com/homenews/6207197-trump-dana-white-press-secretary-joke/",
+   "publisher": "The Hill",
+   "title": "Trump says he was kidding about Dana White",
+   "duration": null,
+   "upload_date": null,
+   "height": null,
+   "usable": false,
+   "reason": "no extractable video",
+   "covers": ""
+  }
+ ],
+ "n7_putin_my_friend": [
+  {
+   "url": "https://www.cnn.com/2026/11/19/politics/video/trump-putin-meeting-shenzhen-digvid-vrtc",
+   "publisher": "CNN",
+   "title": "'He’s my friend': Trump praises Putin as their meeting gets underway",
+   "duration": 43,
+   "upload_date": "20261119",
+   "height": 1920,
+   "usable": true,
+   "reason": "simulate OK; first playlist item only",
+   "covers": "main event: \"He's my friend\""
+  },
+  {
+   "url": "https://www.cnn.com/2026/11/19/world/video/video-trump-putin-meet-shenzhen-hnk-digivid",
+   "publisher": "CNN",
+   "title": "Trump meets Putin on sidelines of APEC summit",
+   "duration": 44,
+   "upload_date": "20261119",
+   "height": 1080,
+   "usable": true,
+   "reason": "simulate OK; first playlist item only",
+   "covers": "meeting footage"
+  },
+  {
+   "url": "jwplatform:zlMN0Lsn",
+   "publisher": "The Daily Beast",
+   "title": "Trump Takes Spotlight in Awkward Meeting With Putin",
+   "duration": 25,
+   "upload_date": "20261119",
+   "height": 688,
+   "usable": true,
+   "reason": "JW player on thedailybeast.com whisper article",
+   "covers": "likely the whisper"
+  },
+  {
+   "url": "jwplatform:5auzPcjv",
+   "publisher": "The Daily Beast",
+   "title": "Trump Humiliated by World Leaders in Red Carpet Entrance",
+   "duration": 218,
+   "upload_date": "20261118",
+   "height": 1080,
+   "usable": true,
+   "reason": "JW player on Daily Beast",
+   "covers": "APEC b-roll"
+  },
+  {
+   "url": "jwplatform:15MbpQyg",
+   "publisher": "The Daily Beast",
+   "title": "Kimmel Shames Trump Over ‘Embarrassing’ Putin Greeting",
+   "duration": 97,
+   "upload_date": "20261120",
+   "height": 406,
+   "usable": true,
+   "reason": "publisher JW player on thedailybeast.com/obsessed/jimmy-kimmel-shames-trump-over-embarrassing-vladimir-putin-greeting-in-china; simulate OK, content not viewed",
+   "covers": "satire: Kimmel"
+  },
+  {
+   "url": "jwplatform:kG7qsNr7",
+   "publisher": "The Daily Beast",
+   "title": "Trump Takes Spotlight in Awkward Putin Meeting",
+   "duration": 156,
+   "upload_date": "20261119",
+   "height": 720,
+   "usable": true,
+   "reason": "publisher JW player on thedailybeast.com/obsessed/jimmy-kimmel-shames-...; simulate OK, content not viewed",
+   "covers": "longer meeting footage"
+  },
+  {
+   "url": "jwplatform:7yAjCiEP",
+   "publisher": "The Daily Beast",
+   "title": "Putin Sends Cryptic Message to Trump About Whispered Secret",
+   "duration": 62,
+   "upload_date": "20261227",
+   "height": 394,
+   "usable": true,
+   "reason": "publisher JW player on thedailybeast.com/putin-sends-cryptic-message-to-trump-about-whispered-secret; simulate OK, content not viewed",
+   "covers": "Putin on the whisper"
+  }
+ ],
+ "n8_turkey_runs_away": [
+  {
+   "url": "https://www.cbsnews.com/video/watch-trump-pardons-turkeys-freedom-and-feathers-at-white-house/",
+   "publisher": "CBS News",
+   "title": "Watch: Trump pardons turkeys Freedom and Feathers at White House",
+   "duration": 1358,
+   "upload_date": "20261124",
+   "height": 1080,
+   "usable": true,
+   "reason": "simulate OK",
+   "covers": "full event, original audio: all quotes"
+  },
+  {
+   "url": "https://www.cnn.com/2026/11/24/politics/video/trump-pardons-feathers-freedom-turkeys-ballroom-vrtc",
+   "publisher": "CNN",
+   "title": "Feathers goes MIA for pardon",
+   "duration": 70,
+   "upload_date": "20261124",
+   "height": 1920,
+   "usable": true,
+   "reason": "simulate OK; first playlist item only",
+   "covers": "Feathers in the bushes"
+  },
+  {
+   "url": "https://www.cnn.com/2026/11/24/politics/video/trump-pardons-turkey-freedom-thanksgiving-digvid",
+   "publisher": "CNN",
+   "title": "Trump pardons Freedom and Feathers",
+   "duration": 38,
+   "upload_date": "20261124",
+   "height": 1080,
+   "usable": true,
+   "reason": "simulate OK; first playlist item only",
+   "covers": "pardon"
+  },
+  {
+   "url": "https://www.nbcnews.com/video/shorts/trump-pardons-turkeys-freedom-and-feathers-274114117541",
+   "publisher": "NBC News",
+   "title": "Trump pardons turkeys Freedom and Feathers",
+   "duration": 42,
+   "upload_date": "20261124",
+   "height": 1920,
+   "usable": true,
+   "reason": "simulate OK",
+   "covers": "pardon"
+  },
+  {
+   "url": "https://www.pbs.org/newshour/politics/watch-live-trump-holds-2026-white-house-turkey-pardon-with-freedom-and-feathers",
+   "publisher": "PBS",
+   "title": "WATCH turkey pardon",
+   "duration": null,
+   "upload_date": null,
+   "height": null,
+   "usable": false,
+   "reason": "yt-dlp extractor error",
+   "covers": ""
+  },
+  {
+   "url": "jwplatform:pOpF4W6h",
+   "publisher": "The Daily Beast",
+   "title": "Kimmel Humiliates Trump With Striking Turkey Comparison",
+   "duration": 70,
+   "upload_date": "20261125",
+   "height": 406,
+   "usable": true,
+   "reason": "publisher JW player on thedailybeast.com/obsessed/kimmel-humiliates-trump-with-striking-turkey-comparison; simulate OK, content not viewed",
+   "covers": "satire: Kimmel"
+  },
+  {
+   "url": "jwplatform:9Wdt4SDX",
+   "publisher": "The Daily Beast",
+   "title": "Meyers Serves Trump a Turkey Roast",
+   "duration": 55,
+   "upload_date": "20261126",
+   "height": 1080,
+   "usable": true,
+   "reason": "publisher JW player on thedailybeast.com/obsessed/trumps-late-night-nemesis-seth-meyers-roasts-his-bonkers-turkey-question; simulate OK, content not viewed",
+   "covers": "satire: Meyers"
+  }
+ ],
+ "n6_ballroom_after_midterms": [
+  {
+   "url": "https://www.cbsnews.com/news/trump-2026-midterms-republicans-white-house-ballroom/",
+   "publisher": "CBS News",
+   "title": "Trump: \"If I were on the ballot, we would have won\"",
+   "duration": 286,
+   "upload_date": "20261104",
+   "height": 1080,
+   "usable": true,
+   "reason": "simulate OK",
+   "covers": "\"If I were on the ballot\""
+  },
+  {
+   "url": "https://www.nbcnews.com/politics/donald-trump/trump-election-white-house-ballroom-iran-rcna607487",
+   "publisher": "NBC News",
+   "title": "Trump blames Iran war for GOP losses but says he would ‘do it again’",
+   "duration": 135,
+   "upload_date": "20261104",
+   "height": 1080,
+   "usable": true,
+   "reason": "simulate OK",
+   "covers": "Iran war / \"do it again\""
+  },
+  {
+   "url": "https://www.pbs.org/newshour/politics/watch-trump-previews-ballroom-construction-the-day-after-voters-rejected-gop-rule",
+   "publisher": "PBS NewsHour",
+   "title": "WATCH: Trump previews ballroom construction",
+   "duration": null,
+   "upload_date": null,
+   "height": null,
+   "usable": false,
+   "reason": "yt-dlp extractor error",
+   "covers": "full tour"
+  },
+  {
+   "url": "jwplatform:Kzo7Irxi",
+   "publisher": "The Daily Beast",
+   "title": "Kimmel Brutally Fact-Checks Trump’s Most ‘Pathetic’ Rant Yet",
+   "duration": 180,
+   "upload_date": "20261113",
+   "height": 406,
+   "usable": true,
+   "reason": "publisher JW player on thedailybeast.com/obsessed/kimmel-brutally-fact-checks-trumps-most-pathetic-rant-yet; simulate OK, content not viewed",
+   "covers": "satire: Kimmel, may mention ballroom; verify"
+  }
+ ],
+ "n5_veterans_day_arch": [
+  {
+   "url": "https://www.cbsnews.com/video/watch-trump-honors-veterans-day-with-remarks-at-arlington-cemetery/",
+   "publisher": "CBS News",
+   "title": "Watch: Trump honors Veterans Day with remarks at Arlington Cemetery",
+   "duration": 1784,
+   "upload_date": "20261111",
+   "height": 1080,
+   "usable": true,
+   "reason": "simulate OK",
+   "covers": "full speech, original audio: arch quotes, 93%"
+  },
+  {
+   "url": "https://www.cnn.com/2026/11/11/politics/video/president-trump-participates-in-veterans-day-ceremony",
+   "publisher": "CNN",
+   "title": "Trump: Veterans have been waiting 200 years for proposed triumphal arch",
+   "duration": 56,
+   "upload_date": "20261111",
+   "height": 1920,
+   "usable": true,
+   "reason": "simulate OK; first playlist item only",
+   "covers": "\"200 years\" arch"
+  },
+  {
+   "url": "https://www.nbcnews.com/now/video/president-trump-honors-soldiers-at-arlington-national-cemetery-for-veterans-day-273285189545",
+   "publisher": "NBC News",
+   "title": "President Trump honors soldiers at Arlington",
+   "duration": 87,
+   "upload_date": "20261111",
+   "height": 1080,
+   "usable": true,
+   "reason": "simulate OK",
+   "covers": "anchor segment"
+  },
+  {
+   "url": "https://www.nbcnews.com/video/shorts/trump-speaks-at-arlington-national-cemetery-for-veterans-day-273281605682",
+   "publisher": "NBC News",
+   "title": "Trump speaks at Arlington",
+   "duration": 42,
+   "upload_date": "20261111",
+   "height": 1920,
+   "usable": true,
+   "reason": "simulate OK",
+   "covers": "speech excerpt"
+  }
+ ],
+ "n4_genetically_blessed": [
+  {
+   "url": "https://www.cbsnews.com/live-updates/trump-press-conference-live-stream-2026-11-20/",
+   "publisher": "CBS News",
+   "title": "Special report: news conference after summit",
+   "duration": 3863,
+   "upload_date": "20261230",
+   "height": 1080,
+   "usable": true,
+   "reason": "simulate OK",
+   "covers": "full conference, original audio (upload_date is page update)"
+  },
+  {
+   "url": "https://www.nbcnews.com/meet-the-press/video/meet-the-press-now-november-20-273924677803",
+   "publisher": "NBC News",
+   "title": "Meet the Press NOW — November 20",
+   "duration": 3170,
+   "upload_date": "20261120",
+   "height": 1080,
+   "usable": true,
+   "reason": "simulate OK",
+   "covers": "anchor segment + conference excerpts"
+  },
+  {
+   "url": "https://www.pbs.org/newshour/show/what-trump-addressed-during-his-lengthy-white-house-news-conference",
+   "publisher": "PBS NewsHour",
+   "title": "What Trump addressed during his lengthy news conference",
+   "duration": 259,
+   "upload_date": null,
+   "height": 1080,
+   "usable": true,
+   "reason": "simulate OK",
+   "covers": "anchor segment"
+  },
+  {
+   "url": "https://abcnews.com/video/138320936",
+   "publisher": "ABC News",
+   "title": "Trump set to hold news conference",
+   "duration": null,
+   "upload_date": null,
+   "height": null,
+   "usable": false,
+   "reason": "no extractable video",
+   "covers": ""
+  },
+  {
+   "url": "jwplatform:8O3WBW7r",
+   "publisher": "The Daily Beast",
+   "title": "Vance And Rubio Struggle To Stay Still As Trump Rambles",
+   "duration": 39,
+   "upload_date": "20261120",
+   "height": 720,
+   "usable": true,
+   "reason": "publisher JW player on thedailybeast.com/trump-goons-watch-in-horror-as-briefing-goes-off-the-rails; simulate OK, content not viewed",
+   "covers": "reaction shots"
+  },
+  {
+   "url": "jwplatform:JVWqRQ8p",
+   "publisher": "The Daily Beast",
+   "title": "Rubio and Vance Squirm as Trump Talks of Putin Friendship",
+   "duration": 70,
+   "upload_date": "20261120",
+   "height": 1178,
+   "usable": true,
+   "reason": "publisher JW player on thedailybeast.com/trump-goons-watch-in-horror-as-briefing-goes-off-the-rails; simulate OK, content not viewed",
+   "covers": "reaction shots"
+  },
+  {
+   "url": "jwplatform:eAdOak8f",
+   "publisher": "The Daily Beast",
+   "title": "Kimmel Rips Trump’s ‘Most Embarrassing’ Boast After Days of Chaos",
+   "duration": 94,
+   "upload_date": "20261124",
+   "height": 406,
+   "usable": true,
+   "reason": "publisher JW player on thedailybeast.com/obsessed/kimmel-rips-trumps-most-embarrassing-boast-after-days-of-chaos; simulate OK, content not viewed",
+   "covers": "satire: Kimmel, possibly on this conference; verify"
+  }
+ ]
+}

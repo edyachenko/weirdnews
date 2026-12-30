@@ -1,0 +1,116 @@
+{
+  "id": "n5_veterans_day_arch",
+  "number": 5,
+  "headline": "His Arch Hits a Wall in Court",
+  "sources": [
+    {
+      "outlet": "Military Times",
+      "url": "https://www.militarytimes.com/veterans/2026/11/12/trump-claims-arch-at-arlington-national-cemetery-would-honor-military-personnel-veterans/"
+    },
+    {
+      "outlet": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-the-towering-arch-he-wants-to-be-build-might-be-dedicated-to-military-veterans"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://www.nbcnews.com/politics/trump-administration/trump-triumphal-arch-approval-opposition-asks-judge-to-block-rcna607642"
+    },
+    {
+      "outlet": "NBC4 Washington",
+      "url": "https://www.nbcwashington.com/video/news/local/judge-blocks-trumps-arch-from-moving-forward-citing-arlington-traffic-concerns/4186312/"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://www.cbsnews.com/video/watch-trump-honors-veterans-day-with-remarks-at-arlington-cemetery/"
+    },
+    {
+      "outlet": "The Daily Beast",
+      "url": "https://www.thedailybeast.com/obsessed/jimmy-kimmel-spots-big-problem-with-trumps-tacky-arch"
+    },
+    {
+      "outlet": "Speech transcript (Tommy Christopher)",
+      "url": "https://tommyxtopher.substack.com/p/trump-veterans-day-event-and-speech"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "Veterans Day at Arlington. Mostly a tribute to veterans. Then Trump turned to construction.",
+      "visuals": [
+        "n5_v_speech1",
+        "n5_spare_1"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_arch",
+      "caption": "...we're going to dedicate a magnificent triumphal arch to our veterans.",
+      "label": "via CBS News"
+    },
+    {
+      "type": "narr",
+      "text": "According to the plan, it stands two hundred and fifty feet tall.",
+      "visuals": [
+        "n5_v_arch_aerial",
+        "n5_v_arch_road"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_200years",
+      "caption": "They've been waiting for it for 200 years.",
+      "label": "via CBS News"
+    },
+    {
+      "type": "narr",
+      "text": "Two centuries of waiting. A judge acted much faster, the week before.",
+      "visuals": [
+        "n5_v_statue",
+        "n5_v_arch_mall"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_judge",
+      "caption": "...blocked construction of President Trump's triumphal arch for two weeks.",
+      "label": "via NBC News, Nov. 6"
+    },
+    {
+      "type": "narr",
+      "text": "That order still stood as he spoke. Vietnam veterans are among those suing. Jimmy Kimmel reviewed the design back in April.",
+      "visuals": [
+        "n5_v_chutkan_card",
+        "n5_v_columns",
+        "n5_v_arch_close",
+        "n5_v_cnn_speech"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_kimmel",
+      "caption": "It strikes the perfect balance between Scientology and Liberace",
+      "label": "via Jimmy Kimmel Live, April"
+    },
+    {
+      "type": "narr",
+      "text": "Same speech. On Iran, he set a very precise standard.",
+      "visuals": [
+        "n5_v_speech3"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n5_sot_93",
+      "caption": "We want to make sure we have a total victory, not a 93% victory.",
+      "label": "via CBS News"
+    },
+    {
+      "type": "narr",
+      "text": "Nine days later, a second judge blocked the arch. Two hundred years, and counting.",
+      "visuals": [
+        "n5_v_studio",
+        "n5_v_wh_statue"
+      ]
+    }
+  ]
+}

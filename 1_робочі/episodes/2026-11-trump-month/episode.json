@@ -1,0 +1,168 @@
+{
+ "slug": "2026-11-trump-month",
+ "title": "Trump's November: The Answer Is No",
+ "period": "2026-11-01..2026-11-30",
+ "voice": {
+  "voice": "kokoro:am_michael",
+  "rate": "-5%"
+ },
+ "stories": [
+  {
+   "id": "n8_turkey_runs_away",
+   "number": 8,
+   "brief": "One of two pardoned turkeys runs into the bushes; Trump reviews their names, asks about sizes, then drifts to the election.",
+   "date": "2026-11-24 (Tue), afternoon ET (pool report on the pardon filed 15:31)",
+   "angle": "Angle: even the turkey did not wait for the end of the speech. SOTs: 'I mean, I've heard better' / 'It's a little out there' (names), 'Are these seriously large or just fairly big?', 'What happened to Feathers?' + 'Feathers ran into the bushes', 'I don't know what the hell happened with this last election'. Punch: the only one there who got away. Skip war lines.",
+   "sources": [
+    "https://www.washingtonpost.com/politics/2026/11/24/trump-pardons-turkeys-new-white-house-helipad/",
+    "https://www.yahoo.com/news/politics/articles/trump-pardons-white-house-turkeys-215447841.html",
+    "https://www.dailysignal.com/2026/11/24/trump-touts-naval-blockade-in-iran-at-turkey-pardon/"
+   ],
+   "research": "research.json -> stories -> turkey_runs_away (verified quotes, context, fairness notes, video URLs)"
+  },
+  {
+   "id": "n7_putin_my_friend",
+   "number": 7,
+   "brief": "At APEC in Shenzhen Trump points at Putin: 'Who is he? He's my friend', then whispers something nobody will reveal.",
+   "date": "2026-11-19 (Thu) China time, around midday-early afternoon (Nikkei live log: 12:43 p.m.). US Eastern would be late evening Nov 18 (12:43 CST = 11:43 p.m. EST); that time is from one source.",
+   "angle": "Date: Nov 19 in China (say 'at the APEC summit in China'). Angle: he introduces a wanted man like a plus-one at a wedding; the whisper; Putin on Dec 27 declined to say what it was. Include Trump's own later explanation (wants a deal) for fairness: 'We want to make a deal' if footage exists. Joke only about the word 'friend', never about the war dead. No dozing jokes at all.",
+   "sources": [
+    "https://www.npr.org/2026/11/18/nx-s1-6040432/trump-xi-and-putin-shenzhen-china-russia-usa",
+    "https://meduza.io/amp/en/feature/2026/11/18/four-ways-china-treated-trump-and-putin-differently-at-the-apec-summit-in-shenzhen",
+    "https://www.youtube.com/watch?v=g1HM1UbDB-Q"
+   ],
+   "research": "research.json -> stories -> putin_my_friend (verified quotes, context, fairness notes, video URLs)"
+  },
+  {
+   "id": "n6_ballroom_after_midterms",
+   "number": 6,
+   "brief": "The day after voters took both chambers from his party, Trump signs a steel beam at his ballroom and calls it drone-proof, missile-proof, bulletproof.",
+   "date": "2026-11-04 (Wed), ET, day after the Nov 3 midterms",
+   "angle": "Say 'the day after voters took Congress from his party' (Democrats won House 260-175, Senate 56-44; new Congress sits in January). SOTs: 'It's drone-proof. It's missile-proof. It's bulletproof.' (verify in White House video, first ~6 min), 'If I were on the ballot, we would have won', 'I think it's largely true because it drove the gasoline up a little bit short term', 'if I had it to do again, I'd have to do it again', 'Watch the beam go up'. Punch: everything-proof except voter-proof. If cost is mentioned: about 400 million dollars, his team says donors pay.",
+   "sources": [
+    "https://www.nbcnews.com/politics/donald-trump/trump-election-white-house-ballroom-iran-rcna607487",
+    "https://www.wate.com/news/nexstar-media-wire/trump-says-its-largely-true-iran-war-led-to-election-losses/",
+    "https://www.mediaite.com/media/news/trump-doubles-down-on-iran-war-after-being-confronted-about-jd-vances-rebuke-id-do-it-again/"
+   ],
+   "research": "research.json -> stories -> ballroom_after_midterms (verified quotes, context, fairness notes, video URLs)"
+  },
+  {
+   "id": "n5_veterans_day_arch",
+   "number": 5,
+   "brief": "In the Veterans Day speech at Arlington he promises a 250-foot arch, 'waiting for it for 200 years', while a court order blocks the work.",
+   "date": "2026-11-11 (Wed), ET, National Veterans Day Observance",
+   "angle": "Be fair: most of the speech honored veterans. Target only the arch, the court order (judge Chutkan's 14-day restraining order in force that day) and the '93% victory' number. SOTs: 'And soon we're going to dedicate a magnificent triumphal arch to our veterans', 'They've been waiting for it for 200 years', 'We want to make sure we have a total victory, not a 93% victory', anchor/news lines on the lawsuit or judge. Two of three opponents worth naming: Vietnam War veterans sued over it (check). NO jokes about veterans, the fallen, graves; no footage of mourners or graves under jokes; do not use the 18-killed passage.",
+   "sources": [
+    "https://www.yahoo.com/news/politics/articles/trump-says-towering-arch-wants-183107392.html",
+    "https://www.militarytimes.com/veterans/2026/11/12/trump-claims-arch-at-arlington-national-cemetery-would-honor-military-personnel-veterans/",
+    "https://www.yahoo.com/news/politics/articles/trump-hijacks-veterans-day-speech-180020177.html"
+   ],
+   "research": "research.json -> stories -> veterans_day_arch (verified quotes, context, fairness notes, video URLs)"
+  },
+  {
+   "id": "n4_genetically_blessed",
+   "number": 4,
+   "brief": "First news conference after the defeat: a very long opening, a pothole riff, 'I don't ramble', 'genetically, I'm blessed', and Miller 'was better than these two guys'.",
+   "date": "Fri 2026-11-20",
+   "angle": "Lead with 'I don't ramble. I don't ramble at all.' said inside an asphalt/pothole riff (show a bit of the asphalt too). 'I guess maybe genetically, I'm blessed' was about his uncle at MIT and nuclear weapons: say so. 'He was better than these two guys' with Vance and Rubio standing behind (Miller). 'Murder is down to the lowest level in 125 years': AP says the 2025 rate ties the mid-1950s as lowest since 1900, so roughly right direction, wrong record. Opening about 38 minutes per the Daily Beast; whole event nearly 90 minutes per AP. NEVER say networks cut away (that article is from 2020). No remarks on his health or mind. No satire segment is known: use in-frame faces (Vance, Rubio, reporters) as reactions.",
+   "sources": [
+    "https://www.yahoo.com/news/politics/articles/trump-80-rants-incoherently-38-181053957.html",
+    "https://www.irishstar.com/news/us-news/trump-says-genetically-blessed-aging-37900087",
+    "https://krmg.com/2026/11/20/fact-focus-a-look-at-false-and-misleading-claims-trump-made-at-news-conference-after-his-asia-trip/"
+   ],
+   "research": "research.json -> stories -> genetically_blessed (verified quotes, context, fairness notes, video URLs)"
+  },
+  {
+   "id": "n3_dana_white_press_secretary",
+   "number": 3,
+   "brief": "Trump offers UFC boss Dana White the press secretary job, says next day he was kidding, then asks him again at the podium, and White says no.",
+   "date": "Offer Sat 2026-11-07; 'kidding' Sun 2026-11-08; joint appearance Mon 2026-11-09",
+   "angle": "KNOCKOUT. The job was open because Katie Zacharia left after five days (covered in episode 12: one line only). Order: Saturday post 'Dana, please take the job!' (narrated, as a post) -> Sunday 'I was only kidding' -> Monday briefing room: 'He'll talk for a little while and then he's going to beat the hell out of you', White: 'I don't tell the president no to anything', 'I do not want to be in politics, no', Trump: 'I am devastated to hear this.' Never show the AI cartoon and never mention its claim about a former First Lady.",
+   "sources": [
+    "https://www.pbs.org/newshour/politics/trump-says-idea-to-make-ufcs-dana-white-his-press-secretary-just-a-little-fun",
+    "https://www.nbcnews.com/politics/white-house/trump-offers-press-secretary-job-ufc-ceo-dana-white-rcna608039",
+    "https://www.espn.com/espn/story/_/id/50412085/trump-offers-press-secretary-role-ufc-boss-dana-white",
+    "https://www.joemygod.com/2026/11/trump-shares-michelle-obama-is-a-man-ai-video/"
+   ],
+   "research": "research.json -> stories -> dana_white_press_secretary (verified quotes, context, fairness notes, video URLs)"
+  },
+  {
+   "id": "n2_thanksgiving_replace_you",
+   "number": 2,
+   "brief": "Thanksgiving calls to troops: most thankful for the stock market, and tells a Marine commander 'we're going to replace you very easily'.",
+   "date": "2026-11-26 (Thanksgiving, evening)",
+   "angle": "KNOCKOUT. A Marine sergeant asked what he is most thankful for (not a reporter). SOTs: the question, 'We have the highest stock markets in history', 'If you ever leave, we're going to replace you very easily', 'So don't leave, Matthew. Okay? Don't leave.' (must follow the replace line), the officer's 'Thank you, Mr. President. I appreciate it.' Officer: Lt. Col. Matthew Andrews, commander of Marine squadron VMFA-312, in the UAE. State fairly that it came in a recruiting boast. Joke target: Trump as a boss, never the Marine. Try hard for the Marine's face on screen.",
+   "sources": [
+    "https://www.yahoo.com/news/politics/articles/veterans-slam-trump-telling-deployed-143133056.html",
+    "https://www.mediaite.com/politics/trump/trump-awkwardly-tells-u-s-service-member-were-gonna-replace-you-very-easily/",
+    "https://www.yahoo.com/news/politics/articles/trumps-5-standout-exchanges-troops-130800273.html"
+   ],
+   "research": "research.json -> stories -> thanksgiving_replace_you (verified quotes, context, fairness notes, video URLs)"
+  },
+  {
+   "id": "n1_heaven_no_forgiveness",
+   "number": 1,
+   "brief": "60 Minutes asks if he would forgive his enemies to get into heaven. 'The answer is no.'",
+   "date": "Recorded Fri 2026-11-06, aired Sun 2026-11-08",
+   "angle": "KNOCKOUT, strongest of the episode, up to 85 s. Interviewer Ross Douthat, taped Nov 6, aired Nov 8. SOTs in order: 'I hope so. I don't want to go to hell.' -> Douthat's setup / 'Do you think you can do it?' -> 'Well, then I wouldn't be real, would I?' -> 'The answer is no. I want to be honest, no.' (transcribe: the second 'no' may be missing in the broadcast cut) -> Douthat 'You have had the most charmed and remarkable life' -> 'I do hate some of my enemies and I always will.' Say it was a hypothetical (Comey and Pelosi named). Joke about his answer, not about religion. At least 4 different source videos (60 Minutes clip fUcHRUiBMaU, extended m2aC8lAOQbg, CBS News, The Daily Show, MS NOW).",
+   "sources": [
+    "https://www.yahoo.com/news/politics/articles/trump-says-wouldn-t-forgive-152038909.html",
+    "https://baptistnews.com/article/trump-says-again-he-will-not-forgive-enemies-may-not-go-to-heaven/",
+    "https://www.silive.com/politics/2026/11/trump-cant-bring-himself-to-do-this-even-if-it-means-not-getting-into-heaven.html"
+   ],
+   "research": "research.json -> stories -> heaven_no_forgiveness (verified quotes, context, fairness notes, video URLs)"
+  }
+ ],
+ "story_order": [
+  "n8_turkey_runs_away",
+  "n7_putin_my_friend",
+  "n6_ballroom_after_midterms",
+  "n5_veterans_day_arch",
+  "n4_genetically_blessed",
+  "n3_dana_white_press_secretary",
+  "n2_thanksgiving_replace_you",
+  "n1_heaven_no_forgiveness"
+ ],
+ "cold_open_order": [
+  "n1_heaven_no_forgiveness",
+  "n2_thanksgiving_replace_you",
+  "n3_dana_white_press_secretary",
+  "n5_veterans_day_arch",
+  "n6_ballroom_after_midterms",
+  "n7_putin_my_friend",
+  "n8_turkey_runs_away",
+  "n4_genetically_blessed"
+ ],
+ "intro": {
+  "text": "November. His party lost Congress, so the President moved on to bigger questions. Heaven. A cage fight boss as press secretary. How to wish a Marine happy Thanksgiving. Eight moments, and the last one is eternal.",
+  "visuals": [
+   "stories/n7_putin_my_friend/clips/n7_spare_1.mp4",
+   "stories/n1_heaven_no_forgiveness/clips/n1_spare_2.mp4",
+   "stories/n3_dana_white_press_secretary/clips/n3_spare_1.mp4",
+   "stories/n2_thanksgiving_replace_you/clips/n2_spare_1.mp4",
+   "stories/n4_genetically_blessed/clips/n4_spare_1.mp4"
+  ]
+ },
+ "outro": {
+  "text": "That was November. A turkey made a run for it, a fight promoter said no on live television, and heaven is still waiting for a yes. Which was the weirdest? Comment the number. And subscribe, because then came December.",
+  "visuals": [
+   "stories/n8_turkey_runs_away/clips/n8_spare_1.mp4",
+   "stories/n4_genetically_blessed/clips/n4_spare_3.mp4",
+   "stories/n7_putin_my_friend/clips/n7_spare_2.mp4",
+   "stories/n1_heaven_no_forgiveness/clips/n1_spare_3.mp4",
+   "stories/n2_thanksgiving_replace_you/clips/n2_spare_2.mp4"
+  ]
+ },
+ "hook_draft": {
+  "titles": [
+   "Trump Was Asked to Forgive His Enemies to Get Into Heaven. He Said No.",
+   "Trump's November 2026: The 8 Weirdest Moments After Losing Congress",
+   "He Told a Marine THAT on Thanksgiving? Trump's Month After the Midterms"
+  ],
+  "thumbnails": [
+   "A: question and answer. Trump in the 60 Minutes chair, hook HEAVEN? / \"NO\"",
+   "B: contrast. Trump at the Thanksgiving call, HAPPY THANKSGIVING / YOU'RE REPLACEABLE style, final words checked against audio",
+   "C: two people. Dana White at the briefing podium with Trump, NEW PRESS / SECRETARY?!"
+  ]
+ }
+}

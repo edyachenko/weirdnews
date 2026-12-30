@@ -1,0 +1,106 @@
+{
+  "id": "n8_turkey_runs_away",
+  "number": 8,
+  "headline": "Turkey Pardon: One Bird Bails",
+  "sources": [
+    {
+      "outlet": "The Washington Post",
+      "url": "https://www.washingtonpost.com/politics/2026/11/24/trump-pardons-turkeys-new-white-house-helipad/"
+    },
+    {
+      "outlet": "Yahoo News",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-pardons-white-house-turkeys-215447841.html"
+    },
+    {
+      "outlet": "Rev transcript",
+      "url": "https://www.rev.com/transcripts/2026-white-house-turkey-pardon"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://www.cbsnews.com/video/watch-trump-pardons-turkeys-freedom-and-feathers-at-white-house/"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "Two turkeys were booked for presidential mercy. By pardon time, the White House had already misplaced half of them.",
+      "visuals": [
+        "n8_v_bush1",
+        "n8_v_bush2",
+        "n8_spare_3"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n8_sot_feathers",
+      "caption": "What happened to Feathers? Feathers ran into the bushes.",
+      "label": "via CNN"
+    },
+    {
+      "type": "narr",
+      "text": "Pardoned in absentia. Jimmy Kimmel, doing satire, explained how a bird lands a deal like that.",
+      "visuals": [
+        "n8_v_pardon1",
+        "n8_v_pardon2"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n8_sot_donation",
+      "caption": "...made a sizable donation to the Trump Presidential Library.",
+      "label": "via Jimmy Kimmel Live"
+    },
+    {
+      "type": "narr",
+      "text": "Before that, the names got reviewed.",
+      "visuals": [
+        "n8_v_pardon3"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n8_sot_names",
+      "caption": "It's good. I mean, I've heard better. It's a little out there.",
+      "label": "via CBS News"
+    },
+    {
+      "type": "narr",
+      "text": "Tough crowd. Then came eighty-two pounds of combined turkey.",
+      "visuals": [
+        "n8_v_pardon4"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n8_sot_fairly",
+      "caption": "Are these seriously large or just fairly big? Fairly big.",
+      "label": "via CBS News"
+    },
+    {
+      "type": "sot",
+      "clip": "n8_sot_suits",
+      "caption": "...Is that what you ask for when you walk into Men's Wearhouse?",
+      "label": "via Late Night with Seth Meyers"
+    },
+    {
+      "type": "narr",
+      "text": "Then West Virginia came up, and with it, sore memories.",
+      "visuals": [
+        "n8_v_walk"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n8_sot_election",
+      "caption": "...happened with this last election. Somebody please explain it to me.",
+      "label": "via CBS News"
+    },
+    {
+      "type": "narr",
+      "text": "Don't look at Feathers. Feathers is still in a bush.",
+      "visuals": [
+        "n8_v_cbsbush"
+      ]
+    }
+  ]
+}

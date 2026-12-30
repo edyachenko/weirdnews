@@ -1,0 +1,119 @@
+{
+  "id": "n1_heaven_no_forgiveness",
+  "number": 1,
+  "headline": "Heaven? Not If He Has to Forgive",
+  "sources": [
+    {
+      "outlet": "CBS News (60 Minutes transcript)",
+      "url": "https://www.cbsnews.com/news/donald-trump-2026-post-midterm-elections-interview-60-minutes-transcript/"
+    },
+    {
+      "outlet": "Yahoo News",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-says-wouldn-t-forgive-152038909.html"
+    },
+    {
+      "outlet": "Variety",
+      "url": "https://variety.com/2026/politics/news/trump-60-minutes-midterms-death-forgiveness-enemies-1236942778/"
+    },
+    {
+      "outlet": "MS NOW",
+      "url": "https://www.youtube.com/watch?v=bGX5XmOd97k"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "Trump's party had just lost Congress. Then Sixty Minutes asked about a result nobody can recount.",
+      "visuals": [
+        "n1_v01",
+        "n1_v02"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_hope",
+      "caption": "Do you think you're going to heaven? I hope so. I don't want to go to hell.",
+      "label": "via 60 Minutes"
+    },
+    {
+      "type": "narr",
+      "text": "Firmly anti hell. Jon Stewart spotted a problem with the application.",
+      "visuals": [
+        "n1_v03",
+        "n1_v04"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_hell",
+      "caption": "You know, that's not how hell works, right?",
+      "label": "via The Daily Show"
+    },
+    {
+      "type": "narr",
+      "text": "Douthat offered a hypothetical. Paradise, for forgiving James Comey, Nancy Pelosi and the rest.",
+      "visuals": [
+        "n1_v05",
+        "n1_v06",
+        "n1_v16"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_real",
+      "caption": "...Do you think you can do it? Well, then I wouldn't be real, would I?",
+      "label": "via 60 Minutes"
+    },
+    {
+      "type": "narr",
+      "text": "Realness. The one virtue nobody asked for. Douthat wanted a yes or no.",
+      "visuals": [
+        "n1_v07",
+        "n1_v08"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_no",
+      "caption": "Is the answer no? The answer is no. I want to be honest.",
+      "label": "via 60 Minutes"
+    },
+    {
+      "type": "narr",
+      "text": "Not even a pretend yes. Douthat listed his charmed life and tried again.",
+      "visuals": [
+        "n1_v09",
+        "n1_v10"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_heart",
+      "caption": "...you couldn't find it in your heart to forgive some of your enemies?",
+      "label": "via 60 Minutes"
+    },
+    {
+      "type": "narr",
+      "text": "That's an interviewer practically holding up a cue card.",
+      "visuals": [
+        "n1_v11"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n1_sot_hate",
+      "caption": "...cannot do that, no, because I do hate some of my enemies, and I always will.",
+      "label": "via 60 Minutes"
+    },
+    {
+      "type": "narr",
+      "text": "Comey and Pelosi, your spot on the list is safe. To be fair, he calls himself religious, and says these people weaponized the law against him. Heaven can take it or leave it.",
+      "visuals": [
+        "n1_v14",
+        "n1_v13",
+        "n1_v15",
+        "n1_spare_1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": "n2_thanksgiving_replace_you",
+  "number": 2,
+  "headline": "Thanksgiving: You're Replaceable",
+  "sources": [
+    {
+      "outlet": "Mediaite / Yahoo",
+      "url": "https://www.yahoo.com/news/videos/trump-tells-deployed-marine-thankful-235510817.html"
+    },
+    {
+      "outlet": "The Daily Beast",
+      "url": "https://www.thedailybeast.com/donald-trump-gives-wild-thanksgiving-answer-to-a-deployed-us-marine"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://www.nbcnews.com/nightly-news/video/stock-market-plunges-into-correction-territory-273933893740"
+    },
+    {
+      "outlet": "Fox News",
+      "url": "https://www.foxnews.com/video/6408925511112"
+    },
+    {
+      "outlet": "Rev transcript",
+      "url": "https://www.rev.com/transcripts/thanksgiving-calls-to-troops"
+    },
+    {
+      "outlet": "Fox Business",
+      "url": "https://www.foxbusiness.com/markets/stocks-11-30-2026"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "Thanksgiving. The President is calling deployed troops, and a sergeant gets one question.",
+      "visuals": [
+        "n2_v_uso",
+        "n2_v_db2a"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n2_sot_question",
+      "caption": "...what are you most thankful for as the president and personally?",
+      "label": "via OAN"
+    },
+    {
+      "type": "narr",
+      "text": "So many safe answers. Family. Troops. Anything.",
+      "visuals": [
+        "n2_v_oan1"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n2_sot_stocks",
+      "caption": "In terms of stock markets. We have the highest stock markets in history.",
+      "label": "via OAN"
+    },
+    {
+      "type": "narr",
+      "text": "The First Lady heard that too. Stocks bounced later, but six days earlier, NBC sounded like this.",
+      "visuals": [
+        "n2_v_mel",
+        "n2_v_wh2",
+        "n2_v_nbc1",
+        "n2_v_nbc2"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n2_sot_nbc",
+      "caption": "Tonight, the stock market plunging into correction territory.",
+      "label": "via NBC News"
+    },
+    {
+      "type": "narr",
+      "text": "Then he finds something else to brag about.",
+      "visuals": [
+        "n2_v_db1a"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n2_sot_recruit",
+      "caption": "The recruitment numbers are the best they've ever been.",
+      "label": "via The Daily Beast"
+    },
+    {
+      "type": "narr",
+      "text": "Then he turns to the squadron commander, Lieutenant Colonel Matthew Andrews.",
+      "visuals": [
+        "n2_v_db1b",
+        "n2_spare_3"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n2_sot_replace",
+      "caption": "...if you ever leave, we're going to replace you very easily.",
+      "label": "via The White House"
+    },
+    {
+      "type": "narr",
+      "text": "Happy holidays from management.",
+      "visuals": [
+        "n2_v_db2c"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n2_sot_dontleave",
+      "caption": "So don't leave, Matthew, okay? Don't leave.",
+      "label": "via The Daily Beast"
+    },
+    {
+      "type": "narr",
+      "text": "Nothing says stay like pricing out your successor.",
+      "visuals": [
+        "n2_v_db2d"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n2_sot_thanks",
+      "caption": "Thank you, Mr. President. I appreciate it.",
+      "label": "via The White House"
+    },
+    {
+      "type": "narr",
+      "text": "He did call Andrews a great Marine. For a better Thanksgiving line, try Fox that morning.",
+      "visuals": [
+        "n2_v_db2b",
+        "n2_v_db1c"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n2_sot_fox",
+      "caption": "...the brave men and women who make this all possible and remain deployed overseas.",
+      "label": "via Fox News"
+    },
+    {
+      "type": "narr",
+      "text": "See? It can be done.",
+      "visuals": [
+        "n2_v_db1d"
+      ]
+    }
+  ]
+}

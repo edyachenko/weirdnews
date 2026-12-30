@@ -1,0 +1,117 @@
+{
+  "id": "n3_dana_white_press_secretary",
+  "number": 3,
+  "headline": "Dana White Says No to a Job",
+  "sources": [
+    {
+      "outlet": "NBC News",
+      "url": "https://www.nbcnews.com/politics/white-house/trump-offers-press-secretary-job-ufc-ceo-dana-white-rcna608039"
+    },
+    {
+      "outlet": "ESPN",
+      "url": "https://www.espn.com/espn/story/_/id/50412085/trump-offers-press-secretary-role-ufc-boss-dana-white"
+    },
+    {
+      "outlet": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-idea-to-make-ufcs-dana-white-his-press-secretary-just-a-little-fun"
+    },
+    {
+      "outlet": "Rev transcript",
+      "url": "https://www.rev.com/transcripts/trump-and-white-press-conference-11-09-26"
+    }
+  ],
+  "beats": [
+    {
+      "type": "narr",
+      "text": "The last press secretary lasted five days. Trump's next idea runs cage fights. Dana, please take the job, he posted.",
+      "visuals": [
+        "n3_spare_3",
+        "n3_v15",
+        "n3_v01"
+      ]
+    },
+    {
+      "type": "narr",
+      "text": "By Sunday night, there was an update.",
+      "visuals": [
+        "n3_v04"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_kidding",
+      "caption": "I will tell you, I was only kidding, but Dana loves the idea.",
+      "label": "via The Daily Beast"
+    },
+    {
+      "type": "narr",
+      "text": "So on Monday, he brought Dana White to the briefing room anyway.",
+      "visuals": [
+        "n3_v05",
+        "n3_v06"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_hell",
+      "caption": "...he'll talk for a little while and then he's going to beat the hell out of you.",
+      "label": "via CBS News"
+    },
+    {
+      "type": "narr",
+      "text": "What a pitch. A reporter asked if White had already said no.",
+      "visuals": [
+        "n3_v07",
+        "n3_v08"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_tellno",
+      "caption": "...no to the press secretary job? I don't tell the president no to anything.",
+      "label": "via Fox News"
+    },
+    {
+      "type": "narr",
+      "text": "Very careful. The Daily Show found an earlier, less careful version.",
+      "visuals": [
+        "n3_v09",
+        "n3_v10"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_nothing",
+      "caption": "You'll never see me involved in politics. I want nothing to do with politics.",
+      "label": "via The Daily Show"
+    },
+    {
+      "type": "narr",
+      "text": "Then Trump, only kidding, asked him again. Live.",
+      "visuals": [
+        "n3_v11",
+        "n3_v12"
+      ]
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_offer",
+      "caption": "Dana, would you like to be press secretary of the United States of America?",
+      "label": "via CNN"
+    },
+    {
+      "type": "sot",
+      "clip": "n3_sot_refuse",
+      "caption": "No, I do not want to be in politics. TRUMP: I am devastated to hear this.",
+      "label": "via NBC News"
+    },
+    {
+      "type": "narr",
+      "text": "Devastated. Dana White wins. Unanimous no.",
+      "visuals": [
+        "n3_v13",
+        "n3_v02"
+      ]
+    }
+  ]
+}
