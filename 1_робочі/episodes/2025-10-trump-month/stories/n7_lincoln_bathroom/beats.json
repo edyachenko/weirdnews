@@ -1,0 +1,133 @@
+{
+ "id": "n7_lincoln_bathroom",
+ "number": 7,
+ "headline": "Shutdown? Check Out My Bathroom",
+ "sources": [
+  {
+   "outlet": "GovInfo (Oct 15 ballroom dinner transcript)",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202501018/html/DCPD-202501018.htm"
+  },
+  {
+   "outlet": "American Presidency Project (Truth Social log)",
+   "url": "https://www.presidency.ucsb.edu/documents/truth-social-posts-october-31-2025"
+  },
+  {
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/Politics/story?id=127067413"
+  },
+  {
+   "outlet": "ABC News (GMA video)",
+   "url": "https://abcnews.go.com/Politics/video/x-127125384"
+  },
+  {
+   "outlet": "ABC7",
+   "url": "https://abc7news.com/post/trump-hosted-great-gatsby-party-hours-before-snap-funding-lapsed/18107470/"
+  },
+  {
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/video/trump-hosts-gatsby-inspired-halloween-party-at-mar-a-lago-251195461692"
+  },
+  {
+   "outlet": "RNZ (Reuters-based)",
+   "url": "https://www.rnz.co.nz/news/world/577678/donald-trump-renovates-white-house-lincoln-bathroom-with-marble-and-chandelier-over-toilet"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Day thirty-one of the shutdown. Federal workers are unpaid. The president has news.",
+   "visuals": [
+    "n7_vis_sign",
+    "n7_vis_capitol",
+    "n7_spare_1"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_today",
+   "caption": "President Trump is showing off his latest construction project at the White House.",
+   "label": "via TODAY"
+  },
+  {
+   "type": "narr",
+   "text": "It's a bathroom. On Friday he posted pictures of the new marble. Two weeks earlier, at a ballroom donor dinner, he explained the old green tile.",
+   "visuals": [
+    "n7_vis_cnn_beforeafter",
+    "n7_vis_tub",
+    "n7_vis_dinner",
+    "n7_vis_cnn_green"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_artdeco",
+   "caption": "And art deco doesn't go with, you know, 1850 and civil wars.",
+   "label": "via LiveNOW from Fox"
+  },
+  {
+   "type": "narr",
+   "text": "Civil wars, plural.",
+   "visuals": [
+    "n7_vis_sink"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_ripped",
+   "caption": "So we, I ripped it apart and we built a bathroom. It's absolutely gorgeous.",
+   "label": "via LiveNOW from Fox"
+  },
+  {
+   "type": "narr",
+   "text": "Gorgeous. And that Friday night, off to Mar-a-Lago.",
+   "visuals": [
+    "n7_vis_party_wide",
+    "n7_vis_party_trump"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_abc",
+   "caption": "...after throwing a Great Gatsby-themed Halloween party at Mar-a-Lago.",
+   "label": "via ABC News"
+  },
+  {
+   "type": "narr",
+   "text": "The theme, the White House said: a little party never killed nobody. Food aid for millions was about to lapse.",
+   "visuals": [
+    "n7_vis_party_tables",
+    "n7_vis_food",
+    "n7_vis_party_girls"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_stewart_theme",
+   "caption": "a wonderful celebration where the theme was apparently gross income inequality.",
+   "label": "via The Daily Show"
+  },
+  {
+   "type": "narr",
+   "text": "Democrats objected. A White House spokeswoman's answer: they're full of it. Jon Stewart offered a leadership tip.",
+   "visuals": [
+    "n7_vis_party_guests",
+    "n7_spare_3",
+    "n7_vis_capnight"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n7_sot_stewart_pain",
+   "caption": "that you at least pretend to feel the pain of the people that you represent.",
+   "label": "via The Daily Show"
+  },
+  {
+   "type": "narr",
+   "text": "Or redo the bathroom. At least something in Washington is still running.",
+   "visuals": [
+    "n7_vis_marble",
+    "n7_vis_sign_gate"
+   ]
+  }
+ ]
+}

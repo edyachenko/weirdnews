@@ -1,0 +1,122 @@
+{
+ "id": "n1_no_kings_poop_jet",
+ "number": 1,
+ "headline": "No Kings vs. King Trump's Jet",
+ "sources": [
+  {
+   "outlet": "GovInfo",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202501029/html/DCPD-202501029.htm"
+  },
+  {
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/donald-trump/trump-posts-ai-video-dumping-no-kings-protesters-rcna238521"
+  },
+  {
+   "outlet": "Variety AU",
+   "url": "https://au.variety.com/2025/digital/news/trump-ai-video-no-kings-fighter-jet-brown-sludge-protestors-29101/"
+  },
+  {
+   "outlet": "Salon",
+   "url": "https://www.salon.com/2025/10/20/using-satire-to-make-a-point-johnson-defends-trumps-no-kings-dump-video"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Nearly seven million people, by the organizers' count, marched under two words. No Kings.",
+   "visuals": [
+    "n1_v_march",
+    "n1_v_aerial"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_abc_anchor",
+   "caption": "It may be the largest one day protests in the US in more than 50 years.",
+   "label": "via ABC News"
+  },
+  {
+   "type": "narr",
+   "text": "That night, the President shared an AI video. Him. A crown. A fighter jet.",
+   "visuals": [
+    "n1_v_dcbanner",
+    "n1_spare_1",
+    "n1_ai_jet"
+   ]
+  },
+  {
+   "type": "narr",
+   "text": "The jet drops, in NBC's words, what appears to be feces, on protesters.",
+   "visuals": [
+    "n1_v_nyc",
+    "n1_ai_hit",
+    "n1_v_banner_puppet"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_colbert_crap",
+   "caption": "There it is, King Trump crapping on America.",
+   "label": "via The Late Show"
+  },
+  {
+   "type": "narr",
+   "text": "Colbert described who it would take to defend it.",
+   "visuals": [
+    "n1_v_nycwide",
+    "n1_v_johnson_look"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_colbert_idiot",
+   "caption": "...an absolute idiot and a moral reprobate to defend it. Mike Johnson?",
+   "label": "via The Late Show"
+  },
+  {
+   "type": "sot",
+   "clip": "n1_johnson",
+   "caption": "He is using satire to make a point.",
+   "label": "via Daily Beast"
+  },
+  {
+   "type": "narr",
+   "text": "Satire. A jet full of sludge, and the Speaker saw comedy writing. Jake Tapper saw something else.",
+   "visuals": [
+    "n1_v_dcmarch",
+    "n1_v_njsigns",
+    "n1_v_njfence",
+    "n1_v_pikachu"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_tapper",
+   "caption": "...president of the United States and the White House dividing the country.",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "As for the protests, the President cleared things up the next day, aboard Air Force One.",
+   "visuals": [
+    "n1_v_capitol",
+    "n1_v_megaphone",
+    "n1_v_boston"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n1_trump_king",
+   "caption": "I'm not a king. I work my a** off to make our country great.",
+   "label": "via CBS News"
+  },
+  {
+   "type": "narr",
+   "text": "Says he's not a king. Posted himself in a crown the night before.",
+   "visuals": [
+    "n1_spare_2",
+    "n1_ai_crown"
+   ]
+  }
+ ]
+}

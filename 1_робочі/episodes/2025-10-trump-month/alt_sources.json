@@ -1,0 +1,801 @@
+{
+ "n1_no_kings_poop_jet": [
+  {
+   "url": "https://edition.cnn.com/2025/10/19/politics/video/tapper-trump-ai-video-plane-troll-vrtc",
+   "publisher": "CNN",
+   "title": "Tapper: Trump trolls Americans as a strategy",
+   "duration": 162,
+   "upload_date": "20251019",
+   "height": 1920,
+   "usable": true,
+   "reason": "description: Tapper analyzes the fake AI video of the jet",
+   "covers": "anchor segment on the AI clip",
+   "shows_ai_clip": "yes per description"
+  },
+  {
+   "url": "jwplatform:bPmVK9ww",
+   "publisher": "Daily Beast (Colbert / CBS footage)",
+   "title": "Colbert Thanks Network Who Fired Him For Key Trump Decision",
+   "duration": 157,
+   "upload_date": "20251021",
+   "height": 1080,
+   "usable": true,
+   "reason": "article says Colbert thanked CBS for airing the AI video. Page: https://www.thedailybeast.com/stephen-colbert-thanks-cbs-for-airing-disturbing-trump-ai-video",
+   "covers": "satire: Colbert 'King Trump crapping on America'",
+   "shows_ai_clip": "yes per description"
+  },
+  {
+   "url": "https://www.mediaite.com/media/tv/stephen-colbert-offers-dietary-advice-to-king-trump-after-insane-ai-poop-video/",
+   "publisher": "Mediaite",
+   "title": "",
+   "duration": null,
+   "upload_date": "",
+   "height": null,
+   "usable": false,
+   "reason": "HTTP 403; not worked around",
+   "covers": "Colbert segment",
+   "shows_ai_clip": "yes per description"
+  },
+  {
+   "url": "https://www.cnn.com/2025/10/21/us/video/johnson-defends-trump-ai-video-ldndigvid-vrtc",
+   "publisher": "CNN",
+   "title": "Johnson calls Trump AI video 'satire'",
+   "duration": 78,
+   "upload_date": "20251021",
+   "height": 1920,
+   "usable": true,
+   "reason": "description says the video shows Trump dropping feces on crowds",
+   "covers": "Johnson 'satire to make a point' SOT",
+   "shows_ai_clip": "likely"
+  },
+  {
+   "url": "https://abcnews.go.com/WNT/video/president-trump-mocks-saturdays-kings-protest-126668740",
+   "publisher": "ABC News",
+   "title": "President Trump mocks Saturday's 'No Kings' protest",
+   "duration": 77,
+   "upload_date": "20251019",
+   "height": 720,
+   "usable": true,
+   "reason": "description: Trump responded by posting the AI video of a King Trump jet",
+   "covers": "anchor segment",
+   "shows_ai_clip": "likely"
+  },
+  {
+   "url": "jwplatform:CeDB7MJH",
+   "publisher": "Daily Beast",
+   "title": "'King' Trump, 79, Takes Dump on Protestors in Bonkers AI Video",
+   "duration": 19,
+   "upload_date": "20251019",
+   "height": 1278,
+   "usable": true,
+   "reason": "19 s, same length as the original: probably the raw AI clip itself (not a news/satire segment); check against fair_use_plan",
+   "covers": "the AI clip itself",
+   "shows_ai_clip": "likely"
+  },
+  {
+   "url": "jwplatform:lItqrjLt",
+   "publisher": "Daily Beast",
+   "title": "Johnson Confronted Over Trump's AI Video Dumping on Protesters",
+   "duration": 38,
+   "upload_date": "20251020",
+   "height": 720,
+   "usable": true,
+   "reason": "press conference exchange; unknown whether the AI clip is inset",
+   "covers": "Johnson SOT, second angle",
+   "shows_ai_clip": "unknown"
+  },
+  {
+   "url": "https://www.cbsnews.com/video/trump-says-im-not-a-king-after-nationwide-protests/",
+   "publisher": "CBS News",
+   "title": "Trump says \"I'm not a king\" after nationwide protests",
+   "duration": 208,
+   "upload_date": "20251020",
+   "height": 1080,
+   "usable": true,
+   "reason": "",
+   "covers": "main SOT: 'I'm not a king' on Air Force One; anchor",
+   "shows_ai_clip": "unknown"
+  },
+  {
+   "url": "jwplatform:wqFqDrno",
+   "publisher": "Daily Beast (The Daily Show footage)",
+   "title": "Jon Stewart On What Trump's Bruised Hands Really Say About Him",
+   "duration": 99,
+   "upload_date": "20251021",
+   "height": 1080,
+   "usable": true,
+   "reason": "the article's 'king-adjacent' No Kings monologue",
+   "covers": "satire: Stewart",
+   "shows_ai_clip": "unknown"
+  },
+  {
+   "url": "https://www.nbcnews.com/video/massive-crowds-take-to-streets-to-protest-trump-administration-250169925632",
+   "publisher": "NBC News",
+   "title": "Massive crowds take to streets to protest Trump administration",
+   "duration": 177,
+   "upload_date": "20251018",
+   "height": 1080,
+   "usable": true,
+   "reason": "",
+   "covers": "Oct 18 crowds, moving footage"
+  },
+  {
+   "url": "https://www.cnn.com/2025/10/18/us/video/no-kings-protests-us-world-vrtc",
+   "publisher": "CNN",
+   "title": "Large crowds rally against Trump at 'No Kings' protests across the US",
+   "duration": 56,
+   "upload_date": "20251018",
+   "height": 1920,
+   "usable": true,
+   "reason": "",
+   "covers": "Oct 18 crowds"
+  },
+  {
+   "url": "https://www.cbsnews.com/video/no-kings-protests-express-fear-frustration-with-trump-administration/",
+   "publisher": "CBS News",
+   "title": "\"No Kings\" protests express fear, frustration with Trump administration",
+   "duration": 176,
+   "upload_date": "20251019",
+   "height": 1080,
+   "usable": true,
+   "reason": "",
+   "covers": "crowds + report"
+  },
+  {
+   "url": "https://www.cbsnews.com/video/no-kings-protests-mark-a-week-that-challenged-trumps-use-of-power/",
+   "publisher": "CBS News",
+   "title": "\"No Kings\" protests mark a week that challenged Trump's use of power",
+   "duration": 144,
+   "upload_date": "20251019",
+   "height": 1080,
+   "usable": true,
+   "reason": "",
+   "covers": "crowds + report"
+  },
+  {
+   "url": "https://www.nbcnews.com/video/-no-kings-protesters-gather-in-washington-250163269814",
+   "publisher": "NBC News",
+   "title": "'No Kings' protesters gather in Washington",
+   "duration": 42,
+   "upload_date": "20251018",
+   "height": 1080,
+   "usable": true,
+   "reason": "",
+   "covers": "DC crowd"
+  }
+ ],
+ "n2_japan_wander": [
+  {
+   "url": "jwplatform:oXusLhiU",
+   "publisher": "Daily Beast",
+   "title": "Trump, 79, Guided Around Room by Japan's New PM",
+   "duration": 87,
+   "upload_date": "20251028",
+   "height": 720,
+   "usable": true,
+   "reason": "description: the video of what happened at Akasaka Palace. Page: https://www.thedailybeast.com/donald-trump-79-guided-around-room-by-japans-new-pm",
+   "covers": "MAIN: honor-guard walk at Akasaka Palace (verify by eye)"
+  },
+  {
+   "url": "jwplatform:D7yoAnto",
+   "publisher": "Daily Beast (The Daily Show footage)",
+   "title": "The Daily Show Brutally Mocks Trump",
+   "duration": 245,
+   "upload_date": "20251029",
+   "height": 720,
+   "usable": true,
+   "reason": "page slug: daily-show-skewers-trump-being-led-around-japan-by-takaichi-like-a-dog",
+   "covers": "satire on the walk"
+  },
+  {
+   "url": "https://www.foxnews.com/video/6384187884112",
+   "publisher": "Fox News",
+   "title": "Trump makes address aboard USS George Washington in Japan",
+   "duration": 314,
+   "upload_date": "20251028",
+   "height": 720,
+   "usable": true,
+   "reason": "",
+   "covers": "carrier speech SOTs (magnets/catapult; check they are in the cut)"
+  },
+  {
+   "url": "https://www.livenowfox.com/video/1731172",
+   "publisher": "LiveNOW Fox",
+   "title": "FULL REMARKS: Trump speaks to US troops in Japan",
+   "duration": null,
+   "upload_date": "20251028",
+   "height": null,
+   "usable": true,
+   "reason": "direct mp4; duration and height not reported",
+   "covers": "full carrier speech: water on magnets, hammer and blowtorch"
+  },
+  {
+   "url": "jwplatform:Vwa5cFBl",
+   "publisher": "Daily Beast",
+   "title": "Trump Rambles About Good Looks",
+   "duration": 40,
+   "upload_date": "20251028",
+   "height": 720,
+   "usable": true,
+   "reason": "",
+   "covers": "carrier speech 'I don't like good-looking people'"
+  },
+  {
+   "url": "https://edition.cnn.com/2025/10/28/us/video/donald-trump-praises-japan-prime-minister-vrtc",
+   "publisher": "CNN",
+   "title": "Trump praises Japan's prime minister: 'This woman is a winner'",
+   "duration": 25,
+   "upload_date": "20251028",
+   "height": 1920,
+   "usable": true,
+   "reason": "",
+   "covers": "second angle with Takaichi"
+  },
+  {
+   "url": "https://www.whitehouse.gov/videos/president-trump-joins-japanese-prime-minister-sanae-takaichi-for-welcome-ceremony-at-akasaka-palace/",
+   "publisher": "White House",
+   "title": "President Trump joins Japanese PM Takaichi for welcome ceremony at Akasaka Palace",
+   "duration": null,
+   "upload_date": "",
+   "height": null,
+   "usable": false,
+   "reason": "HTTP 429 twice; not retried further (try again another day)",
+   "covers": "full official walk"
+  },
+  {
+   "url": "https://www.c-span.org/event/white-house-event/pres-trump-delivered-remarks-aboard-the-uss-george-washington-docked-in-japan/437518",
+   "publisher": "C-SPAN",
+   "title": "Remarks aboard USS George Washington",
+   "duration": null,
+   "upload_date": "",
+   "height": null,
+   "usable": false,
+   "reason": "HTTP 403",
+   "covers": "carrier speech"
+  }
+ ],
+ "n3_meloni_beautiful": [
+  {
+   "url": "https://edition.cnn.com/2025/10/14/world/video/trump-calls-meloni-beautiful-vrtc",
+   "publisher": "CNN",
+   "title": "Trump calls Italian PM 'beautiful'",
+   "duration": 34,
+   "upload_date": "20251014",
+   "height": 1920,
+   "usable": true,
+   "reason": "",
+   "covers": "MAIN: Meloni moment"
+  },
+  {
+   "url": "https://globalnews.ca/video/11477814/trump-calls-italys-meloni-a-beautiful-young-woman-at-gaza-summit-in-egypt/",
+   "publisher": "Global News",
+   "title": "Trump calls Italy's Meloni 'a beautiful young woman' at Gaza summit in Egypt",
+   "duration": 35,
+   "upload_date": "20251014",
+   "height": null,
+   "usable": true,
+   "reason": "direct mp4; height not reported",
+   "covers": "Meloni moment, second source"
+  },
+  {
+   "url": "jwplatform:iVCXAubM",
+   "publisher": "Daily Beast",
+   "title": "Trump Calls Giorgia Meloni Beautiful",
+   "duration": 25,
+   "upload_date": "20251014",
+   "height": 1080,
+   "usable": true,
+   "reason": "",
+   "covers": "Meloni moment, third source"
+  },
+  {
+   "url": "https://www.pbs.org/newshour/world/watch-at-long-last-we-have-peace-in-the-middle-east-trump-declares-at-gaza-summit",
+   "publisher": "PBS NewsHour",
+   "title": "Aid begins to flow into Gaza as Trump heads to Israel",
+   "duration": 327,
+   "upload_date": "",
+   "height": 1080,
+   "usable": true,
+   "reason": "resolves to a PBS news segment, not the full speech",
+   "covers": "summit anchor segment"
+  },
+  {
+   "url": "https://www.foxnews.com/politics/trump-celebrates-peace-middle-east-after-signing-gaza-deal-achieved-impossible",
+   "publisher": "Fox News",
+   "title": "Trump declares historic peace in the Middle East",
+   "duration": 47,
+   "upload_date": "20251013",
+   "height": 720,
+   "usable": true,
+   "reason": "",
+   "covers": "summit stage"
+  },
+  {
+   "url": "https://abcnews.go.com/International/video/president-trump-prayers-millions-finally-answered-126485804",
+   "publisher": "ABC News",
+   "title": "President Trump: 'Prayers of millions have finally been answered'",
+   "duration": 47,
+   "upload_date": "20251013",
+   "height": 720,
+   "usable": true,
+   "reason": "",
+   "covers": "summit stage"
+  },
+  {
+   "url": "jwplatform:PB88L9fg",
+   "publisher": "Daily Beast",
+   "title": "Hot Mic Catches PM Correcting Trump's Senior Moment",
+   "duration": 13,
+   "upload_date": "20251013",
+   "height": 720,
+   "usable": true,
+   "reason": "a different summit moment",
+   "covers": "optional"
+  },
+  {
+   "url": "https://www.pbs.org/newshour/world/watch-live-trump-speaks-at-gaza-peace-summit-after-signing-deal-with-world-leaders",
+   "publisher": "PBS NewsHour",
+   "title": "WATCH: Trump speaks at Gaza peace summit",
+   "duration": null,
+   "upload_date": "",
+   "height": null,
+   "usable": false,
+   "reason": "yt-dlp PBS extractor error (KeyError title)",
+   "covers": "full roll call incl. Starmer"
+  }
+ ],
+ "n4_halloween_candy": [
+  {
+   "url": "https://www.foxnews.com/politics/trump-strikes-again-viral-candy-move-during-first-halloween-back-white-house",
+   "publisher": "Fox News",
+   "title": "WATCH: Trump Halloween tradition strikes again, puts candy on head of trick-or-treater",
+   "duration": 11,
+   "upload_date": "20251031",
+   "height": 720,
+   "usable": true,
+   "reason": "",
+   "covers": "MAIN: candy on the helmet"
+  },
+  {
+   "url": "https://www.nbcnews.com/video/trump-and-first-lady-host-trick-or-treaters-at-the-white-house-251035717645",
+   "publisher": "NBC News",
+   "title": "Trump and first lady host trick-or-treaters at the White House",
+   "duration": 84,
+   "upload_date": "20251031",
+   "height": 1080,
+   "usable": true,
+   "reason": "",
+   "covers": "event highlights"
+  },
+  {
+   "url": "https://abcnews.go.com/Politics/video/president-trump-melania-trump-celebrate-halloween-white-house-127047126",
+   "publisher": "ABC News",
+   "title": "President Trump and Melania Trump celebrate Halloween at the White House",
+   "duration": 107,
+   "upload_date": "20251031",
+   "height": 720,
+   "usable": true,
+   "reason": "",
+   "covers": "event"
+  },
+  {
+   "url": "https://www.cnn.com/2025/10/30/politics/video/kid-halloween-costumes-white-house-trump-vrtc",
+   "publisher": "CNN",
+   "title": "See kid costumes at this year's White House Halloween event",
+   "duration": 29,
+   "upload_date": "20251031",
+   "height": 1920,
+   "usable": true,
+   "reason": "",
+   "covers": "costumes, second angle"
+  },
+  {
+   "url": "jwplatform:d808pKc4",
+   "publisher": "Daily Beast",
+   "title": "Trump, 79, Brandishes Terrifying Photo at Trick or Treaters",
+   "duration": 60,
+   "upload_date": "20251030",
+   "height": 1080,
+   "usable": true,
+   "reason": "different moment at the same event",
+   "covers": "South Lawn footage"
+  },
+  {
+   "url": "https://www.nbc.com/saturday-night-live/video/weekend-update-ft-bowen-yang-andrew-dismukes-and-ashley-padilla/NBCE137605734",
+   "publisher": "NBC (SNL)",
+   "title": "Weekend Update ft. Bowen Yang, Andrew Dismukes and Ashley Padilla",
+   "duration": null,
+   "upload_date": "20251101",
+   "height": null,
+   "usable": false,
+   "reason": "yt-dlp NBC extractor fails: host friendship.nbc.co does not resolve",
+   "covers": "satire: Jost on the candy (and Gatsby, bathroom)"
+  },
+  {
+   "url": "https://www.nbcnews.com/video/shorts/trump-first-lady-greet-trick-or-treaters-at-white-house-272502853965",
+   "publisher": "NBC News",
+   "title": "Trump, first lady greet trick-or-treaters at White House",
+   "duration": 55,
+   "upload_date": "20261029",
+   "height": 1920,
+   "usable": false,
+   "reason": "Halloween 2026, not this event",
+   "covers": "do not use"
+  }
+ ],
+ "n5_rudd_dont_like_you": [
+  {
+   "url": "https://www.abc.net.au/news/2025-10-21/donald-trump-kevin-rudd-i-dont-like-you-albanese-meeting/105914928",
+   "publisher": "ABC Australia",
+   "title": "Donald Trump tells Kevin Rudd to his face: 'I don't like you'",
+   "duration": null,
+   "upload_date": "20251021",
+   "height": 576,
+   "usable": true,
+   "reason": "duration not reported",
+   "covers": "MAIN exchange, Australian anchor/report"
+  },
+  {
+   "url": "https://edition.cnn.com/2025/10/21/world/video/trump-australian-ambassador-kevin-rudd-i-dont-like-you-vrtc",
+   "publisher": "CNN",
+   "title": "Trump tells Australian ambassador 'I don't like you'",
+   "duration": 35,
+   "upload_date": "20251021",
+   "height": 1920,
+   "usable": true,
+   "reason": "",
+   "covers": "main exchange, CNN cut"
+  },
+  {
+   "url": "jwplatform:HrD3wf4y",
+   "publisher": "Daily Beast",
+   "title": "Trump Melts Down At Learning White House Guest Thinks He's 'Nuts'",
+   "duration": 51,
+   "upload_date": "20251020",
+   "height": 720,
+   "usable": true,
+   "reason": "",
+   "covers": "main exchange, third source"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2025-10-25/trump-wont-forget-rudd-negative-comments/105934410",
+   "publisher": "ABC Australia",
+   "title": "Asked about Rudd, Trump warns he does not forget when people 'say bad'",
+   "duration": null,
+   "upload_date": "20251025",
+   "height": 576,
+   "usable": true,
+   "reason": "duration not reported",
+   "covers": "'I don't forget' follow-up"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2025/10/21/trump-tells-australian-envoy-i-dont-like-you",
+   "publisher": "Al Jazeera",
+   "title": "Trump tells Australian envoy 'I don't like you either'",
+   "duration": null,
+   "upload_date": "",
+   "height": null,
+   "usable": false,
+   "reason": "yt-dlp: unsupported URL",
+   "covers": "main exchange"
+  },
+  {
+   "url": "https://edition.cnn.com/2025/10/21/world/video/trump-australian-ambassador-kevin-rudd-i-dont-like-you-digvid",
+   "publisher": "CNN",
+   "title": "Trump tells Australian ambassador 'I don't like you'",
+   "duration": 35,
+   "upload_date": "20251021",
+   "height": 1080,
+   "usable": true,
+   "reason": "horizontal cut of the same story",
+   "covers": "main exchange"
+  }
+ ],
+ "n6_korea_crown": [
+  {
+   "url": "https://www.cnn.com/2025/10/29/politics/video/south-korea-gift-trump-replica-of-ancient-golden-crown-tsi",
+   "publisher": "CNN",
+   "title": "Watch South Korea gift Trump replica of ancient golden crown",
+   "duration": 262,
+   "upload_date": "20251029",
+   "height": 1080,
+   "usable": true,
+   "reason": "",
+   "covers": "MAIN: medal and crown ceremony (check original audio 'wear it right now')"
+  },
+  {
+   "url": "https://edition.cnn.com/2025/10/29/world/video/trump-gold-crown-south-korea-gift-vrtc",
+   "publisher": "CNN",
+   "title": "Trump gets gold crown from South Korea",
+   "duration": 46,
+   "upload_date": "20251029",
+   "height": 1920,
+   "usable": true,
+   "reason": "",
+   "covers": "crown, second cut"
+  },
+  {
+   "url": "https://www.cnn.com/2025/10/29/world/video/trump-gold-crown-south-korea-gift-digvid",
+   "publisher": "CNN",
+   "title": "Trump gets gold crown from South Korea",
+   "duration": 46,
+   "upload_date": "20251029",
+   "height": 1080,
+   "usable": true,
+   "reason": "same story as the vrtc cut",
+   "covers": "crown, horizontal cut"
+  },
+  {
+   "url": "https://www.pbs.org/newshour/politics/trump-scores-golden-gifts-as-united-states-and-seoul-advance-trade-talks",
+   "publisher": "PBS NewsHour",
+   "title": "Trump scores golden gifts",
+   "duration": null,
+   "upload_date": "",
+   "height": null,
+   "usable": false,
+   "reason": "yt-dlp PBS extractor error (KeyError title)",
+   "covers": "ceremony"
+  },
+  {
+   "url": "jwplatform:BavVHY8e",
+   "publisher": "Daily Beast",
+   "title": "Trump, 79, Attempts Indian Accent on Asia Tour",
+   "duration": 77,
+   "upload_date": "20251029",
+   "height": 720,
+   "usable": true,
+   "reason": "same day, not the ceremony",
+   "covers": "optional Asia-tour filler"
+  }
+ ],
+ "n7_lincoln_bathroom": [
+  {
+   "url": "https://www.livenowfox.com/video/1724919",
+   "publisher": "LiveNOW Fox",
+   "title": "President Trump hosts ballroom dinner at White House",
+   "duration": null,
+   "upload_date": "20251016",
+   "height": null,
+   "usable": true,
+   "reason": "direct mp4; duration and height not reported",
+   "covers": "Oct 15 dinner remarks ('art deco', 'I ripped it apart'; confirm they are in the file)"
+  },
+  {
+   "url": "https://www.cnn.com/2025/10/31/politics/video/president-trump-lincoln-bathroom-renovation-vrtc",
+   "publisher": "CNN",
+   "title": "President Trump unveils Lincoln bathroom transformation",
+   "duration": 28,
+   "upload_date": "20251031",
+   "height": 1920,
+   "usable": true,
+   "reason": "",
+   "covers": "bathroom reveal, anchor"
+  },
+  {
+   "url": "https://www.today.com/video/trump-unveils-lincoln-bathroom-renovation-at-white-house-251124805613",
+   "publisher": "TODAY/NBC",
+   "title": "Trump Shows Off Lincoln Bathroom Renovation at White House",
+   "duration": 24,
+   "upload_date": "20251101",
+   "height": 1080,
+   "usable": true,
+   "reason": "",
+   "covers": "bathroom reveal, second angle"
+  },
+  {
+   "url": "https://www.nbcnews.com/video/trump-hosts-gatsby-inspired-halloween-party-at-mar-a-lago-251195461692",
+   "publisher": "NBC News",
+   "title": "Trump hosts Gatsby-inspired Halloween party at Mar-a-Lago",
+   "duration": 33,
+   "upload_date": "20251103",
+   "height": 1080,
+   "usable": true,
+   "reason": "",
+   "covers": "Gatsby party moving pictures (verify by eye)"
+  },
+  {
+   "url": "jwplatform:0vZ7qoFw",
+   "publisher": "Daily Beast (The Daily Show footage)",
+   "title": "Jon Stewart Torches Trump for Not Even Pretending to 'Give a F***'",
+   "duration": 186,
+   "upload_date": "20251104",
+   "height": 1074,
+   "usable": true,
+   "reason": "",
+   "covers": "satire on the Gatsby party"
+  },
+  {
+   "url": "https://www.pbs.org/newshour/politics/watch-trump-hosts-dinner-for-donors-to-250-million-white-house-ballroom-project",
+   "publisher": "PBS NewsHour",
+   "title": "WATCH: Trump hosts dinner for donors to ballroom project",
+   "duration": null,
+   "upload_date": "",
+   "height": null,
+   "usable": false,
+   "reason": "yt-dlp PBS extractor error (KeyError title); page player likely YouTube",
+   "covers": "dinner remarks"
+  },
+  {
+   "url": "https://abcnews.go.com/Politics/video/x-127125384",
+   "publisher": "ABC News (GMA)",
+   "title": "US edges toward longest government shutdown in history",
+   "duration": 146,
+   "upload_date": "20251103",
+   "height": 720,
+   "usable": true,
+   "reason": "video embedded in ABC's Gatsby party article; unknown how much party footage it has",
+   "covers": "SNAP/shutdown anchor, possible party pictures"
+  },
+  {
+   "url": "https://www.cnn.com/2025/10/23/politics/video/trump-ballroom-white-house-east-wing-donors-vrtc",
+   "publisher": "CNN",
+   "title": "Jake Tapper explains who is funding Trump's new ballroom",
+   "duration": 138,
+   "upload_date": "20251023",
+   "height": 1920,
+   "usable": true,
+   "reason": "",
+   "covers": "ballroom donors, anchor (may include dinner pictures)"
+  }
+ ],
+ "n8_mri_low_iq": [
+  {
+   "url": "https://www.cnn.com/2025/10/27/politics/donald-trump-mri-health-walter-reed",
+   "publisher": "CNN",
+   "title": "Trump reveals he got an MRI during recent exam",
+   "duration": 163,
+   "upload_date": "20251027",
+   "height": 1080,
+   "usable": true,
+   "reason": "",
+   "covers": "MAIN: 'I got an MRI. It was perfect' segment (check AOC/tiger lines are in it)"
+  },
+  {
+   "url": "https://www.cnn.com/2025/10/28/politics/video/jasmine-crockett-trump-low-iq-comment-src-vrtc",
+   "publisher": "CNN",
+   "title": "Rep. Jasmine Crockett responds to Trump's 'low IQ' dig",
+   "duration": 92,
+   "upload_date": "20251028",
+   "height": 1920,
+   "usable": true,
+   "reason": "",
+   "covers": "Crockett response"
+  },
+  {
+   "url": "jwplatform:C8IToIHU",
+   "publisher": "Daily Beast (Colbert footage)",
+   "title": "Colbert Sounds Alarm on Trump's MRI: 'Something's Wrong'",
+   "duration": 61,
+   "upload_date": "20251029",
+   "height": 1070,
+   "usable": true,
+   "reason": "",
+   "covers": "satire"
+  },
+  {
+   "url": "jwplatform:zWYAALdh",
+   "publisher": "Daily Beast",
+   "title": "Trump Admits He Underwent MRI Scan",
+   "duration": 47,
+   "upload_date": "20251027",
+   "height": 406,
+   "usable": true,
+   "reason": "low resolution (406p)",
+   "covers": "Air Force One SOT"
+  },
+  {
+   "url": "https://www.foxnews.com/video/6375691940112",
+   "publisher": "Fox News",
+   "title": "Trump calls AOC, Jasmine Crockett 'very low IQ'",
+   "duration": 30,
+   "upload_date": "20250716",
+   "height": 720,
+   "usable": false,
+   "reason": "dated 2025-07-16: a different, earlier event",
+   "covers": "do not use"
+  }
+ ],
+ "doj_230m": [
+  {
+   "url": "https://www.cnn.com/2025/10/21/politics/video/trump-230-million-dollar-settlement-doj-nyt-collins-vrtc",
+   "publisher": "CNN",
+   "title": "Collins asks Trump about report that he's seeking $230M from his own DOJ",
+   "duration": 60,
+   "upload_date": "20251022",
+   "height": 1920,
+   "usable": true,
+   "reason": "",
+   "covers": "MAIN: Oval Office Q&A"
+  },
+  {
+   "url": "https://www.cbsnews.com/video/trump-demands-doj-pay-him-230-million-past-cases-compensation-new-york-times/",
+   "publisher": "CBS News",
+   "title": "Trump demands DOJ pay him $230 million for past cases",
+   "duration": 250,
+   "upload_date": "20251021",
+   "height": 1080,
+   "usable": true,
+   "reason": "",
+   "covers": "anchor report"
+  },
+  {
+   "url": "https://www.cbsnews.com/video/president-trump-may-demand-the-doj-pay-him-230-million-heres-why/",
+   "publisher": "CBS News",
+   "title": "President Trump may demand the DOJ pay him $230 million. Here's why.",
+   "duration": 121,
+   "upload_date": "20251022",
+   "height": 1080,
+   "usable": true,
+   "reason": "",
+   "covers": "explainer"
+  },
+  {
+   "url": "https://www.cnn.com/2025/10/23/politics/video/ty-cobb-calls-out-trumps-doj-payout-demand-vrtc",
+   "publisher": "CNN",
+   "title": "'Absurdity': Ty Cobb calls out Trump's reported $230M DOJ payout demand",
+   "duration": 140,
+   "upload_date": "20251023",
+   "height": 1920,
+   "usable": true,
+   "reason": "",
+   "covers": "reaction"
+  },
+  {
+   "url": "https://www.cnn.com/2025/10/21/politics/justice-department-trump-compensenation",
+   "publisher": "CNN",
+   "title": "Ex-Trump WH Attorney on $230M demand",
+   "duration": 128,
+   "upload_date": "20251021",
+   "height": 1080,
+   "usable": true,
+   "reason": "",
+   "covers": "reaction"
+  }
+ ],
+ "third_rate_reporter": [
+  {
+   "url": "jwplatform:szR1Urey",
+   "publisher": "Daily Beast",
+   "title": "Trump's Ballroom Cost Rises to $300M After Bulldozers Move In",
+   "duration": 66,
+   "upload_date": "20251022",
+   "height": 720,
+   "usable": true,
+   "reason": "Oct 22 Oval Office topic; unknown whether it includes the 'third-rate reporter' line",
+   "covers": "possible main exchange (check by eye)"
+  },
+  {
+   "url": "https://www.cbsnews.com/video/white-house-takes-questions-about-trumps-east-wing-demolition-for-ballroom/",
+   "publisher": "CBS News",
+   "title": "White House takes questions about Trump's East Wing demolition for ballroom",
+   "duration": 465,
+   "upload_date": "20251023",
+   "height": 1080,
+   "usable": true,
+   "reason": "unknown whether it replays the exchange",
+   "covers": "East Wing context"
+  },
+  {
+   "url": "https://www.pbs.org/newshour/politics/watch-trump-meets-with-nato-head-rutte-after-talks-with-putin-put-on-hold",
+   "publisher": "PBS NewsHour",
+   "title": "WATCH: Trump meets with NATO head Rutte",
+   "duration": null,
+   "upload_date": "",
+   "height": null,
+   "usable": false,
+   "reason": "yt-dlp PBS extractor error (KeyError title)",
+   "covers": "full exchange"
+  },
+  {
+   "url": "https://www.washingtonexaminer.com/news/white-house/3860760/trump-entire-east-wing-demolished-ballroom/",
+   "publisher": "Washington Examiner",
+   "title": "Trump says entire East Wing to be demolished",
+   "duration": null,
+   "upload_date": "",
+   "height": null,
+   "usable": false,
+   "reason": "HTTP 403 Cloudflare anti-bot; not worked around",
+   "covers": ""
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "n5_rudd_dont_like_you",
+ "number": 5,
+ "headline": "Is He Still Working For You?",
+ "sources": [
+  {
+   "outlet": "GovInfo (Oct 20 transcript)",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202501030/html/DCPD-202501030.htm"
+  },
+  {
+   "outlet": "GovInfo (Oct 24 transcript)",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202501042/html/DCPD-202501042.htm"
+  },
+  {
+   "outlet": "AFP via Malay Mail",
+   "url": "https://www.malaymail.com/news/world/2025/10/21/awkward-moment-as-trump-mocks-aussie-envoy-kevin-rudd-face-to-face-pm-anthony-albanese-aides-left-laughing-it-off/195352"
+  },
+  {
+   "outlet": "AAP",
+   "url": "https://aapnews.aap.com.au/news/i-don-t-like-you-either-trump-hits-back-at-rudd"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Kevin Rudd once called Trump the most destructive president in history, then deleted it, AFP reports. Now he's ambassador, seated across the table.",
+   "visuals": [
+    "n5_rudd_split",
+    "n5_spare_1",
+    "n5_press_trump",
+    "n5_two_open"
+   ]
+  },
+  {
+   "type": "narr",
+   "text": "A reporter mentioned the ambassador. Trump said he didn't know him. Then curiosity kicked in.",
+   "visuals": [
+    "n5_press_q",
+    "n5_trump_listen",
+    "n5_two_talk"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_ask",
+   "caption": "Did an ambassador say something bad...",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "Prime Minister Albanese is already smiling.",
+   "visuals": [
+    "n5_two_smile"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_where",
+   "caption": "Where is he? Is he still working for you?",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "Albanese gestures across the table. Review time.",
+   "visuals": [
+    "n5_rudd_smile",
+    "n5_two_table"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_before",
+   "caption": "Before I took this position, Mr. President.",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "Careful. Polite. It might work.",
+   "visuals": [
+    "n5_two_shot_db"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_dontlike",
+   "caption": "I don't like you either. I don't. And I probably never will. Go ahead.",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "It did not. Laughter all round. Reports say Rudd apologized off camera. Albanese brought back the ruling.",
+   "visuals": [
+    "n5_albo_presser",
+    "n5_albo_laugh",
+    "n5_two_after"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_forgiven",
+   "caption": "To quote President Trump: all is forgiven.",
+   "label": "via ABC Australia"
+  },
+  {
+   "type": "narr",
+   "text": "Lovely. All settled. Four days later, Trump got asked again.",
+   "visuals": [
+    "n5_two_nod",
+    "n5_lawn_trump"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n5_sot_forget",
+   "caption": "You know, when they say bad about me, I don't forget.",
+   "label": "via ABC Australia"
+  },
+  {
+   "type": "narr",
+   "text": "All forgiven, nothing forgotten. Good luck, Kevin.",
+   "visuals": [
+    "n5_trump_after"
+   ]
+  }
+ ]
+}

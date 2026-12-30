@@ -1,0 +1,111 @@
+{
+ "id": "n4_doj_230m",
+ "number": 4,
+ "headline": "The Claimant Is Also the Boss",
+ "sources": [
+  {
+   "outlet": "GovInfo (Oct 21 transcript)",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202501037/html/DCPD-202501037.htm"
+  },
+  {
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/donald-trump/trump-money-damages-doj-rcna239020"
+  },
+  {
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/US/trump-seeking-230m-settlement-doj/story?id=126772259"
+  },
+  {
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/video/president-trump-may-demand-the-doj-pay-him-230-million-heres-why/"
+  },
+  {
+   "outlet": "CNN",
+   "url": "https://www.cnn.com/2025/10/21/politics/justice-department-trump-compensenation"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Day twenty-one of the shutdown. Federal workers are waiting for pay. A reporter asks the president about compensation. For him.",
+   "visuals": [
+    "n4_listen",
+    "n4_press",
+    "n4_group_wide",
+    "n4_spare_2"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_owe",
+   "caption": "Well, I guess they probably owe me a lot of money for that.",
+   "label": "via The Daily Beast"
+  },
+  {
+   "type": "narr",
+   "text": "A solid maybe. CNN's Kaitlan Collins then raised the claims the New York Times reported: two hundred thirty million dollars. Trump noticed a snag.",
+   "visuals": [
+    "n4_collins",
+    "n4_desk_a",
+    "n4_spare_3"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_paying",
+   "caption": "And it's awfully strange to make a decision where I'm paying myself.",
+   "label": "via CBS News"
+  },
+  {
+   "type": "narr",
+   "text": "Asking, owed, and boss of whoever decides. That is one man holding a meeting.",
+   "visuals": [
+    "n4_diwali_wide",
+    "n4_oval_a"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_damages",
+   "caption": "...where you have to decide how much you're paying yourself in damages?",
+   "label": "via CBS News"
+  },
+  {
+   "type": "narr",
+   "text": "Nobody has. CBS reports the likely approvers once defended him or his allies. And his plan for the cash?",
+   "visuals": [
+    "n4_weijia",
+    "n4_desk_c",
+    "n4_rose_walk"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_charity",
+   "caption": "and any money that I would get, I would give to charity.",
+   "label": "via CBS News"
+  },
+  {
+   "type": "narr",
+   "text": "CNN noticed one small detail.",
+   "visuals": [
+    "n4_oval_b"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n4_sot_taxpayer",
+   "caption": "that would presumably be taxpayer money that he would be donating to that charity.",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "Your money, his generosity. These are claims, not a check. The meeting with himself continues.",
+   "visuals": [
+    "n4_rose_podium",
+    "n4_closeup",
+    "n4_rose_speak"
+   ]
+  }
+ ]
+}

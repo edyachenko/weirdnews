@@ -1,0 +1,116 @@
+{
+ "id": "n8_mri_low_iq",
+ "number": 8,
+ "headline": "Trump Hands Out IQ Grades",
+ "sources": [
+  {
+   "outlet": "GovInfo (official transcript, Oct 27)",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202501059/html/DCPD-202501059.htm"
+  },
+  {
+   "outlet": "Yahoo/People (NBC News, MoCA creator)",
+   "url": "https://www.yahoo.com/news/articles/donald-trump-confuses-dementia-screening-205852802.html"
+  },
+  {
+   "outlet": "Yahoo (Ocasio-Cortez post, April physician report)",
+   "url": "https://www.yahoo.com/news/articles/aoc-fires-back-trump-low-203121215.html"
+  },
+  {
+   "outlet": "Yahoo (CNN 'The Source')",
+   "url": "https://www.yahoo.com/news/articles/targeted-democrat-fires-back-trump-130333182.html"
+  },
+  {
+   "outlet": "ABC News (CT scan)",
+   "url": "https://abcnews.com/Politics/trump-ct-mri/story?id=128832409"
+  },
+  {
+   "outlet": "AP via PBS (CT scan)",
+   "url": "https://www.pbs.org/newshour/nation/trump-defends-his-health-and-energy-while-revealing-new-details-on-medical-screenings-he-underwent"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Air Force One. Asked about a third term, Trump started handing out grades.",
+   "visuals": [
+    "n8_q_open",
+    "n8_abc_wide"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_lowiq",
+   "caption": "They have Jasmine Crockett, a low IQ person.",
+   "label": "via Daily Beast"
+  },
+  {
+   "type": "narr",
+   "text": "His proof? An exam he chose to take.",
+   "visuals": [
+    "n8_q_exam"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_tiger",
+   "caption": "The first couple of questions are easy. A tiger, an elephant, a giraffe, you know.",
+   "label": "via Daily Beast"
+  },
+  {
+   "type": "narr",
+   "text": "His doctor's April report lists a cognitive screening. Its creator told NBC it isn't an IQ test. Crockett answered on CNN.",
+   "visuals": [
+    "n8_apr_one",
+    "n8_cnn_screen",
+    "n8_apr_two",
+    "n8_crockett_air"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_crockett",
+   "caption": "He doesn't even know what a low IQ is. He don't even know which scores are low.",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "Jimmy Kimmel then offered her a practice round.",
+   "visuals": [
+    "n8_kim_host",
+    "n8_kim_split"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_elephant",
+   "caption": "Can you name this animal? It looks like an elephant.",
+   "label": "via ABC, Jimmy Kimmel Live"
+  },
+  {
+   "type": "narr",
+   "text": "Nailed it. Ocasio-Cortez asked in a post: did those doctors ask you to draw a clock by any chance? Back on the plane, another perfect result.",
+   "visuals": [
+    "n8_kim_smile",
+    "n8_aoc_one",
+    "n8_kim_nod",
+    "n8_aoc_two",
+    "n8_abc_result"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n8_sot_mri",
+   "caption": "I did. I got an MRI. It was perfect.",
+   "label": "via Daily Beast"
+  },
+  {
+   "type": "narr",
+   "text": "On January first, twenty twenty-six, Trump and his doctor said it was a CT scan. The perfect MRI was not an MRI.",
+   "visuals": [
+    "n8_abc_ct",
+    "n8_abc_ct2",
+    "n8_abc_ct3"
+   ]
+  }
+ ]
+}

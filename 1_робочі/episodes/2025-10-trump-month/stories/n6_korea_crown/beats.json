@@ -1,0 +1,106 @@
+{
+ "id": "n6_korea_crown",
+ "number": 6,
+ "headline": "A Crown For The Not-King",
+ "sources": [
+  {
+   "outlet": "GovInfo (official transcript)",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202501071/html/DCPD-202501071.htm"
+  },
+  {
+   "outlet": "PBS NewsHour (AP)",
+   "url": "https://www.pbs.org/newshour/politics/trump-scores-golden-gifts-as-united-states-and-seoul-advance-trade-talks"
+  },
+  {
+   "outlet": "The Star (Reuters)",
+   "url": "https://www.thestar.com.my/news/world/2025/10/29/south-korea-to-award-trump-its-highest-medal-gift-him-a-golden-crown"
+  },
+  {
+   "outlet": "TheWrap (Colbert line)",
+   "url": "https://www.thewrap.com/stephen-colbert-trump-south-korea-crown-menu-burger-king/"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Ten days after insisting he is not a king, Trump landed in South Korea. His hosts had done their homework.",
+   "visuals": [
+    "n6_af1_a",
+    "n6_af1_b",
+    "n6_podium"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_gold",
+   "caption": "We know President Trump certainly loves gold.",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "First, a medal. South Korea's highest honor. Keep your eye on the medal.",
+   "visuals": [
+    "n6_medal_a",
+    "n6_medal_b"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_beautiful",
+   "caption": "That is really beautiful.",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "The crown has not been presented yet. He already wants to accessorize.",
+   "visuals": [
+    "n6_medium",
+    "n6_wide"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_wear",
+   "caption": "I'd like to wear it right now.",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "That was about the medal. The crown came right after.",
+   "visuals": [
+    "n6_yh_a",
+    "n6_close"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_largest",
+   "caption": "The largest and most extravagant of the six existing gold crowns...",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "A replica, to be fair. The official description was not a lesson in humility.",
+   "visuals": [
+    "n6_handshake",
+    "n6_yh_b"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n6_sot_divine",
+   "caption": "...the authority of the heavens and sovereignty on Earth",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "Lunch, Reuters reports, was mini beef patties with ketchup. Stephen Colbert's verdict: they're literally making him the Burger King.",
+   "visuals": [
+    "n6_spare_1",
+    "n6_apec",
+    "n6_crown_b",
+    "n6_flags"
+   ]
+  }
+ ]
+}

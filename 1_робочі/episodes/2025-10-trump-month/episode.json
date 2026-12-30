@@ -3,7 +3,7 @@
  "title": "Trump's Month: October 2025",
  "period": "2025-10-01..2025-10-31",
  "folder": "20_Trump_October_2025",
- "status": "phase A done 2026-12-29; no footage watched or downloaded; waiting for the go-ahead for phase B",
+ "status": "finished, waiting for the owner to review; not published",
  "voice": {
   "voice": "kokoro:am_michael",
   "rate": "-5%"
@@ -274,70 +274,70 @@
    "careful": "Do not present the forgiveness as heard on camera. Quote as spoken, not the condensed headline version. The mirror was a quip, not a rant. The mirror's age is his claim."
   },
   {
-   "id": "n4_halloween_candy",
+   "id": "n4_doj_230m",
    "number": 4,
-   "research_id": "halloween_candy",
-   "brief": "Hand the child the candy. Hand. The child. The candy.",
-   "date": "2025-10-30",
-   "facts": "On October 30, 2025, at the South Lawn trick-or-treat, Trump placed a candy bar on top of a child's costume helmet, and the child walked away with it balanced there. He did the same in October 2019 to a child in a Minion costume. The shutdown was in its 30th day and the ballroom construction site stood behind the event. According to CBS, he called out that the line was \"almost as big as the ballroom\".",
+   "research_id": "doj_230m",
+   "brief": "Trump wants the government to pay him damages. The person who signs off on it: Trump.",
+   "date": "2025-10-21",
+   "facts": "On October 21, 2025 the New York Times reported that Trump had filed administrative claims in 2023 and 2024 seeking about $230 million from the Justice Department over past investigations of him. Asked in the Oval Office the same day whether his team was seeking $230 million, he said \"It could be, yes.\" He also said \"they probably owe me a lot of money\", \"it's awfully strange to make a decision where I'm paying myself\", and \"any money that I would get, I would give to charity.\" ABC and NBC noted that approval would fall to officials who had defended him or his allies.",
    "sources": [
     {
-     "outlet": "Fox News",
-     "url": "https://www.foxnews.com/politics/trump-strikes-again-viral-candy-move-during-first-halloween-back-white-house"
+     "outlet": "GovInfo (official presidential transcript)",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202501037/html/DCPD-202501037.htm"
     },
     {
-     "outlet": "Yahoo News",
-     "url": "https://www.yahoo.com/news/articles/trump-puts-candy-trick-treater-125506165.html"
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/politics/donald-trump/trump-money-damages-doj-rcna239020"
     },
     {
-     "outlet": "CBS News photo gallery",
-     "url": "https://www.cbsnews.com/news/photos-trump-white-house-halloween-bash"
+     "outlet": "ABC7 / ABC News",
+     "url": "https://abc7news.com/post/trump-wants-doj-pay-230-million-previous-investigations-sources/18052929/"
     },
     {
-     "outlet": "HELLO!",
-     "url": "https://www.hellomagazine.com/celebrities/864932/melania-trump-mom-mode-comforts-frightened-child-halloween-white-house-event-2025-photos"
+     "outlet": "ABC News",
+     "url": "https://abcnews.com/US/trump-seeking-230m-settlement-doj/story?id=126772259"
     }
    ],
    "video_candidates": [
     {
-     "url": "https://www.youtube.com/watch?v=UzcDxMtayS0",
-     "channel": "Associated Press",
-     "title": "Donald and Melania Trump hand out candy at White House Halloween event",
-     "use": "wire footage (check it includes the candy moment)"
+     "url": "https://www.youtube.com/watch?v=9v9_z_JqCpY",
+     "channel": "NBC News",
+     "title": "‘They probably owe me a lot of money,’ Trump says about DOJ",
+     "use": "primary"
     },
     {
-     "url": "https://www.youtube.com/watch?v=npSX4yenFBw",
-     "channel": "PBS NewsHour",
-     "title": "WATCH LIVE: Trump and first lady host Halloween trick-or-treating at the White House",
-     "use": "full event source"
+     "url": "https://www.youtube.com/watch?v=cnuYMl5woCg",
+     "channel": "PalmBeachPost",
+     "title": "Trump responds to report he's demanding $230 million from DOJ, says he was 'damaged very greatly'",
+     "use": "long answer"
     },
     {
-     "url": "https://www.youtube.com/watch?v=YJLlrAN1_QA",
-     "channel": "The Independent",
-     "title": "Trump puts candy on kid's head at White House Halloween party",
-     "use": "moment clip (pool)"
+     "url": "https://www.youtube.com/watch?v=C5j9neOEs34",
+     "channel": "ABC News",
+     "title": "Trump wants Justice Department to pay him $230M for previous investigations: Sources",
+     "use": "news wrap"
     },
     {
-     "url": "https://www.youtube.com/watch?v=ClKI3hoHXWQ",
-     "channel": "The Hill",
-     "title": "Trump AGAIN Puts Candy On Trick-Or-Treater's Head, Repeating VIRAL Moment From 2019",
-     "use": "moment + 2019 comparison (pool)"
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=JkWn7I3FcgM",
-     "channel": "Forbes Breaking News",
-     "title": "VIRAL MOMENT: Trump Puts Candy On Trick-Or-Treater's Head Echoing Legendary 2019 Halloween Moment",
+     "url": "https://www.youtube.com/watch?v=DrM4aOoOVFI",
+     "channel": "MS NOW",
+     "title": "Trump says he ‘could be’ seeking massive payout from DOJ",
      "use": "backup"
     },
     {
-     "url": "https://www.youtube.com/watch?v=lITgNesAxkg",
-     "channel": "Forbes Breaking News",
-     "title": "VIRAL FLASHBACK: President Trump Puts Candy On Minion Trick-Or-Treater's Head During Halloween Event",
-     "use": "2019 original"
+     "url": "https://www.youtube.com/watch?v=wxt43wOzPpY",
+     "channel": "CBS19",
+     "title": "Trump has asked Justice Dept. for $230 million for claims involving past criminal cases against him",
+     "use": "backup"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=RtSVBbf_khE",
+     "channel": "The Daily Show",
+     "title": "Trump Extorts DOJ for $230M While Gov’t Workers Scramble to Make Ends Meet | The Daily Show",
+     "use": "SATIRE"
     }
    ],
-   "footage_ideas": "SOTs: \"It's almost as big as the ballroom\" (first check it is audible) / Colin Jost on SNL Weekend Update, Nov 1 (find the official SNL upload) / a news anchor on the moment. Visual: 2025 next to 2019.",
-   "careful": "WEAKEST story for original audio. If fewer than 3 usable SOTs are found, replace it with reserve doj_230m and keep the candy shot as a cold-open or punch insert. Minor in frame: no name, no face, short shots. Mute event music. Do not name the candy brand."
+   "footage_ideas": "See alt_sources.json: CNN Collins, two CBS News reports, Ty Cobb on CNN. SOTs: \"they probably owe me a lot of money\" / \"It could be, yes\" / \"I'm paying myself\" / \"how much you're paying yourself in damages\" / the charity line / Ty Cobb \"Absurdity\".",
+   "careful": "Claims for compensation: not a lawsuit, not an approved payment. The figure is the New York Times's. Include the charity line for fairness. Do not say what happened to the claims later: not checked."
   },
   {
    "id": "n3_meloni_beautiful",
@@ -565,7 +565,7 @@
   "n7_lincoln_bathroom",
   "n6_korea_crown",
   "n5_rudd_dont_like_you",
-  "n4_halloween_candy",
+  "n4_doj_230m",
   "n3_meloni_beautiful",
   "n2_japan_wander",
   "n1_no_kings_poop_jet"
@@ -577,7 +577,7 @@
   "n5_rudd_dont_like_you",
   "n6_korea_crown",
   "n8_mri_low_iq",
-  "n4_halloween_candy",
+  "n4_doj_230m",
   "n7_lincoln_bathroom"
  ],
  "knockouts": [
@@ -587,9 +587,8 @@
  ],
  "reserves": [
   {
-   "research_id": "doj_230m",
-   "replaces_first": "n4_halloween_candy",
-   "why": "Checked: 5 on-camera lines, e.g. \"it's awfully strange to make a decision where I'm paying myself\". The $230 million figure is the New York Times'; he said \"It could be, yes.\""
+   "research_id": "halloween_candy",
+   "why": "Swapped out 2026-12-30: no words of Trump in any open source, four of six sound bites were from 2019. The candy shot is used in the intro."
   },
   {
    "research_id": "third_rate_reporter",
@@ -634,6 +633,28 @@
     "tests": "quote plus curiosity: chances with what?",
     "note": "Exact words, Oct 13 transcript. Needs a frame with both faces; otherwise two frames side by side."
    }
+  ]
+ },
+ "intro": {
+  "text": "October, twenty twenty-five. The government was shut down. The President was not. He got a crown, redid a bathroom, and skipped the candy bag. Eight stories. Number one has a fighter jet. Buckle up.",
+  "visuals": [
+   "stories/n2_japan_wander/clips/n2_spare_1.mp4",
+   "stories/n3_meloni_beautiful/clips/n3_spare_1.mp4",
+   "stories/n6_korea_crown/clips/n6_spare_2.mp4",
+   "stories/n4_halloween_candy/clips/n4_bar_place.mp4",
+   "stories/n7_lincoln_bathroom/clips/n7_spare_2.mp4",
+   "stories/n5_rudd_dont_like_you/clips/n5_spare_3.mp4"
+  ]
+ },
+ "outro": {
+  "text": "So that was October. A crown, a bathroom, a bill made out to himself, and a jet. Which one was the dumbest? Tell us in the comments. And subscribe, because there are plenty more months where this came from.",
+  "visuals": [
+   "stories/n4_doj_230m/clips/n4_spare_1.mp4",
+   "stories/n6_korea_crown/clips/n6_spare_3.mp4",
+   "stories/n5_rudd_dont_like_you/clips/n5_spare_2.mp4",
+   "stories/n3_meloni_beautiful/clips/n3_spare_3.mp4",
+   "stories/n2_japan_wander/clips/n2_spare_2.mp4",
+   "stories/n2_japan_wander/clips/n2_spare_3.mp4"
   ]
  }
 }

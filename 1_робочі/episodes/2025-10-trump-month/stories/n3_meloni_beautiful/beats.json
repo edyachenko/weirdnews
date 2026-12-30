@@ -1,0 +1,129 @@
+{
+ "id": "n3_meloni_beautiful",
+ "number": 3,
+ "headline": "He Took His Chances",
+ "sources": [
+  {
+   "outlet": "GovInfo (official transcript)",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202501009/html/DCPD-202501009.htm"
+  },
+  {
+   "outlet": "Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-79-awkwardly-tells-world-leader-giorgia-meloni-shes-beautiful/"
+  },
+  {
+   "outlet": "Raw Story",
+   "url": "https://www.rawstory.com/trump-2674180186"
+  },
+  {
+   "outlet": "The Tribune (only woman leader on stage)",
+   "url": "https://www.tribuneindia.com/news/trending/you-dont-mind-right-trump-calls-meloni-beautiful-young-woman-at-gaza-peace-summit"
+  },
+  {
+   "outlet": "CBC News",
+   "url": "https://www.cbc.ca/player/play/video/9.6937347"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Trump had one job in Egypt on October thirteenth: look like a statesman at a summit on the Gaza ceasefire.",
+   "visuals": [
+    "n3_v_stairs",
+    "n3_v_ground",
+    "n3_spare_2",
+    "n3_v_backdrop"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_victorylap",
+   "caption": "The final stop on Donald Trump's Middle East victory lap.",
+   "label": "via CBC News"
+  },
+  {
+   "type": "narr",
+   "text": "And he had a review of the turnout.",
+   "visuals": [
+    "n3_v_table1"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_assemblage",
+   "caption": "This is probably the greatest assemblage of countries in terms of wealth and power.",
+   "label": "via CBC News"
+  },
+  {
+   "type": "narr",
+   "text": "Wealth. Power. All lined up behind him. Then, in his roll call of leaders: Italy. Giorgia Meloni, the only woman leader on that stage.",
+   "visuals": [
+    "n3_v_rollcall",
+    "n3_v_stage1",
+    "n3_v_stage2"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_notallowed",
+   "caption": "I'm not allowed to say it because usually it's the end of your political career...",
+   "label": "via Daily Beast"
+  },
+  {
+   "type": "narr",
+   "text": "So he has spotted the danger. Out loud. Into a microphone. Naturally, he stops right there.",
+   "visuals": [
+    "n3_v_stage3",
+    "n3_v_table2"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_beautiful",
+   "caption": "She's a beautiful young woman. Now, if you use the word beautiful...",
+   "label": "via CNN"
+  },
+  {
+   "type": "narr",
+   "text": "Go on. We're all invested now.",
+   "visuals": [
+    "n3_v_stage4"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_chances",
+   "caption": "...that's the end of your political career. But I'll take my chances.",
+   "label": "via Global News"
+  },
+  {
+   "type": "narr",
+   "text": "A brave man. Now he needs eye contact.",
+   "visuals": [
+    "n3_v_stage5"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n3_sot_mind",
+   "caption": "...You don't mind being called beautiful, right? Because you are.",
+   "label": "via Daily Beast"
+  },
+  {
+   "type": "narr",
+   "text": "Going by the pictures, Meloni took it with a wide grin.",
+   "visuals": [
+    "n3_v_turnback",
+    "n3_v_smile"
+   ]
+  },
+  {
+   "type": "narr",
+   "text": "The greatest assemblage of countries, and what travelled was the compliment.",
+   "visuals": [
+    "n3_v_table3",
+    "n3_v_table4"
+   ]
+  }
+ ]
+}

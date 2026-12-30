@@ -1,0 +1,123 @@
+{
+ "id": "n2_japan_wander",
+ "number": 2,
+ "headline": "Japan Pointed. He Walked.",
+ "sources": [
+  {
+   "outlet": "Daily Beast",
+   "url": "https://www.thedailybeast.com/donald-trump-79-guided-around-room-by-japans-new-pm"
+  },
+  {
+   "outlet": "GovInfo (welcome ceremony transcript)",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202501061/html/DCPD-202501061.htm"
+  },
+  {
+   "outlet": "GovInfo (carrier remarks transcript)",
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202501066/html/DCPD-202501066.htm"
+  },
+  {
+   "outlet": "Kyunghyang Shinmun",
+   "url": "https://www.khan.co.kr/en/article/202510291549137"
+  }
+ ],
+ "beats": [
+  {
+   "type": "narr",
+   "text": "Japan gave him one job: follow the prime minister. Tokyo, October twenty-eighth. Honor guard.",
+   "visuals": [
+    "n2_walk_stepdown",
+    "n2_ds_wideguard"
+   ]
+  },
+  {
+   "type": "narr",
+   "text": "He stops at the band. Prime Minister Sanae Takaichi puts out her arm. This way, Mr. President.",
+   "visuals": [
+    "n2_walk_band",
+    "n2_walk_arm"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_kitchen",
+   "caption": "Mr. President, where are you going? Nope, that's the kitchen.",
+   "label": "via The Daily Show"
+  },
+  {
+   "type": "narr",
+   "text": "A few steps on, she points again. He salutes, walks right past the pointing, and takes the lead himself.",
+   "visuals": [
+    "n2_walk_salute",
+    "n2_walk_ahead"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_showdog",
+   "caption": "It kind of makes me wonder if Donald Trump could have a real future as a show dog.",
+   "label": "via The Daily Show"
+  },
+  {
+   "type": "narr",
+   "text": "The White House replied in writing. Its official Rapid Response account posted: why didn't you share the full video, dumbass? Very stately.",
+   "visuals": [
+    "n2_walk_platform",
+    "n2_ds_reverse",
+    "n2_ds_closewalk"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_handler",
+   "caption": "...wandered away from his handler. That's gonna cost him some points.",
+   "label": "via The Daily Show"
+  },
+  {
+   "type": "narr",
+   "text": "Same day, another venue: the carrier George Washington. Time for naval engineering.",
+   "visuals": [
+    "n2_car_ship",
+    "n2_car_takaichi"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_catapult",
+   "caption": "I want to know: catapults. Which is better, the electric or the steam?",
+   "label": "via LiveNOW from FOX"
+  },
+  {
+   "type": "narr",
+   "text": "The new elevators run on magnets. He has concerns.",
+   "visuals": [
+    "n2_car_point"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_magnets",
+   "caption": "...you drop it on magnets, I don't know what's going to happen.",
+   "label": "via LiveNOW from FOX"
+  },
+  {
+   "type": "narr",
+   "text": "And then, a complaint about the crew.",
+   "visuals": [
+    "n2_car_crew"
+   ]
+  },
+  {
+   "type": "sot",
+   "clip": "n2_sot_goodlooking",
+   "caption": "Too many good-looking people. I don't like good-looking people.",
+   "label": "via Fox News"
+  },
+  {
+   "type": "narr",
+   "text": "Japan got off easy. It only had to point.",
+   "visuals": [
+    "n2_car_both"
+   ]
+  }
+ ]
+}
