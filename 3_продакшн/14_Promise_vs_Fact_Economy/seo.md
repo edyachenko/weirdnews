@@ -1,13 +1,15 @@
-# SEO package — Promise vs Fact: The Economy
+# SEO package — 14 Promise vs Fact Economy
+
+Status on 2027-01-02: public.
 
 ## Title (recommended)
 
-Trump's Economy Promises vs the Data: Tariffs, DOGE, Debt, Jobs (Oct 2026)
+Trump Promised to Pay Off the Debt. 6 Economy Promises vs the Data
 
-Alternates to A/B test:
+Alternates to A/B test (Test & Compare also works for titles):
 
+- Trump's Economy Promises vs the Data: Tariffs, DOGE, Debt, Jobs (Oct 2026)
 - Promise vs Fact: What Trump Said About the Economy vs What the Numbers Show
-- DOGE's $2 Trillion, "Foreign Countries Pay" Tariffs, the Debt: 6 Promises Checked
 
 ## Description (paste into YouTube Studio as-is)
 
@@ -41,7 +43,7 @@ Which promise surprised you most? Comment the number.
 #trumpnews #midterms2026 #weirdnewsusa
 ```
 
-## Tags (paste as-is, comma-separated; 10 tags, under 200 characters)
+## Tags (paste as-is, comma-separated)
 
 trump promises vs facts, trump tariffs, doge savings, national debt 2026, trump economy, manufacturing jobs, social security medicare, midterms 2026, fact check, weird news usa
 
@@ -49,13 +51,13 @@ trump promises vs facts, trump tariffs, doge savings, national debt 2026, trump 
 
 Six promises, six sets of official numbers. Which one surprised you most: Social Security, factory jobs, the federal workforce, the debt, tariffs, or DOGE? Comment the number. Sources are in the description.
 
-## Thumbnails (YouTube Test & Compare: upload all three)
+## Thumbnails (YouTube Test & Compare: upload all)
 
-Real frames only (no generated likeness), source chyrons cropped out.
+Real frames only, no generated likeness. Built from `4_доки/channel/thumb_specs/bigface.json`; the previous set is in git (commit b033744).
 
-- `thumbnail.jpg` (A): "DOGE: 'AT LEAST $2 TRILLION' / CLAIMED SAVINGS: $215B" - Musk at the Madison Square Garden rally (it was Musk, not Trump, who gave the number; the video says so)
-- `thumbnail_B.jpg` (B): "'A TAX ON A FOREIGN COUNTRY' / NY FED: ~90% OF THE COST FELL ON U.S." - Trump at the Wilkes-Barre rally
-- `thumbnail_C.jpg` (C): "'PAY OFF THE DEBT' / AUG 2024: $35.2T > NOW: $40.6T" - Trump in York, PA
+- `thumbnail.jpg` (A): "PROMISED: / PAY OFF / THE DEBT", tag "OCT 2026: $40.6T" - says what the video is, like the title
+- `thumbnail_B.jpg` (B): "DOGE: $2T? / CLAIMS $215B" - kept from the previous set
+- `thumbnail_C.jpg` (C): "WHO PAYS / THE TARIFFS?" - kept from the previous set
 
 ## Notes (not for YouTube)
 

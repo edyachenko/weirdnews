@@ -1,13 +1,15 @@
-# SEO package — Trump's Month: May 2026
+# SEO package — 10 Trump May 2026
+
+Status on 2027-01-02: NOT published.
 
 ## Title (recommended)
 
-Trump to Coast Guard Grads: "I Hate Good-Looking Men"
+The 6 Dumbest Trump Moments of May 2026
 
 Alternates to A/B test (Test & Compare also works for titles):
 
+- Trump to Coast Guard Grads: "I Hate Good-Looking Men"
 - Trump Said Gas Prices "Came Down." AAA Says They Rose Every Day
-- "You Can Understand Dirt," a Cage Fight, "Donalds, Not Too Many": May 2026
 
 ## Description (paste into YouTube Studio as-is)
 
@@ -41,22 +43,21 @@ Which of the six was the dumbest? Comment the number. New countdown every month,
 #trumpnews #politicalsatire #weirdnewsusa
 ```
 
-## Tags (paste as-is, comma-separated; 9 tags, under 180 characters)
+## Tags (paste as-is, comma-separated)
 
-trump i hate good-looking men, trump coast guard academy speech, trump gas prices, trump news, political satire, weird news usa, trump gaffes, american politics, trump may 2026
+dumbest trump moments, trump i hate good-looking men, trump coast guard academy speech, trump gas prices, trump news, political satire, weird news usa, trump gaffes, trump may 2026
 
 ## Pinned comment
 
 Six moments, one winner. Which one was the dumbest: "extreme intelligence," the Oval Office cage match, being lifted like a little boy, the dirt expert, "I hate good-looking men," or "Donalds, not too many"? Comment the number.
 
-## Thumbnails (YouTube Test & Compare: upload all three)
+## Thumbnails (YouTube Test & Compare: upload all)
 
-Real frames only (no generated likeness); overlays are the red box/ring, arrow and text. 2-4 word hook, bottom-right left clear for the duration badge.
+Real frames only, no generated likeness. Built from `4_доки/channel/thumb_specs/bigface.json`; the previous set is in git (commit b033744).
 
-- `thumbnail.jpg` (A): "I HATE GOOD-LOOKING MEN?!" - ring + arrow on the face (Rose Garden dinner speech)
-- `thumbnail_B.jpg` (B): "DIRT EXPERT?!" - face on red burst (gaggle on the National Mall)
-- `thumbnail_C.jpg` (C): "GAS DOWN?! FALSE." - 3-moment strip (Rose Garden face, gas fact-check, gaggle)
-- `thumbnail_old.jpg`: previous version, kept as the control.
+- `thumbnail.jpg` (A): "TRUMP'S / DUMBEST / MAY", tag "2026" - says what the video is, like the title
+- `thumbnail_B.jpg` (B): "CAGE FIGHT / AT HOME?!", tag "WHITE HOUSE" - event hook, big face
+- `thumbnail_C.jpg` (C): "I HATE / GOOD-LOOKING MEN?!" - kept from the previous set
 
 ## Notes (not for YouTube)
 

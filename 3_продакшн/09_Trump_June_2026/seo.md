@@ -1,13 +1,15 @@
-# SEO package — Trump's Month: June 2026
+# SEO package — 09 Trump June 2026
+
+Status on 2027-01-02: public.
 
 ## Title (recommended)
 
-Trump Walks Out of Meet the Press: "All I Have to Do Is Look"
+The 6 Dumbest Trump Moments of June 2026
 
 Alternates to A/B test (Test & Compare also works for titles):
 
+- Trump Walks Out of Meet the Press: "All I Have to Do Is Look"
 - "I've Had Enough. Thank You, Darling": Trump Ends Meet the Press
-- Trump Booed at Knicks Game, Meloni Fires Back: June's 6 Dumbest Moments
 
 ## Description (paste into YouTube Studio as-is)
 
@@ -41,22 +43,21 @@ Which of the six was the dumbest? Comment the number. New countdown every month,
 #trumpnews #politicalsatire #weirdnewsusa
 ```
 
-## Tags (paste as-is, comma-separated; 9 tags, under 180 characters)
+## Tags (paste as-is, comma-separated)
 
-all i have to do is look, trump meet the press walkout, trump knicks boos, trump news, political satire, weird news usa, trump gaffes, american politics, trump june 2026
+dumbest trump moments, all i have to do is look, trump meet the press walkout, trump knicks boos, trump news, political satire, weird news usa, trump gaffes, trump june 2026
 
 ## Pinned comment
 
 Six moments, one winner. Which one was the dumbest: the Iran-on-Obama quote, the smile question, Meloni, the eighth-of-an-ounce lift, the Garden boos, or the Meet the Press walkout? Comment the number.
 
-## Thumbnails (YouTube Test & Compare: upload all three)
+## Thumbnails (YouTube Test & Compare: upload all)
 
-Real frames only (no generated likeness); overlays are the red box/ring, arrow and text. 2-4 word hook, bottom-right left clear for the duration badge.
+Real frames only, no generated likeness. Built from `4_доки/channel/thumb_specs/bigface.json`; the previous set is in git (commit b033744).
 
-- `thumbnail.jpg` (A): "JUST LOOK?!" - face on red burst (NBC Meet the Press)
-- `thumbnail_B.jpg` (B): "HE WALKED OUT?!" - pointer ring + arrow on Trump leaving the interview
-- `thumbnail_C.jpg` (C): "WALKED OUT. BOOED." - 3-moment strip (rally pose, interview face, Knicks game photo)
-- `thumbnail_old.jpg`: previous version, kept as the control.
+- `thumbnail.jpg` (A): "TRUMP'S / DUMBEST / JUNE", tag "2026" - says what the video is, like the title
+- `thumbnail_B.jpg` (B): "HE WALKED / OUT?!", tag "MEET THE PRESS" - event hook, big face
+- `thumbnail_C.jpg` (C): "JUST / LOOK?!" - kept from the previous set
 
 ## Notes (not for YouTube)
 

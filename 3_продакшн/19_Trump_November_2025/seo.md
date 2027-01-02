@@ -1,12 +1,14 @@
-# SEO package — Trump's Month: November 2025
+# SEO package — 19 Trump November 2025
+
+Status on 2027-01-02: not published.
 
 ## Title (recommended)
 
-What Trump Called a Reporter on Air Force One | November 2025
+The 8 Dumbest Trump Moments of November 2025
 
-Alternates to A/B test:
+Alternates to A/B test (Test & Compare also works for titles):
 
-- Trump's Month: November 2025, the 8 Dumbest Moments
+- What Trump Called a Reporter on Air Force One
 - He Sprayed Syria's President With Cologne. Then He Asked About Wives.
 
 ## Description (paste into YouTube Studio as-is)
@@ -47,19 +49,19 @@ Which of the eight was the worst? Comment the number.
 
 ## Tags (paste as-is, comma-separated)
 
-quiet piggy, trump air force one reporter, trump cologne syria, trump mamdani oval office, trump news, political satire, weird news usa, trump gaffes, trump november 2025
+dumbest trump moments, quiet piggy, trump air force one reporter, trump cologne syria, trump mamdani oval office, trump news, political satire, weird news usa, trump gaffes, trump november 2025
 
 ## Pinned comment
 
 Five reporters, five insults, one month: which one was the worst? And would you wear a cologne a president sprayed on you, yes or no?
 
-## Thumbnails (YouTube Test & Compare: upload all three)
+## Thumbnails (YouTube Test & Compare: upload all)
 
-Real frames only, no generated likeness.
+Real frames only, no generated likeness. Built from `4_доки/channel/thumb_specs/bigface.json`; the previous set is in git (commit b033744).
 
-- `thumbnail.jpg` (A): ""QUIET, / PIGGY."", tag "TO A REPORTER": his exact words, the frame of that very moment (NBC News, Nov 14). Expected winner: it answers the title.
-- `thumbnail_B.jpg` (B): "HOW MANY / WIVES?", tag "TRUMP TO SYRIA'S PRESIDENT": the cologne bottle in al-Sharaa's face, full scene. Shortened from his question, so no quotation marks. Soft picture (the source is 480 px wide).
-- `thumbnail_C.jpg` (C): "5 REPORTERS / 5 INSULTS", tag "ONE MONTH": Thanksgiving Day, just before "Are you stupid?". The five: piggy (Bloomberg), terrible reporter (ABC), ugly (New York Times, a post), stupid person (CBS), incapable (CBS). All five are in the video.
+- `thumbnail.jpg` (A): "TRUMP'S / DUMBEST / NOVEMBER", tag "2025" - says what the video is, like the title
+- `thumbnail_B.jpg` (B): ""QUIET, / PIGGY."" - kept from the previous set
+- `thumbnail_C.jpg` (C): "HOW MANY WIVES?" - kept from the previous set
 
 ## Notes (not for YouTube)
 

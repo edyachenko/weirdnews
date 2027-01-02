@@ -1,18 +1,20 @@
-# SEO package — Trump's Month: December 2025
+# SEO package — 18 Trump December 2025
+
+Status on 2027-01-02: draft, not published.
 
 ## Title (recommended)
 
-Trump Hung the FIFA Peace Prize Around His Own Neck
+The 8 Dumbest Trump Moments of December 2025
 
-Alternates to A/B test:
+Alternates to A/B test (Test & Compare also works for titles):
 
-- Trump's Month: December 2025, the 8 Dumbest Things He Did
+- Trump Hung the FIFA Peace Prize Around His Own Neck
 - "Taking In Garbage": How Trump Ended His Last Cabinet Meeting of 2025
 
 ## Description (paste into YouTube Studio as-is)
 
 ```
-Trump was handed the first FIFA Peace Prize and hung the medal around his own neck. That was one of the calmer moments of December 2025. Eight true stories, his own words on camera, and the worst one comes last.
+Trump was handed the first FIFA Peace Prize and hung the medal around his own neck. That was one of the calmer moments of December 2025. These are Trump's 8 dumbest moments of December 2025: real clips, real quotes, every source below.
 
 CHAPTERS
 00:00 Intro
@@ -41,21 +43,21 @@ Which one was the worst? Comment the number.
 #trump #trumpnews #weirdnewsusa
 ```
 
-## Tags (paste as-is, comma-separated; 9 tags, under 200 characters)
+## Tags (paste as-is, comma-separated)
 
-trump december 2025, fifa peace prize, trump fifa medal, trump 37 dolls, trump kennedy center, trump bad santa, rachel scott trump, trump news, weird news usa
+dumbest trump moments, trump december 2025, fifa peace prize, trump fifa medal, trump 37 dolls, trump kennedy center, trump bad santa, rachel scott trump, trump news, weird news usa
 
 ## Pinned comment
 
 A bad Santa, a self-service peace medal, 37 dolls, and a word he used for human beings. Which number was the worst, 8 to 1? Sources are in the description.
 
-## Thumbnails (YouTube Test & Compare: upload all three)
+## Thumbnails (YouTube Test & Compare: upload all)
 
-Real frames only (no generated likeness), source chyrons cropped out.
+Real frames only, no generated likeness. Built from `4_доки/channel/thumb_specs/bigface.json`; the previous set is in git (commit b033744).
 
-- `thumbnail.jpg` (A): "WHO NEEDS / A NOBEL?" - Trump with the FIFA medal on his neck
-- `thumbnail_B.jpg` (B): "37 DOLLS? / TOO MANY" - Trump at the Mount Pocono podium
-- `thumbnail_C.jpg` (C): "HIS NAME. / "SURPRISED"" - Trump and the Kennedy Center facade
+- `thumbnail.jpg` (A): "TRUMP'S / DUMBEST / DECEMBER", tag "2025" - says what the video is, like the title
+- `thumbnail_B.jpg` (B): "WHO NEEDS / A NOBEL?" - kept from the previous set
+- `thumbnail_C.jpg` (C): "37 DOLLS? / TOO MANY", tag "DEC 2025" - event hook, big face
 
 ## Notes (not for YouTube)
 

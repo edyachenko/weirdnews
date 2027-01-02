@@ -1,12 +1,14 @@
-# SEO package — Trump's Month: December 2026
+# SEO package — 22 Trump December 2026
+
+Status on 2027-01-02: not published. Publish FIRST of the new ones; re-check Cuba news that day.
 
 ## Title (recommended)
 
-Trump Strikes Cuba, Then Brings Up Minnesota: December's 8 Weirdest Moments
+The 8 Weirdest Trump Moments of December 2026
 
-Alternates to A/B test:
+Alternates to A/B test (Test & Compare also works for titles):
 
-- Trump's Month: December 2026 — Cuba, a "Great Ballet Dancer" and a Lost Veto
+- Trump Strikes Cuba, Then Brings Up Minnesota
 - He Called Mexico's President a Ballet Dancer. She Has a PhD.
 
 ## Description (paste into YouTube Studio as-is)
@@ -46,19 +48,19 @@ Which of the eight was the weirdest? Comment the number.
 
 ## Tags (paste as-is, comma-separated)
 
-trump cuba strike, trump minnesota cuba, trump sheinbaum ballet, trump news, political satire, weird news usa, trump gaffes, american politics, trump december 2026
+weirdest trump moments, trump cuba strike, trump minnesota cuba, trump sheinbaum ballet, trump news, political satire, weird news usa, trump gaffes, trump december 2026
 
 ## Pinned comment
 
 "A place called Minnesota," "great ballet dancer," or "there's two words"? Which December line wins? Comment the number of the story, 1 to 8.
 
-## Thumbnails (YouTube Test & Compare: upload all three)
+## Thumbnails (YouTube Test & Compare: upload all)
 
-Real frames only (no generated likeness), source banners cropped out. Order = expected strength.
+Real frames only, no generated likeness. Built from `4_доки/channel/thumb_specs/bigface.json`; the previous set is in git (commit b033744).
 
-- `thumbnail.jpg` (A): "WHY CUBA? / MINNESOTA?!" - Trump at the Dec 28 press conference, Rubio behind: the news event plus a question
-- `thumbnail_B.jpg` (B): "BALLERINA? / TRY PHD." - Claudia Sheinbaum at the G20: a different face and a contrast
-- `thumbnail_C.jpg` (C): "\"GREAT ELECTION\" / HIS PARTY LOST" - Trump at the Reagan forum: his words against the result
+- `thumbnail.jpg` (A): "TRUMP'S / WEIRDEST / DECEMBER", tag "2026" - says what the video is, like the title
+- `thumbnail_B.jpg` (B): "WHY CUBA? / MINNESOTA?!" - kept from the previous set
+- `thumbnail_C.jpg` (C): "BALLERINA? / TRY PHD." - kept from the previous set
 
 ## Notes (not for YouTube)
 

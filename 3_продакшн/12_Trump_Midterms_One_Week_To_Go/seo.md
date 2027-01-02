@@ -1,19 +1,21 @@
-# SEO package — Trump's Midterms: One Week to Go
+# SEO package — 12 Trump Midterms One Week To Go
+
+Status on 2027-01-02: public. Holds viewers best, packaging is weak: first candidate for a new cover and title.
 
 ## Title (recommended)
 
-Trump's Midterm Closing Pitch: Nicki Minaj, Two Sullivans & a Cheesecake Dig
+The 6 Dumbest Trump Moments of the Midterm Campaign (2026)
 
-Alternates to A/B test:
+Alternates to A/B test (Test & Compare also works for titles):
 
+- Trump's Midterm Closing Pitch: Nicki Minaj, Two Sullivans & a Cheesecake Dig
 - Trump Studied a Senator's Body at 3 Rallies: Midterms One Week Out
-- Trump's Press Secretary Lasted a Week, and 5 More Midterm Moments
 
 ## Description (paste into YouTube Studio as-is)
 
 ```
 A week before the midterms, Trump reviews Nicki Minaj at a Michigan rally, orders the DOJ to sue over two Dan Sullivans on an Alaska ballot, and fires back at Obama's HGTV joke with a cheesecake.
-These are the 6 weirdest moments of the final stretch before Nov 3, 2026: real clips, real quotes.
+These are the 6 dumbest Trump moments of the final stretch before Nov 3, 2026: real clips, real quotes.
 
 CHAPTERS
 00:00 Intro
@@ -41,21 +43,21 @@ Which of the six was the weirdest? Comment the number.
 #trumpnews #midterms2026 #weirdnewsusa
 ```
 
-## Tags (paste as-is, comma-separated; 10 tags, under 200 characters)
+## Tags (paste as-is, comma-separated)
 
-trump nicki minaj rally, trump husted body, trump two sullivans alaska, trump news, political satire, weird news usa, trump gaffes, midterms 2026, american politics, trump october 2026
+dumbest trump moments, trump nicki minaj rally, trump husted body, trump two sullivans alaska, trump news, political satire, weird news usa, trump gaffes, midterms 2026, trump october 2026
 
 ## Pinned comment
 
 Six moments, one week to Nov 3. Which one was the weirdest: HGTV, the Vance dodge, the one-week press secretary, the two Sullivans, Husted, or Nicki Minaj? Comment the number.
 
-## Thumbnails (YouTube Test & Compare: upload all three)
+## Thumbnails (YouTube Test & Compare: upload all)
 
-Real frames only (no generated likeness), source chyrons cropped out.
+Real frames only, no generated likeness. Built from `4_доки/channel/thumb_specs/bigface.json`; the previous set is in git (commit b033744).
 
-- `thumbnail.jpg` (A): "7 DAYS LEFT. THIS IS HIS CLOSING PITCH?" - Trump at a rally (red bar)
-- `thumbnail_B.jpg` (B): "HE STUDIED HIS BODY?!" - Trump at the podium
-- `thumbnail_C.jpg` (C): "CHEESECAKE?!" - Obama / Trump split ("OBAMA SAID HGTV. TRUMP SAID...")
+- `thumbnail.jpg` (A): "TRUMP'S / DUMBEST / CAMPAIGN", tag "MIDTERMS 2026" - says what the video is, like the title
+- `thumbnail_B.jpg` (B): "CHEESECAKE?!" - kept from the previous set
+- `thumbnail_C.jpg` (C): "HE STUDIED / HIS BODY?!" - kept from the previous set
 
 ## Notes (not for YouTube)
 

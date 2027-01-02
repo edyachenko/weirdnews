@@ -1,12 +1,14 @@
-# SEO package — Trump's Month: October 2025
+# SEO package — 20 Trump October 2025
+
+Status on 2027-01-02: not published.
 
 ## Title (recommended)
 
-Trump Posts AI Video Dumping Sludge on "No Kings" Protesters
+The 8 Dumbest Trump Moments of October 2025
 
-Alternates to A/B test:
+Alternates to A/B test (Test & Compare also works for titles):
 
-- Trump's Month: October 2025, the 8 Dumbest Things He Did
+- Trump Posts AI Video Dumping Sludge on "No Kings" Protesters
 - He Said He's Not a King. Then Korea Gave Him a Crown
 
 ## Description (paste into YouTube Studio as-is)
@@ -47,19 +49,19 @@ Which of the eight was the dumbest? Comment the number.
 
 ## Tags (paste as-is, comma-separated)
 
-no kings protest, trump ai video, trump jet video, trump korea crown, trump meloni, trump japan, trump news, political satire, weird news usa, trump october 2025
+dumbest trump moments, no kings protest, trump ai video, trump jet video, trump korea crown, trump meloni, trump japan, political satire, weird news usa, trump october 2025
 
 ## Pinned comment
 
 A jet full of sludge, a golden crown or a marble bathroom: which one would you explain to a visitor from 2015 first? Comment the number.
 
-## Thumbnails (YouTube Test & Compare: upload all three)
+## Thumbnails (YouTube Test & Compare: upload all)
 
-Real frames only, no generated likeness.
+Real frames only, no generated likeness. Built from `4_доки/channel/thumb_specs/bigface.json`; the previous set is in git (commit b033744).
 
-- `thumbnail.jpg` (A): ""I'M NOT / A KING"", tag "NO KINGS": his exact words, the frame from that same answer (CBS News, Oct 19), next to the real replica crown in its display case (CNN, Oct 29). Expected winner: the contrast reads at once. Use with title 1 or 2, not with title 3.
-- `thumbnail_B.jpg` (B): "WRONG / WAY?", tag "TOKYO": he walks ahead, Japan's prime minister is behind him. A question and a visual gag. Our question, so no quotation marks. Slight motion blur.
-- `thumbnail_C.jpg` (C): ""I'LL TAKE / MY CHANCES"", tag "TRUMP TO ITALY'S PM": his exact words, both faces in one frame.
+- `thumbnail.jpg` (A): "TRUMP'S / DUMBEST / OCTOBER", tag "2025" - says what the video is, like the title
+- `thumbnail_B.jpg` (B): ""I'M NOT / A KING"" - kept from the previous set
+- `thumbnail_C.jpg` (C): ""I'LL TAKE / MY CHANCES"" - kept from the previous set
 
 ## Notes (not for YouTube)
 

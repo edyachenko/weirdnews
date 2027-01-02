@@ -1,12 +1,14 @@
-# SEO package — Trump's Month: March 2026
+# SEO package — 21 Trump March 2026
+
+Status on 2027-01-02: not published.
 
 ## Title (recommended)
 
-Trump to Japan's PM: "Why Didn't You Tell Me About Pearl Harbor?"
+The 8 Dumbest Trump Moments of March 2026
 
 Alternates to A/B test (Test & Compare also works for titles):
 
-- Trump's Month: March 2026 — The 8 Dumbest Things He Did
+- Trump to Japan's PM: "Why Didn't You Tell Me About Pearl Harbor?"
 - The War Meeting Trump Stopped to Talk About a Sharpie
 
 ## Description (paste into YouTube Studio as-is)
@@ -47,19 +49,19 @@ Which of the eight was the dumbest? Comment the number.
 
 ## Tags (paste as-is, comma-separated)
 
-trump pearl harbor joke, trump sharpie cabinet, strait of trump, trump news, political satire, weird news usa, trump gaffes, american politics, trump march 2026
+dumbest trump moments, trump pearl harbor joke, trump sharpie cabinet, strait of trump, trump news, political satire, weird news usa, trump gaffes, trump march 2026
 
 ## Pinned comment
 
 Eight moments, one winner. Which number was the dumbest: 8 the ballroom, 7 Mueller, 6 Newsom, 5 the war memes, 4 the Strait of Trump, 3 the cap, 2 the Sharpie, or 1 Pearl Harbor?
 
-## Thumbnails (YouTube Test & Compare: upload all three)
+## Thumbnails (YouTube Test & Compare: upload all)
 
-Real frames only, no generated likeness.
+Real frames only, no generated likeness. Built from `4_доки/channel/thumb_specs/bigface.json`; the previous set is in git (commit b033744).
 
-- `thumbnail.jpg` (A): "HE SAID THAT TO JAPAN?!" - Trump and Prime Minister Takaichi, Oval Office, March 19
-- `thumbnail_B.jpg` (B): "5 MINUTES ON A PEN" - Trump raising the Sharpie at the Cabinet meeting
-- `thumbnail_C.jpg` (C): "STRAIT OF TRUMP" - Trump at the Miami podium, March 27, red sunburst
+- `thumbnail.jpg` (A): "TRUMP'S / DUMBEST / MARCH", tag "2026" - says what the video is, like the title
+- `thumbnail_B.jpg` (B): "HE SAID THAT / TO JAPAN?!" - kept from the previous set
+- `thumbnail_C.jpg` (C): "5 MINUTES / ON A PEN?!", tag "MARCH 2026" - event hook, big face
 
 ## Notes (not for YouTube)
 

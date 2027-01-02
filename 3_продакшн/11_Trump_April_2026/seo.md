@@ -1,13 +1,15 @@
-# SEO package — Trump's Month: April 2026
+# SEO package — 11 Trump April 2026
+
+Status on 2027-01-02: NOT published.
 
 ## Title (recommended)
 
-Trump on His Jesus-Like Image: "It's Supposed to Be Me as a Doctor"
+The 6 Dumbest Trump Moments of April 2026
 
 Alternates to A/B test (Test & Compare also works for titles):
 
+- Trump on His Jesus-Like Image: "It's Supposed to Be Me as a Doctor"
 - Why Did Trump Post That Jesus Image? His Answer: "A Doctor"
-- AI Jesus, a Pope Leo Feud and Egg Roll Tangents: Trump, April 2026
 
 ## Description (paste into YouTube Studio as-is)
 
@@ -41,22 +43,21 @@ Which of the six was the dumbest? Comment the number. New countdown every month,
 #trumpnews #politicalsatire #weirdnewsusa
 ```
 
-## Tags (paste as-is, comma-separated; 9 tags, under 180 characters)
+## Tags (paste as-is, comma-separated)
 
-trump ai jesus, trump pope leo feud, trump easter egg roll, trump news, political satire, weird news usa, trump gaffes, american politics, trump april 2026
+dumbest trump moments, trump ai jesus, trump pope leo feud, trump easter egg roll, trump news, political satire, weird news usa, trump gaffes, trump april 2026
 
 ## Pinned comment
 
 Six moments, one winner. Which one was the dumbest: the Easter threat, Wright right and Trump wrong, Tillis, the egg roll, the Pope Leo claim, or the AI Jesus post? Comment the number.
 
-## Thumbnails (YouTube Test & Compare: upload all three)
+## Thumbnails (YouTube Test & Compare: upload all)
 
-Real frames only (no generated likeness); overlays are the red box/ring, arrow and text. 2-4 word hook, bottom-right left clear for the duration badge.
+Real frames only, no generated likeness. Built from `4_доки/channel/thumb_specs/bigface.json`; the previous set is in git (commit b033744).
 
-- `thumbnail.jpg` (A): "ME AS A DOCTOR?!" - face on red burst + inset of the post (Independent clip)
-- `thumbnail_B.jpg` (B): "HE POSTED THIS?!" - the AI Jesus-like post itself, ring + arrow on the face in it
-- `thumbnail_C.jpg` (C): "AI JESUS. POPE FEUD." - 3-moment strip (the post, interview face, Pope Leo)
-- `thumbnail_old.jpg`: previous version, kept as the control.
+- `thumbnail.jpg` (A): "TRUMP'S / DUMBEST / APRIL", tag "2026" - says what the video is, like the title
+- `thumbnail_B.jpg` (B): "ME AS A / DOCTOR?!" - kept from the previous set
+- `thumbnail_C.jpg` (C): "HE POSTED / THIS?!" - kept from the previous set
 
 ## Notes (not for YouTube)
 

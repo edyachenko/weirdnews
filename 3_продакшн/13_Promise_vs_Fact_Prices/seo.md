@@ -1,13 +1,15 @@
-# SEO package — Promise vs Fact: Prices & Your Wallet
+# SEO package — 13 Promise vs Fact Prices
+
+Status on 2027-01-02: public.
 
 ## Title (recommended)
 
-Trump's Price Promises vs the Data: Gas, Eggs, Groceries & More (Oct 2026)
+Trump Promised $2 Gas. 8 Price Promises vs the Data
 
-Alternates to A/B test:
+Alternates to A/B test (Test & Compare also works for titles):
 
+- Trump's Price Promises vs the Data: Gas, Eggs, Groceries & More (Oct 2026)
 - Promise vs Fact: What Trump Said About Prices vs What the Numbers Show
-- Gas Below $2? Eggs? Mortgages? 8 Trump Price Promises Checked Against Official Data
 
 ## Description (paste into YouTube Studio as-is)
 
@@ -45,7 +47,7 @@ Which promise surprised you most? Comment the number.
 #trumpnews #midterms2026 #weirdnewsusa
 ```
 
-## Tags (paste as-is, comma-separated; 10 tags, under 200 characters)
+## Tags (paste as-is, comma-separated)
 
 trump promises vs facts, trump gas prices, trump egg prices, trump inflation 2026, trump mortgage rates, no tax on tips, midterms 2026, fact check, weird news usa, american politics
 
@@ -53,13 +55,13 @@ trump promises vs facts, trump gas prices, trump egg prices, trump inflation 202
 
 Eight promises, eight sets of official numbers. Which one surprised you most: Social Security, tips, eggs, groceries, mortgages, energy, gas, or "Day One"? Comment the number. Sources are in the description.
 
-## Thumbnails (YouTube Test & Compare: upload all three)
+## Thumbnails (YouTube Test & Compare: upload all)
 
-Real frames only (no generated likeness), source chyrons cropped out.
+Real frames only, no generated likeness. Built from `4_доки/channel/thumb_specs/bigface.json`; the previous set is in git (commit b033744).
 
-- `thumbnail.jpg` (A): "PROMISED: GAS BELOW $2 / SEPTEMBER 2026: $4.48" - Trump at the Economic Club of New York
-- `thumbnail_B.jpg` (B): "YOUR GROCERIES WILL BE CHEAPER" + beef price line - Trump at the Pittsburgh rally
-- `thumbnail_C.jpg` (C): "DAY ONE: PRICES DOWN?" + CPI line - Trump at the Bedminster press conference
+- `thumbnail.jpg` (A): "TRUMP / PROMISED / $2 GAS", tag "SEP 2026: $4.48" - says what the video is, like the title
+- `thumbnail_B.jpg` (B): "DAY ONE / PRICES DOWN?" - kept from the previous set
+- `thumbnail_C.jpg` (C): "CHEAPER / GROCERIES?" - kept from the previous set
 
 ## Notes (not for YouTube)
 

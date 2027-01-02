@@ -1,22 +1,21 @@
-# SEO-пакет — Trump's Month: September 2025
+# SEO package — 03 Trump September 2025
 
-Файл до заливки: `3_продакшн/03_Trump_September_2025/03_Trump_September_2025.mp4`
-Превью: `3_продакшн/03_Trump_September_2025/thumbnail.jpg`
+Status on 2027-01-02: public. Works on Home: test, do not swap blindly.
 
-## Тайтли (обери один)
+## Title (recommended)
 
-1. **Пошуковий:** `Trump's UN Speech: Escalator Stops, Teleprompter Dies, "Your Countries Are Going To Hell"`
-2. **Серійний:** `Trump's Month: September 2025 — The 6 Dumbest Things He Did`
-3. **Гачок:** `The Escalator Stopped. Then the Teleprompter Died. Then This Happened.`
+The 6 Dumbest Trump Moments of September 2025
 
-## Опис відео
+Alternates to A/B test (Test & Compare also works for titles):
+
+- Trump at the UN: Escalator Stops, Teleprompter Dies, "Going to Hell"
+- The Escalator Stopped. Then the Teleprompter Died.
+
+## Description (paste into YouTube Studio as-is)
 
 ```
-The escalator stopped. The teleprompter went dark. And then he told the entire UN
-General Assembly their countries are going to hell. That's just #1.
-
-Weird News USA counts down the six dumbest, weirdest things that actually happened
-in American politics this month — real clips, real quotes, sourced.
+The escalator stops, the teleprompter goes dark, and Trump tells the UN General Assembly their countries are "going to hell."
+These are Trump's 6 dumbest moments of September 2025: real clips, real quotes, every source below.
 
 CHAPTERS
 00:00 Intro
@@ -28,23 +27,33 @@ CHAPTERS
 04:36 #1 — UN meltdown: escalator, teleprompter, "your countries are going to hell"
 
 SOURCES
-Footage and reporting: NBC News, AP Archive, KATU News, TODAY, Associated Press, C-SPAN, CBS News, LiveNOW from FOX, CNN, KTVB, azcentral.com / Bloomberg
+#6 OPB — https://www.opb.org/article/2025/09/29/timeline-donald-trump-pressure-portland/
+#5 The Hill — https://thehill.com/homenews/media/5509204-trump-celebrates-kimmel-suspension/
+#4 Newsweek — https://www.newsweek.com/trump-says-there-are-two-n-words-and-you-cant-use-either-of-them-10804539
+#3 NBC News — https://www.nbcnews.com/politics/justice-department/justice-department-charges-james-comey-lying-congress-rcna233581
+#2 PolitiFact — https://politifact.com/factchecks/2025/sep/26/donald-trump/no-small-children-dont-receive-80-different-vaccin/
+#1 Axios — https://www.axios.com/2025/09/23/trump-un-speech-countries-going-hell
+Footage: NBC News, AP Archive, KATU News, TODAY, Associated Press, C-SPAN, CBS News, LiveNOW from FOX, CNN, KTVB, azcentral.com / Bloomberg
 
-Jokes and opinions are ours; facts come from the outlets above.
+Jokes and opinions are ours; every fact is sourced above.
 
-Which one was dumbest? Tell us in the comments.
+Which of the six was the dumbest? Comment the number. New countdown every month, subscribe so you don't miss it.
 
 #trumpnews #politicalsatire #weirdnewsusa
 ```
 
-## Теги
+## Tags (paste as-is, comma-separated)
 
-```
-trump un speech, trump teleprompter, trump comey indictment, trump news, political satire, weird news usa, trump gaffes, american politics, trump september 2025
-```
+dumbest trump moments, trump un speech, trump teleprompter, trump comey indictment, trump news, political satire, weird news usa, trump gaffes, trump september 2025
 
-## Варіанти тексту на превью (обрано «TELEPROMPTER DIED»)
+## Pinned comment
 
-- TELEPROMPTER DIED *(використано)*
-- UN MELTDOWN
-- ESCALATOR OF DOOM
+Six moments, one winner. Which one was the dumbest: Portland, Kimmel, the generals, Comey, the vaccine number, or the UN speech? Comment the number.
+
+## Thumbnails (YouTube Test & Compare: upload all)
+
+Real frames only, no generated likeness. Built from `4_доки/channel/thumb_specs/bigface.json`; the previous set is in git (commit b033744).
+
+- `thumbnail.jpg` (A): "TRUMP'S / DUMBEST / SEPTEMBER", tag "2025" - says what the video is, like the title
+- `thumbnail_B.jpg` (B): "80 / VACCINES?!", tag "PANTS ON FIRE" - event hook, big face
+- `thumbnail_C.jpg` (C): the cover that is live now (control)

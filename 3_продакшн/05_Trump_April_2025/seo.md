@@ -1,13 +1,15 @@
-# SEO package — Trump's Month: April 2025
+# SEO package — 05 Trump April 2025
+
+Status on 2027-01-02: public. FIX FIRST: the live title starts with a leftover label ("Series/recognizability:") and the description lost its first letter.
 
 ## Title (recommended)
 
-Trump Waves a Photoshopped Photo on Live TV, Insists It's Real
+The 6 Dumbest Trump Moments of April 2025
 
 Alternates to A/B test (Test & Compare also works for titles):
 
-- Did Trump Nap at the Pope's Funeral? Plus 5 Other Dumb Moments
-- "Two Dolls Instead of 30": Trump's 6 Dumbest Moments of April 2025
+- Trump Waves a Photoshopped Photo on TV, Insists It's Real
+- "I'd Like to Be Pope": Trump's 6 Dumbest Moments of April 2025
 
 ## Description (paste into YouTube Studio as-is)
 
@@ -41,21 +43,21 @@ Which of the six was the dumbest? Comment the number. New countdown every month,
 #trumpnews #politicalsatire #weirdnewsusa
 ```
 
-## Tags (paste as-is, comma-separated; 9 tags, under 180 characters)
+## Tags (paste as-is, comma-separated)
 
-trump pope francis funeral, trump two dolls, trump tariff poster board, trump news, political satire, weird news usa, trump gaffes, american politics, trump april 2025
+dumbest trump moments, trump pope francis funeral, trump two dolls, trump tariff poster board, trump news, political satire, weird news usa, trump gaffes, trump april 2025
 
 ## Pinned comment
 
 Six moments, one winner. Which one was the dumbest: the poster board of tariff math, the autopen lecture to kids, the funeral nap photos, two dolls instead of thirty, or the MS-13 photo? Comment the number.
 
-## Thumbnails (YouTube Test & Compare: upload all three)
+## Thumbnails (YouTube Test & Compare: upload all)
 
-Real frames only (no generated likeness); overlays are the red box/ring, arrow and text. 2-4 word hook, bottom-right left clear for the duration badge.
+Real frames only, no generated likeness. Built from `4_доки/channel/thumb_specs/bigface.json`; the previous set is in git (commit b033744).
 
-- `thumbnail.jpg` (A): "THIS IS MATH?!" - pointer on the tariff poster board (China 67% / 34%)
-- `thumbnail_B.jpg` (B): "FAKE TATTOO?!" - face on red burst (ABC interview)
-- `thumbnail_C.jpg` (C): "HE SAID WHAT?!" - 3-moment strip (poster, ABC face, cabinet)
+- `thumbnail.jpg` (A): "TRUMP'S / DUMBEST / APRIL", tag "2025" - says what the video is, like the title
+- `thumbnail_B.jpg` (B): "FAKE / TATTOO?!", tag "ON TV" - event hook, big face
+- `thumbnail_C.jpg` (C): ""I'D LIKE / TO BE POPE"", tag "APRIL 2025" - event hook, big face
 
 ## Notes (not for YouTube)
 

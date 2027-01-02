@@ -1,19 +1,21 @@
-# SEO package — Trump's Fall: September 15 to October 31, 2026
+# SEO package — 17 Trump Fall 2026
+
+Status on 2027-01-02: draft, not published.
 
 ## Title (recommended)
 
-"Are You a Sick Person?" Trump Snaps at a Reporter in the Oval Office
+The 8 Dumbest Trump Moments of Fall 2026
 
-Alternates to A/B test:
+Alternates to A/B test (Test & Compare also works for titles):
 
+- "Are You a Sick Person?" Trump Snaps at a Reporter in the Oval Office
 - Trump Flinches at His Own Flyover, Then Calls Melania "Impossible to Live With"
-- Trump Wrestles an AI Tiger Days After a Real One Killed a Man
 
 ## Description (paste into YouTube Studio as-is)
 
 ```
 A reporter asked Trump about reward money in the Oval Office. The answer: "Are you a sick person?" A week earlier, after a tiger killed a man in England, he posted an AI video of himself wrestling one.
-These are the 8 weirdest moments of September 15 to October 31, 2026: real clips, real quotes, every source below.
+These are the 8 dumbest moments of September 15 to October 31, 2026: real clips, real quotes, every source below.
 
 CHAPTERS
 00:00 Intro
@@ -47,19 +49,19 @@ Which of the eight was the weirdest? Comment the number.
 
 ## Tags (paste as-is, comma-separated)
 
-trump sick person reporter, trump xi flyover, trump ai tiger video, trump autopen xi, trump news, political satire, weird news usa, trump october 2026, american politics
+dumbest trump moments, trump sick person reporter, trump xi flyover, trump ai tiger video, trump autopen xi, trump news, political satire, weird news usa, trump october 2026
 
 ## Pinned comment
 
 Two bombers over your head during the anthem: do you flinch, yes or no? And which of the eight moments was the weirdest? Comment the number.
 
-## Thumbnails (YouTube Test & Compare: upload all three)
+## Thumbnails (YouTube Test & Compare: upload all)
 
-Real frames only, no generated likeness (the AI tiger video is not used on any of them).
+Real frames only, no generated likeness. Built from `4_доки/channel/thumb_specs/bigface.json`; the previous set is in git (commit b033744).
 
-- `thumbnail.jpg` (A): "HIS OWN / FLYOVER?!", tag "TRUMP AND XI": his grimace next to a calm Xi. First, because it is the funniest face and because episode 19 also has a reporter hook.
-- `thumbnail_B.jpg` (B): ""YOU BETTER / BE CAREFUL"", tag "TO A REPORTER": exact quote, matches title 1.
-- `thumbnail_C.jpg` (C): ""IMPOSSIBLE / TO LIVE WITH"", tag "TRUMP ON MELANIA": exact words, heard on video in #7; the frame is from the same rally.
+- `thumbnail.jpg` (A): "TRUMP'S / DUMBEST / FALL", tag "2026" - says what the video is, like the title
+- `thumbnail_B.jpg` (B): "HIS OWN / FLYOVER?!", tag "TRUMP AND XI" - event hook, big face
+- `thumbnail_C.jpg` (C): ""YOU BETTER / BE CAREFUL"", tag "TO A REPORTER" - event hook, big face
 
 ## Notes (not for YouTube)
 

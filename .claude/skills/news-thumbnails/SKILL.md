@@ -9,7 +9,9 @@ Local and free. **The face is always a real frame of the real person, never gene
 
 ## Default style: sunburst
 
-Red rays, cut-out person with a white outline, a huge two-line hook, series badge. The owner's best thumbnail so far ("YOU'D CLAP?!", ep. 7, about 4.8k views) used it. One result is a hint, not proof: keep testing.
+Red rays, cut-out person with a white outline, a huge two-line hook, series badge. Not a proven winner: on 2027-01-02 no live video with real traffic used it (ep. 7 carries "THE STUPIDEST THINGS.", not "YOU'D CLAP?!").
+
+**Monthly countdowns, variant A (since 2027-01): big face + format.** `2_пайплайн/pipeline/thumb_bigface.py`, spec `4_доки/channel/thumb_specs/bigface.json`: the face fills the right half, the left says "TRUMP'S / DUMBEST / <MONTH>" with a year tag. A viewer who knows nothing understands it. B and C carry event hooks. Mind the run order: preview with `--out <scratch folder>` first; lines with `copy` in the spec are older covers and are not rendered.
 
 1. **Frame.** Take 6–10 candidates from the 2–3 strongest SOTs, not only from story #1. Best: big face, open expression, eyes visible, hands or a gesture. The funniest reaction beats the most on-topic one. No frame that makes someone look ill or hurt.
    ```bash
@@ -31,7 +33,7 @@ Red rays, cut-out person with a white outline, a huge two-line hook, series badg
 
 - 2–4 words, two lines, readable at 246 px. White line sets up, yellow line hits.
 - It is a question or a contrast: "$2 GAS? / NOW $4.48".
-- It does not repeat the title. Words in quotation marks must be his exact words.
+- It does not repeat the title (exception: variant A of a monthly countdown names the format on purpose). Words in quotation marks must be his exact words.
 - A number must be in `research.json`. In the neutral series ask or compare, do not mock.
 
 ## Three variants for Test & Compare

@@ -54,6 +54,9 @@ Content list rows: `ytcp-video-row` with `.tablecell-visibility`, `.tablecell-da
 | Research tab: top search box is channel search, not topic search | topic search is the `textarea[placeholder="Пошук тем"]` |
 | «Що шукають глядачі» block | gone in the 2026 UI; topic search returns videos, not volumes |
 | Audience «Канали, які дивиться ваша аудиторія» = «Недостатньо даних» | record it — it is a finding (no core audience) |
+| Video-level explore tables show only "—" | use the channel-level table with `dimension=VIDEO` + `ddr_dimension=TRAFFIC_SOURCE_TYPE` |
+| 403 on a channel URL | channel IDs mix `l` and `I`: read the ID from the page, never retype it from a screenshot |
+| Retention numbers | `/video/<id>/analytics/hub_engagement`: read the `path.line-series` points of the widest chart and scale by its % ticks |
 | Data lag | Studio data ends ~2 days before today; say the end date |
 | Owner manages several channels in one browser | before scraping, read the channel name in the left drawer; `studio.youtube.com/` opens the LAST used channel, not the one you want |
 | Channel total ≫ sum of video rows | deleted videos keep their stats in the total; find the dates with `dimension=DAY` sorted by impressions |

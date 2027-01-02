@@ -1,0 +1,818 @@
+{
+ "episodes": [
+  {
+   "id": "16",
+   "out_dir": "3_продакшн/16_Trump_November_2026",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "1_робочі/episodes/2026-11-trump-month/thumbs/16_thanksgiving_replace.jpg",
+     "lines": [
+      "TRUMP'S",
+      "DUMBEST",
+      "NOVEMBER"
+     ],
+     "badge": "2026",
+     "box": [
+      0.285,
+      0.277,
+      0.114,
+      0.202
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "copy": "b033744:16:thumbnail.jpg"
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "copy": "b033744:16:thumbnail_C.jpg"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "out_dir": "3_продакшн/17_Trump_Fall_2026",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "4_доки/channel/thumb_frames/17_t441.jpg",
+     "lines": [
+      "TRUMP'S",
+      "DUMBEST",
+      "FALL"
+     ],
+     "badge": "2026",
+     "box": [
+      0.427,
+      0.22,
+      0.159,
+      0.282
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "frame": "1_робочі/episodes/2026-10f-trump-fall/thumbs/17_flinch_euro.jpg",
+     "lines": [
+      "HIS OWN",
+      "FLYOVER?!"
+     ],
+     "badge": "TRUMP AND XI",
+     "box": [
+      0.585,
+      0.27,
+      0.105,
+      0.2
+     ],
+     "half": 2.6,
+     "crop_bottom": 0.74
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "frame": "1_робочі/episodes/2026-10f-trump-fall/thumbs/17_careful.jpg",
+     "lines": [
+      "\"YOU BETTER",
+      "BE CAREFUL\""
+     ],
+     "badge": "TO A REPORTER",
+     "box": [
+      0.359,
+      0.191,
+      0.13,
+      0.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "out_dir": "3_продакшн/18_Trump_December_2025",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "4_доки/channel/thumb_frames/18_t461.jpg",
+     "lines": [
+      "TRUMP'S",
+      "DUMBEST",
+      "DECEMBER"
+     ],
+     "badge": "2025",
+     "box": [
+      0.237,
+      0.113,
+      0.27,
+      0.48
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "copy": "b033744:18:thumbnail.jpg"
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "frame": "1_робочі/episodes/2025-12-trump-month/thumbs/dolls.jpg",
+     "lines": [
+      "37 DOLLS?",
+      "TOO MANY"
+     ],
+     "badge": "DEC 2025",
+     "crop_bottom": 0.6,
+     "box": [
+      0.439,
+      0.125,
+      0.087,
+      0.155
+     ]
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "out_dir": "3_продакшн/19_Trump_November_2025",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "1_робочі/episodes/2025-11-trump-month/thumb/frames/C_2.4.png",
+     "lines": [
+      "TRUMP'S",
+      "DUMBEST",
+      "NOVEMBER"
+     ],
+     "badge": "2025",
+     "box": [
+      0.406,
+      0.264,
+      0.139,
+      0.248
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "copy": "b033744:19:thumbnail.jpg"
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "copy": "b033744:19:thumbnail_B.jpg"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "out_dir": "3_продакшн/20_Trump_October_2025",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "4_доки/channel/thumb_frames/20_t359.jpg",
+     "lines": [
+      "TRUMP'S",
+      "DUMBEST",
+      "OCTOBER"
+     ],
+     "badge": "2025",
+     "box": [
+      0.264,
+      0.291,
+      0.268,
+      0.476
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "copy": "b033744:20:thumbnail.jpg"
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "copy": "b033744:20:thumbnail_C.jpg"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "out_dir": "3_продакшн/21_Trump_March_2026",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "4_доки/channel/thumb_frames/21_t080.jpg",
+     "lines": [
+      "TRUMP'S",
+      "DUMBEST",
+      "MARCH"
+     ],
+     "badge": "2026",
+     "box": [
+      0.392,
+      0.25,
+      0.195,
+      0.346
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "copy": "b033744:21:thumbnail.jpg"
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "frame": "1_робочі/episodes/2026-03-trump-month/thumbs/pen.png",
+     "lines": [
+      "5 MINUTES",
+      "ON A PEN?!"
+     ],
+     "badge": "MARCH 2026",
+     "box": [
+      0.253,
+      0.173,
+      0.14,
+      0.249
+     ]
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "out_dir": "3_продакшн/22_Trump_December_2026",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "1_робочі/episodes/2026-12-trump-month/thumbs/cuba.jpg",
+     "lines": [
+      "TRUMP'S",
+      "WEIRDEST",
+      "DECEMBER"
+     ],
+     "badge": "2026",
+     "box": [
+      0.522,
+      0.143,
+      0.116,
+      0.206
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "copy": "b033744:22:thumbnail.jpg"
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "copy": "b033744:22:thumbnail_B.jpg"
+    }
+   ]
+  },
+  {
+   "id": "01",
+   "out_dir": "3_продакшн/01_Trump_September_2026",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "4_доки/channel/thumb_frames/01_t070.jpg",
+     "lines": [
+      "TRUMP'S",
+      "DUMBEST",
+      "MONTH YET"
+     ],
+     "badge": "AUG-SEP 2026",
+     "box": [
+      0.49,
+      0.11,
+      0.12,
+      0.3
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "copy": "live cover on 2027-01-02"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "out_dir": "3_продакшн/02_Trump_August_2025",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "4_доки/channel/thumb_frames/02_t087.jpg",
+     "lines": [
+      "TRUMP'S",
+      "DUMBEST",
+      "AUGUST"
+     ],
+     "badge": "2025",
+     "box": [
+      0.218,
+      0.135,
+      0.247,
+      0.439
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "frame": "4_доки/channel/thumb_frames/02_t117.jpg",
+     "lines": [
+      "\"GOING TO",
+      "RUSSIA\"?"
+     ],
+     "badge": "IT WAS ALASKA",
+     "box": [
+      0.214,
+      0.147,
+      0.231,
+      0.41
+     ]
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "copy": "live cover on 2027-01-02"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "out_dir": "3_продакшн/03_Trump_September_2025",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "4_доки/channel/thumb_frames/03_t190.jpg",
+     "lines": [
+      "TRUMP'S",
+      "DUMBEST",
+      "SEPTEMBER"
+     ],
+     "badge": "2025",
+     "box": [
+      0.423,
+      0.196,
+      0.167,
+      0.297
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "frame": "4_доки/channel/thumb_frames/03_t254.jpg",
+     "lines": [
+      "80",
+      "VACCINES?!"
+     ],
+     "badge": "PANTS ON FIRE",
+     "box": [
+      0.426,
+      0.203,
+      0.149,
+      0.265
+     ]
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "copy": "live cover on 2027-01-02"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "out_dir": "3_продакшн/04_Trump_January_2026",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "4_доки/channel/thumb_frames/04_t319.6.jpg",
+     "lines": [
+      "TRUMP'S",
+      "DUMBEST",
+      "JANUARY"
+     ],
+     "badge": "2026",
+     "box": [
+      0.41,
+      0.2,
+      0.154,
+      0.274
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "frame": "4_доки/channel/thumb_frames/04_t333.4.jpg",
+     "lines": [
+      "HE'LL RUN",
+      "VENEZUELA?!"
+     ],
+     "badge": "JANUARY 2026",
+     "box": [
+      0.388,
+      0.169,
+      0.176,
+      0.313
+     ]
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "copy": "live cover on 2027-01-02"
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "out_dir": "3_продакшн/05_Trump_April_2025",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "4_доки/channel/thumb_frames/05_t343.4.jpg",
+     "lines": [
+      "TRUMP'S",
+      "DUMBEST",
+      "APRIL"
+     ],
+     "badge": "2025",
+     "box": [
+      0.433,
+      0.275,
+      0.204,
+      0.363
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "frame": "4_доки/channel/thumb_frames/05_t328.4.jpg",
+     "lines": [
+      "FAKE",
+      "TATTOO?!"
+     ],
+     "badge": "ON TV",
+     "box": [
+      0.436,
+      0.277,
+      0.202,
+      0.36
+     ]
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "frame": "4_доки/channel/thumb_frames/05_t035.jpg",
+     "lines": [
+      "\"I'D LIKE",
+      "TO BE POPE\""
+     ],
+     "badge": "APRIL 2025",
+     "box": [
+      0.38,
+      0.07,
+      0.17,
+      0.42
+     ],
+     "bright": 0.95
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "out_dir": "3_продакшн/06_Trump_August_2026",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "4_доки/channel/thumb_frames/06_t015.4.jpg",
+     "lines": [
+      "TRUMP'S",
+      "DUMBEST",
+      "AUGUST"
+     ],
+     "badge": "2026",
+     "box": [
+      0.399,
+      0.17,
+      0.16,
+      0.284
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "frame": "4_доки/channel/thumb_frames/06_t367.8.jpg",
+     "lines": [
+      "VACCINE OR",
+      "SODA?!"
+     ],
+     "badge": "PANTS ON FIRE",
+     "box": [
+      0.385,
+      0.193,
+      0.152,
+      0.271
+     ]
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "copy": "b033744:06:thumbnail.jpg"
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "out_dir": "3_продакшн/07_Trump_October_2026",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "4_доки/channel/thumb_frames/07_t009.jpg",
+     "lines": [
+      "TRUMP'S",
+      "DUMBEST",
+      "OCTOBER"
+     ],
+     "badge": "2026",
+     "box": [
+      0.395,
+      0.228,
+      0.147,
+      0.262
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "frame": "4_доки/channel/thumb_frames/07_t012.2.jpg",
+     "lines": [
+      "TRUMP",
+      "OCEAN?!"
+     ],
+     "badge": "OCTOBER 2026",
+     "box": [
+      0.403,
+      0.226,
+      0.151,
+      0.269
+     ]
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "copy": "b033744:07:thumbnail.jpg"
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "out_dir": "3_продакшн/08_Trump_July_2026",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "4_доки/channel/thumb_frames/08_t267.6.jpg",
+     "lines": [
+      "TRUMP'S",
+      "DUMBEST",
+      "JULY"
+     ],
+     "badge": "2026",
+     "box": [
+      0.41,
+      0.207,
+      0.136,
+      0.242
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "frame": "4_доки/channel/thumb_frames/08_t255.6.jpg",
+     "lines": [
+      "THIRD",
+      "TERM?!"
+     ],
+     "badge": "JULY 2026",
+     "box": [
+      0.477,
+      0.23,
+      0.127,
+      0.226
+     ]
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "copy": "b033744:08:thumbnail_B.jpg"
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "out_dir": "3_продакшн/09_Trump_June_2026",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "4_доки/channel/thumb_frames/09_t389.jpg",
+     "lines": [
+      "TRUMP'S",
+      "DUMBEST",
+      "JUNE"
+     ],
+     "badge": "2026",
+     "box": [
+      0.202,
+      0.176,
+      0.223,
+      0.396
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "frame": "4_доки/channel/thumb_frames/09_t326.jpg",
+     "lines": [
+      "HE WALKED",
+      "OUT?!"
+     ],
+     "badge": "MEET THE PRESS",
+     "box": [
+      0.34,
+      0.223,
+      0.213,
+      0.378
+     ]
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "copy": "b033744:09:thumbnail.jpg"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "out_dir": "3_продакшн/10_Trump_May_2026",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "4_доки/channel/thumb_frames/10_t187.8.jpg",
+     "lines": [
+      "TRUMP'S",
+      "DUMBEST",
+      "MAY"
+     ],
+     "badge": "2026",
+     "box": [
+      0.411,
+      0.2,
+      0.162,
+      0.288
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "frame": "4_доки/channel/thumb_frames/10_t107.jpg",
+     "lines": [
+      "CAGE FIGHT",
+      "AT HOME?!"
+     ],
+     "badge": "WHITE HOUSE",
+     "box": [
+      0.375,
+      0.2,
+      0.16,
+      0.284
+     ]
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "copy": "b033744:10:thumbnail.jpg"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "out_dir": "3_продакшн/11_Trump_April_2026",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "4_доки/channel/thumb_frames/11_t354.jpg",
+     "lines": [
+      "TRUMP'S",
+      "DUMBEST",
+      "APRIL"
+     ],
+     "badge": "2026",
+     "box": [
+      0.373,
+      0.218,
+      0.193,
+      0.344
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "copy": "b033744:11:thumbnail.jpg"
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "copy": "b033744:11:thumbnail_B.jpg"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "out_dir": "3_продакшн/12_Trump_Midterms_One_Week_To_Go",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "4_доки/channel/thumb_frames/12_t362.jpg",
+     "lines": [
+      "TRUMP'S",
+      "DUMBEST",
+      "CAMPAIGN"
+     ],
+     "badge": "MIDTERMS 2026",
+     "box": [
+      0.378,
+      0.141,
+      0.157,
+      0.278
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "copy": "b033744:12:thumbnail_C.jpg"
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "copy": "b033744:12:thumbnail_B.jpg"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "out_dir": "3_продакшн/13_Promise_vs_Fact_Prices",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "4_доки/channel/thumb_frames/13_t670.jpg",
+     "lines": [
+      "TRUMP",
+      "PROMISED",
+      "$2 GAS"
+     ],
+     "badge": "SEP 2026: $4.48",
+     "box": [
+      0.336,
+      0.173,
+      0.325,
+      0.578
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "copy": "b033744:13:thumbnail_B.jpg"
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "copy": "b033744:13:thumbnail_C.jpg"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "out_dir": "3_продакшн/14_Promise_vs_Fact_Economy",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "4_доки/channel/thumb_frames/14_york_plant.jpg",
+     "lines": [
+      "PROMISED:",
+      "PAY OFF",
+      "THE DEBT"
+     ],
+     "badge": "OCT 2026: $40.6T",
+     "box": [
+      0.657,
+      0.321,
+      0.195,
+      0.33
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "copy": "b033744:14:thumbnail_B.jpg"
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "copy": "b033744:14:thumbnail_C.jpg"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "out_dir": "3_продакшн/15_Promise_vs_Fact_Border",
+   "variants": [
+    {
+     "file": "thumbnail.jpg",
+     "frame": "4_доки/channel/thumb_frames/15_t152.jpg",
+     "lines": [
+      "BORDER:",
+      "PROMISE",
+      "VS FACT"
+     ],
+     "badge": "6 CHECKS",
+     "box": [
+      0.186,
+      0.256,
+      0.309,
+      0.549
+     ]
+    },
+    {
+     "file": "thumbnail_B.jpg",
+     "copy": "b033744:15:thumbnail_B.jpg"
+    },
+    {
+     "file": "thumbnail_C.jpg",
+     "copy": "b033744:15:thumbnail_C.jpg"
+    }
+   ]
+  }
+ ]
+}

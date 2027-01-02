@@ -1,13 +1,15 @@
-# SEO package — Trump's Month: October 2026
+# SEO package — 07 Trump October 2026
+
+Status on 2027-01-02: public. The channel's main video: leave the live title and cover alone, test A only through Test & Compare.
 
 ## Title (recommended)
 
-Trump Floats "Trump Ocean" and Says He Called Google About It
+The 6 Dumbest Trump Moments of October 2026
 
 Alternates to A/B test (Test & Compare also works for titles):
 
+- Trump Floats "Trump Ocean" and Says He Called Google About It
 - "I Could Say the Stupidest Things and You'd Clap": Trump, October 2026
-- Trump Ocean, a Vegan Vomit Tale and "Take Out LA": 6 Dumbest Moments
 
 ## Description (paste into YouTube Studio as-is)
 
@@ -41,24 +43,21 @@ Which of the six was the dumbest? Comment the number. New countdown every month,
 #trumpnews #politicalsatire #weirdnewsusa
 ```
 
-## Tags (paste as-is, comma-separated; 9 tags, under 180 characters)
+## Tags (paste as-is, comma-separated)
 
-trump called google ocean, trump vegan vomit, trump nobel peace prize, trump news, political satire, weird news usa, trump gaffes, american politics, trump october 2026
+dumbest trump moments, trump called google ocean, trump vegan vomit, trump nobel peace prize, trump news, political satire, weird news usa, trump gaffes, trump october 2026
 
 ## Pinned comment
 
 Six moments, one winner. Which one was the dumbest: the rally sentences, the vegan vomit tale, the Nobel snub, the AI rename, "take out LA", or Trump Ocean? Comment the number.
 
-## Thumbnails (YouTube Test & Compare: upload all three)
+## Thumbnails (YouTube Test & Compare: upload all)
 
-Real frames only (no generated likeness); overlays are the red box/ring, arrow and text. 2-4 word hook, bottom-right left clear for the duration badge.
+Real frames only, no generated likeness. Built from `4_доки/channel/thumb_specs/bigface.json`; the previous set is in git (commit b033744).
 
-- `thumbnail.jpg` (A): "YOU'D CLAP?!" - face on red burst (Clarksville rally)
-- `thumbnail_B.jpg` (B): "TRUMP OCEAN?!" - pointer on the 'Trump Ocean' map graphic
-- `thumbnail_C.jpg` (C): "CLAP FOR ANYTHING?!" - 3-moment strip (rally face, map, Reuters rally)
-- `thumbnail_old.jpg`: previous version, kept as the control.
-
-Baseline: thumbnail_old.jpg = the previous 'THE STUPIDEST THINGS.' version. Reference numbers from YouTube Studio (Reach tab, ~2 days after publishing, read 2026-10-26): 11.2K impressions, 5.5% click-through rate, 3.3K views. Use it as the control in Test & Compare.
+- `thumbnail.jpg` (A): "TRUMP'S / DUMBEST / OCTOBER", tag "2026" - says what the video is, like the title
+- `thumbnail_B.jpg` (B): "TRUMP / OCEAN?!", tag "OCTOBER 2026" - event hook, big face
+- `thumbnail_C.jpg` (C): "YOU'D / CLAP?!" - kept from the previous set
 
 ## Notes (not for YouTube)
 

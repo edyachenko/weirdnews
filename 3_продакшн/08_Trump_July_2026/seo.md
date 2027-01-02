@@ -1,13 +1,15 @@
-# SEO package — Trump's Month: July 2026
+# SEO package — 08 Trump July 2026
+
+Status on 2027-01-02: public.
 
 ## Title (recommended)
 
-Trump Says "Islamic Republic of Japan" at the NATO Summit
+The 6 Dumbest Trump Moments of July 2026
 
 Alternates to A/B test (Test & Compare also works for titles):
 
+- Trump Says "Islamic Republic of Japan" at the NATO Summit
 - Trump Got Booed at the World Cup Final, Then Wouldn't Leave the Stage
-- The Man Behind Trump Copied His Hands: July's 6 Dumbest Moments
 
 ## Description (paste into YouTube Studio as-is)
 
@@ -41,22 +43,21 @@ Which of the six was the dumbest? Comment the number. New countdown every month,
 #trumpnews #politicalsatire #weirdnewsusa
 ```
 
-## Tags (paste as-is, comma-separated; 9 tags, under 180 characters)
+## Tags (paste as-is, comma-separated)
 
-trump world cup booed, trump correspondents dinner, trump july 4 gaffe, trump news, political satire, weird news usa, trump gaffes, american politics, trump july 2026
+dumbest trump moments, trump world cup booed, trump correspondents dinner, trump july 4 gaffe, trump news, political satire, weird news usa, trump gaffes, trump july 2026
 
 ## Pinned comment
 
 Six moments, one winner. Which one was the dumbest: the election speech nobody asked for, the Declaration of Independence rewrite, the man copying his hands, trashing his own speech, being booed and staying, or the "Islamic Republic of Japan"? Comment the number.
 
-## Thumbnails (YouTube Test & Compare: upload all three)
+## Thumbnails (YouTube Test & Compare: upload all)
 
-Real frames only (no generated likeness); overlays are the red box/ring, arrow and text. 2-4 word hook, bottom-right left clear for the duration badge.
+Real frames only, no generated likeness. Built from `4_доки/channel/thumb_specs/bigface.json`; the previous set is in git (commit b033744).
 
-- `thumbnail.jpg` (A): "HE'S COPYING HIS HANDS?!" - pointer ring + arrow on the man behind Trump mirroring his hands (Marietta rally)
-- `thumbnail_B.jpg` (B): "ISLAMIC REPUBLIC OF JAPAN?!" - face on red burst (Forbes close-up, NATO summit in Ankara), the quote as the hook
-- `thumbnail_C.jpg` (C): "HANDS. BOOS. JAPAN?!" - 3-moment strip (Ankara face, the hands gag, trophy-ceremony shot)
-- `thumbnail_old.jpg`: previous version, kept as the control.
+- `thumbnail.jpg` (A): "TRUMP'S / DUMBEST / JULY", tag "2026" - says what the video is, like the title
+- `thumbnail_B.jpg` (B): "THIRD / TERM?!", tag "JULY 2026" - event hook, big face
+- `thumbnail_C.jpg` (C): "ISLAMIC REPUBLIC / OF JAPAN?!" - kept from the previous set
 
 ## Notes (not for YouTube)
 

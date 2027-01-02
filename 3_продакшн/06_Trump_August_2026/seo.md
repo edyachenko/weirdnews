@@ -1,14 +1,21 @@
-# SEO package — Trump's Month: August 2026
+# SEO package — 06 Trump August 2026
 
-## Titles (pick one)
+Status on 2027-01-02: public.
 
-1. **Search-optimized:** Trump Says a Vaccine Is "the Size of a Soda Bottle" — PolitiFact: Pants Fire
-2. **Series/recognizability:** Trump's Month: August 2026 — The 6 Dumbest Things He Did
-3. **Curiosity hook:** "Size of a Soda Bottle": Trump's Vaccine Claim, Fact-Checked
+## Title (recommended)
 
-## Description
+The 6 Dumbest Trump Moments of August 2026
 
-Trump tells reporters a vaccine is "the size of a bottle of soda" and that the combined MMR shot could be "quite lethal" — PolitiFact rated both Pants Fire. That's just #1. Weird News USA counts down the six dumbest, weirdest things that actually happened in American politics this August — real clips, real quotes, sourced.
+Alternates to A/B test (Test & Compare also works for titles):
+
+- Trump Says a Vaccine Is "the Size of a Bottle of Soda"
+- A Vaccine, a Bottle of Soda and a Pool: Trump, August 2026
+
+## Description (paste into YouTube Studio as-is)
+
+```
+Trump tells reporters a vaccine is "the size of a bottle of soda." PolitiFact rated it Pants on Fire.
+These are Trump's 6 dumbest moments of August 2026: real clips, real quotes, every source below.
 
 CHAPTERS
 00:00 Intro
@@ -31,17 +38,23 @@ Footage: LiveNOW from FOX, Fox News, The Daily Show, The White House, CBS News, 
 
 Jokes and opinions are ours; every fact is sourced above.
 
-Which one was dumbest? Tell us in the comments.
+Which of the six was the dumbest? Comment the number. New countdown every month, subscribe so you don't miss it.
 
 #trumpnews #politicalsatire #weirdnewsusa
+```
 
-## Tags (paste as-is, comma-separated; 9 tags, under 180 characters)
+## Tags (paste as-is, comma-separated)
 
-trump vaccine soda bottle, reflecting pool vandalism, trump bond market, trump news, political satire, weird news usa, trump gaffes, american politics, trump august 2026
+dumbest trump moments, trump vaccine soda bottle, reflecting pool vandalism, trump bond market, trump news, political satire, weird news usa, trump gaffes, trump august 2026
 
-## Thumbnail overlay-text options (2–4 words)
+## Pinned comment
 
-1. "QUITE LETHAL." (used — matches the #1 story's cold-open SOT clip)
-2. "SIZE OF A SODA BOTTLE"
-3. "PANTS ON FIRE"
-4. "600 SHOTS IN ONE BOTTLE?"
+Six moments, one winner. Which one was the dumbest: the self-graded report card, the oil billions, the nap, the bond market, the pool, or the soda bottle? Comment the number.
+
+## Thumbnails (YouTube Test & Compare: upload all)
+
+Real frames only, no generated likeness. Built from `4_доки/channel/thumb_specs/bigface.json`; the previous set is in git (commit b033744).
+
+- `thumbnail.jpg` (A): "TRUMP'S / DUMBEST / AUGUST", tag "2026" - says what the video is, like the title
+- `thumbnail_B.jpg` (B): "VACCINE OR / SODA?!", tag "PANTS ON FIRE" - event hook, big face
+- `thumbnail_C.jpg` (C): the cover that is live now (control)

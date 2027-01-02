@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Sunburst thumbnails: red rays, a keylined cutout of a REAL freeze-frame, a huge two-line hook.
 
-This is the style of the "YOU'D CLAP?!" thumbnail (Oct 2026, ~4.8k views), the one that out-pulled
-the plain frame + red bar versions. The cutout is made locally with Apple Vision (cutout.swift),
+An earlier note credited this style with the ~4.8k views of ep. 7; the live cover there was a different one, so the
+style is unproven. The cutout is made locally with Apple Vision (cutout.swift),
 so no API and no credits; the face is always a real frame, never generated (CLAUDE.md rule 5).
 
   python3 2_пайплайн/pipeline/thumb_sunburst.py --spec 4_доки/channel/thumb_specs/promise_vs_fact.json [--only 13]

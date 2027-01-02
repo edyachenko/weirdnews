@@ -38,3 +38,6 @@ __pycache__/
 
 # exFAT AppleDouble files
 ._*
+
+# channel statistics stay local: the repo is public
+/4_доки/research/analytics/

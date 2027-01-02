@@ -1,22 +1,21 @@
-# SEO-пакет — Trump's Month: The Greatest Hits (Aug 14 – Sep 14, 2026)
+# SEO package — 01 Trump September 2026
 
-Файл до заливки: `3_продакшн/01_Trump_September_2026/01_Trump_September_2026.mp4`
-Превью: `3_продакшн/01_Trump_September_2026/thumbnail.jpg`
+Status on 2027-01-02: public. Strongest cover on Home: leave the live title and cover alone, test A only through Test & Compare.
 
-## Тайтли (обери один)
+## Title (recommended)
 
-1. **Пошуковий:** `Trump Forgets What Year 9/11 Happened On Live TV`
-2. **Серійний:** `Trump's Month: The 6 Dumbest Things He Did (Aug–Sep 2026)`
-3. **Гачок:** `He Paused 3 Seconds Mid-Speech and Forgot the Year`
+The 6 Dumbest Trump Moments of August-September 2026
 
-## Опис відео
+Alternates to A/B test (Test & Compare also works for titles):
+
+- Trump Forgets What Year 9/11 Happened On Live TV
+- Trump's Dumbest Month Yet? Face on a Coin, a 9/11 Blank, a Trade Threat
+
+## Description (paste into YouTube Studio as-is)
 
 ```
-He paused for three seconds mid-speech and forgot what year 9/11 happened. That's
-just #1 on the list.
-
-Weird News USA counts down the six dumbest, weirdest things that actually happened
-in American politics this month — real clips, real quotes, sourced.
+At the 9/11 memorial speech Trump pauses for three seconds and loses the year. In the same month: his face goes on a dollar coin, and he threatens to stop trading unless rates are cut.
+These are Trump's 6 dumbest moments of August 14 to September 14, 2026: real clips, real quotes, every source below.
 
 CHAPTERS
 00:00 Intro
@@ -25,26 +24,35 @@ CHAPTERS
 02:16 #4 — GOP Convention Fact-Check: 0 for 3
 03:04 #3 — Trump Claims He "Built" Doonbeg
 03:54 #2 — Trump's Face Goes on the Dollar
-04:50 #1 — Trump glitches on the date at his 9/11 speech
+04:50 #1 — Trump loses the year in his 9/11 speech
 
 SOURCES
-Footage and reporting: CNN, CNBC, Tucker Carlson, USA TODAY, Washington Times, Irish Star, Irish Times, The White House, WION, New York Post, TIME, news.meaww.com, The Daily Beast, CNN, The Source
+#6 CNN — https://www.cnn.com/2026/09/04/economy/trump-trade-fed
+#5 Washington Times — https://www.washingtontimes.com/news/2026/sep/3/jd-vance-says-tucker-carlson-friend-wont-throw-friends-bus/
+#4 CNN — https://www.cnn.com/2026/09/10/politics/fact-check-republican-midterm-convention-night-2
+#3 Irish Star — https://www.irishstar.com/sport/golf/donald-trump-irish-open-doonbeg-37655458
+#2 TIME — https://time.com/article/2026/09/02/trump-1-gold-coins-go-on-sale/
+#1 The Daily Beast — https://www.thedailybeast.com/trump-makes-weird-glitch-in-911-pentagon-speech/
+Footage: CNN, CNBC, Tucker Carlson, USA TODAY, Washington Times, Irish Star, Irish Times, The White House, WION, New York Post, TIME, news.meaww.com, The Daily Beast, CNN, The Source
 
-Jokes and opinions are ours; facts come from the outlets above.
+Jokes and opinions are ours; every fact is sourced above.
 
-Which one was dumbest? Tell us in the comments.
+Which of the six was the dumbest? Comment the number. New countdown every month, subscribe so you don't miss it.
 
 #trumpnews #politicalsatire #weirdnewsusa
 ```
 
-## Теги
+## Tags (paste as-is, comma-separated)
 
-```
-trump 9/11 speech, trump fed threat, tucker carlson trump, trump news, political satire, weird news usa, trump gaffes, american politics, trump september 2026
-```
+dumbest trump moments, trump 9/11 speech, trump fed threat, tucker carlson trump, trump news, political satire, weird news usa, trump gaffes, trump september 2026
 
-## Варіанти тексту на превью (обрано «FORGOT THE YEAR»)
+## Pinned comment
 
-- FORGOT THE YEAR *(використано)*
-- 3 SECOND PAUSE
-- WRONG YEAR, SIR
+Six moments, one winner. Which one was the dumbest: the rate threat, the Carlson feud, the convention claims, Doonbeg, the coin, or the 9/11 pause? Comment the number.
+
+## Thumbnails (YouTube Test & Compare: upload all)
+
+Real frames only, no generated likeness. Built from `4_доки/channel/thumb_specs/bigface.json`; the previous set is in git (commit b033744).
+
+- `thumbnail.jpg` (A): "TRUMP'S / DUMBEST / MONTH YET", tag "AUG-SEP 2026" - says what the video is, like the title
+- `thumbnail_B.jpg` (B): the cover that is live now (control)

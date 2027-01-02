@@ -1,19 +1,21 @@
-# SEO package — Trump's Month: November 2026
+# SEO package — 16 Trump November 2026
+
+Status on 2027-01-02: draft, not published.
 
 ## Title (recommended)
 
-Trump on 60 Minutes: He Won't Forgive His Enemies, Even for Heaven
+The 8 Dumbest Trump Moments of November 2026
 
-Alternates to A/B test:
+Alternates to A/B test (Test & Compare also works for titles):
 
-- Trump's Month: November 2026, the 8 Weirdest Moments After the Midterms
-- He Told a Marine THAT on Thanksgiving? Trump's Month After Losing Congress
+- Trump on 60 Minutes: He Won't Forgive His Enemies, Even for Heaven
+- He Told a Marine THAT on Thanksgiving? Trump After Losing Congress
 
 ## Description (paste into YouTube Studio as-is)
 
 ```
 60 Minutes asked Trump if he would forgive his enemies to get into heaven. "The answer is no." On Thanksgiving he told a deployed Marine commander: "if you ever leave, we're going to replace you very easily."
-These are the 8 weirdest moments of November 2026, the month his party lost Congress: real clips, real quotes, every source below.
+These are the 8 dumbest moments of November 2026, the month his party lost Congress: real clips, real quotes, every source below.
 
 CHAPTERS
 00:00 Intro
@@ -47,19 +49,19 @@ Which of the eight was the weirdest? Comment the number.
 
 ## Tags (paste as-is, comma-separated)
 
-trump 60 minutes heaven, trump thanksgiving marine, dana white press secretary, trump news, political satire, weird news usa, trump gaffes, american politics, trump november 2026
+dumbest trump moments, trump 60 minutes heaven, trump thanksgiving marine, dana white press secretary, trump news, political satire, weird news usa, trump gaffes, trump november 2026
 
 ## Pinned comment
 
 Would you forgive your worst enemy to get into heaven? Yes or no. And which of the eight moments was the weirdest? Comment the number.
 
-## Thumbnails (YouTube Test & Compare: upload all three)
+## Thumbnails (YouTube Test & Compare: upload all)
 
-Real frames only, no generated likeness.
+Real frames only, no generated likeness. Built from `4_доки/channel/thumb_specs/bigface.json`; the previous set is in git (commit b033744).
 
-- `thumbnail.jpg` (A): "FORGIVE? / "NO."", tag "TO GET INTO HEAVEN": his face at the moment he says no (60 Minutes). Expected winner: one face, one word.
-- `thumbnail_B.jpg` (B): ""REPLACE YOU / VERY EASILY"", tag "TO A MARINE ON THANKSGIVING": exact quote.
-- `thumbnail_C.jpg` (C): "NEW PRESS / SECRETARY?!", tag "CAGE FIGHT BOSS": full frame, Trump and Dana White.
+- `thumbnail.jpg` (A): "TRUMP'S / DUMBEST / NOVEMBER", tag "2026" - says what the video is, like the title
+- `thumbnail_B.jpg` (B): "FORGIVE? / "NO."" - kept from the previous set
+- `thumbnail_C.jpg` (C): "NEW PRESS / SECRETARY?!" - kept from the previous set
 
 ## Notes (not for YouTube)
 

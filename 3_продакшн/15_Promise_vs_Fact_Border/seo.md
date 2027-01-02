@@ -1,13 +1,15 @@
-# SEO package — Promise vs Fact: Border & Immigration
+# SEO package — 15 Promise vs Fact Border
+
+Status on 2027-01-02: public.
 
 ## Title (recommended)
 
-Trump's Border & Immigration Promises vs the Data: Deportations, Courts, Crossings (Oct 2026)
+Did Trump Close the Border? 6 Immigration Promises vs the Data
 
-Alternates to A/B test:
+Alternates to A/B test (Test & Compare also works for titles):
 
+- Trump's Border & Immigration Promises vs the Data: Deportations, Courts, Crossings (Oct 2026)
 - Promise vs Fact: What Trump Said About the Border vs What the Numbers and Courts Show
-- "Close the Border," "Largest Deportation," Birthright Citizenship: 6 Promises Checked
 
 ## Description (paste into YouTube Studio as-is)
 
@@ -41,7 +43,7 @@ Which promise surprised you most? Comment the number.
 #trumpnews #midterms2026 #weirdnewsusa
 ```
 
-## Tags (paste as-is, comma-separated; 10 tags, under 200 characters)
+## Tags (paste as-is, comma-separated)
 
 trump promises vs facts, trump border, trump deportations, birthright citizenship ruling, alien enemies act, border crossings 2026, immigration 2026, midterms 2026, fact check, weird news usa
 
@@ -49,13 +51,13 @@ trump promises vs facts, trump border, trump deportations, birthright citizenshi
 
 Six promises, six sets of official numbers and rulings. Which one surprised you most: catch and release, the Alien Enemies Act, birthright citizenship, "criminals first," the border, or deportations? Comment the number. Sources are in the description.
 
-## Thumbnails (YouTube Test & Compare: upload all three)
+## Thumbnails (YouTube Test & Compare: upload all)
 
-Real frames only (no generated likeness), source chyrons cropped out.
+Real frames only, no generated likeness. Built from `4_доки/channel/thumb_specs/bigface.json`; the previous set is in git (commit b033744).
 
-- `thumbnail.jpg` (A): "LARGEST DEPORTATION EVER? / ICE AND MPI COUNT DIFFERENTLY" - Trump at the Indianola, Iowa rally
-- `thumbnail_B.jpg` (B): "'DAY ONE': END BIRTHRIGHT CITIZENSHIP / SUPREME COURT, JUN 2026: 6-3, NO" - Trump in the Agenda47 video
-- `thumbnail_C.jpg` (C): "'I WANT TO CLOSE THE BORDER' / AUG 2026: 8,870 ARRESTS (PRELIM.)" - Fox town hall, Davenport, Iowa (WSJ upload)
+- `thumbnail.jpg` (A): "BORDER: / PROMISE / VS FACT", tag "6 CHECKS" - says what the video is, like the title
+- `thumbnail_B.jpg` (B): "LARGEST / DEPORTATION?" - kept from the previous set
+- `thumbnail_C.jpg` (C): "BIRTHRIGHT / CITIZENSHIP?" - kept from the previous set
 
 ## Notes (not for YouTube)
 
